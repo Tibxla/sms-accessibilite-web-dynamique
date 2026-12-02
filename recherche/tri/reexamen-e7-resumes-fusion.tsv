@@ -1,0 +1,45 @@
+id	doi	annee	titre	pages	decision_fable	critere_fable	decision_codex	critere_codex	decision	regle
+E0038	10.1145/1056808.1057024	2005	Web accessibility for people with cognitive disabilities	4 (PDF)	E	E3	E	E3	E	accord
+E0126	10.1145/1979742.1979677	2011	Bells, whistles, and alarms: HCI lessons using AJAX for a page-turning web application	14 (PDF)	E	E12	E	E5	E	accord
+E0296	10.1145/3334480.3381440	2020	Accessible Spatial Audio Interfaces: A Pilot Study into Screen Readers with Concurrent Speech	6 (PDF)	E	E5	E	E5	E	accord
+E0302	10.1145/3334480.3383025	2020	Comparing Non-Visual and Visual Information Foraging on The Web	8 (PDF)	E	E12	E	E12	E	accord
+E0401	10.1145/3544549.3585746	2023	Exploring the Accessibility of Crypto Technologies	10 (PDF)	E	E4	E	E4	E	accord
+E0673	10.1145/3772363.3799364	2026	Measuring the Semantic Accessibility Gap in LLM-Generated Web UIs	5 (PDF)	E	E2	G		G	désaccord, gardé (un relecteur garde)
+E0377	10.5555/3533747.3533756	2022	User experience and visualization of assistive technology devices: poster session	inconnu	E	E12	E	E5	E	accord
+E0583	10.1007/978-3-032-30552-7_61	2026	A Comparative Study of Automated Accessibility Checker Tools and Manual Evaluation on Rwanda’s E-Government Portals: Towards a Hybrid Framework for Digital Inclusion	11 (métadonnées)	E	E4	E	E4	E	accord
+V0009		2007	Poster: Developing low-cost AVL and Web Mapping for Real-Time Intermodal Customer Information Using a GPS Cell Phones and Google Maps	inconnu	E	E6	E	E6	E	accord
+V0174	10.1145/3797867.3841243	2026	Evaluating Large Language Models for Web Accessibility Remediation in Real-World Websites	7 (PDF)	E	E5	E	E5	E	accord
+V0046	10.1145/1963192.1963304	2011	OXPath: little language, little memory, great value	4 (PDF)	E	E6	E	E6	E	accord
+V0057	10.1145/2487788.2487913	2013	Automated exploration and analysis of ajax web applications with WebMole	4 (PDF)	E	E6	E	E6	E	accord
+V0202	10.1182/blood-2025-4434	2025	Animated Patient's guide to Acute Myeloid Leukemia: Assessing patient understanding, shared decision-making, and health outcomes.	inconnu	E	E6	E	E6	E	accord
+E0476	10.1145/3654768.3654773	2024	The Epidemiology of Web Accessibility: Improving Internet Health by Identifying and Tackling the Root Cause of Web Accessibility Issues	inconnu	G		G		G	accord
+E0003	10.1016/b978-0-443-33677-5.00008-8	2013	Chapter 4: Accessibility and the real world	49 (métadonnées)	E	E7	E	E12	E	accord
+E0157	10.1016/b978-0-12-404705-1.00004-2	2013	Accessibility and the Real World	23 (métadonnées)	E	E7	E	E12	E	accord
+E0017	10.1007/978-1-4302-1116-7_9	2002	Web Development Tools and Accessibility	40 (métadonnées)	E	E12	G		G	désaccord, gardé (un relecteur garde)
+E0279	10.1007/978-1-4471-7440-0_21	2019	Dynamic Web Content	23 (métadonnées)	E	E7	E	E7	E	accord
+E0362	10.1201/9781003299431-23	2022	Cypress Accessibility Testing using Keyboard Tests	10 (métadonnées)	G		G		G	accord
+E0374	10.1201/9781003299431-25	2022	Summary	7 (métadonnées)	E	E7	E	E7	E	accord
+E0605	10.4324/9781003656999-6	2026	Accessible Websites and Multimedia	23 (métadonnées)	E	E7	E	E7	E	accord
+E0640	10.1201/9781003715764-7	2026	Designing for All: The Interplay of Accessibility, Usability, and Inclusion	17 (métadonnées)	E	E7	E	E7	E	accord
+F0002	10.1007/978-94-017-0375-8_11	2003	Comparison of Guideline Review Tools	18 (métadonnées)	E	E2	G		G	désaccord, gardé (un relecteur garde)
+F0004	10.1007/11424628_15	2005	Chapter 15 W3C-WAI Content Accessibility Auditing	22 (métadonnées)	E	E3	G		G	désaccord, gardé (un relecteur garde)
+S0427	10.4018/978-1-4666-4442-7.ch007	2013	Web Accessibility for Persons with Motor Limitations	29 (métadonnées)	E	E7	E	E7	E	accord
+S0450	10.4018/978-1-4666-8789-9.ch072	2015	Web Accessibility for Persons with Motor Limitations	29 (métadonnées)	E	E7	E	E7	E	accord
+D0001	10.1016/b978-0-323-91884-8.00007-9	2026	Automated Testing of Client-Side Web Apps	25 (métadonnées)	E	E7	G		G	désaccord, gardé (un relecteur garde)
+D0002	10.1016/b978-0-323-91884-8.00008-0	2026	Obtaining and Validating User Data With HTML Forms	22 (métadonnées)	E	E7	E	E5	E	accord
+V0011	10.1007/978-1-4302-0288-2_19	2007	Using Spry to Display XML	39 (métadonnées)	E	E7	E	E6	E	accord
+V0156	10.4324/9781003656999-7	2026	Accessible Data Visualization Use	23 (métadonnées)	E	E7	E	E7	E	accord
+E0101	10.1145/1805986.1806014	2010	Building national public infrastructures on our way to a global inclusive infrastructure	inconnu	E	E7	E	E5	E	accord
+S0401	10.1145/1535654.1535655	2009	Web accessibility for older users: successes and opportunities (keynote)	6 (PDF)	E	E7	E	E8	E	accord
+E0167	10.1145/2524248.2524261	2013	Exploring accessibility as a potential area of research for technical communication: a modest proposal	11 (PDF)	E	E7	E	E7	E	accord
+E0248	10.1145/3192714.3192834	2018	Artificial Intelligence (AI) for Web Accessibility: Is Conformance Evaluation a Way Forward?	4 (PDF)	E	E7	E	E7	E	accord
+E0422	10.1145/3663548.3688543	2024	"""Slipping through the cracks"": A Duoethnography of Web Accessibility"	6 (PDF)	E	E7	E	E12	E	accord
+E0671	10.5281/zenodo.18389612	2026	Leveraging Artificial Intelligence to Enhance Not Replace - Web Accessibility Practices	4 (PDF)	E	E7	E	E7	E	accord
+S0345			GUIDE- Adaptive User Interfaces for Accessible Hybrid TV Applications- A Position Paper for the Second W3C Web and TV workshop-	inconnu	E	E7	G		G	désaccord, gardé (un relecteur garde)
+E0581	10.5281/zenodo.21977523	2026	"""You Are Not Human If You Are Disabled"" Assistive Technology, Behavioral Biometrics, and Algorithmic Exclusion in Web Authentication"	8 (PDF)	E	E7	E	E7	E	accord
+E0464	10.1109/ccnc51664.2024.10454680	2024	On the Interaction with Large Language Models for Web Accessibility: Implications and Challenges	6 (métadonnées)	G		G		G	accord
+E0525	10.1145/3756681.3757049	2025	Developers' Practices, Web Accessibility, and Language Barriers: Analyzing Challenges and Opportunities for Inclusive Digital Development	6 (PDF)	G		E	E4	G	désaccord, gardé (un relecteur garde)
+E0597	10.17605/osf.io/pg6r5	2026	A11Y.md Efficacy Benchmark	inconnu	E	E7	E	E7	E	accord
+E0473	10.1007/978-3-031-62846-7_1	2024	Software, Web and Document Accessibility	8 (métadonnées)	E	E7	E	E7	E	accord
+E0076	10.1145/1408760.1408764	2008	Ubiquitous Accessibility, Common Technology Core, and Micro Assistive Technology: Commentary on “Computers and People with Disabilities”	7 (PDF)	E	E7	E	E7	E	accord
+S0299	10.48550/arxiv.2511.23281	2025	MCP vs RAG vs NLWeb vs HTML: A Comparison of the Effectiveness and Efficiency of Different Agent Interfaces to the Web (Technical Report)	9 (PDF)	E	E6	E	E6	E	accord

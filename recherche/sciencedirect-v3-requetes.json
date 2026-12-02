@@ -1,0 +1,405 @@
+{
+  "date": "2026-11-23",
+  "decision": "branches C1, C2, C3 et C5 de la V3 (C4 écartée, décision du 2026-11-24) ; sous-requêtes de chaine-v3.json, base sciencedirect, champ tak, 8 connecteurs booléens au plus ; à lancer dans le Chrome de Thibaud, pauses de 18 s, comme le 2026-11-16",
+  "nombre": 56,
+  "par_branche": {
+    "C1": 10,
+    "C2": 10,
+    "C3": 30,
+    "C5": 6
+  },
+  "requetes": [
+    {
+      "id": "C1-1",
+      "branche": "C1",
+      "connecteurs": 8,
+      "requete": "(accessibility OR a11y OR WCAG) AND (keyboard OR \"screen reader\" OR \"assistive technology\") AND \"acceptance test\" AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28accessibility+OR+a11y+OR+WCAG%29+AND+%28keyboard+OR+%22screen+reader%22+OR+%22assistive+technology%22%29+AND+%22acceptance+test%22+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C1-2",
+      "branche": "C1",
+      "connecteurs": 8,
+      "requete": "(accessibility OR a11y OR WCAG) AND (keyboard OR \"screen reader\" OR \"assistive technology\") AND \"acceptance tests\" AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28accessibility+OR+a11y+OR+WCAG%29+AND+%28keyboard+OR+%22screen+reader%22+OR+%22assistive+technology%22%29+AND+%22acceptance+tests%22+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C1-3",
+      "branche": "C1",
+      "connecteurs": 8,
+      "requete": "(accessibility OR a11y OR WCAG) AND (keyboard OR \"screen reader\" OR \"assistive technology\") AND \"acceptance testing\" AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28accessibility+OR+a11y+OR+WCAG%29+AND+%28keyboard+OR+%22screen+reader%22+OR+%22assistive+technology%22%29+AND+%22acceptance+testing%22+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C1-4",
+      "branche": "C1",
+      "connecteurs": 8,
+      "requete": "(accessibility OR a11y OR WCAG) AND (keyboard OR \"screen reader\" OR \"assistive technology\") AND \"automated verification\" AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28accessibility+OR+a11y+OR+WCAG%29+AND+%28keyboard+OR+%22screen+reader%22+OR+%22assistive+technology%22%29+AND+%22automated+verification%22+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C1-5",
+      "branche": "C1",
+      "connecteurs": 8,
+      "requete": "(accessibility OR a11y OR WCAG) AND (keyboard OR \"screen reader\" OR \"assistive technology\") AND \"automatic verification\" AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28accessibility+OR+a11y+OR+WCAG%29+AND+%28keyboard+OR+%22screen+reader%22+OR+%22assistive+technology%22%29+AND+%22automatic+verification%22+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C1u-1",
+      "branche": "C1",
+      "connecteurs": 8,
+      "requete": "(accessibility OR a11y OR WCAG) AND (\"screen readers\" OR \"assistive technologies\") AND (\"acceptance test\" OR \"acceptance tests\") AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28accessibility+OR+a11y+OR+WCAG%29+AND+%28%22screen+readers%22+OR+%22assistive+technologies%22%29+AND+%28%22acceptance+test%22+OR+%22acceptance+tests%22%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C1u-2",
+      "branche": "C1",
+      "connecteurs": 8,
+      "requete": "(accessibility OR a11y OR WCAG) AND (\"screen readers\" OR \"assistive technologies\") AND (\"acceptance testing\" OR \"automated verification\") AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28accessibility+OR+a11y+OR+WCAG%29+AND+%28%22screen+readers%22+OR+%22assistive+technologies%22%29+AND+%28%22acceptance+testing%22+OR+%22automated+verification%22%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C1u-3",
+      "branche": "C1",
+      "connecteurs": 7,
+      "requete": "(accessibility OR a11y OR WCAG) AND (\"screen readers\" OR \"assistive technologies\") AND \"automatic verification\" AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28accessibility+OR+a11y+OR+WCAG%29+AND+%28%22screen+readers%22+OR+%22assistive+technologies%22%29+AND+%22automatic+verification%22+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C1k-1",
+      "branche": "C1",
+      "connecteurs": 7,
+      "requete": "(\"keyboard users\" OR \"keyboard navigation\") AND (\"acceptance test\" OR \"acceptance tests\" OR \"acceptance testing\" OR \"automated verification\") AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28%22keyboard+users%22+OR+%22keyboard+navigation%22%29+AND+%28%22acceptance+test%22+OR+%22acceptance+tests%22+OR+%22acceptance+testing%22+OR+%22automated+verification%22%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C1k-2",
+      "branche": "C1",
+      "connecteurs": 4,
+      "requete": "(\"keyboard users\" OR \"keyboard navigation\") AND \"automatic verification\" AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28%22keyboard+users%22+OR+%22keyboard+navigation%22%29+AND+%22automatic+verification%22+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C2-1",
+      "branche": "C2",
+      "connecteurs": 8,
+      "requete": "(\"accessibility issues\" OR \"accessibility failures\" OR \"accessibility barriers\" OR \"accessibility testing\") AND (\"rich internet application\" OR \"rich internet applications\" OR RIA) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28%22accessibility+issues%22+OR+%22accessibility+failures%22+OR+%22accessibility+barriers%22+OR+%22accessibility+testing%22%29+AND+%28%22rich+internet+application%22+OR+%22rich+internet+applications%22+OR+RIA%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C2-2",
+      "branche": "C2",
+      "connecteurs": 8,
+      "requete": "(\"accessibility issues\" OR \"accessibility failures\" OR \"accessibility barriers\" OR \"accessibility testing\") AND (RIAs OR Ajax OR \"WAI-ARIA\") AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28%22accessibility+issues%22+OR+%22accessibility+failures%22+OR+%22accessibility+barriers%22+OR+%22accessibility+testing%22%29+AND+%28RIAs+OR+Ajax+OR+%22WAI-ARIA%22%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C2-3",
+      "branche": "C2",
+      "connecteurs": 8,
+      "requete": "(\"accessibility issues\" OR \"accessibility failures\" OR \"accessibility barriers\" OR \"accessibility testing\") AND (\"acceptance test\" OR \"acceptance tests\" OR \"acceptance testing\") AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28%22accessibility+issues%22+OR+%22accessibility+failures%22+OR+%22accessibility+barriers%22+OR+%22accessibility+testing%22%29+AND+%28%22acceptance+test%22+OR+%22acceptance+tests%22+OR+%22acceptance+testing%22%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C2-4",
+      "branche": "C2",
+      "connecteurs": 8,
+      "requete": "(\"accessibility issues\" OR \"accessibility failures\" OR \"accessibility barriers\" OR \"accessibility testing\") AND (LLM OR LLMs OR \"language model\") AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28%22accessibility+issues%22+OR+%22accessibility+failures%22+OR+%22accessibility+barriers%22+OR+%22accessibility+testing%22%29+AND+%28LLM+OR+LLMs+OR+%22language+model%22%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C2-5",
+      "branche": "C2",
+      "connecteurs": 6,
+      "requete": "(\"accessibility issues\" OR \"accessibility failures\" OR \"accessibility barriers\" OR \"accessibility testing\") AND \"language models\" AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28%22accessibility+issues%22+OR+%22accessibility+failures%22+OR+%22accessibility+barriers%22+OR+%22accessibility+testing%22%29+AND+%22language+models%22+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C2-6",
+      "branche": "C2",
+      "connecteurs": 7,
+      "requete": "(\"accessibility evaluation\" OR \"accessibility problems\" OR \"accessibility violations\") AND (\"rich internet application\" OR \"rich internet applications\" OR RIA) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28%22accessibility+evaluation%22+OR+%22accessibility+problems%22+OR+%22accessibility+violations%22%29+AND+%28%22rich+internet+application%22+OR+%22rich+internet+applications%22+OR+RIA%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C2-7",
+      "branche": "C2",
+      "connecteurs": 7,
+      "requete": "(\"accessibility evaluation\" OR \"accessibility problems\" OR \"accessibility violations\") AND (RIAs OR Ajax OR \"WAI-ARIA\") AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28%22accessibility+evaluation%22+OR+%22accessibility+problems%22+OR+%22accessibility+violations%22%29+AND+%28RIAs+OR+Ajax+OR+%22WAI-ARIA%22%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C2-8",
+      "branche": "C2",
+      "connecteurs": 7,
+      "requete": "(\"accessibility evaluation\" OR \"accessibility problems\" OR \"accessibility violations\") AND (\"acceptance test\" OR \"acceptance tests\" OR \"acceptance testing\") AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28%22accessibility+evaluation%22+OR+%22accessibility+problems%22+OR+%22accessibility+violations%22%29+AND+%28%22acceptance+test%22+OR+%22acceptance+tests%22+OR+%22acceptance+testing%22%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C2-9",
+      "branche": "C2",
+      "connecteurs": 7,
+      "requete": "(\"accessibility evaluation\" OR \"accessibility problems\" OR \"accessibility violations\") AND (LLM OR LLMs OR \"language model\") AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28%22accessibility+evaluation%22+OR+%22accessibility+problems%22+OR+%22accessibility+violations%22%29+AND+%28LLM+OR+LLMs+OR+%22language+model%22%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C2-10",
+      "branche": "C2",
+      "connecteurs": 5,
+      "requete": "(\"accessibility evaluation\" OR \"accessibility problems\" OR \"accessibility violations\") AND \"language models\" AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28%22accessibility+evaluation%22+OR+%22accessibility+problems%22+OR+%22accessibility+violations%22%29+AND+%22language+models%22+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C3-1",
+      "branche": "C3",
+      "connecteurs": 8,
+      "requete": "(accessibility OR a11y OR WCAG) AND (\"rich internet application\" OR \"rich internet applications\") AND (evaluate OR evaluating) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28accessibility+OR+a11y+OR+WCAG%29+AND+%28%22rich+internet+application%22+OR+%22rich+internet+applications%22%29+AND+%28evaluate+OR+evaluating%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C3-2",
+      "branche": "C3",
+      "connecteurs": 8,
+      "requete": "(accessibility OR a11y OR WCAG) AND (\"rich internet application\" OR \"rich internet applications\") AND (evaluation OR test) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28accessibility+OR+a11y+OR+WCAG%29+AND+%28%22rich+internet+application%22+OR+%22rich+internet+applications%22%29+AND+%28evaluation+OR+test%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C3-3",
+      "branche": "C3",
+      "connecteurs": 8,
+      "requete": "(accessibility OR a11y OR WCAG) AND (\"rich internet application\" OR \"rich internet applications\") AND (tests OR testing) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28accessibility+OR+a11y+OR+WCAG%29+AND+%28%22rich+internet+application%22+OR+%22rich+internet+applications%22%29+AND+%28tests+OR+testing%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C3-4",
+      "branche": "C3",
+      "connecteurs": 8,
+      "requete": "(accessibility OR a11y OR WCAG) AND (\"rich internet application\" OR \"rich internet applications\") AND (validate OR validating) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28accessibility+OR+a11y+OR+WCAG%29+AND+%28%22rich+internet+application%22+OR+%22rich+internet+applications%22%29+AND+%28validate+OR+validating%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C3-5",
+      "branche": "C3",
+      "connecteurs": 8,
+      "requete": "(accessibility OR a11y OR WCAG) AND (\"rich internet application\" OR \"rich internet applications\") AND (validation OR verify) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28accessibility+OR+a11y+OR+WCAG%29+AND+%28%22rich+internet+application%22+OR+%22rich+internet+applications%22%29+AND+%28validation+OR+verify%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C3-6",
+      "branche": "C3",
+      "connecteurs": 8,
+      "requete": "(accessibility OR a11y OR WCAG) AND (\"rich internet application\" OR \"rich internet applications\") AND (verifying OR verification) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28accessibility+OR+a11y+OR+WCAG%29+AND+%28%22rich+internet+application%22+OR+%22rich+internet+applications%22%29+AND+%28verifying+OR+verification%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C3-7",
+      "branche": "C3",
+      "connecteurs": 8,
+      "requete": "(accessibility OR a11y OR WCAG) AND (RIA OR RIAs) AND (evaluate OR evaluating) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28accessibility+OR+a11y+OR+WCAG%29+AND+%28RIA+OR+RIAs%29+AND+%28evaluate+OR+evaluating%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C3-8",
+      "branche": "C3",
+      "connecteurs": 8,
+      "requete": "(accessibility OR a11y OR WCAG) AND (RIA OR RIAs) AND (evaluation OR test) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28accessibility+OR+a11y+OR+WCAG%29+AND+%28RIA+OR+RIAs%29+AND+%28evaluation+OR+test%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C3-9",
+      "branche": "C3",
+      "connecteurs": 8,
+      "requete": "(accessibility OR a11y OR WCAG) AND (RIA OR RIAs) AND (tests OR testing) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28accessibility+OR+a11y+OR+WCAG%29+AND+%28RIA+OR+RIAs%29+AND+%28tests+OR+testing%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C3-10",
+      "branche": "C3",
+      "connecteurs": 8,
+      "requete": "(accessibility OR a11y OR WCAG) AND (RIA OR RIAs) AND (validate OR validating) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28accessibility+OR+a11y+OR+WCAG%29+AND+%28RIA+OR+RIAs%29+AND+%28validate+OR+validating%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C3-11",
+      "branche": "C3",
+      "connecteurs": 8,
+      "requete": "(accessibility OR a11y OR WCAG) AND (RIA OR RIAs) AND (validation OR verify) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28accessibility+OR+a11y+OR+WCAG%29+AND+%28RIA+OR+RIAs%29+AND+%28validation+OR+verify%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C3-12",
+      "branche": "C3",
+      "connecteurs": 8,
+      "requete": "(accessibility OR a11y OR WCAG) AND (RIA OR RIAs) AND (verifying OR verification) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28accessibility+OR+a11y+OR+WCAG%29+AND+%28RIA+OR+RIAs%29+AND+%28verifying+OR+verification%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C3-13",
+      "branche": "C3",
+      "connecteurs": 8,
+      "requete": "(accessibility OR a11y OR WCAG) AND (Ajax OR \"WAI-ARIA\") AND (evaluate OR evaluating) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28accessibility+OR+a11y+OR+WCAG%29+AND+%28Ajax+OR+%22WAI-ARIA%22%29+AND+%28evaluate+OR+evaluating%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C3-14",
+      "branche": "C3",
+      "connecteurs": 8,
+      "requete": "(accessibility OR a11y OR WCAG) AND (Ajax OR \"WAI-ARIA\") AND (evaluation OR test) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28accessibility+OR+a11y+OR+WCAG%29+AND+%28Ajax+OR+%22WAI-ARIA%22%29+AND+%28evaluation+OR+test%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C3-15",
+      "branche": "C3",
+      "connecteurs": 8,
+      "requete": "(accessibility OR a11y OR WCAG) AND (Ajax OR \"WAI-ARIA\") AND (tests OR testing) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28accessibility+OR+a11y+OR+WCAG%29+AND+%28Ajax+OR+%22WAI-ARIA%22%29+AND+%28tests+OR+testing%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C3-16",
+      "branche": "C3",
+      "connecteurs": 8,
+      "requete": "(accessibility OR a11y OR WCAG) AND (Ajax OR \"WAI-ARIA\") AND (validate OR validating) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28accessibility+OR+a11y+OR+WCAG%29+AND+%28Ajax+OR+%22WAI-ARIA%22%29+AND+%28validate+OR+validating%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C3-17",
+      "branche": "C3",
+      "connecteurs": 8,
+      "requete": "(accessibility OR a11y OR WCAG) AND (Ajax OR \"WAI-ARIA\") AND (validation OR verify) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28accessibility+OR+a11y+OR+WCAG%29+AND+%28Ajax+OR+%22WAI-ARIA%22%29+AND+%28validation+OR+verify%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C3-18",
+      "branche": "C3",
+      "connecteurs": 8,
+      "requete": "(accessibility OR a11y OR WCAG) AND (Ajax OR \"WAI-ARIA\") AND (verifying OR verification) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28accessibility+OR+a11y+OR+WCAG%29+AND+%28Ajax+OR+%22WAI-ARIA%22%29+AND+%28verifying+OR+verification%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C3k-1",
+      "branche": "C3",
+      "connecteurs": 8,
+      "requete": "(\"keyboard users\" OR \"keyboard navigation\") AND (\"rich internet application\" OR \"rich internet applications\") AND (evaluate OR evaluating OR evaluation) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28%22keyboard+users%22+OR+%22keyboard+navigation%22%29+AND+%28%22rich+internet+application%22+OR+%22rich+internet+applications%22%29+AND+%28evaluate+OR+evaluating+OR+evaluation%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C3k-2",
+      "branche": "C3",
+      "connecteurs": 8,
+      "requete": "(\"keyboard users\" OR \"keyboard navigation\") AND (\"rich internet application\" OR \"rich internet applications\") AND (test OR tests OR testing) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28%22keyboard+users%22+OR+%22keyboard+navigation%22%29+AND+%28%22rich+internet+application%22+OR+%22rich+internet+applications%22%29+AND+%28test+OR+tests+OR+testing%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C3k-3",
+      "branche": "C3",
+      "connecteurs": 8,
+      "requete": "(\"keyboard users\" OR \"keyboard navigation\") AND (\"rich internet application\" OR \"rich internet applications\") AND (validate OR validating OR validation) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28%22keyboard+users%22+OR+%22keyboard+navigation%22%29+AND+%28%22rich+internet+application%22+OR+%22rich+internet+applications%22%29+AND+%28validate+OR+validating+OR+validation%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C3k-4",
+      "branche": "C3",
+      "connecteurs": 8,
+      "requete": "(\"keyboard users\" OR \"keyboard navigation\") AND (\"rich internet application\" OR \"rich internet applications\") AND (verify OR verifying OR verification) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28%22keyboard+users%22+OR+%22keyboard+navigation%22%29+AND+%28%22rich+internet+application%22+OR+%22rich+internet+applications%22%29+AND+%28verify+OR+verifying+OR+verification%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C3k-5",
+      "branche": "C3",
+      "connecteurs": 8,
+      "requete": "(\"keyboard users\" OR \"keyboard navigation\") AND (RIA OR RIAs) AND (evaluate OR evaluating OR evaluation) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28%22keyboard+users%22+OR+%22keyboard+navigation%22%29+AND+%28RIA+OR+RIAs%29+AND+%28evaluate+OR+evaluating+OR+evaluation%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C3k-6",
+      "branche": "C3",
+      "connecteurs": 8,
+      "requete": "(\"keyboard users\" OR \"keyboard navigation\") AND (RIA OR RIAs) AND (test OR tests OR testing) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28%22keyboard+users%22+OR+%22keyboard+navigation%22%29+AND+%28RIA+OR+RIAs%29+AND+%28test+OR+tests+OR+testing%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C3k-7",
+      "branche": "C3",
+      "connecteurs": 8,
+      "requete": "(\"keyboard users\" OR \"keyboard navigation\") AND (RIA OR RIAs) AND (validate OR validating OR validation) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28%22keyboard+users%22+OR+%22keyboard+navigation%22%29+AND+%28RIA+OR+RIAs%29+AND+%28validate+OR+validating+OR+validation%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C3k-8",
+      "branche": "C3",
+      "connecteurs": 8,
+      "requete": "(\"keyboard users\" OR \"keyboard navigation\") AND (RIA OR RIAs) AND (verify OR verifying OR verification) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28%22keyboard+users%22+OR+%22keyboard+navigation%22%29+AND+%28RIA+OR+RIAs%29+AND+%28verify+OR+verifying+OR+verification%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C3k-9",
+      "branche": "C3",
+      "connecteurs": 8,
+      "requete": "(\"keyboard users\" OR \"keyboard navigation\") AND (Ajax OR \"WAI-ARIA\") AND (evaluate OR evaluating OR evaluation) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28%22keyboard+users%22+OR+%22keyboard+navigation%22%29+AND+%28Ajax+OR+%22WAI-ARIA%22%29+AND+%28evaluate+OR+evaluating+OR+evaluation%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C3k-10",
+      "branche": "C3",
+      "connecteurs": 8,
+      "requete": "(\"keyboard users\" OR \"keyboard navigation\") AND (Ajax OR \"WAI-ARIA\") AND (test OR tests OR testing) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28%22keyboard+users%22+OR+%22keyboard+navigation%22%29+AND+%28Ajax+OR+%22WAI-ARIA%22%29+AND+%28test+OR+tests+OR+testing%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C3k-11",
+      "branche": "C3",
+      "connecteurs": 8,
+      "requete": "(\"keyboard users\" OR \"keyboard navigation\") AND (Ajax OR \"WAI-ARIA\") AND (validate OR validating OR validation) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28%22keyboard+users%22+OR+%22keyboard+navigation%22%29+AND+%28Ajax+OR+%22WAI-ARIA%22%29+AND+%28validate+OR+validating+OR+validation%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C3k-12",
+      "branche": "C3",
+      "connecteurs": 8,
+      "requete": "(\"keyboard users\" OR \"keyboard navigation\") AND (Ajax OR \"WAI-ARIA\") AND (verify OR verifying OR verification) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=%28%22keyboard+users%22+OR+%22keyboard+navigation%22%29+AND+%28Ajax+OR+%22WAI-ARIA%22%29+AND+%28verify+OR+verifying+OR+verification%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C5-1",
+      "branche": "C5",
+      "connecteurs": 8,
+      "requete": "WCAG AND (LLM OR LLMs) AND (evaluate OR evaluating OR evaluation OR test) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=WCAG+AND+%28LLM+OR+LLMs%29+AND+%28evaluate+OR+evaluating+OR+evaluation+OR+test%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C5-2",
+      "branche": "C5",
+      "connecteurs": 8,
+      "requete": "WCAG AND (LLM OR LLMs) AND (tests OR testing OR validate OR validating) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=WCAG+AND+%28LLM+OR+LLMs%29+AND+%28tests+OR+testing+OR+validate+OR+validating%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C5-3",
+      "branche": "C5",
+      "connecteurs": 8,
+      "requete": "WCAG AND (LLM OR LLMs) AND (validation OR verify OR verifying OR verification) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=WCAG+AND+%28LLM+OR+LLMs%29+AND+%28validation+OR+verify+OR+verifying+OR+verification%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C5-4",
+      "branche": "C5",
+      "connecteurs": 8,
+      "requete": "WCAG AND (\"language model\" OR \"language models\") AND (evaluate OR evaluating OR evaluation OR test) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=WCAG+AND+%28%22language+model%22+OR+%22language+models%22%29+AND+%28evaluate+OR+evaluating+OR+evaluation+OR+test%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C5-5",
+      "branche": "C5",
+      "connecteurs": 8,
+      "requete": "WCAG AND (\"language model\" OR \"language models\") AND (tests OR testing OR validate OR validating) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=WCAG+AND+%28%22language+model%22+OR+%22language+models%22%29+AND+%28tests+OR+testing+OR+validate+OR+validating%29+AND+%28web+OR+website%29&show=100"
+    },
+    {
+      "id": "C5-6",
+      "branche": "C5",
+      "connecteurs": 8,
+      "requete": "WCAG AND (\"language model\" OR \"language models\") AND (validation OR verify OR verifying OR verification) AND (web OR website)",
+      "url": "https://www.sciencedirect.com/search?tak=WCAG+AND+%28%22language+model%22+OR+%22language+models%22%29+AND+%28validation+OR+verify+OR+verifying+OR+verification%29+AND+%28web+OR+website%29&show=100"
+    }
+  ]
+}

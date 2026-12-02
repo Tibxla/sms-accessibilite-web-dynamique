@@ -1,0 +1,62 @@
+id	doi	annee	titre	decision_fable	critere_fable	decision_codex	critere_codex	decision	regle
+V0002	10.1504/ijceell.2006.009196	2006	Meeting accessibility guidelines: lessons from Australia	E	E12	E	E4	E	accord
+V0004	10.1007/978-3-540-73283-9_2	2007	Accessibility Evaluation for Multimedia Content	G		G		G	accord
+V0006	10.1145/1286240.1286249	2007	Experiments towards web 2.0 accessibility	E	E5	E	E5	E	accord
+V0008		2007	Overcoming barriers in virtual museums	E	E12	E	E12	E	accord
+V0026	10.1145/1526709.1526820	2009	Web 2.0: blind to an accessible new world	E	E12	E	E3	E	accord
+V0027	10.1145/1595061.1595062	2009	Web toolkits accessibility study	G		G		G	accord
+V0030	10.1145/1805986.1806002	2010	Application of traditional software testing methodologies to web accessibility	G		E	E12	G	désaccord, gardé (un relecteur garde)
+V0040	10.1007/978-3-642-14097-6_71	2010	User Testing of Google Reader and RIA Complexity – A Warning	E	E3	E	E3	E	accord
+V0041	10.1145/2037296.2037335	2011	Accessibility of rich internet applications for blind people: a study to identify the main problems and solutions	E	E3	E	E3	E	accord
+V0042	10.21427/nmm2-yj14	2011	Accessible Rich Internet Applications: the Search Engine Challenge	E	E6	E	E6	E	accord
+V0043	10.1007/978-3-642-21672-5_23	2011	An Architecture for Multiple Web Accessibility Evaluation Environments	G		G		G	accord
+V0050	10.1145/1969289.1969324	2011	WAI-ARIA live regions and HTML5	E	E3	G		G	désaccord, gardé (un relecteur garde)
+V0051	10.13140/rg.2.2.25335.42408	2012	Accessibility Study of Rich Web Interface Components	E	E3	G		G	désaccord, gardé (un relecteur garde)
+V0057	10.1145/2487788.2487913	2013	Automated exploration and analysis of ajax web applications with WebMole	E	E6	E	E7	E	accord
+V0058	10.1007/978-3-642-39200-9_25	2013	Building Rich Internet Applications Models: Example of a Better Strategy	E	E6	E	E6	E	accord
+V0063		2014	Accessibility Issues in HTML5:A comparison of HTML5 websites and those coded in earlier versions	E	E3	E	E3	E	accord
+V0066	10.1145/2745555.2746669	2015	A4TV: assessing and ameliorating the accessibility of the ascending connected TV platforms	E	E7	E	E7	E	accord
+V0067		2015	Achieving Accessible Rich Internet Applications	E	E12	E	E5	E	accord
+V0068	10.1145/2745555.2746657	2015	Affordable web accessibility: a case for cheaper ARIA	E	E12	E	E12	E	accord
+V0084	10.1145/3079368.3079407	2017	Enriching the Internet By Acting and Reacting	E	E6	E	E6	E	accord
+V0089	10.1109/stc-csit.2018.8526691	2018	The Content Web-Accessibility of Information and Technology Support in a Complex System of Educational and Social Inclusion	E	E12	E	E12	E	accord
+V0094	10.23919/mipro52101.2021.9596750	2021	Adapting Modularized Web Applications to Web Accessibility Standards	E	E2	E	E2	E	accord
+V0095	10.1007/978-3-030-78941-1_19	2021	An Investigation of E-Government Web Accessibility for Visually Impaired Persons in Namibia	E	E4	E	E4	E	accord
+V0099	10.1007/978-3-031-17902-0_34	2022	Comparative Analysis of Accessibility Testing Tools and Their Limitations in RIAs	E	E4	E	E4	E	accord
+V0102	10.18421/tem121-30	2023	An Approach to Validating theAccessibility of Dynamic Web Pages	G		G		G	accord
+V0112	10.1201/9781003459835-3	2024	Enhancing Digital Accessibility for AI-Powered Interfaces in Smart Cities	E	E12	E	E5	E	accord
+V0113	10.1109/procomm61427.2024.00030	2024	Examining the Accessibility of Generative AI Website Builder Tools for Blind and Low Vision Users: 21 Best Practices for Designers and Developers	E	E4	E	E4	E	accord
+V0119	10.1145/3702038.3702110	2024	Towards Enabling Inclusive Conversations: Bridging Accessibility Gaps for the Visually Impaired in a Chatbot Web Chat	E	E5	G		G	désaccord, gardé (un relecteur garde)
+V0125	10.1109/tla.2025.11231224	2025	Accessible Web Content Generation Using LLMs: An Empirical Study on Prompting Strategies and Template-Guided Remediation	E	E5	E	E5	E	accord
+V0127	10.15407/pp2025.02.077	2025	Application of small language models for semantic analysis of Web interface accessibility	E	E2	E	E2	E	accord
+V0136	10.1145/3641554.3701841	2025	Enhancing Accessibility in Software Engineering Projects with Large Language Models (LLMs)	E	E12	E	E12	E	accord
+V0137	10.36948/ijfmr.2025.v07i03.48051	2025	Evaluating Large Language Models for Accessible Web Code Generation: A Comparative Study Using the FeedA11y Framework	E	E5	E	E2	E	accord
+V0138	10.48550/arxiv.2501.03572	2025	From Code to Compliance: Assessing ChatGPT's Utility in Designing an Accessible Webpage -- A Case Study	E	E5	E	E5	E	accord
+V0139	10.9734/air/2025/v26i31325	2025	Integrated Adaptive Approaches to Ensuring Accessibility of Web Applications for Users with Disabilities	E	E5	E	E5	E	accord
+V0141	10.3390/bdcc9100247	2025	Leveraging Large Language Models for Sustainable and Inclusive Web Accessibility	E	E2	E	E2	E	accord
+V0143		2025	MCP-based AI coding agent Integrating Static Analysis for Web Accessibility Error Correction	G		E	E5	G	désaccord, gardé (un relecteur garde)
+V0145	10.35546/kntu2078-4481.2025.4.2.12	2025	MULTI-MODEL APPROACH TO SYNTHETIC DATA GENERATION FOR SEMANTIC SIMILARITY ASSESSMENT OF WEB INTERFACE TEXT LABELS	E	E2	E	E12	E	accord
+V0152		2026	A Cross-Model Evaluation of Accessibility in AI-Generated Educational Games	E	E5	E	E2	E	accord
+V0154	10.5281/zenodo.20482306	2026	Accessibility and Semantic Quality Regressions in AI-Assisted React Development: An Empirical Study	E	E4	E	E4	E	accord
+V0156	10.4324/9781003656999-7	2026	Accessible Data Visualization Use	E	E12	E	E7	E	accord
+V0159	10.18420/aihcd2026_029	2026	An LLM-Based Tool for Supporting User Experience Evaluation: A Multi-Perspective Approach Using Usability Heuristics, Accessibility Guidelines, and Personas	G		E	E2	G	désaccord, gardé (un relecteur garde)
+V0160	10.1007/978-3-032-29372-5_28	2026	AugmentAble: Teaming Web Augmentation and LLMs for Instant Accessibility Improvements	E	E5	G		G	désaccord, gardé (un relecteur garde)
+V0161	10.31891/2307-5732-2026-361-28	2026	AUTOMATED SEMANTIC ALIGNMENT ASSESSMENT FOR WEB ACCESSIBILITY USING LARGE LANGUAGE MODELS	E	E2	E	E2	E	accord
+V0162	10.1145/3797867.3829029	2026	Beyond LLMs: Small Multimodal Models for Semantic Accessibility Validation of Alternative Texts	E	E2	E	E2	E	accord
+V0164	10.1145/3832147	2026	ChromaEyes: Detecting Inconsistencies of User Interface Elements between Light and Dark Modes of Web Applications	E	E6	E	E6	E	accord
+V0165	10.1145/3800424.3800432	2026	COGASet: A Persona-Driven Dataset and Evaluation Framework for Cognitively Accessible LLM-Generated Content	E	E3	E	E3	E	accord
+V0168	10.1109/access.2026.3746507	2026	Detecting Privacy and Accessibility Violations in Cookie Consent Banners: A Compliance-Aware RAG Framework Evaluated on Saudi Government-Affiliated Websites	E	E2	E	E2	E	accord
+V0170	10.1007/978-3-032-37739-5_57	2026	Development of a RAG-Powered Chatbot for Assistive Technologies Benchmarking	E	E5	E	E5	E	accord
+V0172	10.1007/978-3-032-20609-1_39	2026	Empowering Web Accessibility with LLM Powered Code Improvement Tool	E	E5	E	E5	E	accord
+V0174	10.1145/3797867.3841243	2026	Evaluating Large Language Models for Web Accessibility Remediation in Real-World Websites	E	E7	E	E7	E	accord
+V0175	10.36838/ijhsr87.301	2026	Evaluating the Accessibility of ChatGPT for Individuals with Dyslexia	E	E3	E	E2	E	accord
+V0176	10.1109/cisit70267.2026.11779449	2026	Evaluating the Effectiveness of AI Models in Detecting Digital Accessibility Violations: An Experiment in a Standardized Test Environment	E	E2	G		G	désaccord, gardé (un relecteur garde)
+V0177	10.18690/um.fov.4.2026.67	2026	Evaluating the Feasibility of LLM-Based Automation of Manual WCAG Compliance Testing	E	E2	E	E2	E	accord
+V0179	10.1109/compsac69091.2026.00262	2026	Expanding WCAG Success Criteria Testing Coverage with Browser-Native AI	E	E2	E	E2	E	accord
+V0180	10.65180/ijemri.2026.2.4.04	2026	Feature Density and Digital Inclusion: An Accessibility Burden Analysis of Indian Academic Library Websites	E	E4	E	E4	E	accord
+V0183	10.5281/zenodo.21326657	2026	MCP-Driven Accessibility Tree Standardization for AI-Powered Screen Reader Agents	E	E5	E	E5	E	accord
+V0190	10.14695/kjsos.2026.29.2.45	2026	Structural Typology of Accessibility Violations in Global Luxury Fashion Brand Websites	E	E4	E	E4	E	accord
+V0192	10.1145/3830397.3841898	2026	Targeted Interaction Agents for Web Accessibility Evaluation	G		E	E7	G	désaccord, gardé (un relecteur garde)
+V0195	10.26262/heal.auth.ir.375895	2026	UWAT: A tool for semi-automated evaluation and remediation of web accessibility violations according to WCAG 2.2	E	E7	E	E7	E	accord
+V0196	10.22492/issn.2758-0962.2026.48	2026	UXMind: An Intelligent Agent for AI-Assisted Interface Evaluation in UX Education	E	E3	E	E3	E	accord
+V0197	10.20944/preprints202611.1280.v1	2026	Vision-Language Models as Autonomous Cognitive-Accessibility Auditors	G		G		G	accord

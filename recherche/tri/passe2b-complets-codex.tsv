@@ -1,0 +1,163 @@
+id	decision	critere	justification
+E0025	E	E2	Contrôle du code source puis évaluation manuelle
+E0026	E	E2	Infrastructure de collecte et d’analyse, sans interaction exécutée
+E0027	E	E5	Conception de graphiques accessibles, sans test
+E0028	E	E5	Génération d’annotations pour lecteurs d’écran
+E0029	E	E2	Analyse des transformations XSLT et schémas XML
+E0034	E	E4	Comparaison de méthodes et d’un outil existant
+E0037	E	E5	Réécriture des pages pour faciliter la navigation
+E0039	E	E4	Analyse de sites et présentation d’outils existants
+E0045	E	E2	Validation de règles et inspection sans interaction automatisée
+E0046	E	E3	Analyse GOMS issue d’observations, sans exécution automatisée
+E0048	E	E8	Panorama des pratiques et recommandations gouvernementales
+E0064	E	E3	Usage humain d’un blog avec lecteur d’écran
+E0065	E	E3	Observation instrumentée de la navigation humaine
+E0066	E	E5	Partage de métadonnées pour technologies d’assistance
+E0067	E	E2	Validation de conformité sans exploration automatisée
+E0070	E	E7	Volume d’actes de conférence
+E0074	E	E3	Modèle d’évaluation pondéré sans test automatisé
+E0078	E	E7	Volume d’actes de conférence
+E0081	E	E4	Méthodologie reposant sur des outils existants
+E0082	E	E3	Questionnaire et discussions avec des utilisateurs âgés
+E0083	E	E3	Observations ethnographiques d’utilisateurs âgés
+E0085	E	E5	Amélioration collaborative par métadonnées
+E0088	E	E3	Analyse qualitative de discussions communautaires
+E0098	E	E3	Enquête auprès de développeurs sur les outils
+E0101	E	E5	Infrastructure d’accès et technologies d’assistance
+E0106	E	E5	Service collaboratif d’amélioration par métadonnées
+E0112	E	E2	Évaluation de contraintes sans interaction automatisée décrite
+E0114	E	E5	Association de libellés pour navigateur vocal
+E0115	E	E3	Stratégies observées chez les utilisateurs de lecteurs d’écran
+E0122	E	E2	Détection de widgets dans le code source
+E0123	E	E3	Analyse de sites au lecteur d’écran sans pilotage automatisé
+E0124	E	E5	Ajout d’attributs ARIA pour lecteurs d’écran
+E0125	E	E7	Volume d’actes de conférence
+E0129	E	E3	Évaluation de Google News via lecteur d’écran humain
+E0137	E	E3	Évaluation de messageries par des utilisateurs aveugles
+E0138	E	E7	Volume d’actes de conférence
+E0146	E	E3	Parcours de vérification réalisé par des auditeurs humains
+E0149	E	E7	Court témoignage sans étude primaire décrite
+E0161	E	E3	Observation de recherches collaboratives entre utilisateurs
+E0162	E	E5	Injection ARIA pour restituer les changements aux usagers
+E0165	G		Détection automatique de barrières pendant la navigation réelle
+E0167	E	E7	Article de position proposant un programme de recherche
+E0172	E	E1	Politiques d’achat TIC, sans application web ciblée
+E0174	E	E7	Discussion des défis des RIA, sans étude primaire décrite
+E0175	E	E3	Étude des attentes auprès de onze utilisateurs aveugles
+E0177	E	E3	Tests d’utilisabilité d’un portail, sans automatisation
+E0179	E	E1	Données géographiques pour déplacements accessibles
+E0184	E	E3	Observation de tâches réalisées par onze utilisateurs
+E0194	E	E5	Corrections collaboratives et apprentissage des développeurs
+E0195	E	E5	Démarche organisationnelle de conception accessible
+E0197	E	E7	Communication de sensibilisation, sans étude primaire décrite
+E0198	E	E2	Analyse linguistique des textes sans exécution web
+E0206	E	E3	Observation de tâches chez des personnes déficientes intellectuelles
+E0214	E	E3	Étude humaine des jugements de crédibilité
+E0220	E	E1	Entretiens sur l’usage de dispositifs mobiles
+E0223	E	E3	Comparaison d’auditeurs humains seuls ou en binôme
+E0224	E	E3	Entretiens qualitatifs avec des personnes malvoyantes
+E0225	E	E1	Perception de canaux audio, sans application web
+E0226	E	E3	Audit de widgets au lecteur d’écran non automatisé
+E0232	E	E7	Volume d’actes de conférence
+E0235	E	E8	Panorama des méthodologies et initiatives d’accessibilité
+E0236	E	E3	Estimations GOMS et KLM sans navigation automatisée
+E0239	E	E7	Texte introductif sans étude primaire décrite
+E0240	E	E3	Étude auprès de soixante utilisateurs
+E0241	E	E3	Analyse d’utilisabilité d’extensions sans test automatisé
+E0245	E	E3	Questionnaire auprès de développeurs brésiliens
+E0248	E	E7	Discussion de position sur l’intelligence artificielle
+E0249	E	E7	Volume d’actes de conférence
+E0250	E	E2	Classification visuelle des éléments de la page
+E0254	E	E2	Identification de widgets sans interaction exécutée
+E0257	E	E3	Observation de six utilisateurs malvoyants
+E0258	E	E4	Audit WCAG de vingt-deux sites hospitaliers
+E0269	E	E1	Accessibilité de démarches administratives, sans cible web définie
+E0274	E	E3	Tests de services publics avec dix participants
+E0284	E	E3	Expérience humaine sur des pages réorganisées
+E0290	E	E2	Diagnostic du code chargé, sans action automatisée décrite
+E0292	E	E2	Analyse de métadonnées d’images dans les tweets
+E0305	E	E5	Interfaces conversationnelles comme moyen d’accès
+E0308	E	E3	Évaluation de formulaires et étude avec utilisateurs
+E0309	E	E3	Questionnaire auprès de professionnels UX
+E0311	E	E5	Automatisation de raccourcis pour l’utilisateur, sans test
+E0322	E	E3	Entretiens avec des développeurs aveugles
+E0327	G		Détection et localisation automatiques des échecs au clavier
+E0328	E	E3	Entretiens et tâches avec utilisateurs malvoyants
+E0335	E	E2	Tests de conformité sans interaction automatisée décrite
+E0336	E	E1	Audit d’applications mobiles natives avec MATE
+E0338	E	E5	Authentification adaptée aux personnes handicapées
+E0340	E	E4	Audit de sites croates pour mesurer l’effet des lois
+E0343	E	E1	Application pour smartphones évaluée par des utilisateurs
+E0345	E	E3	Évaluation qualitative des traductions par des interprètes
+E0348	E	E2	Évaluation textuelle des descriptions d’images
+E0351	E	E2	Calcul de barrières sans exploration ni interaction décrite
+E0352	E	E3	Atelier et diagnostic auprès d’employés
+E0355	E	E2	Analyse des liens, balises et textes de pages
+E0360	E	E4	Comparaison de six outils sur des sites gouvernementaux
+E0373	E	E3	Enquête sur les pratiques de treize entreprises
+E0376	E	E1	Descriptions de figures dans des publications scientifiques
+E0388	E	E6	Extraction de contenu, sans test d’accessibilité au handicap
+E0391	G		Détection automatique de barrières de navigation au clavier
+E0395	G		Détection automatique de défauts de navigation des dialogues
+E0402	E	E4	Évaluation d’outils existants pour une migration WCAG
+E0405	E	E8	Synthèse des méthodes et pratiques de gestion des exigences
+E0406	E	E2	Collecte et regroupement de pages pour échantillonnage
+E0415	E	E2	Règles logiques sur la structure et les balises
+E0416	E	E3	Audit et enquête avec utilisateurs de lecteurs d’écran
+E0418	E	E2	Regroupement de pages téléchargées sans exploration d’états
+E0422	E	E3	Duoethnographie du travail d’accessibilité
+E0426	E	E3	Conception participative d’un formulaire de retour humain
+E0430	G		Stratégies d’IA incluant simulation d’interactions assistives
+E0433	E	E4	Audit de publicités sur quatre-vingt-dix sites
+E0434	E	E3	Investigation des difficultés de lecteurs d’écran humains
+E0435	G		Détection des défauts de redistribution entre tailles d’écran
+E0437	E	E3	Cadre d’évaluation d’utilisabilité sans test automatisé
+E0457	E	E3	Enquête et observation de graphiques par des utilisateurs
+E0460	E	E4	Audit de bandeaux avec des outils existants
+E0461	E	E2	Détection par IA sans exécution ni interaction décrite
+E0464	E	E2	Évaluation par LLM sans exécution d’application décrite
+E0469	G		Exploration automatique des états de SPA pour QualWeb
+E0476	E	E7	Présentation d’une recherche doctorale en cours
+E0479	E	E5	Extension générant des descriptions d’images
+E0480	E	E1	Publicités dans des applications Android natives
+E0487	E	E2	Analyse de contenu rendu sans exploration d’états décrite
+E0488	E	E2	Détection de défauts dans le code au sein de l’IDE
+E0490	E	E4	Comparaison de conformité entre secteurs d’activité
+E0492	E	E4	Audit WAVE et manuel de sites générés
+E0493	E	E4	Mesure des violations WCAG sur des publicités existantes
+E0511	G		Simulation de navigation NVDA pour détecter les obstacles
+E0512	E	E3	Extraction de problèmes signalés dans des tests humains
+E0513	E	E3	Analyse de discussions de développeurs, sans test d’application
+E0514	G		Agents simulant clavier et lecteur d’écran pour évaluer le web
+E0518	E	E3	Évaluation de scénarios d’authentification sans pilotage automatisé
+E0519	E	E5	Assistant de génération de code et rappels de validation
+E0523	E	E2	Audit et réparation de code sans interaction web décrite
+E0525	E	E3	Pratiques de développeurs, sans test automatisé d’application
+E0531	E	E4	Comparaison d’overlays avec des tests existants
+E0533	E	E2	Analyse par LLM de titres et structures de pages
+E0538	E	E5	Commande assistive et rejeu fonctionnel sans diagnostic d’accessibilité
+E0554	E	E2	Analyse des langues du contenu et des métadonnées
+E0556	E	E2	Analyse OCR et contraste d’images fixes
+E0575	E	E4	Audit de plateformes MOOC par trois outils existants
+E0586	E	E2	Validation hybride sans action sur l’application décrite
+E0601	E	E4	Audit de WordPress avec outils et parcours humains
+E0602	E	E4	Audit de composants générés avec outils et inspection manuelle
+E0612	E	E1	Surveillance de services d’assistance en classe
+E0619	E	E2	Régression visuelle et conformité sans interaction décrite
+E0622	E	E3	Comparaison de chatbots avec trente participants
+E0623	E	E1	Benchmark d’images sans application web évaluée
+E0624	G		Exploration automatisée des interfaces par crawler au clavier
+E0625	E	E2	Mesures de présence et d’attributs sans interaction automatisée décrite
+E0651	G		Boucle en navigateur détectant, injectant puis vérifiant les corrections
+E0655	E	E5	Personnalisation d’interfaces pour aider l’utilisateur
+E0658	E	E5	Génération de descriptions d’images pour lecteurs d’écran
+E0663	E	E4	Intégration d’outils existants et audits de conformité
+E0668	E	E2	Aucune interaction exécutée par l’outil proposé n’est décrite
+E0672	G		Modèle de navigation clavier pour détecter les parcours défaillants
+E0675	E	E3	Observation longitudinale de navigation humaine et entretiens
+E0681	G		Évaluation de critères interactifs par navigateurs et systèmes agents
+E0683	E	E2	Regroupement de pages selon leur structure HTML
+E0694	E	E2	Aucune exécution ni variation automatisée de viewport décrite
+E0698	G		Navigation simulée et vérification visuelle du focus
+E0700	G		Tests Playwright et axe-core sur des parcours utilisateurs
+E0707	E	E6	Risques de suivi publicitaire, sans vérification d’accessibilité

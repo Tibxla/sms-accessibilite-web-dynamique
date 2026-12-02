@@ -1,0 +1,227 @@
+id	decision	critere	justification
+E0021	E	E7	Le résumé présente explicitement une thèse.
+E0025	G		Modèle automatisable de qualité ; volet dynamique à vérifier.
+E0026	G		Architecture de tests ; résumé tronqué, dynamique indéterminée.
+E0027	G		Documentation graphique ; cible web et méthode non précisées dans l’extrait.
+E0028	G		Approche web ; résumé tronqué avant la méthode.
+E0029	G		Évaluation automatique de pages dynamiques ; méthode à confirmer.
+E0034	G		Comparaison de méthodes de détection ; automatisation à vérifier.
+E0037	E	E5	Proxy réécrivant les pages pour les rendre accessibles.
+E0039	G		Adaptations et accessibilité web ; méthode absente de l'extrait.
+E0045	G		Outil d'évaluation flexible ; interactions à vérifier.
+E0046	G		Modèle d'interaction des utilisateurs aveugles, simulation possible.
+E0048	E	E5	Promotion de la conception accessible des services publics.
+E0052	G		Vérification Flash par exécution, MSAA et injection ActionScript.
+E0053	E	E2	Vérification de points WCAG sur les pages, sans interaction.
+E0058	E	E4	Mesures WAB sur des sites et évaluation d'un transcodeur.
+E0064	E	E3	Usage d'un blog par des utilisateurs de lecteur d'écran.
+E0065	E	E3	Observation in situ du comportement de navigation humain.
+E0066	E	E5	Infrastructure de métadonnées pour améliorer l'accès utilisateur.
+E0067	G		Plateforme d'évaluation ; méthode tronquée, dynamique à vérifier.
+E0069	E	E2	Collecte de liens puis contrôle de pages échantillonnées, sans interaction.
+E0070	E	E7	Volume d'actes entier, introduction de conférence.
+E0074	G		Modèle d'évaluation ; implémentation tronquée, à vérifier.
+E0077	E	E5	Solutions de production et diffusion de contenus multimédias accessibles.
+E0078	E	E7	Volume d'actes entier.
+E0081	G		Méthodologie combinant automatisation et tests ; dynamique à vérifier.
+E0082	E	E3	Enquête sur les difficultés rencontrées par les personnes âgées.
+E0083	E	E3	Étude ethnographique par observations et conversations.
+E0084	E	E5	Navigateur non visuel facilitant l'accès et les transactions.
+E0085	E	E5	Amélioration collaborative de l'accessibilité pour les utilisateurs.
+E0088	E	E5	Modération du contenu par les utilisateurs pour faciliter sa compréhension.
+E0089	E	E5	Assistance par simplification et résumé des textes.
+E0097	G		Crawljax explore les états AJAX et déclenche les vérifications.
+E0098	E	E3	Enquête auprès de développeurs sur leurs besoins.
+E0101	E	E5	Infrastructures pour favoriser l'accès inclusif.
+E0106	E	E5	Amélioration collaborative de l'accès au web.
+E0112	G		Outil d'évaluation des interactions ; résumé tronqué.
+E0114	E	E5	Association de libellés pour rendre les éléments accessibles.
+E0115	E	E3	Enquête sur les stratégies humaines de navigation.
+E0122	G		Identification de widgets dynamiques ; détection et modification à départager.
+E0123	G		Évaluation AJAX avec lecteur d'écran ; automatisation à confirmer.
+E0124	E	E5	Ajout automatique d'attributs ARIA pour l'assistance.
+E0125	E	E7	Volume d'actes entier.
+E0129	G		Accessibilité de Google News ; méthode absente de l'extrait.
+E0132	E	E3	Tâches réalisées par des participants, temps et frappes observés.
+E0137	E	E3	Évaluations d'utilisabilité par des utilisateurs aveugles.
+E0138	E	E7	Volume d'actes entier.
+E0146	G		Assistant d'audit et parcours structuré ; automatisation à préciser.
+E0149	E	E7	Court article personnel, sans étude complète présentée.
+E0156	E	E8	Panorama de 127 outils par observation et analyse de contenu.
+E0161	E	E3	Étude des pratiques humaines de recherche collaborative.
+E0162	E	E5	Injection ARIA pour améliorer le fonctionnement des aides techniques.
+E0165	G		Évaluation en usage ; méthode tronquée, automatisation à vérifier.
+E0167	E	E7	Prise de position proposant un programme de recherche.
+E0172	E	E5	Critères d'accessibilité dans les marchés publics.
+E0174	G		Évaluation des changements dynamiques des applications riches.
+E0175	E	E3	Étude des attentes et de l'accessibilité perçue.
+E0177	E	E3	Tests d'utilisabilité d'un portail, sans test automatisé proposé.
+E0179	E	E1	Accessibilité des déplacements physiques, données de voyage.
+E0184	E	E3	Étude des stratégies de navigation d'utilisateurs handicapés.
+E0194	E	E5	Infrastructure collaborative de correction de l'accessibilité.
+E0195	E	E5	Démarche organisationnelle d'amélioration de l'accessibilité.
+E0197	G		Défis du web multilingue ; méthode tronquée, à vérifier.
+E0198	E	E5	Aide à la production de textes lisibles et compréhensibles.
+E0200	G		Exploration clavier, souris et tactile ; usage en test d'accessibilité à confirmer.
+E0206	E	E3	Observation des tâches d'utilisateurs ayant un handicap intellectuel.
+E0207	E	E3	Identification des obstacles avec participation d'utilisateurs aveugles.
+E0211	E	E3	Entretiens, tests utilisateurs et retours sur les recommandations.
+E0214	G		Crédibilité des résultats pour utilisateurs aveugles ; méthode tronquée.
+E0220	E	E1	Étude des interactions avec des appareils mobiles, sans partie web décrite.
+E0223	E	E3	Comparaison d'inspections par des évaluateurs novices.
+E0224	E	E3	Entretiens qualitatifs sur les perceptions d'accessibilité.
+E0225	E	E3	Étude de la perception humaine de la parole simultanée.
+E0226	G		Évaluation de widgets de recherche ; automatisation indéterminée dans l’extrait.
+E0228	E	E3	Expérience avec participants et entretiens sur la recherche collaborative.
+E0232	E	E7	Volume d'actes entier.
+E0235	E	E5	Initiatives et technologies d'assistance pour l'inclusion.
+E0236	G		Comparaison par modèles de tâches ; mesure automatisée possible.
+E0239	G		Extrait introductif seulement ; approche impossible à déterminer.
+E0240	E	E3	Étude des connaissances et de l'expérience des utilisateurs aveugles.
+E0241	E	E3	Évaluation d'utilisabilité d'extensions par des personnes déficientes visuelles.
+E0245	E	E3	Enquête de sensibilisation auprès de développeurs.
+E0248	G		IA pour évaluer la conformité ; approche tronquée, à vérifier.
+E0249	E	E7	Volume d'actes entier.
+E0250	G		Détection des rôles pour le test ; mode d'exécution à vérifier.
+E0254	G		Identification automatique de widgets ; interactions à vérifier.
+E0256	E	E5	Recommandations de conception de portails et agents accessibles.
+E0257	E	E3	Étude des stratégies humaines de navigation avec basse vision.
+E0258	G		Cadre d'évaluation web ; méthode absente de l'extrait.
+E0269	E	E3	Étude des impacts des démarches sur des étudiants handicapés.
+E0270	E	E3	Observation qualitative des stratégies d'utilisateurs aveugles.
+E0272	E	E8	Chapitre de synthèse et de critique des recommandations existantes.
+E0274	E	E3	Étude en usage avec des personnes ayant une basse vision.
+E0276	G		Classification de widgets par mutations DOM après interaction.
+E0284	E	E5	Transcodage pour faciliter la consultation de tableaux au lecteur d'écran.
+E0290	G		Diagnostic des problèmes d'accessibilité à l'exécution.
+E0292	G		Accessibilité des descriptions Twitter ; méthode tronquée, à vérifier.
+E0294	E	E9	Même comparaison et simulation que la version publiée E0325.
+E0305	G		Interfaces conversationnelles et accessibilité ; méthode tronquée.
+E0307	E	E3	Observations qualitatives des interactions de cinq utilisateurs aveugles.
+E0308	G		Mesure de complexité des services ; automatisation à préciser.
+E0309	E	E3	Enquête sur les pratiques de professionnels UX.
+E0311	E	E5	Automatisation d'actions utilisateur par procurations multimodales.
+E0322	E	E3	Étude de l'expérience de développement avec lecteur d'écran.
+E0324	G		Demodocus simule des interactions et compare les états atteignables.
+E0325	G		Simulation d'interaction par modèle utilisateur inclusif, au-delà des règles.
+E0327	G		Détection et localisation de défauts d'accès au clavier.
+E0328	E	E3	Étude des besoins de compréhension visuelle d'utilisateurs déficients visuels.
+E0335	G		Stratégie et outils d'accessibilité ; mécanisme tronqué.
+E0336	E	E1	Applications mobiles gouvernementales, sans partie web décrite.
+E0338	E	E5	Mécanisme d'authentification adapté aux utilisateurs handicapés.
+E0340	E	E4	Étude de cas mesurant l'effet de la législation sur les sites.
+E0343	E	E1	Évaluation d'une application pour smartphone.
+E0345	G		Évaluation de traductions dynamiques ; méthode humaine ou automatisée à préciser.
+E0348	E	E2	Évaluation de descriptions d'images par modèle de langage, sans interaction.
+E0351	G		Algorithme de calcul de barrières ; fonctionnement tronqué, à vérifier.
+E0352	E	E3	Étude des responsabilités et difficultés de mise en accessibilité des ERP.
+E0355	G		Évaluation algorithmique de pages ; nouveauté et exécution à vérifier.
+E0360	G		Comparaison d'outils ; nature dynamique des évaluations à vérifier.
+E0362	E	E7	Chapitre tutoriel expliquant les étapes de scripts Cypress.
+E0373	E	E3	Étude des pratiques industrielles concernant les exigences d'accessibilité.
+E0374	E	E7	Chapitre de conclusion et conseils de lecture d'un ouvrage.
+E0376	E	E1	Descriptions de figures dans des publications scientifiques.
+E0382	G		Architecture hybride avec analyse de parcours clavier ; automatisation à confirmer.
+E0385	E	E8	Cadre fondé sur des études de cas déjà publiées, sans étude primaire décrite.
+E0388	E	E6	Extraction de contenu web, sans évaluation d'accessibilité du handicap.
+E0391	G		Détection automatique de barrières de navigation au clavier.
+E0395	G		Détection des échecs de navigation clavier dans les dialogues.
+E0399	E	E2	Analyse hors exécution des annotations JSON-LD d'un corpus collecté.
+E0402	G		Intégration d’outils pour tester un système de conception ; dynamique à vérifier.
+E0405	E	E5	Gestion des exigences et solutions de conception accessible.
+E0406	G		Outil de sélection pour l'évaluation ; couverture des états à vérifier.
+E0415	E	E5	Développement de pages adaptées au lecteur d'écran NVDA.
+E0416	G		Visualisations web et lecteurs d’écran ; méthode de mesure tronquée.
+E0418	G		Optimisation des pages à évaluer ; dimension dynamique à vérifier.
+E0422	E	E3	Duoethnographie de l'expérience d'accessibilité web.
+E0426	E	E3	Conception participative d'un formulaire de retour d'accessibilité.
+E0428	E	E8	Revue de portée systématique de 94 sources.
+E0430	G		IA pour les formulaires ; détection et interactions à préciser.
+E0433	G		Mesure d'accessibilité de publicités ; protocole dynamique à vérifier.
+E0434	G		Évaluation d'archives web ; méthode absente de l'extrait.
+E0435	G		Détection automatique des défauts de redistribution après changement de vue.
+E0437	G		Cadre d'évaluation ; automatisation et cible web à confirmer.
+E0440	G		Simulation avec technologies d'assistance et tests de parcours dynamiques.
+E0457	G		Barrières de graphiques dynamiques ; méthode tronquée, à vérifier.
+E0460	G		Études système de notices interactives ; rôle de l'automatisation à vérifier.
+E0461	G		Nouvelle détection par IA ; fonctionnement tronqué, à vérifier.
+E0464	G		LLM pour l'accessibilité ; test automatisé possible, méthode tronquée.
+E0466	E	E2	Extraction de données structurées puis prédiction, sans interaction décrite.
+E0469	G		Recherche des états des applications monopages pour leur évaluation.
+E0476	G		Étude des causes de défauts web ; méthode tronquée, à vérifier.
+E0479	E	E5	Extension générant des descriptions d'images pour les utilisateurs.
+E0480	E	E1	Publicités injectées dans des applications Android natives.
+E0487	G		Approche visant les limites des tests sur contenu JavaScript dynamique.
+E0488	G		Extension de détection par LLM ; analyse à l'exécution à vérifier.
+E0490	E	E3	Étude des causes de la faible adoption des normes par les entreprises.
+E0491	E	E6	Accessibilité économique et technique de grands jeux de données.
+E0492	E	E4	Évaluation de sites produits par des outils de création existants.
+E0493	G		Défauts introduits par les publicités web ; méthode tronquée.
+E0511	G		Détection automatique de barrières de navigation au lecteur d'écran.
+E0512	G		Rapports issus de transcriptions ; rôle des interactions automatisées à vérifier.
+E0513	G		Automatisation par apprentissage ; méthode tronquée, à vérifier.
+E0514	G		Agents multimodaux simulant les interactions avec déficience visuelle.
+E0518	G		Authentification avec lecteur d'écran ; automatisation à vérifier.
+E0519	G		Assistant de code accessible ; détection dynamique à vérifier.
+E0523	G		Réparation multi-agents ; présence de détection dynamique à vérifier.
+E0524	E	E2	Détection de marqueurs HTML/CSS de dissimulation, sans parcours interactif.
+E0525	E	E3	Étude des pratiques et difficultés des développeurs.
+E0530	E	E5	Présentation de fonctions natives pour concevoir des interfaces accessibles.
+E0531	E	E5	Évaluation d'overlays d'assistance et de réparation de sites.
+E0533	G		Détection de barrières de titres par LLM ; méthode tronquée.
+E0538	G		Interactions alternatives et génération de tests ; oracle d'accessibilité à confirmer.
+E0548	E	E5	Sensibilisation empathique aux obstacles, sans vérification automatique.
+E0553	E	E2	Modèle de métriques appliqué aux pages principales, sans exploration.
+E0554	G		Mesure du web multilingue ; protocole et handicap visé à vérifier.
+E0555	E	E2	Regroupement de pages et analyse de journaux, sans exécution interactive.
+E0556	E	E2	Calcul du contraste de textes dans des images.
+E0571	G		Agents synthétiques exécutant des tests web incluant l'accessibilité.
+E0572	E	E6	Glossaire général du traitement numérique des textes.
+E0573	E	E2	Corpus de code et rendus de tableaux, sans interactions décrites.
+E0575	G		Évaluation des MOOC ; protocole et éventuelle approche dynamique non précisés.
+E0577	E	E3	Agrégation floue de jugements humains, sans interaction automatisée.
+E0579	E	E4	Audit de sites d'agritourisme avec AChecker et WAVE.
+E0581	E	E7	Article d'opinion appelant à des études futures.
+E0582	E	E2	Comparaison de métriques de couverture des pages, sans test interactif.
+E0586	G		Cadre hybride d'évaluation ; méthode tronquée, à vérifier.
+E0593	E	E2	Validation de formats, métadonnées et contenu, sans interaction web.
+E0597	E	E2	Contrôles axe-core du code généré, sans parcours ni changement d'état.
+E0600	G		Exploration clavier aléatoire et surveillance temporelle à l'exécution.
+E0601	E	E3	Étude empirique des difficultés d'auteurs aveugles dans les CMS.
+E0602	G		Composants générés par IA ; méthode d'évaluation tronquée.
+E0605	E	E7	Chapitre pédagogique guidant les étudiants dans un audit.
+E0606	G		Agents visuels manipulant les contrôles et recueillant des preuves.
+E0612	E	E1	Plateforme d'assistance et de surveillance de salles de classe.
+E0619	G		Cadre automatisé WCAG et ARIA ; mécanisme dynamique à confirmer.
+E0622	E	E3	Comparaison de chatbots avec trente participants humains.
+E0623	E	E2	Évaluation de légendes d'images, sans interaction avec une application.
+E0624	G		Mesure du coût des parcours clavier ; automatisation à confirmer.
+E0625	G		Évaluation automatisée de fonctions d'authentification ; protocole à préciser.
+E0626	E	E5	Automatisation des corrections DOM et Angular, sans détection dynamique décrite.
+E0636	E	E2	Prédiction sur graphes d'arbres d'accessibilité, sans action sur les pages.
+E0640	E	E5	Guide de conception inclusive et de bonnes pratiques.
+E0644	G		Agents détectant et corrigeant les violations motrices ; exécution à préciser.
+E0647	E	E3	Évaluation humaine de descriptions et d'une interface d'assistance.
+E0649	G		Exécution de scénarios dans un navigateur et analyse de traces WCAG.
+E0651	G		Agents avec réparation vérifiée ; part du test dynamique à confirmer.
+E0652	E	E5	Abstractions React de conception accessible, sans nouvelle approche de test.
+E0655	E	E7	Ouvrage pratique et guide d'utilisation de Playwright.
+E0658	E	E5	Comparaison de descriptions d'images humaines et générées pour l'assistance.
+E0663	G		Intégration de tests web et mobiles ; dimension dynamique à vérifier.
+E0665	G		Agents LLM et outils interactifs de collecte de preuves WCAG.
+E0666	E	E1	Introduction d'un ouvrage sur les technologies de santé mobile.
+E0668	G		Outil de détection par LLM ; fonctionnement tronqué, à vérifier.
+E0670	E	E2	Critique visuelle de pages générées, sans parcours interactif.
+E0671	E	E7	Texte d'argumentation sur le rôle de l'IA, sans étude primaire décrite.
+E0672	G		Détection de défauts de navigation linéaire au clavier.
+E0675	E	E3	Analyse des comportements d'achat d'utilisateurs aveugles.
+E0680	E	E2	Analyse du code explicitement statique et indépendante du rendu.
+E0681	G		Évaluation d'agents de test d'accessibilité ; méthode tronquée.
+E0683	G		Sélection pour évaluation WCAG ; couverture dynamique à vérifier.
+E0694	G		Détection des défauts de redistribution en conception responsive.
+E0698	G		Navigation clavier et détection automatisée des indicateurs de focus.
+E0700	G		Intégration des tests dans une application monopage ; méthode tronquée.
+E0707	G		Interactions avec lecteur d'écran ; lien avec la détection d'accessibilité à préciser.
+E0709	G		Détection contextuelle et mesure de navigation dans des simulations.
+E0713	E	E2	Classification de résultats de contrôles, sans exécution interactive.
+E0715	G		Évaluation sur benchmarks d'accessibilité avec représentations d'interactions.

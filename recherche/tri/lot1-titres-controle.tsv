@@ -1,0 +1,73 @@
+id	annee	titre	lieu	decision_claude	critere_claude	decision_codex	critere_codex	decision	regle
+E0001		An optimal sampling method for web accessibility quantitative metric and its online extension		G		G		G	accord
+E0005		FAIR-MAST: A fusion device data management system		E	E6	E	E6	E	accord
+E0010	1999	EMB3/389: Information Systems for Evidence-based Healthcare: status, issues and perspectives	Journal of Medical Internet Research	E	E6	E	E6	E	accord
+E0014	2002	Auditing accessibility of UK Higher Education web sites	Interacting with Computers	E	E4	E	E4	E	accord
+E0016	2002	Indian accent text-to-speech system for web browsing	Sadhana	E	E5	E	E5	E	accord
+E0044	2006	ETRA '06: Proceedings of the 2006 symposium on Eye tracking research & applications		E	E7	E	E6	E	accord
+E0053	2006	Web Accessibility Evaluation Tools: A Survey and Some Improvements	Electronic Notes in Theoretical Computer Science	E	E8	G		G	désaccord, gardé (un relecteur garde)
+E0080	2009	A Concept of a Web Application Blending Thin and Fat Client Architectures	International Conference on Dependability of Computer Systems	E	E6	E	E6	E	accord
+E0084	2009	Bridging the Web Accessibility Divide	Electronic Notes in Theoretical Computer Science	G		G		G	accord
+E0085	2009	Collaborative web accessibility improvement: challenges and possibilities	Assets '09: Proceedings of the 11th international ACM SIGACCESS conference on Computers and accessibility	E	E5	G		G	désaccord, gardé (un relecteur garde)
+E0088	2009	End-user moderation of cognitive accessibility in online communities: case study of brain fog in the lyme community	Assets '09: Proceedings of the 11th international ACM SIGACCESS conference on Computers and accessibility	E	E5	G		G	désaccord, gardé (un relecteur garde)
+E0089	2009	Facilita	Brazilian Symposium on Multimedia and the Web	G		G		G	accord
+E0099	2010	Accessibility Design and Production of Animation Material	Modern Computer	E	E5	E	E5	E	accord
+E0106	2010	Exploratory Analysis of Collaborative Web Accessibility Improvement	ACM Transactions on Accessible Computing (TACCESS), Volume 3, Issue 2	E	E5	G		G	désaccord, gardé (un relecteur garde)
+E0112	2010	Introducing accessibility in the Web services domain	2010 3rd International Conference on Computer Science and Information Technology	G		G		G	accord
+E0131	2011	Introducing TactoWeb: A Tool to Spatially Explore Web Pages for Users with Visual Impairment	Universal Access in Human-Computer Interaction. Design for All and eInclusion	E	E5	E	E5	E	accord
+E0155	2013	A Question of Accessibility: Understanding Lay Users Of Medical Devices	Biomedical Instrumentation & Technology	E	E6	E	E1	E	accord
+E0158	2013	Automatic Profile Generation for Visual-Impaired Users	El Servicio de Difusión de la Creación Intelectual (National University of La Plata)	E	E5	E	E5	E	accord
+E0189	2014	Remote laboratories to support electrical and information engineering (EIE) laboratory access for students with disabilities	2014 25th EAEEIE Annual Conference (EAEEIE)	E	E5	E	E5	E	accord
+E0207	2015	Preliminary Web Accessibility Evaluation Method through the Identification of Critical Items with the Participation of Visually Impaired Users	Procedia Computer Science	G		G		G	accord
+E0218	2016	Accessibility and Usability of Websites Intended for People with Disabilities: A Preliminary Study	Design, User Experience, and Usability: Novel User Experiences	E	E4	G		G	désaccord, gardé (un relecteur garde)
+E0229	2016	Using data from social media websites to inspire the design of assistive technology	W4A '16: Proceedings of the 13th International Web for All Conference	E	E5	E	E5	E	accord
+E0257	2018	Exploring the Web navigation strategies of people with low vision	Interacción '18: Proceedings of the XIX International Conference on Human Computer Interaction	G		G		G	accord
+E0261	2018	Keyboard and Screen Reader Accessibility in Complex Interactive Science Simulations: Design Challenges and Elegant Solutions	Universal Access in Human-Computer Interaction. Methods, Technologies, and Users	E	E5	E	E5	E	accord
+E0270	2018	Understanding the interaction strategies of blind health IT users: a qualitative study	NC Digital Online Collection of Knowledge and Scholarship (The University of North Carolina at Greensboro)	G		G		G	accord
+E0282	2019	Exploring feasibility of wrist gestures for non-visual interactions with wearables	W4A '19: Proceedings of the 16th International Web for All Conference	E	E1	E	E1	E	accord
+E0305	2020	Do Conversational Interfaces Kill Web Accessibility?	2020 IEEE 17th Annual Consumer Communications & Networking Conference (CCNC)	G		G		G	accord
+E0306	2020	Extending the Evaluation on Philippine E-Government Services on its Accessibility for Disabled Person	2020 Fourth World Conference on Smart Trends in Systems, Security and Sustainability (WorldS4)	E	E4	E	E4	E	accord
+E0317	2020	Twitter A11y: A Browser Extension to Make Twitter Images Accessible	CHI '20: Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems	E	E5	E	E5	E	accord
+E0336	2021	Pandemic Crisis Brings More Digital Governmental Services to Mobile Devices - But Are They Accessible to People with Disabilities?	SIGDOC '21: Proceedings of the 39th ACM International Conference on Design of Communication	E	E4	G		G	désaccord, gardé (un relecteur garde)
+E0340	2021	The impact of legislation on website accessibility: Croatian case-study	2021 44th International Convention on Information, Communication and Electronic Technology (MIPRO)	E	E4	G		G	désaccord, gardé (un relecteur garde)
+E0344	2021	WCAG and Dyslexia — Improving the Search Function of Websites for Users With Dyslexia (Without Making It Worse for Everyone Else)	MuC '21: Proceedings of Mensch und Computer 2021	E	E5	E	E5	E	accord
+E0367	2022	I can’t pay! Accessibility analysis of mobile banking apps	WebMedia '22: Proceedings of the Brazilian Symposium on Multimedia and the Web	E	E1	E	E1	E	accord
+E0378	2022	What makes web data tables accessible? Insights and a tool for rendering accessible tables for people with visual impairments	CHI '22: Proceedings of the 2022 CHI Conference on Human Factors in Computing Systems	E	E5	E	E5	E	accord
+E0383	2023	A11yBoard: Making Digital Artboards Accessible to Blind and Low-Vision Users	CHI '23: Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems	E	E5	E	E5	E	accord
+E0384	2023	AccessComics2: Understanding the User Experience of an Accessible Comic Book Reader for Blind People with Textual Sound Effects	ACM Transactions on Accessible Computing (TACCESS), Volume 16, Issue 1	E	E5	E	E5	E	accord
+E0395	2023	Detecting Dialog-Related Keyboard Navigation Failures in Web Applications	ICSE '23: Proceedings of the 45th International Conference on Software Engineering	G		G		G	accord
+E0396	2023	Dynamic detection of accessibility smells	Universal Access in the Information Society	G		G		G	accord
+E0402	2023	Harnessing Web Accessibility Tools for WCAG 2.1 Migration of a Design System	2023 International Conference on Computing, Networking, Telecommunications & Engineering Sciences Applications (CoNTESA)	G		G		G	accord
+E0404	2023	Interaction Techniques with a Navigation Robot for the Visually Impaired	HRI '23: Proceedings of the 2023 ACM/IEEE International Conference on Human-Robot Interaction	E	E1	E	E1	E	accord
+E0410	2023	Products of Interest	Computer Music Journal	E	E6	E	E6	E	accord
+E0412	2023	SeeChart: Enabling Accessible Visualizations Through Interactive Natural Language Interface For People with Visual Impairments	IUI '23: Proceedings of the 28th International Conference on Intelligent User Interfaces	E	E5	E	E5	E	accord
+E0414	2023	Taming Entangled Accessibility Forum Threads for Efficient Screen Reading	IUI '23: Proceedings of the 28th International Conference on Intelligent User Interfaces	E	E5	E	E5	E	accord
+E0435	2024	Automatically Detecting Reflow Accessibility Issues in Responsive Web Pages	ICSE '24: Proceedings of the IEEE/ACM 46th International Conference on Software Engineering	G		G		G	accord
+E0436	2024	Autonomous Mobility: A Smart Wheelchair Ecosystem by IaaS Cloud Model using AWS	2024 4th International Conference on Innovative Practices in Technology and Management (ICIPTM)	E	E6	E	E1	E	accord
+E0443	2024	Development of Assistive Technology Using Gametherapy for Congenital Clubfoot Treatment	IFAC-PapersOnLine	E	E6	E	E1	E	accord
+E0462	2024	Metaverse adventures into libraries: what librarians and information users need to know	Reference Services Review	E	E6	E	E1	E	accord
+E0470	2024	Remapping the Document Object Model using Geometric and Hierarchical Data Structures for Efficient Eye Control	Proceedings of the ACM on Human-Computer Interaction (PACMHCI), Volume 8, Issue ETRA	E	E5	E	E5	E	accord
+E0479	2024	WebSight: An AI-based Approach to Enhance Web Accessibility for the Visually Impaired	2024 International Conference on Science Technology Engineering and Management (ICSTEM)	E	E5	G		G	désaccord, gardé (un relecteur garde)
+E0501	2025	AI-Powered OCR-Based Translator with Speech Output for Partial Visual Impaired Users	2025 9th International Conference on Computational System and Information Technology for Sustainable Solutions (CSITSS)	E	E5	E	E5	E	accord
+E0505	2025	Are We Inclusive? Accessibility Challenges in Philippine E-Government Websites	Informatics	E	E4	E	E4	E	accord
+E0509	2025	Assistive Learning Technologies using Image Processing Exploration for Special needs Education: Color Blind	2025 International Conference on Emerging Technologies in Engineering Applications (ICETEA)	E	E5	E	E5	E	accord
+E0512	2025	Automated Generation of Accessibility Test Reports from Recorded User Transcripts	ICSE '25: Proceedings of the IEEE/ACM 47th International Conference on Software Engineering	G		G		G	accord
+E0526	2025	Developing Accessible Assistive Technology for the Deaf and Hard of Hearing by Deploying a Fine-Tuned Deep Neural Network to the Web	Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)	E	E5	E	E5	E	accord
+E0528	2025	EFF BI: Effortless Business Intelligence -Text-to-Vis from LLM Agents	WWW '25: Companion Proceedings of the ACM on Web Conference 2025	E	E6	E	E6	E	accord
+E0536	2025	Exploring travel behaviour using a gamified web-based application “Catch the Bus©”	Journal of Transport & Health	E	E6	E	E6	E	accord
+E0562	2025	Redesigning MyAneco Using Human-Computer Interaction Guidelines: A User-Centered Approach to Improving Usability and Accessibility	2025 9th International Artificial Intelligence and Data Processing Symposium (IDAP)	E	E5	E	E5	E	accord
+E0564	2025	Screen Reader AI: A Conversational Web-Accessibility Assistant for Blind and Low-Vision Users	International Journal of Engineering Science and Information Technology	E	E5	E	E5	E	accord
+E0568	2025	Smart Hat 2.0: An Energy-Aware Wearable Navigation System for Visually Impaired	2025 IEEE International Conference on Omni-layer Intelligent Systems (COINS)	E	E1	E	E1	E	accord
+E0573	2025	The Tabular Accessibility Dataset: A Benchmark for LLM-Based Web Accessibility Auditing	Data	G		G		G	accord
+E0580	2025	コーディング教育における学習初期課題を軽減するための実践報告	Institutional Repositories DataBase (IRDB)	E	E10	E	E10	E	accord
+E0652	2026	From Guidelines to Code: Designing Reusable Accessibility Support for Single-Page Applications	Työväentutkimus Vuosikirja	E	E5	G		G	désaccord, gardé (un relecteur garde)
+E0653	2026	Guide for the Redesign of Websites Not Accessible to Blind People: MiUV Study Case	IEEE Revista Iberoamericana de Tecnologias del Aprendizaje	E	E5	E	E5	E	accord
+E0655	2026	Hands-On Automated Testing with Playwright: Create fast, reliable, and scalable tests for modern web apps with Microsoft's automation framework		G		G		G	accord
+E0662	2026	INCLUSIVE EDUCATIONAL ARCHITECTURES: ASSISTIVE TECHNOLOGIES IN EDUCATIONAL SPACES FOR PEOPLE WITH DISABILITIES	Educação em Revista	E	E6	E	E5	E	accord
+E0669	2026	Large Language Models for Web Accessibility: A Systematic Literature Review	W4A '26: Proceedings of the 23rd International Web for All Conference	E	E8	E	E8	E	accord
+E0685	2026	Perceptual and emotional responses to home built environments among preschool children with physical mobility impairments: A scoping review	Journal of Environmental Psychology	E	E8	E	E1	E	accord
+E0687	2026	Phebe: A Multi-Agent Natural Language Interface for Interactive Data Visualization	IAIT '26: Proceedings of the 14th International Conference on Advances in Information Technology	E	E6	E	E6	E	accord
+E0704	2026	Toward Inclusive Online Learning: AI-Driven Chart Description for Visually Impaired Learners	IEEE Access	E	E5	E	E5	E	accord
+E0706	2026	Understanding AI-powered assistive technologies for visual impairment: a review of functional features	Disability and Rehabilitation Assistive Technology	E	E8	E	E5	E	accord
+E0708	2026	User Experience Redesign of Regional Financial Information Systems Using UEQ and UCD	2026 5th International Conference on Creative Communication and Innovative Technology (ICCIT)	E	E5	E	E6	E	accord
+E0717	2026	Well-Being and Autonomy in University Life for Students with Disabilities Through LLM and BPM	Ambient intelligence and smart environments	E	E6	E	E5	E	accord

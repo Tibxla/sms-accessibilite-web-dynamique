@@ -1,0 +1,2 @@
+id	decision	critere	justification
+S0519	E	E6	WebProber, agent fondé sur un LLM qui explore un site en simulant un utilisateur et relève « bugs and usability issues » (120 sites personnels d'universitaires, 29 problèmes d'utilisabilité) : l'exécution est bien décrite (I1 possible), mais le résumé ne nomme ni accessibilité, ni handicap, ni WCAG, ni technologie d'assistance ; test d'utilisabilité générale, sans rapport avec l'accessibilité au sens de I2 (E6, comme S0512).

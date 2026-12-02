@@ -1,0 +1,47 @@
+id	decision	critere	justification
+S0363	E	E2	Module KAI qui calcule un indicateur d'accessibilité de la page visitée et de chacun de ses éléments : c'est une mesure (d'où E2 plutôt que E5), faite sur la page chargée, sans action de l'outil sur l'interface.
+S0364	E	E8	Le résumé annonce une revue d'outils existants de test et de correction ; pas d'approche propre.
+S0365	E	E3	Évaluation de 125 sites de santé selon les lignes directrices du National Institute on Aging (utilisabilité pour les personnes âgées), sans outil nommé ni approche automatisée proposée ; E3 plutôt que E4 faute d'outil existant cité.
+S0366	E	E2	Méthode de comparaison de deux outils (LIFT Machine et Bobby) qui vérifient la conformité de pages à des règles ; rien n'indique une exécution ou une interaction.
+S0368	E	E12	Cadre conceptuel pour orienter le développement d'outils destinés aux handicaps cognitifs ; ni approche de test ni évaluation.
+S0369	E	E2	Le système évalue les sites « en vérifiant leur code HTML » contre des règles exprimées en GDL ; l'article porte sur le système de rapports.
+S0370	E	E12	Réflexion sur l'application des WCAG dans les politiques et la conception (cadre holistique) ; pas d'approche de test.
+S0372	E	E12	Cadre d'accessibilité contextuelle pour auteurs et décideurs (e-learning, métadonnées) ; pas d'approche de test.
+S0375	E	E3	Parcours heuristique fondé sur les barrières, méthode d'inspection par des évaluateurs, comparée à la revue de conformité ; rien d'automatisé.
+S0377	E	E12	Texte de position sur les défis du web 2.0 et du web sémantique pour l'accessibilité ; ni approche de test ni évaluation.
+S0378	E	E5	Présente les régions live WAI-ARIA sur un exemple de messagerie : technique de conception accessible, pas de test.
+S0379	E	E2	Analyse statique du JavaScript, dite explicitement « sans exécuter le programme ».
+S0380	E	E12	Tour d'horizon d'ARIA, des boîtes à outils et des outils de test pour le web 2.0 ; aucune approche de test décrite.
+S0381	E	E12	Expérience contrôlée avec des utilisateurs voyants et aveugles sur l'effet des titres balisés : étude d'usage, sans approche de test ni évaluation d'un outil.
+S0383	E	E2	Métrique calculée à partir des rapports d'outils d'évaluation automatique (EvalAccess, LIFT), qui appliquent des règles aux pages ; aucune interaction.
+S0384	E	E2	Méthode et métrique qui combinent des revues d'experts et les résultats d'outils automatiques sur 1 500 pages ; la part automatique est celle d'outils classiques, sans interaction décrite.
+S0389	G		Cadre de conformité présenté comme une évolution des outils d'évaluation pour les applications internet riches ; le résumé ne dit pas si le contenu dynamique est exécuté, ce qui reste possible.
+S0390	E	E8	Discussion du rôle des méthodes d'évaluation, avec revue de méthodes existantes et taxonomie ; pas d'étude primaire d'une approche automatisée.
+S0402	E	E3	Outil de gestion de connaissances qui guide un auditeur novice dans une série de vérifications faites à la main ; rien d'automatisé.
+S0410	E	E3	Étude empirique de l'inspection humaine des critères WCAG 2.0 par des experts et des non-experts ; aucune approche automatisée.
+S0412	E	E5	Régions live WAI-ARIA appliquées à eBuddy IM et file d'annonces pour l'utilisateur : conception accessible, pas de test.
+S0413	E	E5	Intégration des exigences WCAG 2.0 dans un développement dirigé par les modèles (WebML) : conception accessible, pas de test.
+S0418	E	E3	Même outil AEA que S0402 : parcours structuré de vérifications faites par l'auditeur, essayé avec 38 étudiants ; l'outil ne produit aucune interaction.
+S0419	E	E12	Article de magazine d'une phrase de résumé sur les applications, normes et outils qui améliorent l'accessibilité ; ni approche de test ni évaluation.
+S0426	G		Version étendue de l'évaluateur QualWeb qui évalue les applications internet riches et propose des réparations ; la détection sur les RIA peut reposer sur l'exécution (cf. S0065, mêmes auteurs). Longueur à vérifier au texte intégral.
+S0427	E	E7	Chapitre de présentation (barrières motrices, techniques de conception, techniques d'évaluation existantes) : pas un chapitre qui rapporte une étude primaire.
+S0442	E	E4	Comparaison de 17 VPAT de fournisseurs avec un scan automatique de trois pages par ressource : audit avec un outil existant.
+S0450	E	E7	Réédition du chapitre S0427 (même résumé) : chapitre de présentation, pas une étude primaire.
+S0454	E	E3	Méthodologie d'évaluation heuristique en cinq étapes, conduite par des évaluateurs ; rien d'automatisé.
+S0458	G		Méthode d'évaluation automatique de la conformité WAI-ARIA d'applications riches en JavaScript, dont les pages changent dynamiquement ; le résumé ne dit pas si l'analyse est statique ou à l'exécution.
+S0459	E	E3	Ludification d'un processus d'évaluation mené par des personnes, pour les motiver ; travail en cours, aucune approche automatisée.
+S0467	E	E2	Combinaison automatique de rapports produits par d'autres outils, par technologies du web sémantique ; l'approche n'exécute pas l'application.
+S0468	E	E3	Étude empirique avec des utilisateurs aveugles sur des widgets web 2.0, mise en regard des WCAG et d'ARIA ; l'interaction est humaine.
+S0469	E	E4	Analyse de 120 images de sites d'universités, par jugement humain et outil automatique, sur les attributs HTML (alt, longdesc) ; ni exécution ni approche dynamique.
+S0474	G		Mécanisme qui simule les interactions d'un utilisateur par tous les événements possibles pour identifier les widgets, présenté comme préalable à l'évaluation automatique des RIA ; exécution décrite, mais le résumé ne dit pas que l'accessibilité est vérifiée (S0112 et S0135, même famille, exclus E12 au texte intégral) : gardé par la règle inclusive.
+S0476	G		Extension Chrome qui vérifie les exigences WAI sur des widgets dynamiques (menus, carrousels, dialogues modales) ; le résumé ne dit pas si l'outil déclenche des événements, ce qui reste possible.
+S0477	E	E2	Comparaison de huit extensions Chrome d'évaluation sur dix sites, selon la couverture des critères ; outils appliqués à la page chargée, aucune interaction.
+S0484	E	E2	Classification supervisée d'éléments du DOM (structure, position, taille) pour repérer les landmarks ARIA absents ; aucune action sur l'application.
+S0489	G		Tests d'accessibilité automatisés (axe-core, Pa11y, Lighthouse) intégrés à une chaîne d'intégration continue sur des modules applicatifs : contrairement à une comparaison d'outils sur des pages chargées, une telle chaîne peut reposer sur des parcours scriptés, ce que le résumé ne permet pas d'écarter. Source à la fiabilité douteuse.
+S0494	E	E2	Regroupement de pages par leur structure pour choisir un échantillon représentatif à auditer : échantillonnage de pages, sans événement d'interface.
+S0498	G		Exigences spécifiées dans une logique spatio-temporelle qui saisit l'évolution de l'interface « quand l'utilisateur interagit », outillage d'instrumentation, démonstration sur des normes d'accessibilité web.
+S0499	E	E2	Modèle qui évalue la page à partir des éléments structurels et visuels du DOM, validé sur 20 pages d'universités ; aucune interaction.
+S0502	E	E4	Outils automatiques existants appliqués aux sites du secteur public suédois, pour mesurer la conformité et la couverture des outils ; ni approche nouvelle ni approche dynamique.
+S0506	E	E2	Efficacité de WAVE, de Lighthouse et du vérificateur interne sur une application Power Apps, complétée par des tests utilisateurs ; outils appliqués à l'écran chargé, aucune interaction produite par un outil.
+S0510	E	E2	Outil Python qui calcule des métriques structurelles de la page (mots, titres, paragraphes, éléments interactifs) pour estimer l'effort de lecture ; pas de lecteur d'écran simulé ni d'interaction.
+S0512	E	E6	Détection de défauts de mise en page de droite à gauche (bidi) : internationalisation, pas accessibilité au sens du handicap ; les moteurs d'accessibilité ne servent que de point de comparaison.

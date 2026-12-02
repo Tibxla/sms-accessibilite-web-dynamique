@@ -1,0 +1,95 @@
+id	doi	annee	titre	decision_fable	critere_fable	decision_codex	critere_codex	decision	regle
+S0010	10.1145/355460.355549	2000	Barriers to use: usability and content accessibility on the Web's most popular sites	E	E4	E	E4	E	accord
+S0018	10.1145/1029014.1028662	2003	Accessibility designer: visualizing usability for the blind	G		E	E2	G	désaccord, gardé (un relecteur garde)
+S0020	10.1007/s10209-003-0069-3	2004	The use of guidelines to automatically verify Web accessibility	E	E2	E	E2	E	accord
+S0021	10.1145/988672.988683	2004	Web accessibility: a broader view	E	E5	E	E12	E	accord
+S0022	10.1145/1090785.1090830	2005	DHTML accessibility: solving the JavaScript accessibility problem	E	E5	E	E5	E	accord
+S0024	10.1007/11788713_43	2006	A GOMS Model for Keyboard Navigation in Web Pages and Web Applications	E	E3	E	E2	E	accord
+S0026	10.1007/1-4020-4205-1_1	2006	An Expert-Based Usability Evaluation of the EvalAccess Web Service	E	E3	E	E3	E	accord
+S0028	10.1007/s10209-006-0036-x	2006	On the efficiency of keyboard navigation in Web sites	E	E3	E	E3	E	accord
+S0035	10.1145/1240624.1240688	2007	The relationship between accessibility and usability of websites	E	E3	E	E3	E	accord
+S0036	10.1145/1456536.1456551	2008	An evaluation of web accessibility metrics based on their attributes	E	E8	E	E8	E	accord
+S0040		2008	Web 2.0 - End of Accessibility? Analysis of Most Common Problems with Web 2.0 Based Applications Regarding Web Accessibility	E	E12	E	E12	E	accord
+S0044	10.1145/1535654.1535661	2009	Hera-FFX: a Firefox add-on for semi-automatic web accessibility evaluation	E	E2	E	E2	E	accord
+S0049	10.1145/1805986.1806019	2010	AChecker: open, interactive, customizable, web accessibility checking	E	E2	E	E2	E	accord
+S0051	10.1080/13614568.2010.534185	2010	Macroscopic characterisations of Web accessibility	E	E4	E	E4	E	accord
+S0053	10.1016/j.intcom.2011.01.001	2011	Automatic web accessibility metrics: Where we are and where we can go	E	E2	E	E2	E	accord
+S0054	10.1145/1969289.1969294	2011	Developing Hera-FFX for WCAG 2.0	E	E2	E	E2	E	accord
+S0057	10.1145/1969289.1969295	2011	On web accessibility evaluation environments	E	E2	E	E2	E	accord
+S0060	10.1145/2207016.2207028	2012	A challenge to web accessibility metrics and guidelines: putting people and processes first	E	E12	E	E12	E	accord
+S0061	10.1145/2207016.2207025	2012	A macroscopic web accessibility evaluation at different processing phases	E	E2	E	E4	E	accord
+S0064	10.1080/13614568.2012.686065	2012	Evaluating Web accessibility at different processing phases	E	E2	E	E2	E	accord
+S0065	10.1145/2207016.2207019	2012	Evaluating the accessibility of rich internet applications	G		G		G	accord
+S0069	10.1016/j.advengsoft.2012.11.004	2012	The design of RIA accessibility evaluation tool	G		G		G	accord
+S0070	10.1145/2207016.2207022	2012	Using acceptance tests to validate accessibility requirements in RIA	G		G		G	accord
+S0071	10.1007/s11280-012-0156-6	2012	Widget Identification: A High-Level Approach to Accessibility	E	E5	E	E5	E	accord
+S0074	10.1145/2461121.2461124	2013	Benchmarking web accessibility evaluation tools: measuring the harm of sole reliance on automated tests	E	E2	E	E2	E	accord
+S0078	10.1007/978-3-642-39194-1_38	2013	Usability of Web Search Interfaces for Blind Users – A Review of Digital Academic Library User Interfaces	E	E3	E	E3	E	accord
+S0081	10.1145/2596695.2596698	2014	An analysis of personalized web accessibility	E	E2	E	E2	E	accord
+S0082	10.1145/2596695.2596705	2014	Are users the gold standard for accessibility evaluation?	E	E3	E	E3	E	accord
+S0089	10.1145/2554850.2554947	2014	Keyboard navigation mechanisms in tab widgets: an investigation on ARIA's conformance	E	E3	E	E3	E	accord
+S0092	10.1007/978-3-319-07854-0_40	2014	Persona Based Accessibility Testing: Towards User-Centered Accessibility Evaluation	G		E	E7	G	désaccord, gardé (un relecteur garde)
+S0096	10.1007/s10209-015-0437-9	2015	Acceptance tests for validating ARIA requirements in widgets	G		G		G	accord
+S0097	10.1007/978-3-662-48224-7_20	2015	Application Research on the Webpage Accessibility Based on the GOMS Model	E	E3	E	E6	E	accord
+S0099	10.1007/978-3-319-20892-3_32	2015	Conducting Acceptance Tests for Elderly People on the Web: Using the GPII Preference Set for a Personalized Evaluation	G		E	E2	G	désaccord, gardé (un relecteur garde)
+S0103	10.1145/2812812	2015	Fona: Quantitative Metric to Measure Focus Navigation on Rich Internet Applications	E	E2	E	E2	E	accord
+S0104		2015	Keyboard navigation mechanisms in widgets: an investigation on ARIA's implementations	E	E3	E	E3	E	accord
+S0109	10.1145/2851613.2851680	2016	Accessibility evaluation of rich internet applications interface components for mobile screen readers	E	E3	E	E3	E	accord
+S0110	10.1109/iuser.2016.7857924	2016	Accessibility evaluation using Web Content Accessibility Guidelines (WCAG) 2.0	E	E4	E	E4	E	accord
+S0112	10.1145/2851613.2851860	2016	Automatic identification of drop-down menu widgets using mutation observers and visibility changes	G		E	E12	G	désaccord, gardé (un relecteur garde)
+S0116	10.1145/2899475.2899498	2016	Development technologies impact in web accessibility	E	E4	E	E4	E	accord
+S0117	10.1016/j.ijhcs.2016.03.008	2016	Exploring the relationship between web accessibility and user experience	E	E12	E	E3	E	accord
+S0119	10.14569/ijacsa.2016.071023	2016	Web Accessibility Challenges	E	E8	E	E8	E	accord
+S0135	10.1145/3178854	2018	Drop-Down Menu Widget Identification Using HTML Structure Changes Classification	G		E	E12	G	désaccord, gardé (un relecteur garde)
+S0137	10.1145/3234695.3241001	2018	Feasibility of Automatically Assigning Severity Scores to Web Accessibility Problems	E	E2	E	E2	E	accord
+S0141	10.1145/3192714.3196828	2018	Semantic Content Analysis Supporting Web Accessibility Evaluation	E	E2	E	E2	E	accord
+S0145	10.1145/3192366.3192407	2018	Verifying that web pages have accessible layout	G		E	E2	G	désaccord, gardé (un relecteur garde)
+S0150	10.1145/3328020.3353950	2019	Challenges of automatically evaluating rich internet applications accessibility	E	E8	E	E8	E	accord
+S0154	10.1145/3360577	2019	Modular verification of web page layout	G		E	E2	G	désaccord, gardé (un relecteur garde)
+S0160	10.1007/978-1-4471-7440-0_26	2019	Tools for Web Accessibility Evaluation	E	E8	E	E8	E	accord
+S0161	10.1145/3335595.3335642	2019	Towards automatic problem detection in web navigation based on client-side interaction data	E	E3	E	E3	E	accord
+S0169	10.1145/3397871	2020	Flexible Automatic Support for Web Accessibility Validation	E	E2	E	E2	E	accord
+S0181	10.1145/3441852.3476531	2021	Accessibility Support in Web Frameworks	E	E2	E	E2	E	accord
+S0193	10.1109/icse43902.2021.00143	2021	Semantic Web Accessibility Testing via Hierarchical Visual Analysis	E	E2	E	E2	E	accord
+S0211	10.1007/s10209-022-00956-x	2022	Large-scale study of web accessibility metrics	E	E2	E	E2	E	accord
+S0221	10.1007/978-3-031-35681-0_20	2023	A Comparison of Form Navigation with Tabbing and Pointing	E	E6	E	E6	E	accord
+S0224	10.1007/s10209-023-01010-0	2023	A large-scale web accessibility analysis considering technology adoption	E	E4	E	E4	E	accord
+S0226	10.1145/3587281.3587282	2023	Accessibility Metatesting: Comparing Nine Testing Tools	E	E2	E	E2	E	accord
+S0228	10.1007/s11042-023-14619-3	2023	An approach to predict the task efficiency of web pages	E	E6	E	E6	E	accord
+S0237	10.1145/3594806.3596542	2023	Fostering websites accessibility: A case study on the use of the Large Language Models ChatGPT for automatic remediation	E	E5	E	E5	E	accord
+S0238	10.1145/3582515.3609549	2023	Large Scale Automatic Web Accessibility Validation	E	E2	E	E2	E	accord
+S0241	10.1145/3597638.3614505	2023	Testaro: Efficient Ensemble Testing for Web Accessibility	G		G		G	accord
+S0243	10.1007/s42486-023-00127-8	2023	Web accessibility automatic evaluation tools: to what extent can they be automated?	E	E2	E	E12	E	accord
+S0245	10.48550/arxiv.2401.16450	2024	ACCESS: Prompt Engineering for Automated Web Accessibility Violation Corrections	E	E5	E	E5	E	accord
+S0247	10.15575/join.v9i1.1310	2024	AI-Powered Real-time Accessibility Enhancement: A Solution for Web Content Accessibility Issues	E	E5	E	E5	E	accord
+S0248	10.1145/3613904.3642777	2024	AXNav: Replaying Accessibility Tests from Natural Language	G		G		G	accord
+S0249	10.1145/3677846.3679054	2024	Accessibility in AI-Assisted Web Development	E	E12	G		G	désaccord, gardé (un relecteur garde)
+S0250	10.1007/s10209-024-01164-5	2024	An inclusive framework for automated web content accessibility evaluation	E	E2	E	E2	E	accord
+S0254	10.1145/3677846.3677854	2024	Does ChatGPT Generate Accessible Code? Investigating Accessibility Challenges in LLM-Generated Source Code	E	E4	G		G	désaccord, gardé (un relecteur garde)
+S0256	10.1145/3696593.3696614	2024	Evaluating AI-Generated Web Code for Accessibility Compliance: A Metric-Driven Approach	E	E3	E	E3	E	accord
+S0257		2024	Evaluating Keyboard Accessibility of Product Filters on Fashion e-commerce Websites	E	E3	E	E3	E	accord
+S0264	10.1145/3650212.3652113	2024	Ma11y: A Mutation Framework for Web Accessibility Testing	G		E	E2	G	désaccord, gardé (un relecteur garde)
+S0271	10.1007/s10209-024-01108-z	2024	Turning manual web accessibility success criteria into automatic: an LLM-based approach	E	E2	E	E2	E	accord
+S0276	10.1145/3663547.3746360	2025	AccessGuru: Leveraging LLMs to Detect and Correct Web Accessibility Violations in HTML Code	E	E5	E	E5	E	accord
+S0279	10.1145/3748699.3749805	2025	An Assessment of LLM-Based Auditing and Validation for Web Accessibility	E	E2	E	E2	E	accord
+S0280	10.1007/978-3-031-93022-5_7	2025	Assessing AI’s Role in Digital Accessibility	E	E12	E	E12	E	accord
+S0281	10.1109/icarc64760.2025.10963173	2025	Assessing the Limits of Automated Accessibility Testing: Insights for QA Engineers and Tool Developers	E	E2	E	E2	E	accord
+S0285	10.1145/3663547.3759755	2025	Can Generative AI Create Accessible Websites?	E	E4	G		G	désaccord, gardé (un relecteur garde)
+S0291	10.1145/3729371	2025	Enhancing Web Accessibility: Automated Detection of Issues with Generative AI	E	E2	E	E2	E	accord
+S0293	10.1145/3750069.3750310	2025	How an LLM Can Improve Automatic Web Accessibility Validation ?	E	E2	E	E2	E	accord
+S0294	10.1109/access.2025.3577519	2025	Improving Web Accessibility With an LLM-Based Tool: A Preliminary Evaluation for STEM Images	E	E5	E	E5	E	accord
+S0303	10.1145/3672608.3707912	2025	Supporting Accessibility Auditing and HTML Validation using Large Language Models	E	E2	E	E2	E	accord
+S0306	10.48550/arxiv.2511.03471	2025	Towards Scalable Web Accessibility Audit with MLLMs as Copilots	E	E2	E	E2	E	accord
+S0308	10.1145/3696410.3714523	2025	Towards an Inclusive Mobile Web: A Dataset and Framework for Focusability in UI Accessibility	E	E2	E	E2	E	accord
+S0310	10.48550/arxiv.2602.03850	2025	WebAccessVL: Violation-Aware VLM for Web Accessibility	E	E5	E	E5	E	accord
+S0311	10.1145/3744257.3744266	2025	When LLM-Generated Code Perpetuates User Interface Accessibility Barriers, How Can We Break the Cycle?	E	E4	G		G	désaccord, gardé (un relecteur garde)
+S0315	10.1145/3832783.3834334	2026	A11YRepair: Bridging Web Accessibility Barriers via Knowledge-Enhanced Divide-and-Conquer Repair	E	E5	E	E5	E	accord
+S0316	10.1145/3772318.3791896	2026	A11y-CUA Dataset: Characterizing the Accessibility Gap in Computer Use Agents	E	E12	E	E5	E	accord
+S0317	10.1145/3820782	2026	An Empirical Study on Evaluating Accessible Code Generation Capabilities of LLMs	E	E4	E	E5	E	accord
+S0318	10.1016/j.infsof.2026.108215	2026	An empirical investigation of Large Language Models for automated software compliance testing: Evidence from web accessibility	E	E2	E	E2	E	accord
+S0320	10.1145/3797867.3829059	2026	Bridging the Gap Between Perceived and Actual Accessibility in Front-End Frameworks	E	E2	E	E2	E	accord
+S0330	10.48550/arxiv.2605.27716	2026	LLM Based Web Accessibility Repair: An Empirical Study of Detection, Remediation, and Cost	E	E5	E	E5	E	accord
+S0340	10.1609/aaai.v40i45.41193	2026	Towards Scalable Web Accessibility Audit with MLLMs as Copilots	E	E2	E	E2	E	accord
+S0342	10.48550/arxiv.2604.26020	2026	Training Computer Use Agents to Assess the Usability of Graphical User Interfaces	E	E6	E	E6	E	accord
+D0001			Chapter 7: Automated Testing of Client-Side Web Apps	E	E7	E	E7	E	accord
+D0002			Chapter 8: Obtaining and Validating User Data With HTML Forms	E	E7	E	E7	E	accord

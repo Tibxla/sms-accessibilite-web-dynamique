@@ -1,0 +1,24 @@
+id	annee	titre	lieu	decision_claude	critere_claude	decision_codex	critere_codex	decision	regle
+E0021	2004	Accessibility in a virtual classroom : a case study for the visually impaired using WebCT		E	E7	E	E7	E	accord
+E0027	2005	Accessibility of graphics in technical documentation for the cognitive and visually impaired	SIGDOC '05: Proceedings of the 23rd annual international conference on Design of communication: documenting & designing for pervasive information	E	E1	G		G	désaccord, gardé (un relecteur garde)
+E0070	2008	Assets '08: Proceedings of the 10th international ACM SIGACCESS conference on Computers and accessibility		E	E7	E	E7	E	accord
+E0074	2008	Exploration of Chinese Website Accessibility Evaluation Model	2008 International Conference on Computer Science and Software Engineering	E	E2	G		G	désaccord, gardé (un relecteur garde)
+E0084	2009	Bridging the Web Accessibility Divide	Electronic Notes in Theoretical Computer Science	E	E5	E	E5	E	accord
+E0179	2014	A survey of open accessibility data	W4A '14: Proceedings of the 11th Web for All Conference	E	E6	E	E1	E	accord
+E0236	2017	How Much Effort is Necessary for Blind Users to Read Web-based Mathematical Formulae?: A comparison using task models with different screen readers	IHC '17: Proceedings of the XVI Brazilian Symposium on Human Factors in Computing Systems	E	E3	G		G	désaccord, gardé (un relecteur garde)
+E0250	2018	Automatic Role Detection of Visual Elements of Web Pages for Automatic Accessibility Evaluation	W4A '18: Proceedings of the 15th International Web for All Conference	E	E2	G		G	désaccord, gardé (un relecteur garde)
+E0292	2019	“It's almost like they're trying to hide it”: How User-Provided Image Descriptions Have Failed to Make Twitter Accessible	WWW '19: The World Wide Web Conference	E	E4	G		G	désaccord, gardé (un relecteur garde)
+E0307	2020	Interaction Strategies of Blind Web Users – A Qualitative Study	Journal of the Association for Information Systems	E	E3	E	E3	E	accord
+E0324	2021	Automated Evaluation of Web Site Accessibility Using A Dynamic Accessibility Measurement Crawler	arXiv (Cornell University)	G		G		G	accord
+E0336	2021	Pandemic Crisis Brings More Digital Governmental Services to Mobile Devices - But Are They Accessible to People with Disabilities?	SIGDOC '21: Proceedings of the 39th ACM International Conference on Design of Communication	E	E1	E	E1	E	accord
+E0352	2022	Accessibility in Enterprise Resource Planning systems: Who is Responsible For It and What Are the Main Difficulties to Put It Into Practice?	SBSI '22: Proceedings of the XVIII Brazilian Symposium on Information Systems	E	E3	E	E3	E	accord
+E0373	2022	Studying industry practices of accessibility requirements in agile development	SAC '22: Proceedings of the 37th ACM/SIGAPP Symposium on Applied Computing	E	E3	E	E3	E	accord
+E0435	2024	Automatically Detecting Reflow Accessibility Issues in Responsive Web Pages	ICSE '24: Proceedings of the IEEE/ACM 46th International Conference on Software Engineering	G		G		G	accord
+E0437	2024	Breaking Barriers: A Novel Framework to Evaluate Usability of Accessibility Applications	BCS HCI '23: Proceedings of the 36th International BCS Human-Computer Interaction Conference	E	E3	G		G	désaccord, gardé (un relecteur garde)
+E0548	2025	Improve communication of accessibility web barriers with an empathetic perspective to enhance the accessible user experience (AUX)	Universal Access in the Information Society	E	E5	E	E5	E	accord
+E0575	2025	Towards Inclusive Online Education: Evaluating Accessibility in Massive Open Online Courses	2025 10th International Conference on ICT & Accessibility (ICTA) co-located with 2025 2nd International Conference and Forum on Assistive Technologies for Special Needs (ATSN)	E	E4	G		G	désaccord, gardé (un relecteur garde)
+E0623	2026	Assessing Hallucination Risk in Accessible Image Captions	2026 30th International Conference on Information Technology (IT)	E	E5	E	E2	E	accord
+E0644	2026	Developing software accessibility features and enhancing developer knowledge through a self-healing agentic framework	Research Portal (Queen's University Belfast)	G		G		G	accord
+E0675	2026	Micro-Behavioral Analysis of Online Shopping Patterns for Blind Users	CHIIR '26: Proceedings of the 2026 Conference on Human Information Interaction and Retrieval	E	E3	E	E3	E	accord
+E0680	2026	No Detectable Accessibility Regression from AI Coding-Tool Adoption: A Bounded Null from 446 React/TypeScript Repositories under Staggered Difference-in-Differences	Zenodo (CERN European Organization for Nuclear Research)	E	E2	E	E2	E	accord
+E0707	2026	Unintended Privacy Risks of Using Assistive Technology on Web Applications	ASIA CCS '26: Proceedings of the ACM Asia Conference on Computer and Communications Security	E	E6	G		G	désaccord, gardé (un relecteur garde)

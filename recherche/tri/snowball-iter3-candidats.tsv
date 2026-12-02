@@ -1,0 +1,6 @@
+id	doi	annee	titre	lieu	type	openalex	sens	source
+S0514	10.1007/s10209-011-0259-3	2011	Validating WCAG versions 1.0 and 2.0 through usability testing with disabled users	Universal Access in the Information Society	article	W2074746122	arrière	V0192
+S0515	10.1016/j.procs.2012.10.004	2012	Evaluating the Accessibility of Web Applications	Procedia Computer Science	conference-paper	W1984061283	arrière	S0458
+S0516	10.1007/978-3-642-31522-0_59	2012	Integrating Manual and Automatic Evaluations to Measure Accessibility Barriers	Lecture notes in computer science	conference-paper	W201539834	arrière	S0458
+S0517	10.1145/3424953.3426633	2020	Accessibility of mobile applications: evaluation by users with visual impairment and by automated tools	Brazilian Symposium on Human Factors in Computing Systems (IHC)	conference-paper	W3117810801	arrière	V0192
+S0518	10.1007/s10209-025-01210-w	2025	Evaluating and monitoring digital accessibility: practitioners’ perspectives on challenges and opportunities	Universal Access in the Information Society	article	W4408668282	arrière	V0192

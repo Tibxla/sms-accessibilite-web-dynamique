@@ -1,0 +1,170 @@
+id	decision	critere	justification
+S0345	E	E7	Le titre présente explicitement le document comme une prise de position pour un atelier.
+S0346	E	E1	Le travail porte sur Sketchpad, un système graphique interactif hors du Web.
+S0347	E	E6	Le travail propose un langage de description d’images dans le domaine de l’infographie.
+S0348	E	E6	La vérification modulaire annoncée cible des protocoles de communication informatique.
+S0349	E	E6	L’étude propose une technique de preuve pour les propriétés de type rely/guarantee.
+S0350	E	E6	Lapidary est présenté comme un outil général de conception d’interfaces graphiques.
+S0351	E	E6	L’étude porte sur la construction d’interfaces graphiques par démonstration.
+S0352	E	E6	L’objet annoncé est la vérification modulaire par vérification de modèles.
+S0353	E	E6	Le titre annonce des méthodes générales d’inspection de l’utilisabilité d’interfaces.
+S0354	E	E6	L’inspection annoncée relève de l’utilisabilité générale des interfaces.
+S0355	E	E6	Le titre annonce une étude générale des tests d’acceptation des logiciels.
+S0356	E	E6	L’article porte sur l’introduction de contraintes dans le Web.
+S0357	E	E7	Le titre désigne un document de recommandations pour l’accessibilité des outils d’édition.
+S0358	E	E6	Le travail porte sur l’ajout de contraintes aux feuilles de style en cascade.
+S0359	E	E6	Le titre renvoie à la conception générale des logiciels interactifs.
+S0360	E	E6	Le sujet annoncé est la construction du sens dans l’apprentissage et l’enseignement.
+S0361	E	E2	Le titre indique que l’évaluation automatique repose sur l’analyse statique du code source HTML.
+S0362	E	E6	La méthode par scénarios vise les tests d’acceptation généraux des systèmes logiciels.
+S0363	G		Les métriques visent l’accessibilité des pages web pour les personnes aveugles et pourraient s’appuyer sur l’exécution d’un parcours.
+S0364	E	E8	Le titre annonce explicitement une revue des outils d’évaluation et de réparation disponibles.
+S0365	G		L’étude de l’utilisabilité de ressources de santé en ligne pour des personnes âgées pourrait comprendre une mesure automatisée de leurs obstacles d’accès.
+S0366	G		La comparaison évalue l’efficacité d’outils de test d’accessibilité et pourrait porter sur des parcours dynamiques.
+S0367	E	E6	Le travail porte sur la vérification modulaire de composants logiciels écrits en C.
+S0368	G		Le cadre porte sur des outils destinés à l’accessibilité cognitive et le titre laisse ouverte la fonction de ces outils.
+S0369	G		La production de rapports s’inscrit explicitement dans une évaluation automatisée de l’accessibilité des sites, dont le mode d’exécution reste à vérifier.
+S0370	G		Le cadre d’application des WCAG pourrait comporter une méthode de vérification en situation.
+S0371	E	E6	Le cadre annoncé porte sur la présentation multimodale de l’information.
+S0372	G		L’application des règles d’accessibilité web selon le contexte pourrait être évaluée au cours de l’interaction.
+S0373	E	E6	La vérification formelle porte sur le frontal d’un compilateur C.
+S0374	E	E6	La certification formelle porte sur la partie d’un compilateur qui produit le code cible.
+S0375	G		Le titre porte directement sur les méthodes de test de l’accessibilité web et laisse ouverte la part de l’automatisation.
+S0376	E	E12	Le titre situe l’étude dans les politiques et les pratiques organisationnelles en matière d’accessibilité.
+S0377	G		L’accessibilité de technologies web riches pourrait être évaluée sur des composants en cours d’exécution.
+S0378	G		L’étude de zones dynamiques Ajax dans un clavardage pourrait inclure une vérification de leur restitution par les aides techniques.
+S0379	E	E2	Le titre précise que la vérification d’accessibilité du DHTML repose sur l’analyse statique de JavaScript.
+S0380	G		Le titre laisse ouverte la démarche employée pour rendre les applications Web 2.0 accessibles.
+S0381	G		L’évaluation expérimentale de l’accessibilité des titres de section pourrait reposer sur une navigation automatisée.
+S0382	E	E6	Le titre porte sur les méthodes de recherche en interaction humain-machine auprès des personnes âgées.
+S0383	G		Les métriques d’accessibilité web pourraient être calculées à partir d’interactions automatisées.
+S0384	G		SAMBA annonce une mesure semi-automatique des obstacles d’accessibilité et le résumé devra préciser le rôle de l’outil dans le parcours.
+S0385	E	E8	Le titre annonce une revue des techniques de développement d’applications web accessibles.
+S0386	E	E6	Le titre annonce une discussion générale sur l’intérêt du Web 2.0.
+S0387	E	E6	L’outil annoncé sert à écrire et à exécuter des tests d’acceptation généraux.
+S0388	E	E12	L’enquête porte sur la sensibilisation à l’accessibilité des personnes qui travaillent sur des projets web.
+S0389	G		Le cadre de mise en conformité des applications internet riches pourrait intégrer des vérifications d’accessibilité à l’exécution.
+S0390	G		Le rôle des méthodes d’évaluation de l’accessibilité est au cœur du titre et la nature de ces méthodes reste à vérifier.
+S0391	E	E6	Le titre annonce des travaux sur les pratiques générales de test et d’intégration continue.
+S0392	E	E12	L’étude rapproche les besoins d’accessibilité des personnes âgées et des personnes handicapées.
+S0393	E	E12	Le titre présente les WCAG 2.0 comme standard d’accessibilité adapté à l’évolution du Web.
+S0394	E	E6	Le travail présente Z3, un solveur de problèmes de satisfaisabilité modulo théories.
+S0395	E	E5	L’étude vise à rendre l’édition dans Wikipédia plus accessible grâce à WAI-ARIA.
+S0396	E	E8	Le titre présente une revue des principes, modèles et cadres des interfaces multimodales.
+S0397	E	E6	Le sujet annoncé est la méthodologie de recherche générale en interaction humain-machine.
+S0398	E	E6	L’exécution répliquée vise à sécuriser les applications Web 2.0.
+S0399	E	E12	L’étude porte sur les besoins des personnes âgées pour un portail de billetterie ferroviaire.
+S0400	E	E6	VCC est présenté comme un outil de vérification modulaire de programmes concurrents en C.
+S0401	E	E7	Le titre indique que le document correspond à une conférence plénière.
+S0402	G		L’outil pédagogique soutient le processus d’évaluation de l’accessibilité et pourrait automatiser certaines vérifications.
+S0403	E	E6	Le travail porte sur des prédicats abstraits pour le raisonnement sur les programmes concurrents.
+S0404	E	E6	Dafny vérifie automatiquement la correction fonctionnelle de programmes.
+S0405	E	E6	DoDOM exploite des invariants du DOM pour tester la robustesse des applications Web 2.0.
+S0406	E	E6	Le travail vise à accélérer la mise en page web par parallélisation.
+S0407	E	E12	Le titre annonce une adaptation des WCAG aux besoins des internautes âgés.
+S0408	E	E5	Les techniques du Web sémantique et d’indexation collaborative servent à améliorer l’accès à la formation en ligne.
+S0409	E	E5	L’article présente les zones dynamiques comme une solution de conception accessible pour le Web 2.0.
+S0410	G		L’étude porte sur la testabilité des WCAG et pourrait comparer l’effet de l’expertise humaine à des vérifications automatisées.
+S0411	E	E5	Les interfaces adaptatives servent d’aide à l’utilisation du Web pour les personnes âgées.
+S0412	G		Le cas des zones dynamiques WAI-ARIA dans la messagerie eBuddy pourrait comporter des tests de leur restitution pendant l’usage.
+S0413	G		L’approche de conformité aux WCAG fondée sur des modèles pourrait comprendre des vérifications sur l’application en cours d’exécution.
+S0414	E	E6	WEBDIFF détecte les différences de comportement des applications web entre navigateurs.
+S0415	E	E6	Les tests automatisés annoncés portent sur la compatibilité entre navigateurs.
+S0416	E	E5	La génération automatique sert à fournir aux utilisateurs des interfaces accessibles et personnalisées.
+S0417	E	E7	Le titre identifie le document comme la spécification CSS 2.1.
+S0418	G		L’étude développe et met à l’essai un outil d’appui à l’évaluation de l’accessibilité dont les fonctions de test restent à préciser.
+S0419	G		Les outils d’accessibilité web annoncés pourraient inclure des instruments de test.
+S0420	E	E12	Le travail traite de la construction de personas représentant des personnes handicapées.
+S0421	E	E6	CrossCheck explore les applications web pour repérer des incompatibilités entre navigateurs.
+S0422	E	E6	Le travail vise l’extraction du code client d’applications web.
+S0423	E	E6	L’étude porte sur les relations logiques pour raisonner sur la concurrence à grain fin.
+S0424	E	E6	Le sujet annoncé est le raisonnement formel sur la concurrence à grain fin.
+S0425	E	E6	SeeSS visualise l’effet des modifications de feuilles de style CSS.
+S0426	G		Une méthode de réparation de l’accessibilité web pourrait comprendre une détection ou une vérification dynamique des défauts.
+S0427	G		Le chapitre sur l’accessibilité web pour les personnes ayant des limitations motrices pourrait rapporter une étude primaire d’évaluation.
+S0428	E	E4	Le titre annonce une mesure de l’accessibilité web d’un échantillon défini par trois domaines africains.
+S0429	E	E5	Le système recommande des réglages d’accessibilité à l’utilisateur en fonction de ses préférences et de son contexte.
+S0430	E	E4	L’étude mesure dans le temps l’accessibilité des pages d’accueil d’établissements d’enseignement supérieur américains.
+S0431	E	E5	L’étude traite de la conception d’un glisser-déposer utilisable au clavier.
+S0432	E	E6	Firecrow est présenté comme un outil d’analyse et de réutilisation d’applications web.
+S0433	E	E6	Le travail porte sur le raisonnement formel à propos des modèles de mémoire faible.
+S0434	E	E6	Le titre annonce une méthode formelle de raisonnement sur la mémoire faible.
+S0435	E	E6	Le travail porte sur les prédicats abstraits imprédicatifs pour le raisonnement concurrent.
+S0436	E	E6	L’exploration par composants est appliquée à l’indexation d’applications internet riches.
+S0437	E	E10	Le titre sur l’amélioration de l’accessibilité web par des agents intelligents est en espagnol.
+S0438	E	E6	L’évaluation porte sur un mécanisme de rendu côté client fondé sur des fragments de page.
+S0439	E	E6	Le titre annonce la promotion de techniques générales d’évaluation de la conception logicielle.
+S0440	E	E12	Le sujet annoncé est l’accès des personnes handicapées à la télévision australienne lors de son passage à la diffusion par Internet.
+S0441	E	E6	L’étude présente un cadre général d’automatisation des tests avec Selenium WebDriver.
+S0442	G		La vérification de l’exactitude de la documentation des fournisseurs pourrait inclure des tests d’accessibilité des produits décrits.
+S0443	E	E6	CoLoSL est présenté comme une logique pour le raisonnement sur les programmes concurrents.
+S0444	E	E6	L’analyse vise à repérer les règles CSS redondantes dans des applications HTML5.
+S0445	E	E6	Iris étudie les monoïdes et les invariants pour le raisonnement concurrent.
+S0446	E	E6	L’article porte sur les fondements formels du raisonnement concurrent avec Iris.
+S0447	E	E12	Le titre discute de l’offre de sous-titrage et d’audiodescription dans le secteur de la vidéo en ligne.
+S0448	E	E6	Optimus Web vise la distribution sélective de versions de pages pour ordinateurs ou mobiles.
+S0449	E	E6	Les tests annoncés vérifient des contraintes de mise en page d’applications web.
+S0450	G		Le chapitre sur les limitations motrices pourrait décrire une évaluation de l’accessibilité des interactions web.
+S0451	E	E6	Le raisonnement automatisé annoncé cible la mise en page des pages web.
+S0452	E	E6	L’objet annoncé est l’état fantôme d’ordre supérieur en vérification formelle.
+S0453	E	E6	Le travail porte sur les états fantômes d’ordre supérieur employés dans les preuves de programmes.
+S0454	G		La méthodologie d’évaluation heuristique cible l’accessibilité web selon le type de handicap et sa part d’automatisation reste à vérifier.
+S0455	E	E6	La vérification modulaire annoncée vise la sécurité informatique.
+S0456	E	E1	Le travail porte sur la personnalisation d’environnements intelligents relevant de l’Internet des objets.
+S0457	E	E6	Le travail vise à combiner la programmation et la manipulation directe.
+S0458	G		L’appui à l’application des règles d’accessibilité dans les applications web pourrait prendre la forme d’un outil de vérification.
+S0459	E	E12	Le travail cherche à motiver les personnes qui réalisent des évaluations d’accessibilité en s’appuyant sur des mécanismes de jeu.
+S0460	E	E5	Le chapitre porte sur la conception d’interfaces accessibles.
+S0461	E	E10	Le titre sur la classification des outils d’évaluation de l’accessibilité web est en espagnol.
+S0462	E	E10	Le titre est en portugais dans les actes d’un symposium brésilien.
+S0463	E	E1	L’étude concerne la validation des données dans des tableurs.
+S0464	E	E12	L’étude porte sur les acteurs du sous-titrage des services australiens de télévision de rattrapage et de vidéo à la demande.
+S0465	E	E10	Le titre de l’étude sur l’accessibilité web au Portugal est en portugais.
+S0466	E	E6	La réparation automatisée vise l’adaptation des pages web aux appareils mobiles.
+S0467	G		Le travail combine des rapports d’évaluation de l’accessibilité web et le titre laisse ouverte la façon dont ces rapports sont produits.
+S0468	G		La comparaison des obstacles de navigation avec les règles d’accessibilité pourrait s’appuyer sur une exploration automatisée.
+S0469	G		L’évaluation de l’accessibilité des images pour les personnes malvoyantes pourrait porter sur leur restitution dans une interface web.
+S0470	E	E8	Le titre annonce un état de l’art sur les systèmes accessibles sensibles au contexte.
+S0471	E	E6	JaVerT propose une méthode générale d’exécution symbolique compositionnelle pour JavaScript.
+S0472	E	E6	Le chapitre annonce une présentation générale du Web mobile.
+S0473	E	E10	Le titre de l’étude comparative des validateurs d’accessibilité web est en espagnol.
+S0474	G		L’identification de composants dynamiques d’applications internet riches pourrait servir à des tests d’accessibilité de ces composants.
+S0475	E	E8	Le titre annonce une revue systématique sur l’accessibilité dans les processus de génie logiciel.
+S0476	G		Accessifier vérifie les exigences d’accessibilité des composants web et pourrait les vérifier pendant une interaction.
+S0477	G		La comparaison des extensions d’évaluation de l’accessibilité pourrait porter sur leur capacité à vérifier des interactions.
+S0478	E	E6	La réparation automatisée cible les défauts de présentation liés à l’internationalisation.
+S0479	E	E6	Le travail présente un style d’architecture pour applications web riches.
+S0480	E	E12	Le travail élabore des recommandations à partir des facteurs d’adoption des technologies chez les personnes âgées.
+S0481	E	E1	L’étude juridique porte sur les véhicules autonomes et le transport adapté.
+S0482	E	E12	L’étude mesure l’effet de l’implémentation de l’accessibilité des composants sur la complexité du code JavaScript.
+S0483	E	E12	L’étude porte sur les obstacles et possibilités de conception liés à l’usage d’assistants vocaux pour la santé et la qualité de vie des personnes âgées.
+S0484	G		La classification d’éléments du DOM vise des repères d’accessibilité et pourrait être appliquée à plusieurs états d’une application web.
+S0485	E	E3	L’évaluation des recommandations de conception des bibliothèques numériques repose, d’après le titre, sur le point de vue de leurs parties prenantes.
+S0486	E	E6	Quickstrom est présenté comme une méthode générale de tests d’acceptation fondée sur des propriétés en logique temporelle.
+S0487	E	E6	Le test différentiel vise à détecter les régressions du rendu dans les navigateurs web.
+S0488	E	E6	Le titre annonce un banc d’essai général pour agents de test autonomes.
+S0489	G		Le titre annonce des tests continus d’accessibilité dans une chaîne DevSecOps qui pourrait exécuter des parcours automatisés.
+S0490	E	E8	Le titre annonce une revue des méthodes automatisées de test et d’analyse de la mise en page web.
+S0491	E	E6	Le travail porte sur la collaboration entre agents fondés sur des modèles de langage.
+S0492	E	E6	L’étude annonce une exploration générale des capacités multimodales de GPT-4V.
+S0493	E	E6	Les tests et le débogage visent l’optimisation des performances web à partir d’indices visuels.
+S0494	G		L’étude utilise le regroupement par structure web pour améliorer l’évaluation de l’accessibilité et l’étape d’évaluation mérite examen.
+S0495	E	E6	ChatDev mobilise des agents qui communiquent pour réaliser des tâches de développement logiciel.
+S0496	E	E8	Le titre annonce une revue des progrès et difficultés des systèmes multi-agents fondés sur des modèles de langage.
+S0497	E	E6	Steward porte sur l’automatisation générale de tâches web à partir d’instructions en langage naturel.
+S0498	G		La surveillance automatisée des interfaces web pourrait vérifier des propriétés d’accessibilité au cours de l’exécution.
+S0499	G		Le titre annonce un outil d’évaluation automatisée des défauts d’accessibilité de pages web et laisse ouverte la manière dont les pages sont testées.
+S0500	E	E6	Le travail automatise la mise en page de diagrammes syntaxiques.
+S0501	E	E6	BrowseMaster utilise deux agents outillés pour améliorer le passage à l’échelle de la navigation web automatisée.
+S0502	G		L’étude mesure la couverture des règles d’accessibilité web par les outils automatiques et pourrait inclure des règles qui exigent une interaction.
+S0503	E	E6	L’évaluation porte sur des ressources d’intervention socio-éducative destinées à des femmes migrantes en situation de vulnérabilité.
+S0504	E	E5	Le travail vise la conception de systèmes d’IA accessibles au moyen d’interfaces conversationnelles.
+S0505	E	E8	Le titre annonce une revue des techniques de construction de systèmes multi-agents fondés sur des modèles de langage.
+S0506	G		L’étude examine l’efficacité d’outils de vérification de l’accessibilité sur des solutions à faible code et pourrait inclure des interactions automatisées.
+S0507	E	E6	React-tRace formalise et visualise le comportement des hooks de React pour aider à leur compréhension.
+S0508	E	E6	Le sujet annoncé est celui des risques liés aux agents d’intelligence artificielle qui naviguent sur le Web.
+S0509	E	E6	WebPilot explore le Web pour y accomplir des tâches générales de manière autonome.
+S0510	G		L’outil estime l’effort de lecture des utilisateurs de lecteurs d’écran et pourrait automatiser une partie de la mesure pendant la navigation.
+S0511	E	E6	P4SymTest vérifie des programmes P4 et y détecte des défauts de manière précoce.
+S0512	E	E6	La vérification à l’exécution cible les défauts de mise en page de droite à gauche et le titre cite les vérifications d’accessibilité comme point de comparaison.
+S0513	E	E6	WebWatcher est présenté comme un agent multimodal de recherche d’information.

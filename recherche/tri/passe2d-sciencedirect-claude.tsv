@@ -1,0 +1,7 @@
+id	decision	critere	justification
+E0001	E	E2	Méthode d'échantillonnage de pages pour la métrique WAQM, appliquée pendant le parcours des liens (« sampling in crawling ») : on rassemble des pages puis on les évalue, sans interaction ; même équipe et même cas qu'OPTIMAL-EM, cité comme E2 dans les règles du 2026-11-13.
+E0002	G		Détection visuelle des critères WCAG par un modèle vision-langage, comparée à axe-core ; le résumé ne décrit que des captures de pages chargées, mais le modèle de rapport prévoit une classe PageState : doute sur des états atteints par interaction, le texte intégral tranchera.
+E0003	E	E7	Chapitre de livre sur le contexte juridique, économique et professionnel de l'accessibilité numérique.
+E0004	E	E12	Analyse secondaire de l'interaction de 24 utilisateurs déficients visuels pour décrire leurs tactiques d'adaptation : ni test ni approche d'évaluation, même si les tactiques sont proposées comme marqueurs pour de futurs outils.
+E0007	E	E3	Grille de critères (checklist) pour concevoir et évaluer à la main les formulaires des services publics en ligne, appliquée à des sites espagnols ; aucune approche automatisée.
+E0118	E	E5	Extension d'une méthode de conception dirigée par les modèles (RUX-Method) pour ajouter les propriétés WAI-ARIA aux interfaces RIA ; la validation porte sur le modèle de l'interface à la conception, pas sur l'application exécutée.

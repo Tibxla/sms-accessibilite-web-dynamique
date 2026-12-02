@@ -1,0 +1,19 @@
+id	decision	critere	justification
+E0027	E	E1	graphiques de documentation technique
+E0064	E	E3	observations et recommandations d'usage
+E0067	E	E4	plateforme d'évaluation et politique publique
+E0101	E	E7	conférence invitée
+E0124	E	E5	ajout automatique d'ARIA sans détection
+E0137	E	E3	tests avec des usagers
+E0149	E	E7	conférence invitée
+E0174	G		évaluation automatique après déclenchement d'événements d'interaction
+E0206	E	E3	étude d'usagers
+E0239	E	E7	conférence invitée
+E0248	E	E7	article de position
+E0457	E	E3	étude qualitative avec usagers
+E0518	E	E3	évaluation manuelle avec lecteurs d'écran
+E0525	E	E7	projet de recherche sans résultats
+E0658	E	E5	génération de textes alternatifs
+E0668	G		tests pilotés par interaction sur la page rendue
+E0694	G		défilement et expansion guidée par LLM sur les mises en page redimensionnées
+E0707	E	E6	mesure de fuites de vie privée, pas de défauts d'accessibilité

@@ -1,0 +1,47 @@
+id	decision	critere	justification
+S0363	G		Le module KAI calcule un indice global et des mesures par élément pour les personnes aveugles pendant la navigation. Le résumé laisse ouverte la façon dont le module obtient les états qu’il évalue.
+S0364	E	E8	L’article passe en revue des outils existants de test et de correction des pages au regard des recommandations d’accessibilité du W3C.
+S0365	E	E4	L’étude applique les recommandations du National Institute on Aging à un échantillon de 125 sites de santé et rapporte des mesures de performance, de traduction et de lisibilité.
+S0366	E	E4	L’étude de cas compare les résultats des outils existants LIFT Machine et Bobby sur la conformité aux recommandations, selon des critères d’exactitude, d’exhaustivité et de spécificité.
+S0368	E	E12	Le cadre conceptuel articule les handicaps cognitifs, les principes d’accessibilité et les unités d’analyse du contenu pour orienter la conception d’outils.
+S0369	E	E2	Le moteur vérifie le code HTML selon des règles exprimées en GDL. La contribution porte sur la mise en forme et le tri des rapports issus de cette vérification.
+S0370	E	E12	L’article propose de moduler l’application des WCAG selon le public, le contexte d’usage et l’environnement technique pour guider la conception et les politiques d’accessibilité.
+S0372	E	E12	Le cadre guide les auteurs et les responsables des politiques publiques dans le choix de ressources et de formats adaptés au contexte d’usage, avec l’enseignement en ligne comme exemple.
+S0375	E	E3	L’étude compare une inspection heuristique fondée sur les barrières à une revue de conformité aux normes. Le parcours décrit relève de l’inspection par les évaluateurs.
+S0377	E	E12	Le résumé discute les enjeux du Web 2.0 pour les personnes handicapées et les possibilités offertes par le Web sémantique, sans présenter de méthode de test ou d’évaluation.
+S0378	E	E5	L’article utilise un exemple de messagerie pour illustrer la mise en œuvre et les limites des régions dynamiques WAI-ARIA destinées aux technologies d’assistance.
+S0379	E	E2	Le prototype vérifie les métadonnées d’accessibilité des composants DHTML par analyse statique de JavaScript, sans exécuter le programme.
+S0380	E	E12	Le résumé présente les enjeux du Web 2.0 pour les personnes handicapées et évoque ARIA, des bibliothèques et des outils de test dans un panorama général.
+S0381	E	E3	Des personnes voyantes et aveugles réalisent des tâches sur des sites avec ou sans balisage des titres. Les agents utilisateurs leur permettent de naviguer par titre et l’évaluation repose sur leurs temps de réalisation.
+S0383	E	E2	Le calcul de l’indicateur prend pour entrées les rapports d’EvalAccess et de LIFT. La méthode proposée traite ces rapports sans agir sur les pages.
+S0384	E	E2	La méthode SAMBA combine des inspections d’experts et des résultats de vérifications automatiques de pages dans un indicateur. L’automatisation décrite porte sur ces résultats, sans action sur l’interface.
+S0389	G		Le cadre étend des outils d’évaluation pour intégrer le contrôle d’accessibilité des applications Internet riches au processus qualité. Le texte intégral devra préciser si ce contrôle exerce des interactions.
+S0390	E	E8	L’article examine des méthodes d’évaluation existantes, les organise en une taxonomie et discute leurs différences avec les méthodes d’évaluation de l’utilisabilité.
+S0402	E	E3	L’Assistant d’évaluation de l’accessibilité guide les auditeurs novices au moyen de vérifications adaptées au public ou au contenu. L’auditeur conduit l’évaluation et tire les conclusions.
+S0410	E	E3	Vingt-deux experts et vingt-sept non-experts inspectent quatre pages pour évaluer la conformité aux WCAG 2.0. L’étude compare les jugements de ces évaluateurs.
+S0412	E	E5	Le cas eBuddy illustre comment les régions dynamiques WAI-ARIA transmettent les mises à jour du DOM aux technologies d’assistance et comment une file d’attente peut filtrer les annonces.
+S0413	E	E5	La proposition intègre les exigences WCAG 2.0 à la conception d’applications web dirigée par les modèles dans le processus WebML.
+S0418	E	E3	L’outil guide l’auditeur dans un parcours de vérifications structuré. L’essai auprès de 38 étudiants porte sur leur capacité à réaliser ces vérifications et à en juger les résultats.
+S0419	E	E5	Le résumé présente des solutions qui ouvrent l’accès aux fonctions interactives du web aux personnes qui utilisent des technologies d’assistance.
+S0426	G		Une version étendue de QualWeb évalue des applications Internet riches et propose des pratiques de réparation. Le résumé met en avant les variations d’état que les outils existants couvrent mal, ce qui justifie de vérifier comment QualWeb y accède.
+S0427	E	E7	Le chapitre expose les obstacles rencontrés par les personnes ayant un handicap moteur, puis explique des recommandations et des méthodes d’évaluation existantes. Le résumé ne rapporte aucune étude primaire.
+S0442	E	E4	L’étude confronte 17 déclarations de conformité de fournisseurs aux résultats d’un scan automatisé de trois pages par ressource, afin de mesurer l’exactitude des déclarations.
+S0450	E	E7	Le chapitre présente les barrières motrices et explique des techniques de conception et d’évaluation tirées des WCAG, de la Section 508 et de la littérature. Le résumé ne rapporte aucune étude primaire.
+S0454	E	E3	L’article propose une inspection heuristique en cinq étapes pour relever les problèmes rencontrés selon les types de handicap. La méthode décrite repose sur le jugement de l’évaluateur.
+S0458	G		La méthode propose de vérifier automatiquement l’accessibilité d’applications JavaScript au regard de WAI-ARIA et cible des interfaces dont le contenu change dynamiquement. Le résumé laisse ouverte la façon dont l’évaluation atteint ces états.
+S0459	E	E12	La contribution applique des mécanismes de jeu au processus d’évaluation pour inciter les auteurs de sites à faire des tests. Le résumé porte sur leur motivation et n’introduit aucune vérification d’accessibilité.
+S0467	E	E2	Le prototype Apache Jena fusionne automatiquement, au moyen de triplets RDF, des rapports produits par des outils de test. Le traitement s’exerce sur les rapports, sans action sur les applications web.
+S0468	E	E3	L’étude empirique recense les barrières rencontrées par des personnes aveugles lors de l’interaction avec des composants web, puis les rapproche des WCAG et d’ARIA. Elle ne décrit aucune approche qui produise ces interactions automatiquement.
+S0469	E	E4	L’étude examine un échantillon de 120 images de sites universitaires en combinant examen humain et vérifications automatiques du texte descriptif et des attributs HTML, notamment alt et longdesc.
+S0474	E	E12	Le mécanisme déclenche des événements sur l’interface pour reconnaître les composants dynamiques. L’expérience mesure sa capacité à identifier des calendriers, sans évaluer leur accessibilité.
+S0476	G		Accessifier vérifie des exigences d’accessibilité sur des composants de pages dynamiques, dont des carrousels et des fenêtres modales. Le texte intégral devra préciser si le module Chrome déclenche les changements d’état nécessaires à ces vérifications.
+S0477	E	E4	L’étude compare les fonctionnalités, l’utilisabilité et les résultats de huit extensions Chrome existantes appliquées à dix sites populaires, en examinant notamment la couverture des critères de succès.
+S0484	E	E2	Le classifieur repère des régions qui pourraient servir de repères ARIA à partir de la structure, de la position et de la taille des éléments. Le traitement décrit porte sur ces caractéristiques sans exercer la navigation au clavier.
+S0489	G		L’étude évalue l’intégration d’axe-core, de Pa11y et de Lighthouse dans une chaîne d’intégration continue pour des modules web de santé. Le résumé laisse ouverte la possibilité de vérifications au cours de parcours scriptés.
+S0494	E	E12	La méthode regroupe les pages à partir de leur structure et de leur contenu pour sélectionner un échantillon représentatif. La validation porte sur la qualité de l’échantillonnage destiné aux auditeurs.
+S0498	G		Le cadre instrumente des pages pour vérifier des exigences spatio-temporelles et présente une application à des normes d’accessibilité web. Le résumé ne précise pas qui déclenche les interactions observées.
+S0499	E	E2	L’outil prédit les problèmes d’accessibilité à partir de caractéristiques visuelles et structurelles du DOM. Les essais avec des utilisateurs servent à valider les résultats du modèle.
+S0502	E	E4	L’étude applique des outils de vérification existants à des sites publics suédois pour mesurer la conformité légale et la couverture des critères WCAG par ces outils.
+S0506	E	E4	WAVE, Lighthouse et le vérificateur intégré à Power Apps sont appliqués à deux versions d’un annuaire, avec des essais utilisateurs en complément. L’étude compare les résultats des outils existants sur ces versions.
+S0510	E	E2	L’outil Python estime l’effort de lecture au lecteur d’écran à partir de mesures de structure et de contenu, comme le nombre de mots, les titres et les éléments interactifs, sans simuler leur utilisation.
+S0512	E	E6	Le détecteur repère des défauts de mise en page liés à l’écriture de droite à gauche. Axe-core sert de point de comparaison et l’étude ne mesure pas l’accessibilité pour les personnes handicapées.

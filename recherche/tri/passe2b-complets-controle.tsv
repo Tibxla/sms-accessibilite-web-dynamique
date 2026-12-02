@@ -1,0 +1,17 @@
+id	annee	titre	lieu	decision_claude	critere_claude	decision_codex	critere_codex	decision	regle
+E0025	2005	A comprehensive model for Web sites quality	Seventh IEEE International Symposium on Web Site Evolution	E	E2	E	E2	E	accord
+E0028	2005	Accessibility: a Web engineering approach	WWW '05: Proceedings of the 14th international conference on World Wide Web	E	E5	E	E5	E	accord
+E0083	2009	About the relevance of accessibility barriers in the everyday interactions of older people with the web	W4A '09: Proceedings of the 2009 International Cross-Disciplinary Conference on Web Accessibililty (W4A)	E	E3	E	E3	E	accord
+E0085	2009	Collaborative web accessibility improvement: challenges and possibilities	Assets '09: Proceedings of the 11th international ACM SIGACCESS conference on Computers and accessibility	E	E5	E	E5	E	accord
+E0114	2010	Mixture model based label association techniques for web accessibility	UIST '10: Proceedings of the 23nd annual ACM symposium on User interface software and technology	E	E5	E	E5	E	accord
+E0225	2016	Scanning for Digital Content: How Blind and Sighted People Perceive Concurrent Speech	ACM Transactions on Accessible Computing (TACCESS), Volume 8, Issue 1	E	E5	E	E1	E	accord
+E0292	2019	“It's almost like they're trying to hide it”: How User-Provided Image Descriptions Have Failed to Make Twitter Accessible	WWW '19: The World Wide Web Conference	E	E4	E	E2	E	accord
+E0328	2021	Examining Visual Semantic Understanding in Blind and Low-Vision Technology Users	CHI '21: Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems	E	E3	E	E3	E	accord
+E0373	2022	Studying industry practices of accessibility requirements in agile development	SAC '22: Proceedings of the 37th ACM/SIGAPP Symposium on Applied Computing	E	E3	E	E3	E	accord
+E0391	2023	BAGEL: An Approach to Automatically Detect Navigation-Based Web Accessibility Barriers for Keyboard Users	CHI '23: Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems	G		G		G	accord
+E0415	2023	Technology of Webpages Development to Support Accessibility Requirements for Blind People Using NVDA	2023 IEEE 4th KhPI Week on Advanced Technology (KhPIWeek)	E	E2	E	E2	E	accord
+E0430	2024	AI-Enhanced Web Form Development: Tackling Accessibility Barriers with Generative Technologies	2024 IEEE International Conference on Systems, Man, and Cybernetics (SMC)	E	E5	G		G	désaccord, gardé (un relecteur garde)
+E0461	2024	Leveraging AI and Machine Learning to Address ADA Non-Compliance in Web Applications: A Novel Approach to Enhancing Accessibility	2024 Third International Conference on Artificial Intelligence, Computational Electronics and Communication System (AICECS)	E	E2	E	E2	E	accord
+E0479	2024	WebSight: An AI-based Approach to Enhance Web Accessibility for the Visually Impaired	2024 International Conference on Science Technology Engineering and Management (ICSTEM)	E	E5	E	E5	E	accord
+E0586	2026	A Hybrid Light-AI-based Framework for Accessibility Validation	GoodIT '26: Proceedings of the 2026 International Conference on Information Technology for Social Good	E	E2	E	E2	E	accord
+E0601	2026	Accessibility Challenges for Blind Users Authoring in Content Management Systems: An Empirical Study	IEEE Revista Iberoamericana de Tecnologias del Aprendizaje	E	E3	E	E4	E	accord

@@ -1,0 +1,345 @@
+id	decision	critere	justification
+S0001	E	E6	IHM générale, aucun lien avec l'accessibilité au sens du handicap
+S0002	E	E6	IHM générale, aucun lien avec l'accessibilité au sens du handicap
+S0003	E	E6	IHM générale, aucun lien avec l'accessibilité au sens du handicap
+S0004	E	E6	IHM générale, aucun lien avec l'accessibilité au sens du handicap
+S0005	E	E10	titre en portugais, sans rapport par ailleurs
+S0006	E	E5	technologie d'assistance ou aide à l'utilisateur, pas un test
+S0007	E	E6	IHM générale, aucun lien avec l'accessibilité au sens du handicap
+S0008	E	E6	IHM générale, aucun lien avec l'accessibilité au sens du handicap
+S0009	E	E5	technologie d'assistance ou aide à l'utilisateur, pas un test
+S0010	E	E4	audit de conformité d'un échantillon de sites
+S0011	E	E8	étude secondaire hors sujet
+S0012	E	E6	IHM générale, aucun lien avec l'accessibilité au sens du handicap
+S0013	E	E8	revue pertinente : état de l'art de l'évaluation automatisée de l'utilisabilité
+S0014	E	E7	texte de la norme WCAG 1.0, pas une étude primaire
+S0015	E	E6	IHM générale, aucun lien avec l'accessibilité au sens du handicap
+S0016	E	E5	technologie d'assistance ou aide à l'utilisateur, pas un test
+S0017	E	E6	IHM générale, aucun lien avec l'accessibilité au sens du handicap
+S0018	G		outil de visualisation de l'utilisabilité pour les aveugles, simulation possible
+S0019	E	E5	technologie d'assistance ou aide à l'utilisateur, pas un test
+S0020	G		vérification automatique de l'accessibilité web
+S0021	G		accessibilité web, portée à préciser au résumé
+S0022	E	E5	solution de conception accessible pour le JavaScript, pas un test
+S0023	E	E7	volume d'actes entier, pas une étude primaire
+S0024	G		modèle GOMS de la navigation clavier dans les applications web
+S0025	E	E5	technologie d'assistance ou aide à l'utilisateur, pas un test
+S0026	G		évaluation d'un service d'évaluation de l'accessibilité, doute
+S0027	E	E5	technologie d'assistance ou aide à l'utilisateur, pas un test
+S0028	G		navigation au clavier dans les sites web, mesure possible
+S0029	E	E6	sans rapport avec le sujet (autre domaine)
+S0030	E	E5	technologie d'assistance ou aide à l'utilisateur, pas un test
+S0031	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0032	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0033	E	E8	étude secondaire hors sujet
+S0034	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0035	E	E3	étude avec utilisateurs, lien entre accessibilité et utilisabilité
+S0036	G		métriques d'accessibilité web
+S0037	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0038	E	E5	technologie d'assistance ou aide à l'utilisateur, pas un test
+S0039	E	E8	étude secondaire hors sujet
+S0040	G		problèmes d'accessibilité des applications Web 2.0, méthode à voir
+S0041	E	E12	responsabilité sociale et contentieux, pas une approche de test
+S0042	E	E4	audit de conformité d'un échantillon de sites
+S0043	E	E6	IHM générale, aucun lien avec l'accessibilité au sens du handicap
+S0044	G		outil d'évaluation semi-automatique de l'accessibilité web
+S0045	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0046	E	E5	technologie d'assistance ou aide à l'utilisateur, pas un test
+S0047	E	E12	présentation de la norme WCAG 2.0, pas une approche de test
+S0048	E	E8	étude secondaire hors sujet
+S0049	G		outil de vérification de l'accessibilité web
+S0050	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0051	G		évaluation de l'accessibilité web à grande échelle, approche possible
+S0052	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0053	G		métriques automatiques d'accessibilité web
+S0054	G		outil d'évaluation de l'accessibilité web
+S0055	E	E1	télévision, pas le web
+S0056	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0057	G		environnements d'évaluation de l'accessibilité web
+S0058	E	E6	IHM générale, aucun lien avec l'accessibilité au sens du handicap
+S0059	E	E6	IHM générale, aucun lien avec l'accessibilité au sens du handicap
+S0060	E	E12	article de position sur les métriques et les règles
+S0061	G		évaluation de l'accessibilité à différentes phases de traitement de la page
+S0062	E	E7	volume d'actes entier, pas une étude primaire
+S0063	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0064	G		évaluation de l'accessibilité à différentes phases de traitement de la page
+S0065	G		évaluation de l'accessibilité des applications internet riches
+S0066	E	E3	évaluation par des experts
+S0067	E	E3	problèmes relevés par des utilisateurs aveugles, étude humaine
+S0068	E	E4	audit de conformité d'un échantillon de sites
+S0069	G		outil d'évaluation de l'accessibilité des applications internet riches
+S0070	G		tests d'acceptation pour l'accessibilité des applications internet riches
+S0071	G		identification de widgets pour l'accessibilité
+S0072	E	E6	IHM générale, aucun lien avec l'accessibilité au sens du handicap
+S0073	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0074	G		banc d'essai d'outils d'évaluation de l'accessibilité web
+S0075	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0076	E	E12	recoupement entre référencement et accessibilité, pas une approche de test
+S0077	E	E7	volume d'actes entier, pas une étude primaire
+S0078	E	E3	examen manuel d'interfaces de bibliothèques pour utilisateurs aveugles
+S0079	E	E6	défauts de présentation ou de mise en page, pas d'accessibilité au sens du handicap
+S0080	E	E12	droit (ADA Title III)
+S0081	G		accessibilité web personnalisée, analyse à préciser
+S0082	E	E3	méthode d'évaluation avec utilisateurs
+S0083	E	E1	télévision, pas le web
+S0084	E	E6	sans rapport avec le sujet (autre domaine)
+S0085	E	E6	IHM générale, aucun lien avec l'accessibilité au sens du handicap
+S0086	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0087	E	E6	défauts de présentation ou de mise en page, pas d'accessibilité au sens du handicap
+S0088	E	E3	évaluation heuristique, manuelle
+S0089	G		navigation clavier dans les widgets à onglets, conformité ARIA
+S0090	E	E5	technologie d'assistance ou aide à l'utilisateur, pas un test
+S0091	E	E6	sans rapport avec le sujet (autre domaine)
+S0092	G		test d'accessibilité fondé sur des personas, automatisation à voir
+S0093	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0094	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0095	E	E6	défauts de présentation ou de mise en page, pas d'accessibilité au sens du handicap
+S0096	G		tests d'acceptation des exigences ARIA dans les widgets
+S0097	G		accessibilité des pages web par le modèle GOMS
+S0098	E	E6	défauts de présentation ou de mise en page, pas d'accessibilité au sens du handicap
+S0099	G		tests d'acceptation sur le web pour les personnes âgées
+S0100	E	E6	défauts de présentation ou de mise en page, pas d'accessibilité au sens du handicap
+S0101	E	E1	application mobile native seule ; sert à la discussion
+S0102	E	E6	sans rapport avec le sujet (autre domaine)
+S0103	G		métrique de navigation au focus dans les applications internet riches
+S0104	G		navigation clavier dans les widgets, mises en œuvre d'ARIA
+S0105	E	E6	statistiques de prévalence du handicap, sans rapport avec le test
+S0106	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0107	E	E6	défauts de présentation ou de mise en page, pas d'accessibilité au sens du handicap
+S0108	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0109	G		évaluation de composants d'applications riches avec lecteurs d'écran mobiles, partie web
+S0110	G		évaluation de l'accessibilité selon WCAG 2.0, méthode à voir
+S0111	E	E6	sans rapport avec le sujet (autre domaine)
+S0112	G		identification automatique de menus par observation des mutations, lien avec l'accessibilité à vérifier
+S0113	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0114	E	E6	défauts de présentation ou de mise en page, pas d'accessibilité au sens du handicap
+S0115	E	E6	défauts de présentation ou de mise en page, pas d'accessibilité au sens du handicap
+S0116	G		effet des technologies de développement sur l'accessibilité web, méthode à voir
+S0117	E	E3	étude avec utilisateurs, accessibilité et expérience d'usage
+S0118	E	E6	défauts de présentation ou de mise en page, pas d'accessibilité au sens du handicap
+S0119	G		défis de l'accessibilité web, portée à préciser
+S0120	E	E6	IHM générale, aucun lien avec l'accessibilité au sens du handicap
+S0121	E	E6	défauts de présentation ou de mise en page, pas d'accessibilité au sens du handicap
+S0122	E	E6	défauts de présentation ou de mise en page, pas d'accessibilité au sens du handicap
+S0123	E	E6	sans rapport avec le sujet (autre domaine)
+S0124	E	E1	application mobile native seule ; sert à la discussion
+S0125	E	E6	défauts de présentation ou de mise en page, pas d'accessibilité au sens du handicap
+S0126	E	E1	test d'applications mobiles sans lien avec l'accessibilité
+S0127	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0128	E	E6	sans rapport avec le sujet (autre domaine)
+S0129	E	E6	défauts de présentation ou de mise en page, pas d'accessibilité au sens du handicap
+S0130	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0131	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0132	E	E6	défauts de présentation ou de mise en page, pas d'accessibilité au sens du handicap
+S0133	E	E6	défauts de présentation ou de mise en page, pas d'accessibilité au sens du handicap
+S0134	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0135	G		identification de menus déroulants par les changements de structure HTML
+S0136	E	E1	application mobile native seule ; sert à la discussion
+S0137	G		gravité automatique des problèmes d'accessibilité web
+S0138	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0139	E	E6	outil de règles d'utilisabilité, pas d'accessibilité au sens du handicap
+S0140	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0141	G		analyse sémantique pour l'évaluation de l'accessibilité web
+S0142	E	E5	technologie d'assistance ou aide à l'utilisateur, pas un test
+S0143	E	E1	test d'applications mobiles sans lien avec l'accessibilité
+S0144	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0145	G		vérification de l'accessibilité de la mise en page web
+S0146	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0147	E	E8	étude secondaire hors sujet
+S0148	E	E6	défauts de présentation ou de mise en page, pas d'accessibilité au sens du handicap
+S0149	E	E1	application mobile native seule ; sert à la discussion
+S0150	G		évaluation automatique de l'accessibilité des applications internet riches
+S0151	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0152	E	E6	défauts de présentation ou de mise en page, pas d'accessibilité au sens du handicap
+S0153	E	E6	IHM générale, aucun lien avec l'accessibilité au sens du handicap
+S0154	G		vérification de la mise en page web, lien possible avec l'accessibilité
+S0155	E	E1	test d'applications mobiles sans lien avec l'accessibilité
+S0156	E	E1	test d'applications mobiles sans lien avec l'accessibilité
+S0157	E	E1	test d'applications mobiles sans lien avec l'accessibilité
+S0158	E	E1	application mobile native seule ; sert à la discussion
+S0159	E	E12	droit de la consommation et accessibilité
+S0160	G		outils d'évaluation de l'accessibilité web, chapitre peut-être de synthèse
+S0161	G		détection automatique de problèmes de navigation web, lien avec l'accessibilité à vérifier
+S0162	E	E6	sans rapport avec le sujet (autre domaine)
+S0163	E	E1	application mobile native seule ; sert à la discussion
+S0164	E	E1	application mobile native seule ; sert à la discussion
+S0165	E	E6	défauts de présentation ou de mise en page, pas d'accessibilité au sens du handicap
+S0166	E	E10	article en portugais ; sujet proche (identification de widgets RIA)
+S0167	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0168	E	E8	revue pertinente : revue systématique, accessibilité des sites éducatifs
+S0169	G		validation automatique de l'accessibilité web
+S0170	E	E6	sans rapport avec le sujet (autre domaine)
+S0171	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0172	E	E6	défauts de présentation ou de mise en page, pas d'accessibilité au sens du handicap
+S0173	E	E8	revue pertinente : revue systématique, web sémantique et évaluation de l'accessibilité
+S0174	E	E6	IHM générale, aucun lien avec l'accessibilité au sens du handicap
+S0175	E	E6	épidémiologie de la déficience visuelle, sans rapport avec le test
+S0176	E	E1	application mobile native seule ; sert à la discussion
+S0177	E	E12	points de vue des professionnels
+S0178	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0179	E	E8	revue pertinente : cartographie systématique, tests automatisés contre inspections et utilisateurs
+S0180	E	E8	revue pertinente : revue systématique des métriques d'accessibilité web
+S0181	G		prise en charge de l'accessibilité dans les frameworks web, méthode à voir
+S0182	E	E1	application mobile native seule ; sert à la discussion
+S0183	E	E1	test d'applications mobiles sans lien avec l'accessibilité
+S0184	E	E1	application mobile native seule ; sert à la discussion
+S0185	E	E6	défauts de présentation ou de mise en page, pas d'accessibilité au sens du handicap
+S0186	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0187	E	E1	application mobile native seule ; sert à la discussion
+S0188	E	E6	IHM générale, aucun lien avec l'accessibilité au sens du handicap
+S0189	E	E1	application mobile native seule ; sert à la discussion
+S0190	E	E12	gestion de l'accessibilité dans les universités
+S0191	E	E6	sans rapport avec le sujet (autre domaine)
+S0192	E	E1	application mobile native seule ; sert à la discussion
+S0193	G		test de l'accessibilité web par analyse visuelle
+S0194	E	E6	IHM générale, aucun lien avec l'accessibilité au sens du handicap
+S0195	E	E1	test d'applications mobiles sans lien avec l'accessibilité
+S0196	E	E12	outil qui rend les règles d'accessibilité lisibles, pas un test
+S0197	E	E6	sans rapport avec le sujet (autre domaine)
+S0198	E	E6	sans rapport avec le sujet (autre domaine)
+S0199	E	E1	application mobile native seule ; sert à la discussion
+S0200	E	E12	pratiques des praticiens
+S0201	E	E1	application mobile native seule ; sert à la discussion
+S0202	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0203	E	E6	sans rapport avec le sujet (autre domaine)
+S0204	E	E6	sans rapport avec le sujet (autre domaine)
+S0205	E	E10	article en espagnol ; sujet proche (détection automatique à partir d'événements d'interaction)
+S0206	E	E6	sans rapport avec le sujet (autre domaine)
+S0207	E	E5	génération de descriptions d'images, réparation sans détection
+S0208	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0209	E	E1	application mobile native seule ; sert à la discussion
+S0210	E	E12	lisibilité des règles d'accessibilité, pas un test
+S0211	G		métriques d'accessibilité web à grande échelle
+S0212	E	E6	défauts de présentation ou de mise en page, pas d'accessibilité au sens du handicap
+S0213	E	E6	sans rapport avec le sujet (autre domaine)
+S0214	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0215	E	E6	modèles de langue ou agents web, sans lien avec l'accessibilité
+S0216	E	E6	sans rapport avec le sujet (autre domaine)
+S0217	E	E1	application mobile native seule ; sert à la discussion
+S0218	E	E1	application mobile native seule ; sert à la discussion
+S0219	E	E1	application mobile native seule ; sert à la discussion
+S0220	E	E12	pratiques des développeurs d'après Twitter
+S0221	E	E6	IHM générale, aucun lien avec l'accessibilité au sens du handicap
+S0222	E	E1	application mobile native seule ; sert à la discussion
+S0223	E	E1	applications de bureau
+S0224	G		analyse de l'accessibilité web à grande échelle, approche possible
+S0225	E	E6	sans rapport avec le sujet (autre domaine)
+S0226	G		comparaison de neuf outils de test de l'accessibilité
+S0227	E	E8	revue pertinente : revue systématique du processus d'évaluation de l'accessibilité web
+S0228	G		prédiction de l'efficacité des tâches sur des pages web, lien avec l'accessibilité à vérifier
+S0229	E	E1	application mobile native seule ; sert à la discussion
+S0230	E	E1	application mobile native seule ; sert à la discussion
+S0231	E	E6	sans rapport avec le sujet (autre domaine)
+S0232	E	E6	modèles de langue ou agents web, sans lien avec l'accessibilité
+S0233	E	E3	évaluation par des utilisateurs aveugles et malvoyants
+S0234	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0235	E	E8	revue de modèles juridiques, inclusion numérique et autisme
+S0236	E	E6	sans rapport avec le sujet (autre domaine)
+S0237	G		remédiation automatique de sites par ChatGPT, détection à vérifier
+S0238	G		validation automatique de l'accessibilité web à grande échelle
+S0239	E	E6	modèles de langue ou agents web, sans lien avec l'accessibilité
+S0240	E	E1	application mobile native seule ; sert à la discussion
+S0241	G		test d'ensemble de l'accessibilité web
+S0242	E	E1	télévision, pas le web
+S0243	G		outils d'évaluation automatique de l'accessibilité web
+S0244	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0245	G		correction automatique de violations d'accessibilité web, détection à vérifier
+S0246	E	E6	sans rapport avec le sujet (autre domaine)
+S0247	G		amélioration de l'accessibilité du contenu web par IA, détection à vérifier
+S0248	G		rejeu de tests d'accessibilité depuis le langage naturel, plateforme non dite
+S0249	G		accessibilité dans le développement web assisté par IA, portée à préciser
+S0250	G		cadre d'évaluation automatisée de l'accessibilité du contenu web
+S0251	E	E6	sans rapport avec le sujet (autre domaine)
+S0252	E	E1	application mobile native seule ; sert à la discussion
+S0253	E	E6	IHM générale, aucun lien avec l'accessibilité au sens du handicap
+S0254	G		accessibilité du code généré par ChatGPT, méthode d'évaluation à voir
+S0255	E	E1	application mobile native seule ; sert à la discussion
+S0256	G		évaluation par métriques de l'accessibilité du code web généré par IA
+S0257	G		évaluation de l'accessibilité clavier de filtres de sites marchands, automatisation à voir
+S0258	E	E5	génération de descriptions d'images, réparation sans détection
+S0259	E	E4	audit de conformité d'un échantillon de sites
+S0260	E	E12	besoin de formation à l'accessibilité, enquête
+S0261	E	E7	rapport technique ou fiche de modèle de langue, pas une étude primaire
+S0262	E	E12	étude d'usage, personas d'utilisateurs de lecteur d'écran
+S0263	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0264	G		cadre de mutation pour le test de l'accessibilité web
+S0265	E	E1	application mobile native seule ; sert à la discussion
+S0266	E	E7	rapport technique ou fiche de modèle de langue, pas une étude primaire
+S0267	E	E12	étude d'usage, utilisateurs malvoyants face à la publicité
+S0268	E	E7	rapport technique ou fiche de modèle de langue, pas une étude primaire
+S0269	E	E8	revue pertinente : systématisation de la détection et de la réparation des défauts d'accessibilité
+S0270	E	E8	étude secondaire hors sujet
+S0271	G		critères WCAG manuels rendus automatiques par un modèle de langue
+S0272	E	E1	application mobile native seule ; sert à la discussion
+S0273	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0274	E	E6	IHM générale, aucun lien avec l'accessibilité au sens du handicap
+S0275	E	E6	sans rapport avec le sujet (autre domaine)
+S0276	G		détection et correction de violations d'accessibilité web par modèle de langue
+S0277	E	E1	environnement bâti, pas le web
+S0278	E	E4	audit de conformité d'un échantillon de sites
+S0279	G		audit et validation de l'accessibilité web par modèle de langue
+S0280	G		rôle de l'IA dans l'accessibilité numérique, portée à préciser
+S0281	G		limites du test automatisé de l'accessibilité
+S0282	E	E5	technologie d'assistance ou aide à l'utilisateur, pas un test
+S0283	E	E1	documents PDF
+S0284	E	E6	modèles de langue ou agents web, sans lien avec l'accessibilité
+S0285	G		accessibilité de sites générés par IA, méthode d'évaluation à voir
+S0286	E	E6	IHM générale, aucun lien avec l'accessibilité au sens du handicap
+S0287	E	E8	revue systématique, obstacles des utilisateurs aveugles sur les réseaux sociaux
+S0288	E	E6	sans rapport avec le sujet (autre domaine)
+S0289	E	E6	sans rapport avec le sujet (autre domaine)
+S0290	E	E6	modèles de langue ou agents web, sans lien avec l'accessibilité
+S0291	G		détection automatique de défauts d'accessibilité web par IA générative
+S0292	E	E12	connaissances et pratiques de l'industrie, enquête
+S0293	G		modèle de langue pour la validation automatique de l'accessibilité web
+S0294	G		outil à modèle de langue pour améliorer l'accessibilité web, détection à vérifier
+S0295	E	E5	technologie d'assistance ou aide à l'utilisateur, pas un test
+S0296	E	E6	test ou exploration web générique, aucun signal d'accessibilité
+S0297	E	E6	défauts de présentation ou de mise en page, pas d'accessibilité au sens du handicap
+S0298	E	E1	application mobile native seule ; sert à la discussion
+S0299	E	E7	rapport technique ou fiche de modèle de langue, pas une étude primaire
+S0300	E	E6	sans rapport avec le sujet (autre domaine)
+S0301	E	E1	application mobile native seule ; sert à la discussion
+S0302	E	E12	enseignement de l'accessibilité
+S0303	G		audit d'accessibilité et validation HTML par modèle de langue
+S0304	E	E5	technologie d'assistance ou aide à l'utilisateur, pas un test
+S0305	E	E6	modèles de langue ou agents web, sans lien avec l'accessibilité
+S0306	G		audit de l'accessibilité web avec modèles multimodaux (même titre que S0340)
+S0307	E	E8	revue pertinente : revue systématique, IA et conception de sites accessibles
+S0308	G		cadre pour la focalisabilité des interfaces, web mobile
+S0309	E	E6	IHM générale, aucun lien avec l'accessibilité au sens du handicap
+S0310	G		modèle vision-langage pour les violations d'accessibilité web
+S0311	G		obstacles d'accessibilité du code généré par modèle de langue, méthode à voir
+S0312	E	E6	sans rapport avec le sujet (autre domaine)
+S0313	E	E6	sans rapport avec le sujet (autre domaine)
+S0314	E	E8	étude secondaire hors sujet
+S0315	G		réparation de l'accessibilité web, détection à vérifier
+S0316	G		accessibilité et agents pilotant un ordinateur, cible à préciser
+S0317	G		capacité des modèles de langue à générer du code accessible, méthode d'évaluation à voir
+S0318	G		modèles de langue pour le test de conformité, accessibilité web
+S0319	E	E3	évaluation autoethnographique, manuelle, d'un échantillon de sites
+S0320	G		accessibilité réelle des frameworks front-end, méthode à voir
+S0321	E	E6	sans rapport avec le sujet (autre domaine)
+S0322	E	E6	modèles de langue ou agents web, sans lien avec l'accessibilité
+S0323	E	E6	modèles de langue ou agents web, sans lien avec l'accessibilité
+S0324	E	E4	audit de conformité d'un échantillon de sites
+S0325	E	E6	sans rapport avec le sujet (autre domaine)
+S0326	E	E6	outils de test logiciel en général, aucun signal d'accessibilité
+S0327	E	E1	application mobile native seule ; sert à la discussion
+S0328	E	E5	technologie d'assistance ou aide à l'utilisateur, pas un test
+S0329	E	E8	revue de portée, accessibilité des enquêtes de transport
+S0330	G		réparation de l'accessibilité web par modèle de langue, détection comprise
+S0331	E	E6	modèles de langue ou agents web, sans lien avec l'accessibilité
+S0332	E	E6	modèles de langue ou agents web, sans lien avec l'accessibilité
+S0333	E	E5	technologie d'assistance ou aide à l'utilisateur, pas un test
+S0334	E	E5	technologie d'assistance ou aide à l'utilisateur, pas un test
+S0335	E	E6	sans rapport avec le sujet (autre domaine)
+S0336	E	E1	documents numériques, loupe et lecture, pas le web
+S0337	E	E6	modèles de langue ou agents web, sans lien avec l'accessibilité
+S0338	E	E1	application mobile native seule ; sert à la discussion
+S0339	E	E10	article en espagnol ; revue systématique par ailleurs
+S0340	G		audit de l'accessibilité web avec modèles multimodaux (même titre que S0306)
+S0341	E	E1	application mobile native seule ; sert à la discussion
+S0342	G		agents pilotant une interface pour en évaluer l'utilisabilité, accessibilité à vérifier
+S0343	E	E1	application mobile native seule ; sert à la discussion
+S0344	E	E6	test ou exploration web générique, aucun signal d'accessibilité

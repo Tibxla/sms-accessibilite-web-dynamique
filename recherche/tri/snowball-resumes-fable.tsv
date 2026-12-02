@@ -1,0 +1,95 @@
+id	decision	critere	justification
+S0010	E	E4	Audit de conformité de 50 sites populaires, sans approche nouvelle ni évaluation d'une approche dynamique.
+S0018	G		aDesigner visualise l'utilisabilité pour les aveugles (temps pour atteindre un contenu, navigabilité) : le résumé ne dit pas si ces mesures sont calculées sur la seule page chargée ou par une navigation simulée au lecteur d'écran. Doute réel, le texte intégral tranchera.
+S0020	E	E2	EvalIris applique des jeux de règles décrits en XML aux pages : vérification statique, aucune interaction ni changement d'état.
+S0021	E	E5	Article de position qui défend une approche complémentaire d'adaptation du contenu au profit des utilisateurs ; ni test ni évaluation automatisée.
+S0022	E	E5	Démonstration de composants DHTML rendus accessibles au clavier et au lecteur d'écran par des sémantiques ajoutées : conception accessible, pas une approche de test.
+S0024	E	E3	Modèles GOMS analytiques pour comparer navigation au clavier et à la souris ; le résumé ne décrit aucun outil ni aucune exécution de l'application par une machine.
+S0026	E	E3	Pas de résumé ; le titre annonce une évaluation d'utilisabilité par des experts du service EvalAccess, donc une évaluation humaine d'un outil et non une approche automatisée dynamique.
+S0028	E	E3	Comparaison clavier/souris fondée sur des arguments théoriques et deux petites études ; aucune approche automatisée.
+S0035	E	E3	Étude avec 6 personnes aveugles et 6 voyantes sur deux sites : évaluation uniquement par des utilisateurs.
+S0036	E	E8	Revue des métriques d'accessibilité existantes, comparées par leurs attributs et leurs corrélations : étude secondaire.
+S0040	E	E12	Article de discussion sur les problèmes d'accessibilité du Web 2.0, les lignes directrices et les lois ; ni approche de test ni évaluation.
+S0044	E	E2	Hera-FFX, extension Firefox d'appui à l'évaluation semi-automatique menée par un évaluateur humain ; aucune interaction produite par l'outil n'est décrite.
+S0049	E	E2	AChecker, vérificateur de règles sur le contenu des pages ; analyse statique, aucune exécution décrite.
+S0051	E	E4	Étude à grande échelle des propriétés macroscopiques de l'accessibilité du web à partir d'évaluations automatiques de pages ; mesure de l'état du web, pas d'approche dynamique.
+S0053	E	E2	Cadre de comparaison de sept métriques automatiques appliquées à 1 500 pages ; les métriques reposent sur des évaluations statiques, aucune interaction.
+S0054	E	E2	Mise à jour de Hera-FFX pour WCAG 2.0 : outil d'appui à l'évaluation de la page chargée, sans interaction produite par l'outil.
+S0057	E	E2	Compare l'évaluation du HTML transmis et celle du DOM après traitement par le navigateur : c'est l'état produit par le seul chargement, et le résumé (tronqué, mais éclairé par S0064 des mêmes auteurs) ne décrit aucun événement d'interface.
+S0060	E	E12	Article de position : l'accessibilité dépend de facteurs politiques et sociaux, critique des métriques ; ni approche de test ni évaluation.
+S0061	E	E2	Évaluation de 20 000 pages avant et après traitement par le navigateur ; l'état évalué est celui que produit le chargement, sans interaction.
+S0064	E	E2	QualWeb évalue le DOM avant et après traitement par le navigateur ; l'état observé est celui du seul chargement, le résumé ne décrit aucun événement d'interface déclenché.
+S0065	G		Évaluation de l'accessibilité des applications internet riches ; le résumé, tronqué, ne dit pas la méthode, et le sujet (contenu dynamique des RIA) laisse attendre une exécution. Doute réel.
+S0069	G		Cadre d'évaluation automatique des RIA avec robot web et contrôleur d'événements RIA, puis vérification WAI-ARIA : des événements d'interface sont déclenchés.
+S0070	G		Tests d'acceptation exécutés automatiquement qui rejouent des scénarios d'utilisateurs de technologies d'assistance pour vérifier l'accessibilité au clavier de RIA : parcours scripté.
+S0071	E	E5	Identification de widgets par analyse du code de la page, en vue de rétro-ingénierie et d'injection de WAI-ARIA, avec deux prototypes d'aide aux utilisateurs ; pas de vérification de l'accessibilité par exécution.
+S0074	E	E2	Banc d'essai de six outils automatiques (couverture, complétude, exactitude) ; les outils comparés appliquent des règles aux pages, aucune approche dynamique n'est évaluée.
+S0078	E	E3	Analyse de l'utilisabilité de quatre bibliothèques numériques pour des personnes aveugles avec lecteur d'écran : évaluation humaine.
+S0081	E	E2	Évaluations WCAG personnalisées ou génériques avec l'évaluateur WaaT ; règles appliquées à la page, aucune interaction.
+S0082	E	E3	Réflexion sur les tests avec des utilisateurs aveugles et leurs biais ; évaluation humaine, aucune approche automatisée.
+S0089	E	E3	Examen de 32 sites à onglets pour vérifier attributs ARIA et stratégies d'interaction au clavier ; le résumé ne décrit aucun outil qui produise l'interaction au clavier.
+S0092	G		Flux de travail d'évaluation fondé sur des personas pour des tests d'acceptation d'applications web ; le résumé ne dit pas si ces tests sont exécutés automatiquement, et le mot « poster » ne fixe pas le nombre de pages. Doute réel.
+S0096	G		Scénarios d'interaction d'utilisateurs handicapés implantés comme tests d'acceptation pour vérifier l'accessibilité au clavier et la conformité ARIA de widgets dynamiques ; deux prototypes d'outil.
+S0097	E	E3	Modèle GOMS et temps mesurés auprès de participants sur quatre sites ; aucune approche automatisée qui exécute l'application.
+S0099	G		Méthode d'évaluation personnalisée par tests d'acceptation dérivés des préférences GPII ; l'exécution automatique des tests n'est pas dite mais reste plausible (tests d'acceptation). Doute réel.
+S0103	E	E2	La métrique Fona compte dans le DOM les écouteurs d'événements souris, les rôles et les tabindex ; mesure sur la page chargée, sans déclencher d'événement.
+S0104	E	E3	Examen de 32 sites à onglets et 74 à menus (attributs ARIA, interaction au clavier) et cadre de classification ; aucun outil qui produise l'interaction n'est décrit.
+S0109	E	E3	Analyse de conformité ARIA et évaluations manuelles par des experts avec TalkBack et VoiceOver de 25 composants Bootstrap ; l'interaction est faite à la main.
+S0110	E	E4	Audit de 328 sites de chambres d'hôtes en Malaisie avec AChecker.
+S0112	G		Identification automatique des menus déroulants par observateurs de mutations et changements de visibilité, donc en observant des états que le chargement ne produit pas, en vue de l'évaluation ARIA automatique ; outil aria-check-menus.
+S0116	E	E4	Outils existants (détection de technologies, évaluateur automatique) appliqués à 1 669 pages pour relier technologies et accessibilité ; audit.
+S0117	E	E12	Étude de la relation entre expérience utilisateur et accessibilité perçue ou conforme ; ni approche de test ni évaluation d'une approche.
+S0119	E	E8	Tour d'horizon de la littérature sur les défis de l'accessibilité web : étude secondaire.
+S0135	G		Identification des menus déroulants par classification des enregistrements de mutation du DOM, donc pendant l'exécution, présentée comme composant d'une évaluation ARIA automatique ; à confirmer au texte intégral.
+S0137	E	E2	Attribution d'un score de gravité aux problèmes déjà trouvés par des outils automatiques ; priorisation des résultats, aucune exécution de l'application décrite.
+S0141	E	E2	Algorithme qui note la similarité entre un contenu et sa description textuelle (alt) ; analyse du contenu de la page, sans interaction.
+S0145	G		VizAssert vérifie des propriétés d'accessibilité sur tous les rendus possibles d'une page (tailles d'écran, polices) ; la vérification est formelle, mais couvre des états que le seul chargement ne produit pas. Doute réel sur la frontière I1/E2.
+S0150	E	E8	État de l'art et méta-revue des techniques d'évaluation automatique des RIA : étude secondaire.
+S0154	G		Troika vérifie par preuves modulaires des propriétés de mise en page, dont l'accessibilité, quels que soient l'appareil et les préférences ; même doute que pour VizAssert sur la vérification formelle des rendus.
+S0160	E	E8	Chapitre qui passe en revue les caractéristiques des outils d'évaluation de l'accessibilité : étude secondaire.
+S0161	E	E3	Détection de problèmes de navigation à partir des données d'interaction de vrais utilisateurs ; l'interaction n'est pas produite par l'outil.
+S0169	E	E2	Outil de validation flexible (nouvelles règles, présentations adaptées) ; le résumé ne décrit aucune interaction ni exploration d'états.
+S0181	E	E2	Mesure des avertissements émis par Angular, React et Vue sur 32 pages fautives ; vérification à la construction du code, sans exécution d'interaction.
+S0193	E	E2	AXERAY infère par analyse visuelle les groupements sémantiques de la page rendue ; analyse de la page chargée, aucun événement déclenché.
+S0211	E	E2	Onze métriques calculées sur les évaluations QualWeb de trois millions de pages ; évaluations de pages chargées, sans interaction.
+S0221	E	E6	Expérience contrôlée comparant tabulation et pointage dans les formulaires avec 20 participants ; sans rapport avec le test de l'accessibilité au sens du handicap.
+S0224	E	E4	Évaluation automatique de près de trois millions de pages pour caractériser l'état de l'accessibilité et le relier aux technologies : audit.
+S0226	E	E2	Comparaison de neuf outils automatiques sur 121 pages ; outils de règles appliqués aux pages, aucune approche dynamique décrite.
+S0228	E	E6	Modèle de prédiction de l'efficacité des tâches (utilisabilité) à partir de caractéristiques des pages ; pas d'accessibilité au sens du handicap.
+S0237	E	E5	Remédiation par ChatGPT de problèmes détectés par WAVE sur deux sites ; réparation dont la détection est statique.
+S0238	E	E2	Extension d'un outil de validation pour évaluer 2,7 millions de pages de sites publics italiens ; pages rassemblées puis évaluées une à une, sans interaction.
+S0241	G		Testaro intègre plusieurs outils de test en un schéma commun ; le résumé, tronqué, ne dit pas si les tests exécutent les pages (interactions). Doute réel.
+S0243	E	E2	Analyse des critères WCAG 2.1 automatisables et d'indicateurs de performance des outils ; aucune approche qui exécute l'application.
+S0245	E	E5	Correction automatique des violations par modification du DOM avec des LLM ; réparation dont la détection n'est pas une approche dynamique décrite.
+S0247	E	E5	Système d'IA qui corrige en temps réel les problèmes d'accessibilité ; réparation, la détection par exécution n'est pas décrite.
+S0248	G		AXNav : un LLM pilote une technologie d'assistance (VoiceOver) pour exécuter un test d'accessibilité et signaler les défauts ; la plateforme (web ou mobile natif) n'est pas dite dans le résumé. Doute réel sur E1.
+S0249	E	E12	Pas de résumé ; le titre porte sur l'accessibilité dans le développement web assisté par IA, c'est-à-dire sur le code produit et les pratiques, non sur une approche de test dynamique.
+S0250	E	E2	Revue des solutions existantes puis cadre d'évaluation automatique validé par comparaison de propriétés fonctionnelles ; aucune exécution de l'application décrite.
+S0254	E	E4	Pas de résumé ; le titre annonce un examen de l'accessibilité du code généré par ChatGPT, soit une mesure de conformité et non une approche de test dynamique.
+S0256	E	E3	Code web généré par ChatGPT et Copilot évalué par des métriques, dont un contrôle au clavier et au lecteur d'écran ; le résumé ne décrit aucun outil qui produise cette interaction ni aucune approche de test nouvelle.
+S0257	E	E3	Évaluation manuelle par des experts de l'accessibilité au clavier des filtres de dix sites de mode.
+S0264	G		Ma11y évalue les outils de test d'accessibilité par mutation de sites réels avec un oracle automatique ; approche nouvelle (25 opérateurs, oracle), à la différence des simples comparaisons d'outils, mais le résumé ne dit pas si mutants et outils évalués passent par l'exécution des pages. Doute réel.
+S0271	E	E2	Scripts à base de LLM appliqués à des cas de test pour trois critères WCAG (texte alternatif, liens, langue) ; analyse du contenu, sans interaction.
+S0276	E	E5	AccessGuru détecte et corrige des violations dans le code HTML par outils existants et LLM ; réparation dont la détection reste statique.
+S0279	E	E2	Évaluation des LLM pour l'audit d'accessibilité et la validation du HTML ; analyse du code, sans exécution.
+S0280	E	E12	Chapitre critique sur le rôle de l'IA dans l'accessibilité numérique (biais, surcouches, modèles du handicap) ; ni approche de test ni évaluation d'une approche.
+S0281	E	E2	Sept outils automatiques comparés au test manuel sur dix sites ; outils de règles sur pages chargées, aucune approche dynamique évaluée.
+S0285	E	E4	Pas de résumé ; le titre demande si l'IA générative crée des sites accessibles, soit une mesure de la conformité de sites générés et non une approche de test dynamique.
+S0291	E	E2	GenA11y extrait les éléments de la page liés à chaque critère et les soumet à un LLM ; analyse de la page chargée, sans interaction.
+S0293	E	E2	GPT-4o employé pour valider des techniques d'accessibilité que les outils laissent au contrôle manuel ; analyse du contenu, aucune exécution décrite.
+S0294	E	E5	Extension de navigateur qui génère des textes alternatifs pour des images STEM : aide à l'utilisateur, pas un test.
+S0303	E	E2	Capacités des LLM en audit d'accessibilité et validation du HTML ; analyse du code, sans exécution.
+S0306	E	E2	Cadre d'audit AAA : échantillonnage de pages par graphe et copilote multimodal pour l'auditeur ; pages rassemblées puis évaluées, sans interaction (même étude que S0340).
+S0308	E	E2	Prédiction par réseau de neurones de graphe du caractère focalisable des composants d'interfaces web mobiles à partir d'un jeu annoté ; aucune exécution de l'application.
+S0310	E	E5	Modèle vision-langage qui corrige le HTML avec un vérificateur dans la boucle ; réparation dont la détection est statique.
+S0311	E	E4	Pas de résumé ; le titre porte sur les barrières d'accessibilité du code d'interface généré par LLM, soit une mesure de conformité du code produit et non une approche de test dynamique.
+S0315	E	E5	A11YRepair répare des violations d'accessibilité dans le code de projets web ; la règle de réparation exige une détection ou une vérification par exécution, et le résumé (tronqué) n'en montre aucune ; à revoir si le second relecteur garde.
+S0316	E	E12	Jeu de traces d'utilisateurs aveugles et voyants et mesure des agents d'usage d'ordinateur sous conditions de technologie d'assistance ; l'objet est l'accessibilité des agents, pas le test de l'accessibilité d'une application web.
+S0317	E	E4	Mesure de l'accessibilité du code web généré par trois LLM face au code humain, puis génération guidée par les résultats d'évaluation ; l'objet est la génération de code, aucune approche de test dynamique.
+S0318	E	E2	LLM évalués sur des fragments HTML isolés des cas ACT du W3C ; analyse statique par construction.
+S0320	E	E2	Injection de fautes dans React, Vue et Angular, outils automatiques existants et enquête auprès de développeurs ; les outils échouent sur les violations dynamiques, aucune approche qui exécute l'application n'est proposée.
+S0330	E	E5	Agents LLM pour détecter et réparer des violations dans des fichiers, comparés aux outils à règles ; réparation dont la détection lit le code.
+S0340	E	E2	Cadre d'audit AAA : échantillonnage de pages par graphe et copilote multimodal pour l'auditeur ; pages rassemblées puis évaluées, sans interaction (même étude que S0306).
+S0342	E	E6	Agents entraînés à juger l'utilisabilité d'interfaces graphiques ; l'accessibilité au sens du handicap n'est pas l'objet.
+D0001	E	E7	Pas de résumé ; chapitre 7 d'un manuel sur le test automatisé d'applications web côté client : pas une étude primaire, et rien n'indique l'accessibilité.
+D0002	E	E7	Pas de résumé ; chapitre 8 d'un manuel sur les formulaires HTML : pas une étude primaire.

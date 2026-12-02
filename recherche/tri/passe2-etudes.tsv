@@ -1,0 +1,266 @@
+id	annee	titre	lieu	doi	bases	source_resume
+E0001		An optimal sampling method for web accessibility quantitative metric and its online extension			sciencedirect	aucun
+E0002		Beyond the DOM: Visual-first web accessibility auditing using vision–language models and semantically-grounded reports			sciencedirect	aucun
+E0003		Chapter 4: Accessibility and the real world			sciencedirect	aucun
+E0004		Coping tactics employed by visually disabled users on the web			sciencedirect	aucun
+E0007		Support resource based on standards for accessible e-Government transactional services			sciencedirect	aucun
+E0017	2002	Web Development Tools and Accessibility	Apress eBooks	10.1007/978-1-4302-1116-7_9	openalex	springer-non-libre
+E0021	2004	Accessibility in a virtual classroom : a case study for the visually impaired using WebCT			openalex	openalex
+E0022	2004	Computer Human Interaction: 6th Asia Pacific Conference, APCHI 2004, Rotorua, New Zealand, June 29-July 2, 2004, Proceedings	DIAL (Catholic University of Leuven)	10.1007/b98382	openalex	aucun
+E0023	2004	Toward User-Centered, Scenario-Based Planning and Evaluation Tools	Lecture notes in computer science	10.1007/978-3-540-27817-7_53	openalex	springer-non-libre
+E0024	2004	Web Engineering: 4th International Conference, ICWE 2004, Munich, Germany, July 26-30, 2004, Proceedings	Digital Access to Libraries (Université catholique de Louvain (UCL), l'Université de Namur (UNamur) and the Université Saint-Louis (USL-B))	10.1007/b99180	openalex	aucun
+E0025	2005	A comprehensive model for Web sites quality	Seventh IEEE International Symposium on Web Site Evolution	10.1109/wse.2005.1	ieee	ieee
+E0026	2005	A proposed architecture for integrating accessibility test tools	IBM Systems Journal	10.1147/sj.443.0537	ieee+openalex	ieee
+E0027	2005	Accessibility of graphics in technical documentation for the cognitive and visually impaired	SIGDOC '05: Proceedings of the 23rd annual international conference on Design of communication: documenting & designing for pervasive information	10.1145/1085313.1085320	acm	acm
+E0028	2005	Accessibility: a Web engineering approach	WWW '05: Proceedings of the 14th international conference on World Wide Web	10.1145/1060745.1060799	acm	acm
+E0029	2005	Automatic accessibility evaluation of dynamic web pages generated through XSLT	W4A '05: Proceedings of the 2005 International Cross-Disciplinary Workshop on Web Accessibility (W4A)	10.1145/1061811.1061826	acm	acm
+E0034	2005	Is your web page accessible?: a comparative study of methods for assessing web page accessibility for the blind	CHI '05: Proceedings of the SIGCHI Conference on Human Factors in Computing Systems	10.1145/1054972.1054979	acm	acm
+E0037	2005	Solving Frame-Based Accessibility Problems in Web Content Management	International Conference on Computational Intelligence for Modelling, Control and Automation and International Conference on Intelligent Agents, Web Technologies and Internet Commerce (CIMCA-IAWTIC'06)	10.1109/cimca.2005.1631273	ieee	ieee
+E0039	2005	What's the web like if you can't see it?	W4A '05: Proceedings of the 2005 International Cross-Disciplinary Workshop on Web Accessibility (W4A)	10.1145/1061811.1061813	acm	acm
+E0045	2006	Flexible tool support for accessibility evaluation	Interacting with Computers	10.1016/j.intcom.2006.03.001	ieee	ieee
+E0046	2006	Measuring website usability for visually impaired people-a modified GOMS analysis	Assets '06: Proceedings of the 8th international ACM SIGACCESS conference on Computers and accessibility	10.1145/1168987.1168998	acm	acm
+E0048	2006	Necessity of Accessibility to E-Government Websites for Disabled People	2006 2nd International Conference on Information & Communication Technologies	10.1109/ictta.2006.1684495	ieee	ieee
+E0052	2006	Transforming flash to XML for accessibility evaluations	International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)	10.1145/1168987.1169015	openalex	openalex
+E0053	2006	Web Accessibility Evaluation Tools: A Survey and Some Improvements	Electronic Notes in Theoretical Computer Science	10.1016/j.entcs.2005.12.048	openalex+sciencedirect	openalex
+E0058	2007	An exploration into two solutions to propagating web accessibility for blind computer users	D-Scholarship@Pitt (University of Pittsburgh)		openalex	openalex
+E0060	2007	Editing a Test Suite for Accessibility of Interactive Web Sites	Lecture notes in computer science	10.1007/978-3-540-73283-9_23	openalex	springer-non-libre
+E0064	2007	"The status of using ""Big Eye"" Chinese screen reader on ""Wretch"" blog in Taiwan"	W4A '07: Proceedings of the 2007 international cross-disciplinary conference on Web accessibility (W4A)	10.1145/1243441.1243447	acm+openalex	acm
+E0065	2007	WebinSitu: a comparative analysis of blind and sighted browsing behavior	Assets '07: Proceedings of the 9th international ACM SIGACCESS conference on Computers and accessibility	10.1145/1296843.1296854	acm	acm
+E0066	2008	Accessibility commons: a metadata infrastructure for web accessibility	Assets '08: Proceedings of the 10th international ACM SIGACCESS conference on Computers and accessibility	10.1145/1414471.1414500	acm	acm
+E0067	2008	An accessibility evaluation platform: borrowing from web 2.0	W4A '08: Proceedings of the 2008 international cross-disciplinary conference on Web accessibility (W4A)	10.1145/1368044.1368067	acm	acm
+E0068	2008	An empirical investigation into the difficulties experienced by visually impaired Internet users	Universal Access in the Information Society	10.1007/s10209-007-0098-4	springer	springer-non-libre
+E0069	2008	Architecture for large-scale automatic web accessibility evaluation based on the UWEM methodology.	VBN Forskningsportal (Aalborg Universitet)		openalex	openalex
+E0070	2008	Assets '08: Proceedings of the 10th international ACM SIGACCESS conference on Computers and accessibility		10.1145/1414471	acm	acm
+E0074	2008	Exploration of Chinese Website Accessibility Evaluation Model	2008 International Conference on Computer Science and Software Engineering	10.1109/csse.2008.59	ieee+openalex	ieee
+E0077	2008	Visualization of Accessible Multimedia Content in Web Pages	RePEc: Research Papers in Economics		openalex	openalex
+E0078	2008	W4A '08: Proceedings of the 2008 international cross-disciplinary conference on Web accessibility (W4A)		10.1145/1368044	acm	acm
+E0081	2009	A lightweight methodology to improve web accessibility	SAICSIT '09: Proceedings of the 2009 Annual Research Conference of the South African Institute of Computer Scientists and Information Technologists	10.1145/1632149.1632155	acm	acm
+E0082	2009	A survey of technology accessibility problems faced by older users in China	W4A '09: Proceedings of the 2009 International Cross-Disciplinary Conference on Web Accessibililty (W4A)	10.1145/1535654.1535659	acm	acm
+E0083	2009	About the relevance of accessibility barriers in the everyday interactions of older people with the web	W4A '09: Proceedings of the 2009 International Cross-Disciplinary Conference on Web Accessibililty (W4A)	10.1145/1535654.1535682	acm	acm
+E0084	2009	Bridging the Web Accessibility Divide	Electronic Notes in Theoretical Computer Science	10.1016/j.entcs.2009.03.007	openalex+sciencedirect	openalex
+E0085	2009	Collaborative web accessibility improvement: challenges and possibilities	Assets '09: Proceedings of the 11th international ACM SIGACCESS conference on Computers and accessibility	10.1145/1639642.1639677	acm+openalex	acm
+E0088	2009	End-user moderation of cognitive accessibility in online communities: case study of brain fog in the lyme community	Assets '09: Proceedings of the 11th international ACM SIGACCESS conference on Computers and accessibility	10.1145/1639642.1639691	acm	acm
+E0089	2009	Facilita	Brazilian Symposium on Multimedia and the Web	10.1145/1858477.1858516	openalex	openalex
+E0095	2009	WCAG 2.0 Test Samples Repository	Universal Access in Human-Computer Interaction. Applications and Services	10.1007/978-3-642-02713-0_65	openalex+springer	springer-non-libre
+E0097	2010	A Crawljax Based Approach to Exploit Traditional Accessibility Evaluation Tools for AJAX Applications			openalex	openalex
+E0098	2010	Accessibility challenges and tool features: an IBM Web developer perspective	W4A '10: Proceedings of the 2010 International Cross Disciplinary Conference on Web Accessibility (W4A)	10.1145/1805986.1806029	acm	acm
+E0101	2010	Building national public infrastructures on our way to a global inclusive infrastructure	W4A '10: Proceedings of the 2010 International Cross Disciplinary Conference on Web Accessibility (W4A)	10.1145/1805986.1806014	acm	acm
+E0106	2010	Exploratory Analysis of Collaborative Web Accessibility Improvement	ACM Transactions on Accessible Computing (TACCESS), Volume 3, Issue 2	10.1145/1857920.1857922	acm+openalex	acm
+E0109	2010	Guided Generation and Evaluation of Accessible Scalable Vector Graphics	Computers Helping People with Special Needs	10.1007/978-3-642-14097-6_5	openalex+springer	springer-non-libre
+E0112	2010	Introducing accessibility in the Web services domain	2010 3rd International Conference on Computer Science and Information Technology	10.1109/iccsit.2010.5564560	ieee	ieee
+E0114	2010	Mixture model based label association techniques for web accessibility	UIST '10: Proceedings of the 23nd annual ACM symposium on User interface software and technology	10.1145/1866029.1866041	acm+openalex	acm
+E0115	2010	More than meets the eye: a survey of screen-reader browsing strategies	W4A '10: Proceedings of the 2010 International Cross Disciplinary Conference on Web Accessibility (W4A)	10.1145/1805986.1806005	acm	acm
+E0118	2010	Providing RIA user interfaces with accessibility properties	Journal of Symbolic Computation	10.1016/j.jsc.2010.08.008	openalex+sciencedirect	aucun
+E0119	2010	Redefining Assumptions: Accessibility and Its Stakeholders	Computers Helping People with Special Needs	10.1007/978-3-642-14097-6_90	openalex+springer	springer-non-libre
+E0122	2010	Widget identification and modification for web 2.0 access technologies (WIMWAT)	ACM SIGACCESS Accessibility and Computing (SIGACCESS), Issue 96	10.1145/1731849.1731851	acm+openalex	acm
+E0123	2011	Accessibility evaluation of websites using screen reader	2011 7th International Conference on Next Generation Web Services Practices	10.1109/nwesp.2011.6088201	ieee	ieee
+E0124	2011	Approaching web accessibility through the browser: automatically applying aria attributes	PLASTIC '11: Proceedings of the 1st ACM SIGPLAN international workshop on Programming language and systems technologies for internet clients	10.1145/2093328.2093333	acm	acm
+E0125	2011	ASSETS '11: The proceedings of the 13th international ACM SIGACCESS conference on Computers and accessibility		10.1145/2049536	acm	acm
+E0129	2011	Google news: how user-friendly is it for the blind?	SIGDOC '11: Proceedings of the 29th ACM international conference on Design of communication	10.1145/2038476.2038523	acm	acm
+E0132	2011	Modeling web-based information seeking by users who are blind	Disability and Rehabilitation Assistive Technology	10.3109/17483107.2010.549897	openalex	openalex
+E0136	2011	The uptake of Web 2.0 technologies, and its impact on visually disabled users	Universal Access in the Information Society	10.1007/s10209-011-0251-y	openalex+springer	springer-non-libre
+E0137	2011	Usability Evaluation of Email Applications by Blind Users	Journal of Usability Studies (JUS), Volume 6, Issue 2	10.5555/2010380.2010384	acm	acm
+E0138	2011	W4A '11: Proceedings of the International Cross-Disciplinary Conference on Web Accessibility		10.1145/1969289	acm	acm
+E0141	2012	Accessibility of Dynamic Adaptive Web TV Applications	Computers Helping People with Special Needs	10.1007/978-3-642-31522-0_52	openalex+springer	springer-non-libre
+E0146	2012	Evaluation of the effectiveness of a tool to support novice auditors	W4A '12: Proceedings of the International Cross-Disciplinary Conference on Web Accessibility	10.1145/2207016.2207044	acm	acm
+E0149	2012	"Increasing access to the web of ""broad data"""	W4A '12: Proceedings of the International Cross-Disciplinary Conference on Web Accessibility	10.1145/2207016.2207041	acm	acm
+E0151	2012	Model Based Simulation and Evaluation of Mobile and Web 2.0 Applications for Users with Special Needs	Current Trends in Web Engineering	10.1007/978-3-642-35623-0_25	openalex+springer	springer-non-libre
+E0156	2013	A Study on Web Accessibility in Perspective of Evaluation Tools	International Review on Computers and Software (IRECOS)	10.15866/irecos.v8i11.3582	openalex	openalex
+E0157	2013	Accessibility and the Real World	Elsevier eBooks	10.1016/b978-0-12-404705-1.00004-2	openalex	aucun
+E0161	2013	Cross-modal collaborative information seeking (CCIS): an exploratory study	BCS-HCI '13: Proceedings of the 27th International BCS Human Computer Interaction Conference	10.5555/2578048.2578071	acm	acm
+E0162	2013	Dynamic injection of WAI-ARIA into web content	W4A '13: Proceedings of the 10th International Cross-Disciplinary Conference on Web Accessibility	10.1145/2461121.2461141	acm+openalex	acm
+E0163	2013	Early Accessibility Evaluation in Web Application Development	Universal Access in Human-Computer Interaction. User and Context Diversity	10.1007/978-3-642-39191-0_78	openalex+springer	springer-non-libre
+E0164	2013	Enabling user interface developers to experience accessibility limitations through visual, hearing, physical and cognitive impairment simulation	Universal Access in the Information Society	10.1007/s10209-013-0309-0	openalex+springer	springer-non-libre
+E0165	2013	Evaluating accessibility-in-use	W4A '13: Proceedings of the 10th International Cross-Disciplinary Conference on Web Accessibility	10.1145/2461121.2461136	acm+openalex	acm
+E0166	2013	Evaluating the Accessibility of Adaptive TV Based Web Applications	A Multimodal End-2-End Approach to Accessible Computing	10.1007/978-1-4471-5082-4_9	openalex+springer	springer-non-libre
+E0167	2013	Exploring accessibility as a potential area of research for technical communication: a modest proposal	Communication Design Quarterly (SIGDOC-CDQ), Volume 1, Issue 4	10.1145/2524248.2524261	acm	acm
+E0172	2013	Public procurement and ICT accessibility	i-CREATe '13: Proceedings of the 7th International Convention on Rehabilitation Engineering and Assistive Technology	10.5555/2567429.2567445	acm	acm
+E0174	2013	Three web accessibility evaluation perspectives for RIA	W4A '13: Proceedings of the 10th International Cross-Disciplinary Conference on Web Accessibility	10.1145/2461121.2461122	acm	acm
+E0175	2013	Uncovering the role of expectations on perceived web accessibility	ASSETS '13: Proceedings of the 15th International ACM SIGACCESS Conference on Computers and Accessibility	10.1145/2513383.2513411	acm	acm
+E0177	2013	Web Portal Usability Tests for the Nevada Climate Change Portal	2013 10th International Conference on Information Technology: New Generations	10.1109/itng.2013.14	ieee+openalex	ieee
+E0179	2014	A survey of open accessibility data	W4A '14: Proceedings of the 11th Web for All Conference	10.1145/2596695.2596708	acm	acm
+E0184	2014	Exploratory study of web navigation strategies for users with physical disabilities	W4A '14: Proceedings of the 11th Web for All Conference	10.1145/2596695.2596715	acm+openalex	acm
+E0193	2015	An extensible environment for guideline-based accessibility evaluation of dynamic Web applications	Universal Access in the Information Society	10.1007/s10209-014-0399-3	openalex+springer	springer-non-libre
+E0194	2015	CAN: composable accessibility infrastructure via data-driven crowdsourcing	W4A '15: Proceedings of the 12th International Web for All Conference	10.1145/2745555.2746651	acm+openalex	acm
+E0195	2015	Complementing standards by demonstrating commitment and progress	W4A '15: Proceedings of the 12th International Web for All Conference	10.1145/2745555.2746654	acm	acm
+E0197	2015	Exploring Current Accessibility Challenges in the Multilingual Web for Visually-Impaired Users	WWW '15 Companion: Proceedings of the 24th International Conference on World Wide Web	10.1145/2740908.2743010	acm	acm
+E0198	2015	Exploring language technologies to provide support to WCAG 2.0 and E2R guidelines	Interacción '15: Proceedings of the XVI International Conference on Human Computer Interaction	10.1145/2829875.2829927	acm	acm
+E0200	2015	Finding and Emulating Keyboard, Mouse, and Touch Interactions and Gestures while Crawling RIA’s	Proceedings/Proceedings of the ... International Conference on Software Engineering and Knowledge Engineering	10.18293/seke2015-059	openalex	openalex
+E0206	2015	Performing universal tasks on the Web: interaction with digital content by people with intellectual disabilities	Interacción '15: Proceedings of the XVI International Conference on Human Computer Interaction	10.1145/2829875.2829897	acm	acm
+E0207	2015	Preliminary Web Accessibility Evaluation Method through the Identification of Critical Items with the Participation of Visually Impaired Users	Procedia Computer Science	10.1016/j.procs.2015.09.251	openalex+sciencedirect	openalex
+E0211	2015	The Evolution of Web Accessibility Guidelines: A Comparative Analysis of WCAG 2.0 and WCAG 3.0 in Ensuring Inclusivity on the Web.	International journal of imminent science and technology.	10.70774/ijist.v1i1.18	openalex	openalex
+E0214	2015	Web Search Credibility Assessment for Individuals who are Blind	ASSETS '15: Proceedings of the 17th International ACM SIGACCESS Conference on Computers & Accessibility	10.1145/2700648.2811349	acm	acm
+E0218	2016	Accessibility and Usability of Websites Intended for People with Disabilities: A Preliminary Study	Design, User Experience, and Usability: Novel User Experiences	10.1007/978-3-319-40355-7_66	openalex+springer	springer-non-libre
+E0220	2016	An empirical investigation of the situationally-induced impairments experienced by blind mobile device users	W4A '16: Proceedings of the 13th International Web for All Conference	10.1145/2899475.2899482	acm	acm
+E0223	2016	Group vs Individual Web Accessibility Evaluations: Effects with Novice Evaluators	Interacting with Computers	10.1093/iwc/iww006	ieee+openalex	ieee
+E0224	2016	Perceptions of accessibility and usability by blind or visually impaired persons: a pilot study	ASIST '16: Proceedings of the 79th ASIS&T Annual Meeting: Creating Knowledge, Enhancing Lives through Information & Technology	10.5555/3017447.3017567	acm	acm
+E0225	2016	Scanning for Digital Content: How Blind and Sighted People Perceive Concurrent Speech	ACM Transactions on Accessible Computing (TACCESS), Volume 8, Issue 1	10.1145/2822910	acm	acm
+E0226	2016	Search Engines: new widgets, new accessibility challenges	DSAI '16: Proceedings of the 7th International Conference on Software Development and Technologies for Enhancing Accessibility and Fighting Info-exclusion	10.1145/3019943.3019952	acm	acm
+E0228	2016	Understanding Cross-modal Collaborative Information Seeking	Qatar Foundation Annual Research Conference (ARC)	10.5339/qfarc.2016.ictpp1902	openalex	openalex
+E0232	2017	ASSETS '17: Proceedings of the 19th International ACM SIGACCESS Conference on Computers and Accessibility		10.1145/3132525	acm	acm
+E0233	2017	Communication Model of Web Accessibility	Communications in computer and information science	10.1007/978-3-319-58750-9_11	openalex	springer-non-libre
+E0235	2017	Global ICT accessibility methodologies for persons with disabilities and initiatives in India	eGose '17: Proceedings of the Internationsl Conference on Electronic Governance and Open Society: Challenges in Eurasia	10.1145/3129757.3129768	acm	acm
+E0236	2017	How Much Effort is Necessary for Blind Users to Read Web-based Mathematical Formulae?: A comparison using task models with different screen readers	IHC '17: Proceedings of the XVI Brazilian Symposium on Human Factors in Computing Systems	10.1145/3160504.3160549	acm	acm
+E0239	2017	Technology, Education and Access: A 'Fair Go' for People with Disabilities	W4A '17: Proceedings of the 14th International Web for All Conference	10.1145/3058555.3058557	acm	acm
+E0240	2017	"The Effects of ""Not Knowing What You Don't Know"" on Web Accessibility for Blind Web Users"	ASSETS '17: Proceedings of the 19th International ACM SIGACCESS Conference on Computers and Accessibility	10.1145/3132525.3132533	acm	acm
+E0241	2017	Usability evaluation of active anti-phishing browser extensions for persons with visual impairments	2017 4th International Conference on Advanced Computing and Communication Systems (ICACCS)	10.1109/icaccs.2017.8014654	ieee	ieee
+E0245	2018	A survey on accessibility awareness of Brazilian web developers	DSAI '18: Proceedings of the 8th International Conference on Software Development and Technologies for Enhancing Accessibility and Fighting Info-exclusion	10.1145/3218585.3218598	acm	acm
+E0248	2018	Artificial Intelligence (AI) for Web Accessibility: Is Conformance Evaluation a Way Forward?	W4A '18: Proceedings of the 15th International Web for All Conference	10.1145/3192714.3192834	acm	acm
+E0249	2018	ASSETS '18: Proceedings of the 20th International ACM SIGACCESS Conference on Computers and Accessibility		10.1145/3234695	acm	acm
+E0250	2018	Automatic Role Detection of Visual Elements of Web Pages for Automatic Accessibility Evaluation	W4A '18: Proceedings of the 15th International Web for All Conference	10.1145/3192714.3196827	acm	acm
+E0254	2018	Classification pipeline for automatic identification of widgets and its parts	SAC '18: Proceedings of the 33rd Annual ACM Symposium on Applied Computing	10.1145/3167132.3167460	acm	acm
+E0256	2018	Ensuring Quality of Web Portals Through Accessibility Analysis	Advances in educational technologies and instructional design book series	10.4018/978-1-5225-4206-3.ch008	openalex	openalex
+E0257	2018	Exploring the Web navigation strategies of people with low vision	Interacción '18: Proceedings of the XIX International Conference on Human Computer Interaction	10.1145/3233824.3233845	acm	acm
+E0258	2018	Framework for Accessibility Evaluation of Hospital Websites	2018 International Conference on eDemocracy & eGovernment (ICEDEG)	10.1109/icedeg.2018.8372368	ieee	ieee
+E0269	2018	The accessibility of administrative processes: Assessing the impacts on students in higher education	W4A '18: Proceedings of the 15th International Web for All Conference	10.1145/3192714.3192820	acm	acm
+E0270	2018	Understanding the interaction strategies of blind health IT users: a qualitative study	NC Digital Online Collection of Knowledge and Scholarship (The University of North Carolina at Greensboro)		openalex	openalex
+E0272	2018	Web accessibility in the future	Facet eBooks	10.29085/9781856047821.010	openalex	openalex
+E0274	2019	Accessibility-in-use of public e-services: An exploratory study including users with low vision	Interacción '19: Proceedings of the XX International Conference on Human Computer Interaction	10.1145/3335595.3335653	acm	acm
+E0276	2019	Automatic Identification of Widgets and their Subcomponents Based on a Classification Pipeline for DOM Mutation Records	International Web for All Conference (W4A)	10.1145/3315002.3317555	openalex	openalex
+E0279	2019	Dynamic Web Content	Web Accessibility	10.1007/978-1-4471-7440-0_21	openalex+springer	springer-non-libre
+E0283	2019	Exploring the Intersections of Web Science and Accessibility	Human Systems Engineering and Design II	10.1007/978-3-030-27928-8_73	openalex+springer	springer-non-libre
+E0284	2019	Find and Seek: Assessing the Impact of Table Navigation on Information Look-up with a Screen Reader	ACM Transactions on Accessible Computing (TACCESS), Volume 12, Issue 3	10.1145/3342282	acm	acm
+E0290	2019	WAL: A Tool for Diagnosing Accessibility Issues and Evolving Legacy Web Systems at Runtime	2019 19th International Working Conference on Source Code Analysis and Manipulation (SCAM)	10.1109/scam.2019.00028	ieee+openalex	ieee
+E0292	2019	“It's almost like they're trying to hide it”: How User-Provided Image Descriptions Have Failed to Make Twitter Accessible	WWW '19: The World Wide Web Conference	10.1145/3308558.3313605	acm	acm
+E0294	2020	Accessibility evaluation of websites using WCAG tools and Cambridge Simulator	arXiv (Cornell University)	10.48550/arxiv.2009.06526	openalex	openalex
+E0305	2020	Do Conversational Interfaces Kill Web Accessibility?	2020 IEEE 17th Annual Consumer Communications & Networking Conference (CCNC)	10.1109/ccnc46108.2020.9045477	ieee	ieee
+E0307	2020	Interaction Strategies of Blind Web Users – A Qualitative Study	Journal of the Association for Information Systems		openalex	openalex
+E0308	2020	Measuring complexity of e-government services for people with low vision	W4A '20: Proceedings of the 17th International Web for All Conference	10.1145/3371300.3383350	acm	acm
+E0309	2020	Perspectives and Practices of Digital Accessibility: A Survey of User Experience Professionals in Nordic Countries	NordiCHI '20: Proceedings of the 11th Nordic Conference on Human-Computer Interaction: Shaping Experiences, Shaping Society	10.1145/3419249.3420119	acm	acm
+E0310	2020	Proper Implementation of Website Features Affecting the Use of Screen Readers	Advances in Usability and User Experience	10.1007/978-3-030-19135-1_79	springer	springer-non-libre
+E0311	2020	Rataplan: Resilient Automation of User Interface Actions with Multi-modal Proxies	Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), Volume 4, Issue 2	10.1145/3397329	acm	acm
+E0322	2021	Accessible Web Development: Opportunities to Improve the Education and Practice of web Development with a Screen Reader	ACM Transactions on Accessible Computing (TACCESS), Volume 14, Issue 2	10.1145/3458024	acm	acm
+E0323	2021	Analysis of the Level of Accessibility of Scientific Online Conferences for Blind Participants	Advances in Usability, User Experience, Wearable and Assistive Technology	10.1007/978-3-030-80091-8_67	openalex+springer	springer-non-libre
+E0324	2021	Automated Evaluation of Web Site Accessibility Using A Dynamic Accessibility Measurement Crawler	arXiv (Cornell University)	10.48550/arxiv.2110.14097	openalex	openalex
+E0325	2021	Comparing ten WCAG tools for accessibility evaluation of websites	Technology and Disability	10.3233/tad-210329	openalex	openalex
+E0327	2021	Detecting and localizing keyboard accessibility failures in web applications	ESEC/FSE 2021: Proceedings of the 29th ACM Joint Meeting on European Software Engineering Conference and Symposium on the Foundations of Software Engineering	10.1145/3468264.3468581	acm+openalex	acm
+E0328	2021	Examining Visual Semantic Understanding in Blind and Low-Vision Technology Users	CHI '21: Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems	10.1145/3411764.3445040	acm	acm
+E0335	2021	Making accessibility accessible: strategy and tools	2021 IEEE 18th Annual Consumer Communications & Networking Conference (CCNC)	10.1109/ccnc49032.2021.9369632	ieee	ieee
+E0336	2021	Pandemic Crisis Brings More Digital Governmental Services to Mobile Devices - But Are They Accessible to People with Disabilities?	SIGDOC '21: Proceedings of the 39th ACM International Conference on Design of Communication	10.1145/3472714.3473905	acm	acm
+E0338	2021	Secure Web Accessibility Protocol for Challenged Users	2021 12th International Conference on Computing Communication and Networking Technologies (ICCCNT)	10.1109/icccnt51525.2021.9579875	ieee	ieee
+E0340	2021	The impact of legislation on website accessibility: Croatian case-study	2021 44th International Convention on Information, Communication and Electronic Technology (MIPRO)	10.23919/mipro52101.2021.9596947	ieee	ieee
+E0343	2021	Usability Evaluation of Blind and Visually Impaired Interface in Solving the Accessibility Problems	2021 International Conference on Innovative Computing (ICIC)	10.1109/icic53490.2021.9693084	ieee	ieee
+E0345	2021	When just Ok, is not Ok: An Experimental Study through Sequential Chronological Cuts, with Prescriptive and Semantic Analyzes on the Dynamic Translation by VLibras Avatar	IHC '21: Proceedings of the XX Brazilian Symposium on Human Factors in Computing Systems	10.1145/3472301.3484343	acm	acm
+E0348	2022	A transformer-based deep learning model for evaluation of accessibility of image descriptions	ICMLC '22: Proceedings of the 2022 14th International Conference on Machine Learning and Computing	10.1145/3529836.3529856	acm+openalex	acm
+E0351	2022	Accessibility evaluation of healthcare webpages in Hungary using accessibility barrier computation algorithm	2022 IEEE 1st International Conference on Internet of Digital Reality (IoD)	10.1109/iod55468.2022.9986974	ieee	ieee
+E0352	2022	Accessibility in Enterprise Resource Planning systems: Who is Responsible For It and What Are the Main Difficulties to Put It Into Practice?	SBSI '22: Proceedings of the XVIII Brazilian Symposium on Information Systems	10.1145/3535511.3535530	acm	acm
+E0355	2022	Algorithmic Evaluation: Accessibility of Assistive Technology Webpage Content	2022 IEEE 1st International Conference on Internet of Digital Reality (IoD)	10.1109/iod55468.2022.9987021	ieee	ieee
+E0360	2022	Comparison of Online Accessibility Evaluation Tools: An Analysis of Tool Effectiveness	IEEE Access	10.1109/access.2022.3179375	ieee	ieee
+E0362	2022	Cypress Accessibility Testing using Keyboard Tests	Auerbach Publications eBooks	10.1201/9781003299431-23	openalex	openalex
+E0373	2022	Studying industry practices of accessibility requirements in agile development	SAC '22: Proceedings of the 37th ACM/SIGAPP Symposium on Applied Computing	10.1145/3477314.3507041	acm	acm
+E0374	2022	Summary	Auerbach Publications eBooks	10.1201/9781003299431-25	openalex	openalex
+E0375	2022	Tools for an Innovative Approach to Web Accessibility	Universal Access in Human-Computer Interaction. Novel Design Approaches and Technologies	10.1007/978-3-031-05028-2_6	openalex+springer	springer-non-libre
+E0376	2022	Toward supporting quality alt text in computing publications	W4A '22: Proceedings of the 19th International Web for All Conference	10.1145/3493612.3520449	acm	acm
+E0382	2023	A Multi-Tier Accessibility Evaluation Architecture for Healthcare Web Portals	PhilPapers (PhilPapers Foundation)	10.5281/zenodo.20195502	openalex	openalex
+E0385	2023	Accessibility Testing for Mobile and Web Applications: A Systematic Framework, Workflow, and Evaluation Methodology	Zenodo (CERN European Organization for Nuclear Research)	10.5281/zenodo.21280681	openalex	openalex
+E0388	2023	An Empirical Comparison of Web Content Extraction Algorithms	SIGIR '23: Proceedings of the 46th International ACM SIGIR Conference on Research and Development in Information Retrieval	10.1145/3539618.3591920	acm	acm
+E0391	2023	BAGEL: An Approach to Automatically Detect Navigation-Based Web Accessibility Barriers for Keyboard Users	CHI '23: Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems	10.1145/3544548.3580749	acm+openalex	acm
+E0395	2023	Detecting Dialog-Related Keyboard Navigation Failures in Web Applications	ICSE '23: Proceedings of the 45th International Conference on Software Engineering	10.1109/icse48619.2023.00120	acm+ieee+openalex	acm
+E0396	2023	Dynamic detection of accessibility smells	Universal Access in the Information Society	10.1007/s10209-023-01043-5	openalex+springer	springer-non-libre
+E0399	2023	Evaluating embedded semantics for accessibility description of web crawl data	AHFE international	10.54941/ahfe1003774	openalex	openalex
+E0402	2023	Harnessing Web Accessibility Tools for WCAG 2.1 Migration of a Design System	2023 International Conference on Computing, Networking, Telecommunications & Engineering Sciences Applications (CoNTESA)	10.1109/contesa61248.2023.10384953	ieee+openalex	ieee
+E0405	2023	Managing Accessibility Requirements in Web Application Development Projects: The Perspectives from Research and the Industry	2023 IEEE International Conference on Industrial Engineering and Engineering Management (IEEM)	10.1109/ieem58616.2023.10406733	ieee	ieee
+E0406	2023	OPTIMAL-EM: Optimised Population Sourcing for Web Accessibility Evaluation	W4A '23: Proceedings of the 20th International Web for All Conference	10.1145/3587281.3587962	acm+openalex	acm
+E0415	2023	Technology of Webpages Development to Support Accessibility Requirements for Blind People Using NVDA	2023 IEEE 4th KhPI Week on Advanced Technology (KhPIWeek)	10.1109/khpiweek61412.2023.10312878	ieee+openalex	ieee
+E0416	2023	The Accessibility of Data Visualizations on the Web for Screen Reader Users: Practices and Experiences During COVID-19	ACM Transactions on Accessible Computing (TACCESS), Volume 16, Issue 1	10.1145/3557899	acm	acm
+E0418	2023	Towards Optimised Population Sourcing for Web Accessibility Evaluation	W4A '23: Proceedings of the 20th International Web for All Conference	10.1145/3587281.3587701	acm+openalex	acm
+E0422	2024	"""Slipping through the cracks"": A Duoethnography of Web Accessibility"	ASSETS '24: Proceedings of the 26th International ACM SIGACCESS Conference on Computers and Accessibility	10.1145/3663548.3688543	acm	acm
+E0426	2024	A Universal Web Accessibility Feedback Form: A Participatory Design Study	W4A '24: Proceedings of the 21st International Web for All Conference	10.1145/3677846.3677853	acm	acm
+E0428	2024	Accessibility Standards Of Digital Content In The Arab Region: Assessing The Compliance Gap And Proposing An Implementation Framework	International Journal of Advances in Signal and Image Sciences	10.29284/pak55b44	openalex	openalex
+E0430	2024	AI-Enhanced Web Form Development: Tackling Accessibility Barriers with Generative Technologies	2024 IEEE International Conference on Systems, Man, and Cybernetics (SMC)	10.1109/smc54092.2024.10831040	ieee+openalex	ieee
+E0433	2024	Analyzing the (In)Accessibility of Online Advertisements	IMC '24: Proceedings of the 2024 ACM on Internet Measurement Conference	10.1145/3646547.3688427	acm	acm
+E0434	2024	Assessing the Accessibility of Web Archives	JCDL '23: Proceedings of the 2023 ACM/IEEE Joint Conference on Digital Libraries	10.1109/jcdl57899.2023.00048	acm	acm
+E0435	2024	Automatically Detecting Reflow Accessibility Issues in Responsive Web Pages	ICSE '24: Proceedings of the IEEE/ACM 46th International Conference on Software Engineering	10.1145/3597503.3639229	acm+ieee+openalex	acm
+E0437	2024	Breaking Barriers: A Novel Framework to Evaluate Usability of Accessibility Applications	BCS HCI '23: Proceedings of the 36th International BCS Human-Computer Interaction Conference	10.14236/ewic/bcshci2023.3	acm	acm
+E0440	2024	Deep learning-enhanced accessibility compliance automation for web-based insurance platforms	World Journal of Advanced Research and Reviews	10.30574/wjarr.2024.21.2.0484	openalex	openalex
+E0457	2024	How to promote descriptions in dynamic charts in light of transparency? A study on the accessibility barriers faced by citizens with severe visual impairment: Como promover descrições em gráficos dinâmicos à luz da transparência? Um estudo sobre as barreiras de acessibilidade enfrentadas por cidadãos com deficiência visual grave	SBSI '24: Proceedings of the 20th Brazilian Symposium on Information Systems	10.1145/3658271.3658277	acm	acm
+E0460	2024	Invisible, Unreadable, and Inaudible Cookie Notices: An Evaluation of Cookie Notices for Users with Visual Impairments	ACM Transactions on Accessible Computing (TACCESS), Volume 17, Issue 1	10.1145/3641281	acm	acm
+E0461	2024	Leveraging AI and Machine Learning to Address ADA Non-Compliance in Web Applications: A Novel Approach to Enhancing Accessibility	2024 Third International Conference on Artificial Intelligence, Computational Electronics and Communication System (AICECS)	10.1109/aicecs63354.2024.10957506	ieee	ieee
+E0464	2024	On the Interaction with Large Language Models for Web Accessibility: Implications and Challenges	2024 IEEE 21st Consumer Communications & Networking Conference (CCNC)	10.1109/ccnc51664.2024.10454680	ieee	ieee
+E0466	2024	Prediction of accessibility testing using a generalized linear model for e-government	Journal of Infrastructure Policy and Development	10.24294/jipd.v8i7.3520	openalex	openalex
+E0469	2024	QualState: Finding Website States for Accessibility Evaluation	W4A '24: Proceedings of the 21st International Web for All Conference	10.1145/3677846.3677851	acm+openalex	acm
+E0473	2024	Software, Web and Document Accessibility	Computers Helping People with Special Needs	10.1007/978-3-031-62846-7_1	springer	springer-non-libre
+E0476	2024	The Epidemiology of Web Accessibility: Improving Internet Health by Identifying and Tackling the Root Cause of Web Accessibility Issues	ACM SIGACCESS Accessibility and Computing (SIGACCESS), Issue 137	10.1145/3654768.3654773	acm	acm
+E0479	2024	WebSight: An AI-based Approach to Enhance Web Accessibility for the Visually Impaired	2024 International Conference on Science Technology Engineering and Management (ICSTEM)	10.1109/icstem61137.2024.10561228	ieee	ieee
+E0480	2024	“I Tend to View Ads Almost Like a Pestilence”: On the Accessibility Implications of Mobile Ads for Blind Users	2024 IEEE/ACM 46th International Conference on Software Engineering (ICSE)	10.1145/3597503.3639228	ieee	ieee
+E0484	2025	A Conceptual Framework for Evaluating Accessible Onboarding Experiences	SSRN Electronic Journal	10.2139/ssrn.5549249	openalex	aucun
+E0487	2025	A PA11Y Based Approach To Web Accessibility Evaluation	2025 10th International Conference on Computer Science and Engineering (UBMK)	10.1109/ubmk67458.2025.11207053	ieee+openalex	ieee
+E0488	2025	A Prototype VS Code Extension to Improve Web Accessible Development	2025 IEEE/ACM Second IDE Workshop (IDE)	10.1109/ide66625.2025.00015	ieee	ieee
+E0490	2025	Access Denied: Ignorance of Web Accessibility Standards by Dutch Business	Journal of ICT Standardization	10.13052/jicts2245-800x.1345	ieee	ieee
+E0491	2025	Accessibility Barriers in Multi-Terabyte Public Datasets: The Gap Between Promise and Practice	arXiv (Cornell University)	10.48550/arxiv.2506.13256	openalex	openalex
+E0492	2025	Accessibility in the Age of Generative AI Web Based Builders: Evaluating Web Design Tools for Inclusive Practices	Mindtrek '25: Proceedings of the 28th International Academic Mindtrek Conference	10.1145/3757980.3757989	acm+openalex	acm
+E0493	2025	Accessibility Issues in Ad-Driven Web Applications	2025 IEEE/ACM 47th International Conference on Software Engineering (ICSE)	10.1109/icse55347.2025.00171	ieee	ieee
+E0511	2025	Automated Detection of Web Application Navigation Barriers for Screen Reader Users	2025 40th IEEE/ACM International Conference on Automated Software Engineering (ASE)	10.1109/ase63991.2025.00159	ieee+openalex	ieee
+E0512	2025	Automated Generation of Accessibility Test Reports from Recorded User Transcripts	ICSE '25: Proceedings of the IEEE/ACM 47th International Conference on Software Engineering	10.1109/icse55347.2025.00043	acm+ieee	acm
+E0513	2025	Automating Accessibility Compliance: Leveraging Machine Learning to Analyze Developer Challenges with WCAG Guidelines	2025 8th International Conference on Data Science and Machine Learning Applications (CDMA)	10.1109/cdma61895.2025.00016	ieee+openalex	ieee
+E0514	2025	Autonomous Agents for Accessibility: Simulating Visual Impairments in Web Interfaces	2025 40th IEEE/ACM International Conference on Automated Software Engineering (ASE)	10.1109/ase63991.2025.00349	ieee+openalex	ieee
+E0518	2025	Broken Access: On the Challenges of Screen Reader Assisted Two-Factor and Passwordless Authentication	WWW '25: Proceedings of the ACM on Web Conference 2025	10.1145/3696410.3714579	acm+openalex	acm
+E0519	2025	CodeA11y: Making AI Coding Assistants Useful for Accessible Web Development	CHI '25: Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems	10.1145/3706598.3713335	acm	acm
+E0523	2025	Designing for Inclusion: Human-Centered Multi-Agent Accessibility Repair in Modern Web Applications	2025 IEEE 36th International Symposium on Software Reliability Engineering Workshops (ISSREW)	10.1109/issrew67781.2025.00067	ieee+openalex	ieee
+E0524	2025	DETECTION AND PREVENTION OF ACCESSIBILITY CLOAKING ATTACKS	Information Technology Computer Science Software Engineering and Cyber Security	10.32782/it/2025-1-17	openalex	openalex
+E0525	2025	Developers' Practices, Web Accessibility, and Language Barriers: Analyzing Challenges and Opportunities for Inclusive Digital Development	EASE '25: Proceedings of the 29th International Conference on Evaluation and Assessment in Software Engineering	10.1145/3756681.3757049	acm	acm
+E0530	2025	Emerging Trends in Accessible Web Technologies	Journal of Computer Science and Technology Studies	10.32996/jcsts.2025.7.9.47	openalex	openalex
+E0531	2025	Evaluating AI-Powered Website Accessibility Overlays	ASSETS '25: Proceedings of the 27th International ACM SIGACCESS Conference on Computers and Accessibility	10.1145/3663547.3759761	acm+openalex	acm
+E0533	2025	Expanding Automated Accessibility Evaluations: Leveraging Large Language Models for Heading-Related Barriers	IUI '25 Companion: Companion Proceedings of the 30th International Conference on Intelligent User Interfaces	10.1145/3708557.3716329	acm	acm
+E0538	2025	EyeNav: Accessible Webpage Interaction and Testing using Eye-tracking and NLP	2025 40th IEEE/ACM International Conference on Automated Software Engineering (ASE)	10.1109/ase63991.2025.00374	ieee+openalex	ieee
+E0548	2025	Improve communication of accessibility web barriers with an empathetic perspective to enhance the accessible user experience (AUX)	Universal Access in the Information Society	10.1007/s10209-025-01188-5	openalex+springer	springer-libre
+E0553	2025	METHODS FOR EVALUATING SOFTWARE ACCESSIBILITY	Radio Electronics Computer Science Control	10.15588/1607-3274-2025-3-15	openalex	openalex
+E0554	2025	Not All Visitors are Bilingual: A Measurement Study of the Multilingual Web from an Accessibility Perspective	IMC '25: Proceedings of the 2025 ACM Internet Measurement Conference	10.1145/3730567.3764505	acm	acm
+E0555	2025	Optimising web accessibility evaluation: Population sourcing methods for web accessibility evaluation	International Journal of Human-Computer Studies	10.1016/j.ijhcs.2025.103472	openalex+sciencedirect	openalex
+E0556	2025	Parallelization and Optimization of a Method for Web Content Analysis and Accessibility Evaluation for Visually Impaired Users	2025 15th International Conference on Advanced Computer Information Technologies (ACIT)	10.1109/acit65614.2025.11185892	ieee	ieee
+E0571	2025	Test4You: An LLM-based Framework for Enhancing the Software Testing Process	CINECA IRIS Institutional Research Information System (University of Basilicata)	10.5281/zenodo.17629831	openalex	openalex
+E0572	2025	Text	CRC Press eBooks	10.1201/9781003588030-2	openalex	openalex
+E0573	2025	The Tabular Accessibility Dataset: A Benchmark for LLM-Based Web Accessibility Auditing	Data	10.3390/data10090149	openalex	openalex
+E0575	2025	Towards Inclusive Online Education: Evaluating Accessibility in Massive Open Online Courses	2025 10th International Conference on ICT & Accessibility (ICTA) co-located with 2025 2nd International Conference and Forum on Assistive Technologies for Special Needs (ATSN)	10.1109/icta-atsn68371.2025.11398209	ieee	ieee
+E0577	2025	User cum expert judgement model for accessibility using fuzzy approach	Scientific Reports	10.1038/s41598-025-00117-z	openalex+springer	springer-libre
+E0579	2025	When Websites Speak Clearly: Accessibility-Driven Marketing Communication in Central European Agritourism	Communication Today	10.34135/communicationtoday.2025.vol.16.no.2.8	openalex	openalex
+E0581	2026	"""You Are Not Human If You Are Disabled"" Assistive Technology, Behavioral Biometrics, and Algorithmic Exclusion in Web Authentication"	Zenodo (CERN European Organization for Nuclear Research)	10.5281/zenodo.21977523	openalex	openalex
+E0582	2026	A comparative analysis of single-page and site-wide tools with the OPTIMAL-EM framework	Universal Access in the Information Society	10.1007/s10209-026-01356-1	openalex+springer	springer-libre
+E0585	2026	A Data-Driven AI Co-designer for Inclusive Web Interfaces: From Accessibility Audits to Design Actions	Springer series in design and innovation	10.1007/978-3-032-13836-1_8	openalex	springer-non-libre
+E0586	2026	A Hybrid Light-AI-based Framework for Accessibility Validation	GoodIT '26: Proceedings of the 2026 International Conference on Information Technology for Social Good	10.1145/3794786.3830785	acm+openalex	acm
+E0593	2026	A Semi-Automatic Generative AI Pipeline Design to Enhance Document Accessibility, Digital Sovereignty, and Web Crawling: A Proof-of-Concept Study	Routledge eBooks	10.1201/9781003581581-9	openalex	openalex
+E0597	2026	A11Y.md Efficacy Benchmark		10.17605/osf.io/pg6r5	openalex	openalex
+E0600	2026	A11yLTLNav: Automatic Detection of Accessibility Navigation Failures	arXiv (Cornell University)	10.48550/arxiv.2609.17959	openalex	openalex
+E0601	2026	Accessibility Challenges for Blind Users Authoring in Content Management Systems: An Empirical Study	IEEE Revista Iberoamericana de Tecnologias del Aprendizaje	10.1109/rita.2026.3681871	ieee	ieee
+E0602	2026	Accessibility Compliance of AI-Generated UI Components - An Empirical Study With Architectural Implications	2026 IEEE International Conference on Electro Information Technology (eIT)	10.1109/eit68936.2026.11670366	ieee+openalex	ieee
+E0605	2026	Accessible Websites and Multimedia	Routledge eBooks	10.4324/9781003656999-6	openalex	openalex
+E0606	2026	Agentic Web Accessibility Auditing: A Criterion-Specific Framework for Translating WCAG Requirements into Assessments	arXiv (Cornell University)	10.48550/arxiv.2609.09379	openalex	openalex
+E0612	2026	AI-Driven Real-Time Accessibility Intelligence System (AIAIS)	2026 10th International Conference on I-SMAC (IoT in Social, Mobile, Analytics and Cloud) (I-SMAC)	10.1109/i-smac70384.2026.11747530	ieee	ieee
+E0619	2026	An Automated Framework for Proactive Accessibility Compliance in Enterprise Systems: Integrating AI-Augmented Testing, WAI-ARIA Patterns, and CI/CD Pipelines	2026 Technology and Innovation Conference (TIC)	10.1109/tic68483.2026.11702844	ieee	ieee
+E0622	2026	Artificial Intelligence as a Guiding Voice: Evaluating Chatbots for Users with Visual Impairments	2026 IEEE 24th World Symposium on Applied Machine Intelligence and Informatics (SAMI)	10.1109/sami68106.2026.11420689	ieee	ieee
+E0623	2026	Assessing Hallucination Risk in Accessible Image Captions	2026 30th International Conference on Information Technology (IT)	10.1109/it67293.2026.11435681	ieee+openalex	ieee
+E0624	2026	Assessing the User Interaction Cost of Keyboard Navigation in Web Applications	2026 IEEE International Conference on Software Maintenance and Evolution (ICSME)	10.1109/icsme67971.2026.00017	ieee+openalex	ieee
+E0625	2026	Automated Evaluation of Authentication Features of Web Pages from the Low Vision User Perspective	SoutheastCon 2026	10.1109/southeastcon63549.2026.11476554	ieee+openalex	ieee
+E0626	2026	Automated LLM-Based Accessibility Remediation: From Conventional Websites to Angular Single-Page Applications	arXiv (Cornell University)	10.48550/arxiv.2602.17887	openalex	openalex
+E0627	2026	AutoQA-MAS: An LLM-Based Multi-agent System for Autonomous Website End-to-End Testing	Lecture notes in computer science	10.1007/978-3-032-37682-4_20	openalex	springer-non-libre
+E0636	2026	Contextual Associations Between Webpage Elements for Web Accessibility: An Empirical Study	arXiv (Cornell University)	10.48550/arxiv.2606.27506	openalex	openalex
+E0640	2026	Designing for All: The Interplay of Accessibility, Usability, and Inclusion	CRC Press eBooks	10.1201/9781003715764-7	openalex	openalex
+E0644	2026	Developing software accessibility features and enhancing developer knowledge through a self-healing agentic framework	Research Portal (Queen's University Belfast)	10.1145/3834680.3834726	openalex	openalex
+E0647	2026	Evaluating and Reimagining AI-Driven Image Accessibility on the Web	Stanford Digital Repository	10.25740/fg457hx3385	openalex	openalex
+E0649	2026	Flow-A11y: Flow-Aware Accessibility Testing	arXiv (Cornell University)	10.48550/arxiv.2607.03100	openalex	openalex
+E0651	2026	From Blind Edits to Verified Repair: Building Trustworthy User-Side LLM Agents for Web Accessibility	ICMI Companion '26: Companion Publication of the 28th International Conference on Multimodal Interaction	10.1145/3776591.3833866	acm+openalex	acm
+E0652	2026	From Guidelines to Code: Designing Reusable Accessibility Support for Single-Page Applications	Työväentutkimus Vuosikirja		openalex	openalex
+E0655	2026	Hands-On Automated Testing with Playwright: Create fast, reliable, and scalable tests for modern web apps with Microsoft's automation framework			ieee	ieee
+E0658	2026	Human vs LLM-Generated Alt Text for STEM Image Accessibility: A Comparative Study	W4A '26: Proceedings of the 23rd International Web for All Conference	10.1145/3800424.3800457	acm	acm
+E0663	2026	Integrating Automated Accessibility Checks in Web and Mobile Workflows	SoutheastCon 2026	10.1109/southeastcon63549.2026.11476712	ieee+openalex	ieee
+E0665	2026	InterA11y: Interactive Web Accessibility Error Detection with LLM Agents	arXiv (Cornell University)	10.48550/arxiv.2610.39488	openalex	openalex
+E0666	2026	Introduction	Oxford University Press eBooks	10.1093/9780197779033.003.0001	openalex	openalex
+E0668	2026	LADar: an LLM-based Tool to Detect Web Accessibility Violations	GoodIT '26: Proceedings of the 2026 International Conference on Information Technology for Social Good	10.1145/3794786.3830742	acm+openalex	acm
+E0670	2026	Learning to Detect UI Principle Violations via Reinforcement Learning	arXiv (Cornell University)	10.48550/arxiv.2607.20690	openalex	openalex
+E0671	2026	Leveraging Artificial Intelligence to Enhance Not Replace - Web Accessibility Practices	Zenodo (CERN European Organization for Nuclear Research)	10.5281/zenodo.18389612	openalex	openalex
+E0672	2026	Lost in Navigation: Detecting Keyboard Navigation Accessibility Issues in Web Pages	2026 IEEE International Conference on Software Testing, Verification and Validation (ICST)	10.1109/icst69053.2026.00089	ieee+openalex	ieee
+E0675	2026	Micro-Behavioral Analysis of Online Shopping Patterns for Blind Users	CHIIR '26: Proceedings of the 2026 Conference on Human Information Interaction and Retrieval	10.1145/3786304.3788841	acm+openalex	acm
+E0680	2026	No Detectable Accessibility Regression from AI Coding-Tool Adoption: A Bounded Null from 446 React/TypeScript Repositories under Staggered Difference-in-Differences	Zenodo (CERN European Organization for Nuclear Research)	10.5281/zenodo.21967395	openalex	openalex
+E0681	2026	On the Limits for Web Accessibility Evaluation Using AI Agents	W4A '26: Proceedings of the 23rd International Web for All Conference	10.1145/3800424.3800445	acm+openalex	acm
+E0683	2026	OPTIMAL-EM: Complexity-Driven Clustering for Optimised Web Accessibility Evaluation	ACM Transactions on the Web (TWEB), Volume 20, Issue 2	10.1145/3799797	acm	acm
+E0694	2026	ReFLAIR: Detecting Responsive Layout Reflow Issues using Multimodal Generative AI	Proceedings of the ACM on Software Engineering (PACMSE), Volume 3, Issue FSE	10.1145/3808136	acm+openalex	acm
+E0698	2026	SATYA: An Automated Framework for Keyboard Navigation and Focus-Indicator Detection for Accessibility Testing Using Computer Vision	W4A '26: Proceedings of the 23rd International Web for All Conference	10.1145/3800424.3800426	acm+openalex	acm
+E0700	2026	Shifting Accessibility Left: Embedding Inclusive Design into Frontend Developer Workflows	W4A '26: Proceedings of the 23rd International Web for All Conference	10.1145/3800424.3800592	acm	acm
+E0707	2026	Unintended Privacy Risks of Using Assistive Technology on Web Applications	ASIA CCS '26: Proceedings of the ACM Asia Conference on Computer and Communications Security	10.1145/3779208.3807913	acm	acm
+E0709	2026	User-Controlled Accessibility Repair Engine for Context-Aware Screen-Reader Navigation	Electronics, Communications, and Computing Summit		openalex	openalex
+E0713	2026	WCAG-ODC: an orthogonal defect classification framework for web accessibility defects	Scientific Journal of King Faisal University: Basic and Applied Sciences	10.1007/s44523-026-00010-y	openalex+springer	springer-libre
+E0715	2026	Web Element Analysis: A Multi-Modal AI Framework Utilizing Structural Visual and Interaction Embeddings	International Journal of Artificial Intelligence and Machine Learning	10.51483/ijaiml.6.8s.2026.437-448	openalex	openalex
+F0002	2003	Comparison of Guideline Review Tools	Automated Web Site Evaluation	10.1007/978-94-017-0375-8_11	springer	springer-non-libre
+F0003	2004	Two Falls out of Three in the Automated Accessibility Assessment of World Wide Web Sites: A-Prompt vs. Bobby	People and Computers XVII — Designing for Society	10.1007/978-1-4471-3754-2_22	springer	springer-non-libre
+F0004	2005	Chapter 15 W3C-WAI Content Accessibility Auditing	Universal Access in Health Telematics	10.1007/11424628_15	springer	springer-non-libre
+F0005	2006	Test Case Management Tools for Accessibility Testing	Computers Helping People with Special Needs	10.1007/11788713_32	springer	springer-non-libre

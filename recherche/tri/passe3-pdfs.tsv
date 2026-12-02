@@ -1,0 +1,62 @@
+id	annee	titre	doi	statut	source
+E0002	2026	Beyond the DOM: Visual-first web accessibility auditing using vision–language models and semantically-grounded reports	10.1016/j.websem.2026.100887	présent	corpus
+E0023	2004	Toward User-Centered, Scenario-Based Planning and Evaluation Tools	10.1007/978-3-540-27817-7_53	fermé	https://doi.org/10.1007/978-3-540-27817-7_53
+E0052	2006	Transforming flash to XML for accessibility evaluations	10.1145/1168987.1169015	présent	corpus
+E0060	2007	Editing a Test Suite for Accessibility of Interactive Web Sites	10.1007/978-3-540-73283-9_23	fermé	https://doi.org/10.1007/978-3-540-73283-9_23
+E0069	2008	Architecture for large-scale automatic web accessibility evaluation based on the UWEM methodology.		présent	corpus
+E0097	2010	A Crawljax Based Approach to Exploit Traditional Accessibility Evaluation Tools for AJAX Applications		fermé	
+E0118	2010	Providing RIA user interfaces with accessibility properties	10.1016/j.jsc.2010.08.008	présent	corpus
+E0141	2012	Accessibility of Dynamic Adaptive Web TV Applications	10.1007/978-3-642-31522-0_52	fermé	https://doi.org/10.1007/978-3-642-31522-0_52
+E0151	2012	Model Based Simulation and Evaluation of Mobile and Web 2.0 Applications for Users with Special Needs	10.1007/978-3-642-35623-0_25	fermé	https://doi.org/10.1007/978-3-642-35623-0_25
+E0157	2013	Accessibility and the Real World	10.1016/b978-0-12-404705-1.00004-2	fermé	https://doi.org/10.1016/b978-0-12-404705-1.00004-2
+E0163	2013	Early Accessibility Evaluation in Web Application Development	10.1007/978-3-642-39191-0_78	fermé	https://doi.org/10.1007/978-3-642-39191-0_78
+E0165	2013	Evaluating accessibility-in-use	10.1145/2461121.2461136	présent	corpus
+E0166	2013	Evaluating the Accessibility of Adaptive TV Based Web Applications	10.1007/978-1-4471-5082-4_9	fermé	https://doi.org/10.1007/978-1-4471-5082-4_9
+E0174	2013	Three web accessibility evaluation perspectives for RIA	10.1145/2461121.2461122	présent	corpus
+E0193	2015	An extensible environment for guideline-based accessibility evaluation of dynamic Web applications	10.1007/s10209-014-0399-3	fermé	https://doi.org/10.1007/s10209-014-0399-3
+E0200	2015	Finding and Emulating Keyboard, Mouse, and Touch Interactions and Gestures while Crawling RIA’s	10.18293/seke2015-059	présent	corpus
+E0254	2018	Classification pipeline for automatic identification of widgets and its parts	10.1145/3167132.3167460	présent	corpus
+E0276	2019	Automatic Identification of Widgets and their Subcomponents Based on a Classification Pipeline for DOM Mutation Records	10.1145/3315002.3317555	présent	corpus
+E0290	2019	WAL: A Tool for Diagnosing Accessibility Issues and Evolving Legacy Web Systems at Runtime	10.1109/scam.2019.00028	fermé	https://doi.org/10.1109/scam.2019.00028
+E0294	2020	Accessibility evaluation of websites using WCAG tools and Cambridge Simulator	10.48550/arxiv.2009.06526	présent	corpus
+E0324	2021	Automated Evaluation of Web Site Accessibility Using A Dynamic Accessibility Measurement Crawler	10.48550/arxiv.2110.14097	présent	corpus
+E0325	2021	Comparing ten WCAG tools for accessibility evaluation of websites	10.3233/tad-210329	fermé	https://doi.org/10.3233/tad-210329
+E0327	2021	Detecting and localizing keyboard accessibility failures in web applications	10.1145/3468264.3468581	présent	corpus
+E0382	2023	A Multi-Tier Accessibility Evaluation Architecture for Healthcare Web Portals	10.5281/zenodo.20195502	présent	corpus
+E0391	2023	BAGEL: An Approach to Automatically Detect Navigation-Based Web Accessibility Barriers for Keyboard Users	10.1145/3544548.3580749	présent	corpus
+E0395	2023	Detecting Dialog-Related Keyboard Navigation Failures in Web Applications	10.1109/icse48619.2023.00120	présent	corpus
+E0406	2023	OPTIMAL-EM: Optimised Population Sourcing for Web Accessibility Evaluation	10.1145/3587281.3587962	présent	corpus
+E0418	2023	Towards Optimised Population Sourcing for Web Accessibility Evaluation	10.1145/3587281.3587701	présent	corpus
+E0430	2024	AI-Enhanced Web Form Development: Tackling Accessibility Barriers with Generative Technologies	10.1109/smc54092.2024.10831040	présent	corpus
+E0435	2024	Automatically Detecting Reflow Accessibility Issues in Responsive Web Pages	10.1145/3597503.3639229	présent	corpus
+E0440	2024	Deep learning-enhanced accessibility compliance automation for web-based insurance platforms	10.30574/wjarr.2024.21.2.0484	présent	corpus
+E0469	2024	QualState: Finding Website States for Accessibility Evaluation	10.1145/3677846.3677851	présent	corpus
+E0484	2025	A Conceptual Framework for Evaluating Accessible Onboarding Experiences	10.2139/ssrn.5549249	fermé	https://doi.org/10.2139/ssrn.5549249
+E0493	2025	Accessibility Issues in Ad-Driven Web Applications	10.1109/icse55347.2025.00171	présent	corpus
+E0511	2025	Automated Detection of Web Application Navigation Barriers for Screen Reader Users	10.1109/ase63991.2025.00159	présent	corpus
+E0514	2025	Autonomous Agents for Accessibility: Simulating Visual Impairments in Web Interfaces	10.1109/ase63991.2025.00349	fermé	https://doi.org/10.1109/ase63991.2025.00349
+E0518	2025	Broken Access: On the Challenges of Screen Reader Assisted Two-Factor and Passwordless Authentication	10.1145/3696410.3714579	présent	corpus
+E0538	2025	EyeNav: Accessible Webpage Interaction and Testing using Eye-tracking and NLP	10.1109/ase63991.2025.00374	fermé	https://doi.org/10.1109/ase63991.2025.00374
+E0555	2025	Optimising web accessibility evaluation: Population sourcing methods for web accessibility evaluation	10.1016/j.ijhcs.2025.103472	présent	corpus
+E0571	2025	Test4You: An LLM-based Framework for Enhancing the Software Testing Process	10.5281/zenodo.17629831	présent	corpus
+E0582	2026	A comparative analysis of single-page and site-wide tools with the OPTIMAL-EM framework	10.1007/s10209-026-01356-1	présent	corpus
+E0600	2026	A11yLTLNav: Automatic Detection of Accessibility Navigation Failures	10.48550/arxiv.2609.17959	présent	corpus
+E0606	2026	Agentic Web Accessibility Auditing: A Criterion-Specific Framework for Translating WCAG Requirements into Assessments	10.48550/arxiv.2609.09379	présent	corpus
+E0619	2026	An Automated Framework for Proactive Accessibility Compliance in Enterprise Systems: Integrating AI-Augmented Testing, WAI-ARIA Patterns, and CI/CD Pipelines	10.1109/tic68483.2026.11702844	fermé	https://doi.org/10.1109/tic68483.2026.11702844
+E0624	2026	Assessing the User Interaction Cost of Keyboard Navigation in Web Applications	10.1109/icsme67971.2026.00017	présent	corpus
+E0625	2026	Automated Evaluation of Authentication Features of Web Pages from the Low Vision User Perspective	10.1109/southeastcon63549.2026.11476554	présent	corpus
+E0626	2026	Automated LLM-Based Accessibility Remediation: From Conventional Websites to Angular Single-Page Applications	10.48550/arxiv.2602.17887	présent	corpus
+E0627	2026	AutoQA-MAS: An LLM-Based Multi-agent System for Autonomous Website End-to-End Testing	10.1007/978-3-032-37682-4_20	fermé	https://doi.org/10.1007/978-3-032-37682-4_20
+E0644	2026	Developing software accessibility features and enhancing developer knowledge through a self-healing agentic framework	10.1145/3834680.3834726	ACM, par le navigateur	https://dl.acm.org/doi/pdf/10.1145/3834680.3834726
+E0649	2026	Flow-A11y: Flow-Aware Accessibility Testing	10.48550/arxiv.2607.03100	présent	corpus
+E0651	2026	From Blind Edits to Verified Repair: Building Trustworthy User-Side LLM Agents for Web Accessibility	10.1145/3776591.3833866	présent	corpus
+E0665	2026	InterA11y: Interactive Web Accessibility Error Detection with LLM Agents	10.48550/arxiv.2610.39488	présent	corpus
+E0668	2026	LADar: an LLM-based Tool to Detect Web Accessibility Violations	10.1145/3794786.3830742	présent	corpus
+E0672	2026	Lost in Navigation: Detecting Keyboard Navigation Accessibility Issues in Web Pages	10.1109/icst69053.2026.00089	présent	corpus
+E0681	2026	On the Limits for Web Accessibility Evaluation Using AI Agents	10.1145/3800424.3800445	présent	corpus
+E0683	2026	OPTIMAL-EM: Complexity-Driven Clustering for Optimised Web Accessibility Evaluation	10.1145/3799797	présent	corpus
+E0694	2026	ReFLAIR: Detecting Responsive Layout Reflow Issues using Multimodal Generative AI	10.1145/3808136	présent	corpus
+E0698	2026	SATYA: An Automated Framework for Keyboard Navigation and Focus-Indicator Detection for Accessibility Testing Using Computer Vision	10.1145/3800424.3800426	présent	corpus
+E0700	2026	Shifting Accessibility Left: Embedding Inclusive Design into Frontend Developer Workflows	10.1145/3800424.3800592	présent	corpus
+E0709	2026	User-Controlled Accessibility Repair Engine for Context-Aware Screen-Reader Navigation		présent	corpus
+E0715	2026	Web Element Analysis: A Multi-Modal AI Framework Utilizing Structural Visual and Interaction Embeddings	10.51483/ijaiml.6.8s.2026.437-448	présent	corpus

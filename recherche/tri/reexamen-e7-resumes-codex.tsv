@@ -1,0 +1,45 @@
+id	decision	critere	justification
+E0038	E	E3	Des participants ayant une déficience cognitive réalisent eux-mêmes les tâches de recherche sur les sites. Le résumé décrit une évaluation avec des utilisateurs.
+E0126	E	E5	L’étude de cas porte sur la conception du lecteur de documents METS Navigator avec une bibliothèque AJAX et sur les pistes de correction de ses problèmes d’accessibilité.
+E0296	E	E5	L’étude pilote porte sur une technologie d’assistance, le lecteur d’écran à paroles simultanées. Les tâches de recherche sur le Web servent à mesurer les performances et les préférences des utilisateurs de cette aide.
+E0302	E	E12	L’observation compare les stratégies de recherche d’information de dix personnes voyantes et de dix utilisateurs de lecteurs d’écran. Elle étudie les comportements de recherche, hors évaluation de l’accessibilité d’une application.
+E0401	E	E4	L’étude dresse un état des lieux de l’accessibilité de quatre plateformes de cryptomonnaies par audit et par questionnaire, sans proposition ni évaluation d’une méthode de test dynamique.
+E0673	G		Un juge LLM détecte des défauts sémantiques sur 300 interfaces web et sa détection est éprouvée par injection de défauts. L’exemple du texte alternatif est statique, mais le résumé ne précise pas comment sont examinées les autres catégories de défauts.
+E0377	E	E5	L’outil web annoncé sert à aider les ergothérapeutes pédiatriques à trouver des technologies d’assistance.
+E0583	E	E4	EqualWeb, WAVE et AChecker sont appliqués à cinq portails rwandais et comparés à des inspections expertes. Les interactions clavier et le contenu dynamique figurent parmi les lacunes des vérificateurs existants.
+V0009	E	E6	Les essais portent sur la collecte GPS et la cartographie des transports. Le handicap est pris en compte dans les renseignements sur les arrêts, sans évaluation de l’accessibilité du site.
+V0174	E	E5	L’expérience compare les corrections de code produites par deux LLM et quatre stratégies de consigne, à partir de violations WCAG déjà repérées sur dix sites.
+V0046	E	E6	Les interactions web automatisées d’OXPath servent à atteindre puis à extraire des données, notamment des offres d’emploi. Aucun objectif d’accessibilité liée au handicap n’est décrit.
+V0057	E	E6	WebMole explore les états AJAX et exécute des oracles booléens génériques. Le résumé ne présente aucun oracle d’accessibilité ni application au handicap.
+V0202	E	E6	L’évaluation du guide animé sur la leucémie mesure l’audience, les acquis des patients et leurs intentions de prise en charge. Elle porte sur l’éducation thérapeutique.
+E0476	G		L’approche inspirée de l’épidémiologie vise à repérer l’origine et la propagation des barrières d’accessibilité dans l’écosystème web. Le résumé ne précise pas comment les barrières sont détectées.
+E0003	E	E12	Le chapitre traite des obligations juridiques, des réponses des entreprises et de l’inclusion au travail. La discussion des surcouches ne décrit aucune démarche de test ni évaluation.
+E0157	E	E12	Le chapitre examine le marché, le droit et les pratiques d’emploi, notamment à travers l’affaire NFB contre Target. Il aborde les obstacles des sites de recrutement sous l’angle des pratiques d’inclusion.
+E0017	G		Le résumé annonce un examen de l’accessibilité des outils de création web. Il est trop bref pour déterminer si cet examen comprend des tests automatisés d’interfaces ou de pages web.
+E0279	E	E7	Le résumé décrit une présentation des mécanismes du contenu dynamique et un aperçu des difficultés d’accessibilité et des recherches existantes. Il ne rapporte aucune contribution primaire.
+E0362	G		Des scripts Cypress automatisent des interactions au clavier pour vérifier l’accessibilité de sites lors de tests répétés, à partir d’un parcours d’abord effectué à la main.
+E0374	E	E7	Le texte récapitule les enjeux du test d’accessibilité et renvoie à un dépôt de cas de test à réutiliser. Il ne rapporte ni approche étudiée ni mise à l’épreuve de ces cas.
+E0605	E	E7	Le chapitre enseigne les principes WCAG et la conduite d’audits avec des outils, des revues de code et des essais au clavier. Il présente des méthodes à appliquer par les étudiants.
+E0640	E	E7	Le texte présente les principes de conception inclusive, les obligations et une boîte à outils pour le développement. Les exemples illustrent ces principes sans rendre compte d’une étude originale.
+F0002	G		Le titre annonce une comparaison d’outils qui détectent les écarts aux normes web. Le résumé ne précise pas comment ils sont comparés ni sur quels états des pages ils opèrent.
+F0004	G		Le texte décrit une technique d’audit WCAG avec une phase sommative de détection des problèmes. Les modalités de cette détection ne sont pas précisées.
+S0427	E	E7	Le contenu expose les obstacles moteurs, les normes et des techniques connues de conception et de vérification. La partie tests explique les techniques existantes sans rapporter une étude originale.
+S0450	E	E7	Le contenu expose les obstacles moteurs, les normes et des techniques connues de conception et de vérification. La partie tests explique les techniques existantes sans rapporter une étude originale.
+D0001	G		Une suite initiale est créée et exécutée sur SpeedScore. Playwright produit des interactions et axe DevTools repère les défauts d’accessibilité. Le résumé laisse ouverte la possibilité de vérifications après interaction.
+D0002	E	E5	Le travail montre comment remplacer les messages natifs de validation des formulaires par des messages plus accessibles aux technologies d’assistance.
+V0011	E	E6	Le texte porte sur l’affichage de données XML avec Spry et sur les versions du cadriciel. Les problèmes d’accessibilité ne font l’objet que d’un renvoi à un autre chapitre.
+V0156	E	E7	Le chapitre enseigne la conception de visualisations de données accessibles et présente plusieurs méthodes de vérification. Le résumé décrit un exposé pédagogique tiré de travaux existants.
+E0101	E	E5	L’infrastructure NPII est conçue pour distribuer des technologies d’assistance et personnaliser les systèmes selon les préférences des utilisateurs.
+S0401	E	E8	Le projet WAI-AGE synthétise les recherches existantes sur les besoins des internautes âgés et en tire des constats sur la couverture des WCAG 2.0.
+E0167	E	E7	Le texte s’appuie sur des publications antérieures pour proposer un programme de recherche en communication technique. Il ne rapporte pas une étude originale.
+E0248	E	E7	Le texte discute des produits existants et avance l’évaluation de conformité comme piste de recherche sur l’IA. Le résumé ne rend compte d’aucune étude originale d’une approche.
+E0422	E	E12	La duoethnographie étudie le travail quotidien de mise en accessibilité et la gestion des ressources en milieu universitaire et professionnel.
+E0671	E	E7	Le texte argumente en faveur d’un usage de l’IA en appui aux pratiques humaines. La détection et le suivi sont présentés comme des usages possibles sans méthode originale ni étude rapportée.
+S0345	G		Le champ résumé est vide. Le titre sur les interfaces adaptatives de télévision hybride ne permet pas de déterminer la cible technique exacte ni le rôle éventuel d’une évaluation.
+E0581	E	E7	L’article formule une hypothèse sur les rejets de personnes utilisant des technologies d’assistance lors de l’authentification web. Il appelle à mener les expériences contrôlées qui permettraient de la vérifier.
+E0464	G		Le travail annonce une investigation de l’usage des LLM pour évaluer et corriger l’accessibilité web. Le résumé ne précise pas si l’évaluation inclut des interactions automatisées.
+E0525	E	E4	Les audits automatisés et les évaluations au lecteur d’écran servent à mesurer la conformité et les obstacles linguistiques. L’étude vise à comparer les pratiques et leurs effets sans évaluer une nouvelle méthode de test.
+E0597	E	E7	Le texte consigne le protocole préenregistré d’une expérience sur la génération de code. La collecte n’a pas encore commencé et l’unique essai préparatoire a été écarté.
+E0473	E	E7	Le texte présente une session thématique et les sujets des publications qu’elle rassemble. Il ne rapporte aucune étude propre.
+E0076	E	E7	Le texte commente l’évolution des technologies d’assistance depuis un article antérieur et esquisse des pistes de développement. Il ne présente ni méthode originale étudiée ni résultats propres.
+S0299	E	E6	Les agents sont comparés sur la précision, la réussite, la durée et le coût de tâches d’achat en ligne. L’expérience n’évalue pas l’accessibilité pour les personnes handicapées.

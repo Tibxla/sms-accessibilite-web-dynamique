@@ -1,0 +1,201 @@
+id	decision	critere	justification
+V0001	E	E7	La notice désigne le volume complet des actes d’ICWE 2005.
+V0002	G		Le retour australien sur la conformité aux recommandations peut décrire une méthode de vérification.
+V0003	E	E7	Le titre présente un manuel de programmation qui fait réaliser huit applications en PHP et MySQL.
+V0004	G		L’évaluation de l’accessibilité des contenus multimédias pourrait porter sur des lecteurs intégrés au web.
+V0005	E	E6	Le titre traite de l’architecture Ajax et des bonnes pratiques de développement en général.
+V0006	G		Les expérimentations sur l’accessibilité du web 2.0 peuvent comprendre des tests sur des interfaces interactives.
+V0007	E	E7	Le titre correspond à une rubrique d’actualités de la revue Addiction.
+V0008	G		Les obstacles dans les musées virtuels pourraient être étudiés au moyen de tests sur des interfaces web.
+V0009	E	E7	Le titre désigne explicitement un poster sur la géolocalisation et la cartographie des transports.
+V0010	E	E6	Le terme « Internet-accessible » indique que le service d’analyse d’images est joignable par Internet.
+V0011	E	E7	Le chapitre appartient à un guide Dreamweaver et explique comment afficher du XML avec Spry.
+V0012	E	E7	Le texte est un message des responsables du comité de programme de l’atelier.
+V0013	E	E6	L’évaluation porte sur des cadriciels Java de développement web avec Ajax sans indiquer de lien avec le handicap.
+V0014	E	E1	Le système annoncé concerne le pilotage à distance de la téléassistance via un réseau de capteurs.
+V0015	E	E6	Flashproxy permet de faire fonctionner à distance des contenus riches sur le web.
+V0016	E	E1	Le titre situe les obstacles rencontrés par les personnes aveugles dans le logiciel iTunes.
+V0017	E	E5	Le travail vise à faciliter l’édition de Wikipédia pour les personnes aveugles.
+V0018	E	E6	L’accès désigne ici la recherche rapide d’une position dans une vidéo sur mobile.
+V0019	E	E5	CISNA est présenté comme un modèle d’hypermédia adaptatif destiné à rendre les contenus accessibles.
+V0020	E	E6	Ajax sert à interroger une base de données bibliographique.
+V0021	E	E6	Le sujet annoncé est l’apprentissage de JavaScript et de CSS avec jQuery.
+V0022	E	E5	La combinaison de SADIe et d’AxsJAX vise à adapter le contenu web pour le rendre plus accessible.
+V0023	E	E6	Le titre traite du développement d’applications web interactives avec Google Web Toolkit.
+V0024	E	E6	Le web sert ici à l’archivage de langues menacées.
+V0025	E	E6	L’application web Qupe sert à l’analyse d’expériences de protéomique quantitative.
+V0026	G		Le titre signale des obstacles d’accessibilité dans le web 2.0 et laisse ouverte la manière de les détecter.
+V0027	G		L’étude de l’accessibilité des composants de cadriciels web pourrait inclure des essais automatisés de leur comportement.
+V0028	E	E6	La comparaison porte sur deux outils d’évaluation par les pairs.
+V0029	E	E5	Le titre propose un langage de patrons pour concevoir des sites accessibles.
+V0030	G		Le titre applique des méthodes de test logiciel à l’accessibilité web et laisse ouverte leur automatisation.
+V0031	E	E5	L’accès audio aux calendriers constitue une aide à la consultation.
+V0032	E	E6	L’architecture web sert à la surveillance collaborative de données de capteurs en temps réel.
+V0033	E	E6	L’application cartographie des données de simulateur de vol et de capteurs en temps réel.
+V0034	E	E5	WAI-ARIA sert ici à améliorer l’accessibilité du logiciel Fabasoft Folio.
+V0035	E	E6	Le titre présente un guide touristique multimodal sans indiquer de lien avec les tests d’accessibilité.
+V0036	E	E7	Le document est un manuel d’autoformation pour un examen de certification Microsoft.
+V0037	E	E1	Les services collaboratifs annoncés ciblent des réseaux de capteurs.
+V0038	E	E6	La méthode de conception d’interfaces web riches est présentée sans objectif lié à l’accessibilité.
+V0039	E	E1	Le développement d’interface vise la commande d’un instrument d’observation astronomique.
+V0040	E	E3	Le titre annonce des essais effectués par des utilisateurs de Google Reader pour étudier la complexité de l’application.
+V0041	G		L’étude cherche à repérer les difficultés rencontrées par les personnes aveugles dans les applications web riches, avec une méthode encore indéterminée.
+V0042	G		Le lien entre moteurs de recherche et accessibilité des applications web riches mérite d’être précisé au résumé.
+V0043	G		L’architecture vise explicitement l’évaluation de l’accessibilité web dans plusieurs environnements et pourrait exécuter les pages.
+V0044	E	E6	ColonyTrak est un outil web de gestion de modèles animaux expérimentaux.
+V0045	E	E6	OXPath est présenté comme un langage d’extraction de données d’applications web.
+V0046	E	E7	La notice qualifie le document de démonstration du langage OXPath.
+V0047	E	E6	L’architecture de modules concerne un atlas du cerveau.
+V0048	E	E6	Internet sert à diffuser des résultats d’essais sur des fils de ressort.
+V0049	E	E6	Le titre compare les fonctionnalités commerciales de sites de grands distributeurs.
+V0050	G		Les régions dynamiques WAI-ARIA sous HTML5 peuvent faire l’objet d’une évaluation à l’exécution.
+V0051	G		L’étude de l’accessibilité de composants web riches pourrait inclure des tests lors de leurs changements d’état.
+V0052	E	E6	L’interface Ajax donne accès à un réseau de capteurs destiné à la sécurité au travail.
+V0053	E	E6	La navigation évoquée est celle des connaissances en chimie et en biologie.
+V0054	E	E1	Le système cible le suivi des signes vitaux par réseau de capteurs en maison de retraite.
+V0055	E	E4	Le titre annonce un état des lieux de l’accessibilité des sites des administrations scolaires locales.
+V0056	E	E5	La ressource propose des patrons de conception universelle pour des applications web riches.
+V0057	E	E7	La notice qualifie le document de démonstration de WebMole.
+V0058	E	E6	Le titre présente une stratégie de modélisation des applications web riches sans objectif de test d’accessibilité.
+V0059	E	E6	Le système annoncé sert à concevoir l’agencement d’une usine de bateaux de plaisance.
+V0060	E	E6	L’application web concerne la gestion de ressources en eau.
+V0061	E	E7	Le titre indique explicitement qu’il s’agit d’un éditorial.
+V0062	E	E6	L’approche génère une API REST à partir d’une application web existante.
+V0063	G		La comparaison des problèmes d’accessibilité entre sites HTML5 et sites plus anciens peut comporter une méthode automatisée.
+V0064	E	E6	Le titre décrit une carte d’itinéraires de transport sur téléphone et tablette sans objectif de test d’accessibilité.
+V0065	E	E8	Le titre annonce une cartographie systématique des travaux sur les applications web riches.
+V0066	E	E7	Le type déclaré pour A4TV est un résumé étendu.
+V0067	G		Le titre annonce une démarche pour rendre accessibles les applications web riches, dont la vérification éventuelle reste à préciser.
+V0068	G		La réduction du coût de mise en œuvre d’ARIA pourrait s’appuyer sur un outil de vérification.
+V0069	E	E6	Le titre annonce une présentation par l’exemple du cadriciel Ext JS 6.
+V0070	E	E6	Le système d’aide à la décision concerne la gestion des congés du personnel.
+V0071	E	E6	L’analyse en ligne porte sur des données climatologiques géoréférencées.
+V0072	E	E6	Le système présenté est un moteur de recherche d’images doté d’une taxonomie bilingue.
+V0073	E	E5	Le chapitre traite de la mise en œuvre de HTML5 et d’ARIA pour rendre les sites de bibliothèques accessibles.
+V0074	E	E6	L’étude mesure l’effet d’une intervention de communication sur la participation des patients aux soins.
+V0075	E	E7	La notice décrit le document comme un tutoriel d’évaluation des applications web riches.
+V0076	E	E6	Les métriques d’accès entre pages portent sur la structure et les performances des sites.
+V0077	E	E6	Le travail étudie les métriques d’un service de catalogue de données d’observation de la Terre.
+V0078	E	E7	Le type déclaré pour la présentation de Lake Devo est un résumé étendu.
+V0079	E	E7	Le titre désigne les actes complets d’un congrès de santé.
+V0080	E	E10	Le titre de l’étude sur le service de réservation de billets est formulé en espagnol.
+V0081	E	E12	Le chapitre porte sur la place des recommandations d’accessibilité dans le processus de développement web.
+V0082	E	E6	La boîte à outils concerne l’ingénierie pétrolière.
+V0083	E	E4	Le travail mesure le taux de conformité WAI-ARIA d’un échantillon de sites populaires.
+V0084	G		Le titre évoque des actions et des réactions sur le web sans préciser leur application.
+V0085	E	E6	PTLBX est une boîte à outils de calcul pour l’industrie pétrolière et gazière.
+V0086	E	E5	L’ajout de signaux sonores vise à aider les utilisateurs déficients visuels dans des systèmes collaboratifs en ligne.
+V0087	E	E6	L’évaluation porte sur un système de téléconsultation de la condition physique.
+V0088	E	E6	L’étude porte sur des outils d’éducation thérapeutique destinés à des adultes atteints de mucoviscidose.
+V0089	G		Le titre traite d’accessibilité des contenus web dans un contexte d’inclusion et laisse ouverte la méthode employée.
+V0090	E	E6	Le système web sert à la gestion des pannes par les techniciens du gaz naturel.
+V0091	E	E6	Le sujet est un médicament utilisé pour soulager la douleur.
+V0092	E	E10	Le titre et le lieu de publication indiquent une publication en indonésien.
+V0093	E	E6	RIA désigne ici une application web riche destinée à simuler une chambre de combustion.
+V0094	G		L’adaptation d’applications web modulaires aux normes d’accessibilité pourrait intégrer une vérification automatisée.
+V0095	G		L’étude examine l’accessibilité des services publics web namibiens pour les personnes déficientes visuelles, avec une méthode encore indéterminée.
+V0096	E	E5	La table des matières sémantique vise à faciliter la lecture du web par lecteur d’écran.
+V0097	E	E8	Le titre indique une revue systématique de sites anatomiques de prélèvement de greffe osseuse.
+V0098	E	E6	Le procédé présenté sert à découvrir des ressources pédagogiques et à générer des paragraphes introductifs.
+V0099	G		La comparaison d’outils de test d’accessibilité sur des applications web riches pourrait inclure des tests interactifs.
+V0100	E	E6	Le titre concerne la conception d’un système d’examens scolaires en ligne.
+V0101	E	E5	La méthode annoncée sert à concevoir des contenus web accessibles pour une université.
+V0102	G		Le titre annonce une méthode de validation de l’accessibilité de pages web dynamiques.
+V0103	E	E4	L’étude évalue l’accessibilité d’un ensemble de sites de musées nationaux chinois.
+V0104	E	E6	L’analyse porte sur la publication scientifique dans les revues de l’université de Trakya.
+V0105	E	E4	Le titre annonce une évaluation de l’accessibilité des sites du gouvernement fédéral népalais.
+V0106	E	E10	Le titre et le lieu de publication indiquent une publication en ukrainien.
+V0107	E	E8	Le préprint annonce une synthèse de plus d’une décennie de travaux sur les tests d’applications web.
+V0108	E	E4	Le titre annonce un contrôle de conformité WCAG 2.0 appliqué à des sites éducatifs.
+V0109	E	E5	AChart est présenté comme un moyen de rendre les graphiques SVG accessibles.
+V0110	E	E5	CanDo est un portail destiné à faciliter la recherche d’emploi des personnes handicapées.
+V0111	E	E6	Le site sert à publier des informations sur l’utilisation des fonds d’un village.
+V0112	G		Le chapitre sur l’accessibilité d’interfaces intégrant l’IA pourrait décrire une méthode d’évaluation de ces interfaces.
+V0113	G		L’étude examine l’accessibilité d’outils de création de sites pour les personnes aveugles ou malvoyantes et ne précise pas sa méthode.
+V0114	E	E6	L’interaction avec le modèle de langue vise un exercice de restructuration cognitive en santé mentale.
+V0115	E	E5	L’étude examine l’usage de ChatGPT pour rendre l’information textuelle plus accessible aux lecteurs.
+V0116	E	E6	Le titre traite de solutions pour la couverture de santé des petites entreprises.
+V0117	E	E5	StorySpinner produit une narration des liens web pour aider à les consulter.
+V0118	E	E10	Le titre sur l’évaluation de l’accessibilité web est en finnois et provient d’un dépôt universitaire finlandais.
+V0119	G		Le travail sur les obstacles d’accessibilité d’un agent conversationnel web pourrait comprendre leur détection automatisée.
+V0120	E	E5	Le profil UML sert à modéliser des pages web accessibles au stade de la conception.
+V0121	E	E4	L’étude compare l’accessibilité des services web d’universités de deux régions.
+V0122	E	E4	Le titre annonce un état des lieux de l’accessibilité des sites de revues africaines en libre accès.
+V0123	E	E6	L’étude porte sur l’acquisition de bonnes habitudes chez des jeunes ayant une déficience intellectuelle.
+V0124	E	E5	L’alignement des modèles vise la génération d’interfaces web accessibles.
+V0125	G		L’évaluation empirique des stratégies de génération et de correction pourrait s’appuyer sur des vérifications automatisées des contenus web obtenus.
+V0126	E	E6	Le titre compare des technologies de développement frontend pour des sites simples.
+V0127	G		L’analyse sémantique de l’accessibilité d’interfaces web par de petits modèles pourrait porter sur des états observés à l’exécution.
+V0128	E	E8	Le titre annonce une synthèse des jeux de données associant des sons et des descriptions textuelles.
+V0129	E	E6	La comparaison des modèles concerne l’accès à l’information juridique.
+V0130	E	E5	Les assistants conversationnels sont intégrés aux générateurs de sites pour guider la conception accessible.
+V0131	E	E6	L’accès web désigne la possibilité de piloter une expérience de laboratoire à distance.
+V0132	E	E6	Le travail évalue un système web de traitement de documents pour des étudiants.
+V0133	E	E5	Le titre décrit le développement de sites de conseil adaptés aux étudiants aveugles ou malvoyants.
+V0134	E	E6	L’application vise l’enseignement interactif de la théorie des couleurs.
+V0135	E	E10	Le titre et le lieu de publication indiquent une publication en turc.
+V0136	G		L’emploi de modèles de langue pour améliorer l’accessibilité de projets logiciels pourrait inclure des tests sur des projets web.
+V0137	G		FeedA11y est nommé comme cadre d’évaluation du code web accessible généré par les modèles, avec une méthode de vérification à préciser.
+V0138	G		L’étude évalue l’utilité de ChatGPT pour concevoir une page accessible et pourrait vérifier la conformité à l’exécution.
+V0139	G		Les approches adaptatives concernent explicitement l’accessibilité des applications web et pourraient intégrer la détection des difficultés.
+V0140	E	E5	KAYA est une application d’aide à l’emploi destinée aux personnes handicapées aux Philippines.
+V0141	G		Le titre associe modèles de langue et accessibilité web sans préciser si ces modèles évaluent les interfaces.
+V0142	E	E5	Le titre présente des bonnes pratiques et des erreurs de mise en œuvre de WAI-ARIA.
+V0143	E	E5	Le titre présente un agent de correction du code dont le seul mécanisme de repérage annoncé est l’analyse statique.
+V0144	E	E4	L’étude applique l’outil WAVE pour mesurer l’accessibilité des sites de bibliothèques publiques néo-zélandaises.
+V0145	G		L’évaluation de la similarité sémantique des libellés d’interface web pourrait contribuer à des tests d’accessibilité.
+V0146	E	E5	Les modèles multimodaux servent à générer les textes de remplacement des images.
+V0147	E	E6	Le titre présente une boutique de plantes en ligne.
+V0148	E	E8	Le travail annoncé est une analyse bibliométrique des publications sur les modèles de langue et la conception de l’expérience utilisateur.
+V0149	E	E10	Le titre et le contexte de publication indiquent une étude en portugais.
+V0150	E	E8	Le titre annonce une revue systématique des outils d’évaluation de l’accessibilité web.
+V0151	E	E6	Le système utilise un modèle de langue pour l’analyse conversationnelle de données.
+V0152	E	E1	L’évaluation vise des jeux éducatifs générés par IA.
+V0153	E	E10	Le titre et le contexte de publication indiquent une étude en portugais.
+V0154	G		L’étude empirique des régressions d’accessibilité dans des applications React pourrait tester leur comportement à l’exécution.
+V0155	E	E6	Le travail étudie l’émergence et la représentation d’un concept dans la famille de modèles Pythia.
+V0156	G		Le titre du chapitre laisse ouverte la possibilité d’une évaluation de visualisations accessibles sur le web.
+V0157	E	E8	Le titre annonce une revue des techniques de génération, d’audit et de réparation d’interfaces web accessibles.
+V0158	E	E10	Le titre et le nom de la revue indiquent une publication en portugais.
+V0159	G		L’outil d’évaluation fondé sur un modèle de langue mobilise des critères d’accessibilité et pourrait les vérifier sur des interfaces web en cours d’usage.
+V0160	E	E5	AugmentAble vise à améliorer directement les pages en combinant augmentation du web et modèles de langue.
+V0161	G		L’étude annonce une évaluation automatisée de l’accessibilité sémantique du web dont le mode d’exécution reste à préciser.
+V0162	G		La validation automatisée des textes de remplacement pourrait être appliquée à des états d’interfaces web observés à l’exécution.
+V0163	E	E1	La cible annoncée est le document numérique au format EPUB.
+V0164	G		La comparaison des modes clair et sombre porte sur des états d’interface et pourrait couvrir des défauts d’accessibilité visuelle.
+V0165	G		Le cadre d’évaluation de l’accessibilité cognitive de contenus générés pourrait être utilisé sur des interfaces web.
+V0166	E	E6	L’application web sert à la gestion administrative du personnel universitaire.
+V0167	E	E5	L’étude examine la génération de textes de remplacement en fonction de leur contexte et de leur longueur.
+V0168	G		La détection automatisée des violations d’accessibilité de bandeaux de consentement pourrait tester leurs interactions.
+V0169	E	E6	Le web est utilisé pour commander un bras robotique à distance.
+V0170	G		L’évaluation de technologies d’assistance par un agent conversationnel pourrait inclure des scénarios d’usage sur le web.
+V0171	E	E6	L’outil automatise l’évaluation d’interventions numériques de santé publique.
+V0172	E	E5	L’outil annoncé utilise un modèle de langue pour améliorer le code de sites web.
+V0173	E	E5	La classification du niveau de langue sert à adapter des textes aux lecteurs.
+V0174	E	E7	Le type déclaré pour cette évaluation de la réparation automatisée est un poster.
+V0175	G		L’évaluation de l’accessibilité de ChatGPT pour des personnes dyslexiques laisse ouverte la méthode employée.
+V0176	G		La détection de violations d’accessibilité par des modèles dans un environnement de test pourrait s’exercer sur des pages web interactives.
+V0177	G		Le titre annonce l’automatisation de tests WCAG jusque-là manuels, dont certains peuvent nécessiter une interaction.
+V0178	E	E6	Les corrections automatisées au niveau du DOM visent les performances web.
+V0179	G		L’élargissement de la couverture des tests WCAG par une IA intégrée au navigateur pourrait reposer sur des interactions automatisées.
+V0180	G		L’analyse du lien entre densité fonctionnelle et obstacles d’accessibilité pourrait employer une méthode d’évaluation propre à l’étude.
+V0181	E	E4	Le titre annonce un bilan de la repérabilité, de l’accessibilité et des performances de sites de revues en libre accès.
+V0182	E	E8	Le titre annonce une revue de portée sur l’IA générative dans les services de réadaptation et de handicap.
+V0183	E	E5	La standardisation de l’arbre d’accessibilité vise le fonctionnement d’agents de lecture d’écran.
+V0184	E	E6	La mesure concerne la capacité d’agents d’IA à utiliser des applications web.
+V0185	E	E6	Le système est destiné à la gestion hospitalière et à l’aide à la décision clinique.
+V0186	E	E8	Le titre annonce une revue systématique de l’usage du protocole MCP dans les tests logiciels.
+V0187	E	E6	Le procédé de génération avec recherche documentaire vise la confidentialité des données et la réduction des hallucinations.
+V0188	E	E7	La notice désigne un dépôt de données, de code et d’analyses complémentaires.
+V0189	E	E5	L’approche vise à rendre des textes complexes plus faciles à lire par simplification automatique.
+V0190	G		La typologie des violations relevées sur des sites de mode pourrait reposer sur une méthode de détection originale.
+V0191	E	E6	L’étude porte sur l’émergence de concepts dans les réseaux neuronaux de Pythia et GPT-2.
+V0192	E	E7	Le type déclaré pour ce travail sur des agents de test d’accessibilité web est un poster.
+V0193	E	E6	Le titre présente l’architecture d’un assistant textuel et de son gestionnaire de dialogue.
+V0194	E	E12	L’étude porte sur les mécanismes de réglementation de l’accessibilité dans les marchés publics de logiciels.
+V0195	G		UWAT combine évaluation semi-automatisée et réparation de violations WCAG, avec des modalités d’interaction à vérifier au résumé.
+V0196	G		L’agent d’évaluation d’interfaces pourrait inclure des tests d’accessibilité web dans son application pédagogique.
+V0197	G		Le titre annonce des audits autonomes d’accessibilité cognitive par des modèles vision-langage, avec une cible et un mode d’interaction à préciser.
+V0198	E	E4	Le titre annonce un bilan de l’accessibilité et de la compatibilité de sites d’organismes indiens de recherche spatiale.
+V0199	E	E4	Le titre annonce un audit de conformité WCAG 2.1 de sites de bibliothèques universitaires kényanes.
+V0200	E	E4	L’étude compare l’accessibilité d’un ensemble de sites de ministères africains avant et après la pandémie.

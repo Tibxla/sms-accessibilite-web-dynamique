@@ -1,0 +1,87 @@
+{
+ "parRequete": {
+  "S1a": {
+   "requete": "accessibility AND (keyboard OR \"screen reader\") AND (detect OR detection OR crawler OR \"automated testing\") AND (web OR website)",
+   "total": 3,
+   "recuperes": 3,
+   "date": "2026-11-08T09:08:02.184Z"
+  },
+  "S1b": {
+   "requete": "accessibility AND (keyboard OR \"screen reader\") AND (\"model-based\" OR simulation OR simulating OR exploration) AND (web OR website)",
+   "total": 1,
+   "recuperes": 1,
+   "date": "2026-11-08T09:08:39.941Z"
+  },
+  "S1c": {
+   "requete": "accessibility AND (\"assistive technology\" OR WCAG) AND (detect OR detection OR crawler OR exploration) AND (web OR website)",
+   "total": 11,
+   "recuperes": 11,
+   "date": "2026-11-08T09:09:17.726Z"
+  },
+  "S1d": {
+   "requete": "(\"keyboard navigation\" OR \"keyboard users\") AND (detect OR crawler OR \"model-based\" OR simulation) AND (web OR website)",
+   "total": 0,
+   "recuperes": 0,
+   "date": "2026-11-08T09:09:37.531Z"
+  },
+  "S2a": {
+   "requete": "(\"accessibility testing\" OR \"accessibility evaluation\" OR \"accessibility issues\") AND (crawler OR crawling OR runtime OR \"single page\") AND (web OR website)",
+   "total": 3,
+   "recuperes": 3,
+   "date": "2026-11-08T09:10:15.466Z"
+  },
+  "S2b": {
+   "requete": "(\"accessibility failures\" OR \"accessibility barriers\" OR \"accessibility problems\" OR \"accessibility violations\") AND (crawler OR crawling OR runtime) AND web",
+   "total": 0,
+   "recuperes": 0,
+   "date": "2026-11-08T09:10:35.257Z"
+  },
+  "S2c": {
+   "requete": "(\"accessibility testing\" OR \"accessibility evaluation\" OR \"accessibility issues\") AND (\"dynamic content\" OR \"user interaction\" OR agents OR \"model-based\") AND web",
+   "total": 6,
+   "recuperes": 6,
+   "date": "2026-11-08T09:11:13.265Z"
+  },
+  "S2d": {
+   "requete": "(\"accessibility failures\" OR \"accessibility barriers\" OR \"accessibility problems\" OR \"accessibility violations\") AND (\"dynamic content\" OR \"user interaction\" OR agents OR \"model-based\") AND web",
+   "total": 4,
+   "recuperes": 4,
+   "date": "2026-11-08T09:11:51.046Z"
+  },
+  "S2e": {
+   "requete": "(\"accessibility testing\" OR \"accessibility evaluation\" OR \"accessibility issues\") AND (exploration OR \"website states\" OR \"dynamic analysis\" OR \"navigation model\") AND web",
+   "total": 2,
+   "recuperes": 2,
+   "date": "2026-11-08T09:12:28.791Z"
+  }
+ },
+ "union": 26,
+ "articles": {
+  "S2561326X23004419": "Parkinson Disease Recognition Using a Gamified Website: Machine Learning Development and Usability Study",
+  "S1071581913001006": "Coping tactics employed by visually disabled users on the web",
+  "S1571066109000863": "Bridging the Web Accessibility Divide",
+  "S1570826826000132": "Beyond the DOM: Visual-first web accessibility auditing using vision–language models and semantically-grounded reports",
+  "S0741905825000202": "Implementing digital inclusion for Students with Disabilities at the University of Nairobi Library: a practical case study",
+  "S0920548917302775": "Support resource based on standards for accessible e-Government transactional services",
+  "S1571066106002477": "Web Accessibility Evaluation Tools: A Survey and Some Improvements",
+  "B9780443336775000088": "Chapter 4: Accessibility and the real world",
+  "S0272494426002689": "Perceptual and emotional responses to home built environments among preschool children with physical mobility impairments: A scoping review",
+  "S1877042815036939": "Methods and Techniques of Adaptive Web Accessibility for the Blind and Visually Impaired",
+  "S2561760524001014": "Exploring the Landscape of Standards and Guidelines in AgeTech Design and Development: Scoping Review and Thematic Analysis",
+  "S2405896324021633": "Development of Assistive Technology Using Gametherapy for Congenital Clubfoot Treatment",
+  "S0531513105009477": "CareerConnect®—An interactive web-based tool for job seekers with visual disabilities",
+  "S1071581925000291": "Optimising web accessibility evaluation: Population sourcing methods for web accessibility evaluation",
+  "S1066224317000545": "An optimal sampling method for web accessibility quantitative metric and its online extension",
+  "S0920548916300216": "Social4all: Definition of specific adaptations in Web applications to improve accessibility",
+  "S0747717110001380": "Providing RIA user interfaces with accessibility properties",
+  "S1877050915030975": "Preliminary Web Accessibility Evaluation Method through the Identification of Critical Items with the Participation of Visually Impaired Users",
+  "S1071581919301181": "Unobtrusive arousal detection on the web using pupillary response",
+  "S2214140525000246": "Exploring travel behaviour using a gamified web-based application “Catch the Bus©”",
+  "S1877050915031051": "WebHelpDyslexia: A Browser Extension to Adapt Web Content for People with Dyslexia",
+  "S0920548925000844": "Artificial intelligence in web accessibility: A systematic mapping study",
+  "S019739752400273X": "Advancing agricultural diversification within rural regions: The dynamic role of interregional rural-rural migration",
+  "S1071581918304956": "Evaluation of two virtual cursors for assisting web access to people with motor impairments",
+  "S0263277223000041": "Exploration of a Web-based accessibility tool for public facilities",
+  "S2352711024002395": "FAIR-MAST: A fusion device data management system"
+ }
+}

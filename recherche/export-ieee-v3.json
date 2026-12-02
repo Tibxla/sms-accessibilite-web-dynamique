@@ -1,0 +1,387 @@
+{
+ "base": "ieee",
+ "date": "2026-11-23T17:12:22.024Z",
+ "branches": {
+  "V3-C1": {
+   "requete": "((\"All Metadata\":accessibility OR \"All Metadata\":a11y OR \"All Metadata\":WCAG OR \"All Metadata\":\"keyboard users\" OR \"All Metadata\":\"keyboard navigation\") AND (\"All Metadata\":keyboard OR \"All Metadata\":\"screen reader\" OR \"All Metadata\":\"screen readers\" OR \"All Metadata\":\"assistive technology\" OR \"All Metadata\":\"assistive technologies\") AND (\"All Metadata\":\"acceptance test\" OR \"All Metadata\":\"acceptance tests\" OR \"All Metadata\":\"acceptance testing\" OR \"All Metadata\":\"automated verification\" OR \"All Metadata\":\"automatic verification\") AND (\"All Metadata\":web OR \"All Metadata\":website OR \"All Metadata\":websites OR \"All Metadata\":\"web page\" OR \"All Metadata\":\"web pages\" OR \"All Metadata\":\"web application\" OR \"All Metadata\":\"web applications\" OR \"All Metadata\":\"web apps\" OR \"All Metadata\":\"web interface\" OR \"All Metadata\":\"web interfaces\" OR \"All Metadata\":\"web UI\" OR \"All Metadata\":\"web-based\"))",
+   "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?newsearch=true&queryText=%28%28%22All+Metadata%22%3Aaccessibility+OR+%22All+Metadata%22%3Aa11y+OR+%22All+Metadata%22%3AWCAG+OR+%22All+Metadata%22%3A%22keyboard+users%22+OR+%22All+Metadata%22%3A%22keyboard+navigation%22%29+AND+%28%22All+Metadata%22%3Akeyboard+OR+%22All+Metadata%22%3A%22screen+reader%22+OR+%22All+Metadata%22%3A%22screen+readers%22+OR+%22All+Metadata%22%3A%22assistive+technology%22+OR+%22All+Metadata%22%3A%22assistive+technologies%22%29+AND+%28%22All+Metadata%22%3A%22acceptance+test%22+OR+%22All+Metadata%22%3A%22acceptance+tests%22+OR+%22All+Metadata%22%3A%22acceptance+testing%22+OR+%22All+Metadata%22%3A%22automated+verification%22+OR+%22All+Metadata%22%3A%22automatic+verification%22%29+AND+%28%22All+Metadata%22%3Aweb+OR+%22All+Metadata%22%3Awebsite+OR+%22All+Metadata%22%3Awebsites+OR+%22All+Metadata%22%3A%22web+page%22+OR+%22All+Metadata%22%3A%22web+pages%22+OR+%22All+Metadata%22%3A%22web+application%22+OR+%22All+Metadata%22%3A%22web+applications%22+OR+%22All+Metadata%22%3A%22web+apps%22+OR+%22All+Metadata%22%3A%22web+interface%22+OR+%22All+Metadata%22%3A%22web+interfaces%22+OR+%22All+Metadata%22%3A%22web+UI%22+OR+%22All+Metadata%22%3A%22web-based%22%29%29&rowsPerPage=50",
+   "total": 2,
+   "exportees": 2,
+   "date": "2026-11-23T17:12:31.637Z"
+  },
+  "V3-C2": {
+   "requete": "((\"All Metadata\":\"accessibility issues\" OR \"All Metadata\":\"accessibility failures\" OR \"All Metadata\":\"accessibility barriers\" OR \"All Metadata\":\"accessibility testing\" OR \"All Metadata\":\"accessibility evaluation\" OR \"All Metadata\":\"accessibility problems\" OR \"All Metadata\":\"accessibility violations\") AND (\"All Metadata\":\"rich internet application\" OR \"All Metadata\":\"rich internet applications\" OR \"All Metadata\":RIA OR \"All Metadata\":RIAs OR \"All Metadata\":Ajax OR \"All Metadata\":\"WAI-ARIA\" OR \"All Metadata\":\"acceptance test\" OR \"All Metadata\":\"acceptance tests\" OR \"All Metadata\":\"acceptance testing\" OR \"All Metadata\":LLM OR \"All Metadata\":LLMs OR \"All Metadata\":\"language model\" OR \"All Metadata\":\"language models\") AND (\"All Metadata\":web OR \"All Metadata\":website OR \"All Metadata\":websites OR \"All Metadata\":\"web page\" OR \"All Metadata\":\"web pages\" OR \"All Metadata\":\"web application\" OR \"All Metadata\":\"web applications\" OR \"All Metadata\":\"web apps\" OR \"All Metadata\":\"web interface\" OR \"All Metadata\":\"web interfaces\" OR \"All Metadata\":\"web UI\" OR \"All Metadata\":\"web-based\"))",
+   "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?newsearch=true&queryText=%28%28%22All+Metadata%22%3A%22accessibility+issues%22+OR+%22All+Metadata%22%3A%22accessibility+failures%22+OR+%22All+Metadata%22%3A%22accessibility+barriers%22+OR+%22All+Metadata%22%3A%22accessibility+testing%22+OR+%22All+Metadata%22%3A%22accessibility+evaluation%22+OR+%22All+Metadata%22%3A%22accessibility+problems%22+OR+%22All+Metadata%22%3A%22accessibility+violations%22%29+AND+%28%22All+Metadata%22%3A%22rich+internet+application%22+OR+%22All+Metadata%22%3A%22rich+internet+applications%22+OR+%22All+Metadata%22%3ARIA+OR+%22All+Metadata%22%3ARIAs+OR+%22All+Metadata%22%3AAjax+OR+%22All+Metadata%22%3A%22WAI-ARIA%22+OR+%22All+Metadata%22%3A%22acceptance+test%22+OR+%22All+Metadata%22%3A%22acceptance+tests%22+OR+%22All+Metadata%22%3A%22acceptance+testing%22+OR+%22All+Metadata%22%3ALLM+OR+%22All+Metadata%22%3ALLMs+OR+%22All+Metadata%22%3A%22language+model%22+OR+%22All+Metadata%22%3A%22language+models%22%29+AND+%28%22All+Metadata%22%3Aweb+OR+%22All+Metadata%22%3Awebsite+OR+%22All+Metadata%22%3Awebsites+OR+%22All+Metadata%22%3A%22web+page%22+OR+%22All+Metadata%22%3A%22web+pages%22+OR+%22All+Metadata%22%3A%22web+application%22+OR+%22All+Metadata%22%3A%22web+applications%22+OR+%22All+Metadata%22%3A%22web+apps%22+OR+%22All+Metadata%22%3A%22web+interface%22+OR+%22All+Metadata%22%3A%22web+interfaces%22+OR+%22All+Metadata%22%3A%22web+UI%22+OR+%22All+Metadata%22%3A%22web-based%22%29%29&rowsPerPage=50",
+   "total": 15,
+   "exportees": 15,
+   "date": "2026-11-23T17:12:39.137Z"
+  },
+  "V3-C3": {
+   "requete": "((\"All Metadata\":accessibility OR \"All Metadata\":a11y OR \"All Metadata\":WCAG OR \"All Metadata\":\"keyboard users\" OR \"All Metadata\":\"keyboard navigation\") AND (\"All Metadata\":\"rich internet application\" OR \"All Metadata\":\"rich internet applications\" OR \"All Metadata\":RIA OR \"All Metadata\":RIAs OR \"All Metadata\":Ajax OR \"All Metadata\":\"WAI-ARIA\") AND (\"All Metadata\":evaluate OR \"All Metadata\":evaluating OR \"All Metadata\":evaluation OR \"All Metadata\":test OR \"All Metadata\":tests OR \"All Metadata\":testing OR \"All Metadata\":validate OR \"All Metadata\":validating OR \"All Metadata\":validation OR \"All Metadata\":verify OR \"All Metadata\":verifying OR \"All Metadata\":verification) AND (\"All Metadata\":web OR \"All Metadata\":website OR \"All Metadata\":websites OR \"All Metadata\":\"web page\" OR \"All Metadata\":\"web pages\" OR \"All Metadata\":\"web application\" OR \"All Metadata\":\"web applications\" OR \"All Metadata\":\"web apps\" OR \"All Metadata\":\"web interface\" OR \"All Metadata\":\"web interfaces\" OR \"All Metadata\":\"web UI\" OR \"All Metadata\":\"web-based\"))",
+   "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?newsearch=true&queryText=%28%28%22All+Metadata%22%3Aaccessibility+OR+%22All+Metadata%22%3Aa11y+OR+%22All+Metadata%22%3AWCAG+OR+%22All+Metadata%22%3A%22keyboard+users%22+OR+%22All+Metadata%22%3A%22keyboard+navigation%22%29+AND+%28%22All+Metadata%22%3A%22rich+internet+application%22+OR+%22All+Metadata%22%3A%22rich+internet+applications%22+OR+%22All+Metadata%22%3ARIA+OR+%22All+Metadata%22%3ARIAs+OR+%22All+Metadata%22%3AAjax+OR+%22All+Metadata%22%3A%22WAI-ARIA%22%29+AND+%28%22All+Metadata%22%3Aevaluate+OR+%22All+Metadata%22%3Aevaluating+OR+%22All+Metadata%22%3Aevaluation+OR+%22All+Metadata%22%3Atest+OR+%22All+Metadata%22%3Atests+OR+%22All+Metadata%22%3Atesting+OR+%22All+Metadata%22%3Avalidate+OR+%22All+Metadata%22%3Avalidating+OR+%22All+Metadata%22%3Avalidation+OR+%22All+Metadata%22%3Averify+OR+%22All+Metadata%22%3Averifying+OR+%22All+Metadata%22%3Averification%29+AND+%28%22All+Metadata%22%3Aweb+OR+%22All+Metadata%22%3Awebsite+OR+%22All+Metadata%22%3Awebsites+OR+%22All+Metadata%22%3A%22web+page%22+OR+%22All+Metadata%22%3A%22web+pages%22+OR+%22All+Metadata%22%3A%22web+application%22+OR+%22All+Metadata%22%3A%22web+applications%22+OR+%22All+Metadata%22%3A%22web+apps%22+OR+%22All+Metadata%22%3A%22web+interface%22+OR+%22All+Metadata%22%3A%22web+interfaces%22+OR+%22All+Metadata%22%3A%22web+UI%22+OR+%22All+Metadata%22%3A%22web-based%22%29%29&rowsPerPage=50",
+   "total": 10,
+   "exportees": 10,
+   "date": "2026-11-23T17:12:46.481Z"
+  },
+  "V3-C5": {
+   "requete": "((\"All Metadata\":WCAG) AND (\"All Metadata\":LLM OR \"All Metadata\":LLMs OR \"All Metadata\":\"language model\" OR \"All Metadata\":\"language models\") AND (\"All Metadata\":evaluate OR \"All Metadata\":evaluating OR \"All Metadata\":evaluation OR \"All Metadata\":test OR \"All Metadata\":tests OR \"All Metadata\":testing OR \"All Metadata\":validate OR \"All Metadata\":validating OR \"All Metadata\":validation OR \"All Metadata\":verify OR \"All Metadata\":verifying OR \"All Metadata\":verification) AND (\"All Metadata\":web OR \"All Metadata\":website OR \"All Metadata\":websites OR \"All Metadata\":\"web page\" OR \"All Metadata\":\"web pages\" OR \"All Metadata\":\"web application\" OR \"All Metadata\":\"web applications\" OR \"All Metadata\":\"web apps\" OR \"All Metadata\":\"web interface\" OR \"All Metadata\":\"web interfaces\" OR \"All Metadata\":\"web UI\" OR \"All Metadata\":\"web-based\"))",
+   "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?newsearch=true&queryText=%28%28%22All+Metadata%22%3AWCAG%29+AND+%28%22All+Metadata%22%3ALLM+OR+%22All+Metadata%22%3ALLMs+OR+%22All+Metadata%22%3A%22language+model%22+OR+%22All+Metadata%22%3A%22language+models%22%29+AND+%28%22All+Metadata%22%3Aevaluate+OR+%22All+Metadata%22%3Aevaluating+OR+%22All+Metadata%22%3Aevaluation+OR+%22All+Metadata%22%3Atest+OR+%22All+Metadata%22%3Atests+OR+%22All+Metadata%22%3Atesting+OR+%22All+Metadata%22%3Avalidate+OR+%22All+Metadata%22%3Avalidating+OR+%22All+Metadata%22%3Avalidation+OR+%22All+Metadata%22%3Averify+OR+%22All+Metadata%22%3Averifying+OR+%22All+Metadata%22%3Averification%29+AND+%28%22All+Metadata%22%3Aweb+OR+%22All+Metadata%22%3Awebsite+OR+%22All+Metadata%22%3Awebsites+OR+%22All+Metadata%22%3A%22web+page%22+OR+%22All+Metadata%22%3A%22web+pages%22+OR+%22All+Metadata%22%3A%22web+application%22+OR+%22All+Metadata%22%3A%22web+applications%22+OR+%22All+Metadata%22%3A%22web+apps%22+OR+%22All+Metadata%22%3A%22web+interface%22+OR+%22All+Metadata%22%3A%22web+interfaces%22+OR+%22All+Metadata%22%3A%22web+UI%22+OR+%22All+Metadata%22%3A%22web-based%22%29%29&rowsPerPage=50",
+   "total": 12,
+   "exportees": 12,
+   "date": "2026-11-23T17:12:53.918Z"
+  }
+ },
+ "notices": [
+  {
+   "doi": "10.1109/ICCS62594.2024.10795846",
+   "titre": "CanDo: A Web-Based Job Portal for Jobseekers and Freelancers with Disabilities",
+   "annee": "2024",
+   "lieu": "2024 4th International Conference on Computer Systems (ICCS)",
+   "type": "IEEE Conferences",
+   "ieee": "10795846",
+   "branche": "C1"
+  },
+  {
+   "doi": "10.1109/IEEESTD.2010.5733835",
+   "titre": "ISO/IEC/IEEE International Standard - Systems and software engineering -- Vocabulary",
+   "annee": "2010",
+   "lieu": "ISO/IEC/IEEE 24765:2010(E)",
+   "type": "IEEE Standards",
+   "ieee": "5733835",
+   "branche": "C1"
+  },
+  {
+   "doi": "10.1109/NWeSP.2011.6088201",
+   "titre": "Accessibility evaluation of websites using screen reader",
+   "annee": "2011",
+   "lieu": "2011 7th International Conference on Next Generation Web Services Practices",
+   "type": "IEEE Conferences",
+   "ieee": "6088201",
+   "branche": "C2"
+  },
+  {
+   "doi": "10.1109/ICITDA68167.2025.11332348",
+   "titre": "Web Accessibility Evaluation in the AI Era: A Systematic Review on Conventional Tools and the Emerging Use of Large Language Models (LLMs)",
+   "annee": "2025",
+   "lieu": "2025 10th International Conference on Information Technology and Digital Application (ICITDA)",
+   "type": "IEEE Conferences",
+   "ieee": "11332348",
+   "branche": "C2"
+  },
+  {
+   "doi": "10.23919/MIPRO52101.2021.9596750",
+   "titre": "Adapting Modularized Web Applications to Web Accessibility Standards",
+   "annee": "2021",
+   "lieu": "2021 44th International Convention on Information, Communication and Electronic Technology (MIPRO)",
+   "type": "IEEE Conferences",
+   "ieee": "9596750",
+   "branche": "C2"
+  },
+  {
+   "doi": "10.1109/TLA.2025.11231224",
+   "titre": "Accessible Web Content Generation Using LLMs: An Empirical Study on Prompting Strategies and Template-Guided Remediation",
+   "annee": "2025",
+   "lieu": "IEEE Latin America Transactions",
+   "type": "IEEE Journals",
+   "ieee": "11231224",
+   "branche": "C2"
+  },
+  {
+   "doi": "10.1109/CCNC51664.2024.10454680",
+   "titre": "On the Interaction with Large Language Models for Web Accessibility: Implications and Challenges",
+   "annee": "2024",
+   "lieu": "2024 IEEE 21st Consumer Communications & Networking Conference (CCNC)",
+   "type": "IEEE Conferences",
+   "ieee": "10454680",
+   "branche": "C2"
+  },
+  {
+   "doi": "10.1109/IDE66625.2025.00015",
+   "titre": "A Prototype VS Code Extension to Improve Web Accessible Development",
+   "annee": "2025",
+   "lieu": "2025 IEEE/ACM Second IDE Workshop (IDE)",
+   "type": "IEEE Conferences",
+   "ieee": "11052691",
+   "branche": "C2"
+  },
+  {
+   "doi": "10.1109/ACCESS.2026.3746507",
+   "titre": "Detecting Privacy and Accessibility Violations in Cookie Consent Banners: A Compliance-Aware RAG Framework Evaluated on Saudi Government-Affiliated Websites",
+   "annee": "2026",
+   "lieu": "IEEE Access",
+   "type": "IEEE Journals",
+   "ieee": "11749518",
+   "branche": "C2"
+  },
+  {
+   "doi": "10.1109/ISSREW67781.2025.00067",
+   "titre": "Designing for Inclusion: Human-Centered Multi-Agent Accessibility Repair in Modern Web Applications",
+   "annee": "2025",
+   "lieu": "2025 IEEE 36th International Symposium on Software Reliability Engineering Workshops (ISSREW)",
+   "type": "IEEE Conferences",
+   "ieee": "11262470",
+   "branche": "C2"
+  },
+  {
+   "doi": "10.1109/ICWR69602.2026.11513356",
+   "titre": "OffRAG-HM: Offline Retrieval-Augmented Generation with Hallucination Mitigation: Enhancing Privacy and Reliability in Restricted Environments",
+   "annee": "2026",
+   "lieu": "2026 12th International Conference on Web Research (ICWR)",
+   "type": "IEEE Conferences",
+   "ieee": "11513356",
+   "branche": "C2"
+  },
+  {
+   "doi": "10.1109/SITA67914.2025.11273744",
+   "titre": "The Evolving Role of Large Language Models in UX Design: A Bibliometric Analysis Study",
+   "annee": "2025",
+   "lieu": "2025 International Conference on Intelligent Systems: Theories and Applications (SITA)",
+   "type": "IEEE Conferences",
+   "ieee": "11273744",
+   "branche": "C2"
+  },
+  {
+   "doi": "10.1109/ETNCC63262.2024.10767564",
+   "titre": "StorySpinner: AI Based Technique to Narrate the Web Links",
+   "annee": "2024",
+   "lieu": "2024 International Conference on Emerging Trends in Networks and Computer Communications (ETNCC)",
+   "type": "IEEE Conferences",
+   "ieee": "10767564",
+   "branche": "C2"
+  },
+  {
+   "doi": "10.1109/ICSE55347.2025.00043",
+   "titre": "Automated Generation of Accessibility Test Reports from Recorded User Transcripts",
+   "annee": "2025",
+   "lieu": "2025 IEEE/ACM 47th International Conference on Software Engineering (ICSE)",
+   "type": "IEEE Conferences",
+   "ieee": "11029798",
+   "branche": "C2"
+  },
+  {
+   "doi": "10.1109/CISIT70267.2026.11779449",
+   "titre": "Evaluating the Effectiveness of AI Models in Detecting Digital Accessibility Violations: An Experiment in a Standardized Test Environment",
+   "annee": "2026",
+   "lieu": "2026 4th Conference on Intelligent Systems and Information Technologies. Cybersecurity in the Age of AI: Emerging Threats and Strategic Opportunities (CISIT)",
+   "type": "IEEE Conferences",
+   "ieee": "11779449",
+   "branche": "C2"
+  },
+  {
+   "doi": "10.1109/i-PACT65952.2025.11308040",
+   "titre": "Comparative Study of GPT-3.5 16K Turbo and GPT-4o for Legal Information Accessibility",
+   "annee": "2025",
+   "lieu": "2025 Innovations in Power and Advanced Computing Technologies (i-PACT)",
+   "type": "IEEE Conferences",
+   "ieee": "11308040",
+   "branche": "C2"
+  },
+  {
+   "doi": "10.1109/ACCESS.2025.3534621",
+   "titre": "Audio-Language Datasets of Scenes and Events: A Survey",
+   "annee": "2025",
+   "lieu": "IEEE Access",
+   "type": "IEEE Journals",
+   "ieee": "10854210",
+   "branche": "C2"
+  },
+  {
+   "doi": "10.23919/MIPRO52101.2021.9596750",
+   "titre": "Adapting Modularized Web Applications to Web Accessibility Standards",
+   "annee": "2021",
+   "lieu": "2021 44th International Convention on Information, Communication and Electronic Technology (MIPRO)",
+   "type": "IEEE Conferences",
+   "ieee": "9596750",
+   "branche": "C3"
+  },
+  {
+   "doi": "10.1109/TIC68483.2026.11702844",
+   "titre": "An Automated Framework for Proactive Accessibility Compliance in Enterprise Systems: Integrating AI-Augmented Testing, WAI-ARIA Patterns, and CI/CD Pipelines",
+   "annee": "2026",
+   "lieu": "2026 Technology and Innovation Conference (TIC)",
+   "type": "IEEE Conferences",
+   "ieee": "11702844",
+   "branche": "C3"
+  },
+  {
+   "doi": "10.1109/NWeSP.2011.6088201",
+   "titre": "Accessibility evaluation of websites using screen reader",
+   "annee": "2011",
+   "lieu": "2011 7th International Conference on Next Generation Web Services Practices",
+   "type": "IEEE Conferences",
+   "ieee": "6088201",
+   "branche": "C3"
+  },
+  {
+   "doi": "10.1109/APSCC.2008.197",
+   "titre": "Development of a Novel Bidirectional Control Telecare System over a Wireless Sensor Network and the Internet",
+   "annee": "2008",
+   "lieu": "2008 IEEE Asia-Pacific Services Computing Conference",
+   "type": "IEEE Conferences",
+   "ieee": "4780792",
+   "branche": "C3"
+  },
+  {
+   "doi": "10.1109/ICAIDES67265.2025.11402938",
+   "titre": "Development and Evaluation of a Web-Based Document Processing System for Students of Cavite State University",
+   "annee": "2025",
+   "lieu": "2025 International Conference on Applied Artificial Intelligence, Data Engineering and Sciences (ICAIDES)",
+   "type": "IEEE Conferences",
+   "ieee": "11402938",
+   "branche": "C3"
+  },
+  {
+   "doi": "10.1109/ICCTICT.2016.7514578",
+   "titre": "Inter-page access metrics for web site structure and performance",
+   "annee": "2016",
+   "lieu": "2016 International Conference on Computational Techniques in Information and Communication Technologies (ICCTICT)",
+   "type": "IEEE Conferences",
+   "ieee": "7514578",
+   "branche": "C3"
+  },
+  {
+   "doi": "10.1109/ICWE.2008.24",
+   "titre": "Crawling AJAX by Inferring User Interface State Changes",
+   "annee": "2008",
+   "lieu": "2008 Eighth International Conference on Web Engineering",
+   "type": "IEEE Conferences",
+   "ieee": "4577876",
+   "branche": "C3"
+  },
+  {
+   "doi": "10.1109/AccessViz64636.2024.00006",
+   "titre": "Accessible SVG Charts with AChart",
+   "annee": "2024",
+   "lieu": "2024 1st Workshop on Accessible Data Visualization (AccessViz)",
+   "type": "IEEE Conferences",
+   "ieee": "10747559",
+   "branche": "C3"
+  },
+  {
+   "doi": "10.1109/SIIE.2017.8259677",
+   "titre": "Sound chat: Implementation of sound awareness elements for visually impaired users in web-based cooperative systems",
+   "annee": "2017",
+   "lieu": "2017 International Symposium on Computers in Education (SIIE)",
+   "type": "IEEE Conferences",
+   "ieee": "8259677",
+   "branche": "C3"
+  },
+  {
+   "doi": "10.1109/ISWCS.2008.4726035",
+   "titre": "Mobile video Ajax technology for time-directional quick access",
+   "annee": "2008",
+   "lieu": "2008 IEEE International Symposium on Wireless Communication Systems",
+   "type": "IEEE Conferences",
+   "ieee": "4726035",
+   "branche": "C3"
+  },
+  {
+   "doi": "10.1109/ICITDA68167.2025.11332348",
+   "titre": "Web Accessibility Evaluation in the AI Era: A Systematic Review on Conventional Tools and the Emerging Use of Large Language Models (LLMs)",
+   "annee": "2025",
+   "lieu": "2025 10th International Conference on Information Technology and Digital Application (ICITDA)",
+   "type": "IEEE Conferences",
+   "ieee": "11332348",
+   "branche": "C5"
+  },
+  {
+   "doi": "10.1109/COMPSAC69091.2026.00262",
+   "titre": "Expanding WCAG Success Criteria Testing Coverage with Browser-Native AI",
+   "annee": "2026",
+   "lieu": "2026 IEEE 50th Annual Computers, Software, and Applications Conference (COMPSAC)",
+   "type": "IEEE Conferences",
+   "ieee": "11645535",
+   "branche": "C5"
+  },
+  {
+   "doi": "10.1109/ACCESS.2024.3406688",
+   "titre": "UML Profile to Model Accessible Web Pages",
+   "annee": "2024",
+   "lieu": "IEEE Access",
+   "type": "IEEE Journals",
+   "ieee": "10540443",
+   "branche": "C5"
+  },
+  {
+   "doi": "10.1109/ProComm61427.2024.00030",
+   "titre": "Examining the Accessibility of Generative AI Website Builder Tools for Blind and Low Vision Users: 21 Best Practices for Designers and Developers",
+   "annee": "2024",
+   "lieu": "2024 IEEE International Professional Communication Conference (ProComm)",
+   "type": "IEEE Conferences",
+   "ieee": "10609588",
+   "branche": "C5"
+  },
+  {
+   "doi": "10.1109/ACCESS.2026.3746507",
+   "titre": "Detecting Privacy and Accessibility Violations in Cookie Consent Banners: A Compliance-Aware RAG Framework Evaluated on Saudi Government-Affiliated Websites",
+   "annee": "2026",
+   "lieu": "IEEE Access",
+   "type": "IEEE Journals",
+   "ieee": "11749518",
+   "branche": "C5"
+  },
+  {
+   "doi": "10.1109/CISIT70267.2026.11779449",
+   "titre": "Evaluating the Effectiveness of AI Models in Detecting Digital Accessibility Violations: An Experiment in a Standardized Test Environment",
+   "annee": "2026",
+   "lieu": "2026 4th Conference on Intelligent Systems and Information Technologies. Cybersecurity in the Age of AI: Emerging Threats and Strategic Opportunities (CISIT)",
+   "type": "IEEE Conferences",
+   "ieee": "11779449",
+   "branche": "C5"
+  },
+  {
+   "doi": "10.1109/IDE66625.2025.00015",
+   "titre": "A Prototype VS Code Extension to Improve Web Accessible Development",
+   "annee": "2025",
+   "lieu": "2025 IEEE/ACM Second IDE Workshop (IDE)",
+   "type": "IEEE Conferences",
+   "ieee": "11052691",
+   "branche": "C5"
+  },
+  {
+   "doi": "10.1109/ISSREW67781.2025.00067",
+   "titre": "Designing for Inclusion: Human-Centered Multi-Agent Accessibility Repair in Modern Web Applications",
+   "annee": "2025",
+   "lieu": "2025 IEEE 36th International Symposium on Software Reliability Engineering Workshops (ISSREW)",
+   "type": "IEEE Conferences",
+   "ieee": "11262470",
+   "branche": "C5"
+  },
+  {
+   "doi": "",
+   "titre": "MCP-based AI coding agent Integrating Static Analysis for Web Accessibility Error Correction",
+   "annee": "2025",
+   "lieu": "2025 TRON Symposium (TRONSHOW)",
+   "type": "IEEE Conferences",
+   "ieee": "11338660",
+   "branche": "C5"
+  },
+  {
+   "doi": "10.1109/eIT68936.2026.11670366",
+   "titre": "Accessibility Compliance of AI-Generated UI Components - An Empirical Study With Architectural Implications",
+   "annee": "2026",
+   "lieu": "2026 IEEE International Conference on Electro Information Technology (eIT)",
+   "type": "IEEE Conferences",
+   "ieee": "11670366",
+   "branche": "C5"
+  },
+  {
+   "doi": "10.1109/STC-CSIT.2018.8526691",
+   "titre": "The Content Web-Accessibility of Information and Technology Support in a Complex System of Educational and Social Inclusion",
+   "annee": "2018",
+   "lieu": "2018 IEEE 13th International Scientific and Technical Conference on Computer Sciences and Information Technologies (CSIT)",
+   "type": "IEEE Conferences",
+   "ieee": "8526691",
+   "branche": "C5"
+  },
+  {
+   "doi": "10.1109/ICoSEIT67010.2025.11290877",
+   "titre": "KAYA: AI-Powered Employment App for Filipinos with Disabilities",
+   "annee": "2025",
+   "lieu": "2025 3rd International Conference on Software Engineering and Information Technology (ICoSEIT)",
+   "type": "IEEE Conferences",
+   "ieee": "11290877",
+   "branche": "C5"
+  }
+ ]
+}

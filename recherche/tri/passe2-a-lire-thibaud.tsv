@@ -1,0 +1,38 @@
+id	annee	titre	lieu	lien	pourquoi	decision (G/E)	critere
+E0001		An optimal sampling method for web accessibility quantitative metric and its online extension			aucun résumé disponible		
+E0002		Beyond the DOM: Visual-first web accessibility auditing using vision–language models and semantically-grounded reports			aucun résumé disponible		
+E0003		Chapter 4: Accessibility and the real world			aucun résumé disponible		
+E0004		Coping tactics employed by visually disabled users on the web			aucun résumé disponible		
+E0007		Support resource based on standards for accessible e-Government transactional services			aucun résumé disponible		
+E0017	2002	Web Development Tools and Accessibility	Apress eBooks	https://doi.org/10.1007/978-1-4302-1116-7_9	résumé Springer non libre		
+E0023	2004	Toward User-Centered, Scenario-Based Planning and Evaluation Tools	Lecture notes in computer science	https://doi.org/10.1007/978-3-540-27817-7_53	résumé Springer non libre		
+E0060	2007	Editing a Test Suite for Accessibility of Interactive Web Sites	Lecture notes in computer science	https://doi.org/10.1007/978-3-540-73283-9_23	résumé Springer non libre		
+E0068	2008	An empirical investigation into the difficulties experienced by visually impaired Internet users	Universal Access in the Information Society	https://doi.org/10.1007/s10209-007-0098-4	résumé Springer non libre		
+E0095	2009	WCAG 2.0 Test Samples Repository	Universal Access in Human-Computer Interaction. Applications and Services	https://doi.org/10.1007/978-3-642-02713-0_65	résumé Springer non libre		
+E0109	2010	Guided Generation and Evaluation of Accessible Scalable Vector Graphics	Computers Helping People with Special Needs	https://doi.org/10.1007/978-3-642-14097-6_5	résumé Springer non libre		
+E0118	2010	Providing RIA user interfaces with accessibility properties	Journal of Symbolic Computation	https://doi.org/10.1016/j.jsc.2010.08.008	aucun résumé disponible		
+E0119	2010	Redefining Assumptions: Accessibility and Its Stakeholders	Computers Helping People with Special Needs	https://doi.org/10.1007/978-3-642-14097-6_90	résumé Springer non libre		
+E0136	2011	The uptake of Web 2.0 technologies, and its impact on visually disabled users	Universal Access in the Information Society	https://doi.org/10.1007/s10209-011-0251-y	résumé Springer non libre		
+E0141	2012	Accessibility of Dynamic Adaptive Web TV Applications	Computers Helping People with Special Needs	https://doi.org/10.1007/978-3-642-31522-0_52	résumé Springer non libre		
+E0151	2012	Model Based Simulation and Evaluation of Mobile and Web 2.0 Applications for Users with Special Needs	Current Trends in Web Engineering	https://doi.org/10.1007/978-3-642-35623-0_25	résumé Springer non libre		
+E0157	2013	Accessibility and the Real World	Elsevier eBooks	https://doi.org/10.1016/b978-0-12-404705-1.00004-2	aucun résumé disponible		
+E0163	2013	Early Accessibility Evaluation in Web Application Development	Universal Access in Human-Computer Interaction. User and Context Diversity	https://doi.org/10.1007/978-3-642-39191-0_78	résumé Springer non libre		
+E0164	2013	Enabling user interface developers to experience accessibility limitations through visual, hearing, physical and cognitive impairment simulation	Universal Access in the Information Society	https://doi.org/10.1007/s10209-013-0309-0	résumé Springer non libre		
+E0166	2013	Evaluating the Accessibility of Adaptive TV Based Web Applications	A Multimodal End-2-End Approach to Accessible Computing	https://doi.org/10.1007/978-1-4471-5082-4_9	résumé Springer non libre		
+E0193	2015	An extensible environment for guideline-based accessibility evaluation of dynamic Web applications	Universal Access in the Information Society	https://doi.org/10.1007/s10209-014-0399-3	résumé Springer non libre		
+E0218	2016	Accessibility and Usability of Websites Intended for People with Disabilities: A Preliminary Study	Design, User Experience, and Usability: Novel User Experiences	https://doi.org/10.1007/978-3-319-40355-7_66	résumé Springer non libre		
+E0233	2017	Communication Model of Web Accessibility	Communications in computer and information science	https://doi.org/10.1007/978-3-319-58750-9_11	résumé Springer non libre		
+E0279	2019	Dynamic Web Content	Web Accessibility	https://doi.org/10.1007/978-1-4471-7440-0_21	résumé Springer non libre		
+E0283	2019	Exploring the Intersections of Web Science and Accessibility	Human Systems Engineering and Design II	https://doi.org/10.1007/978-3-030-27928-8_73	résumé Springer non libre		
+E0310	2020	Proper Implementation of Website Features Affecting the Use of Screen Readers	Advances in Usability and User Experience	https://doi.org/10.1007/978-3-030-19135-1_79	résumé Springer non libre		
+E0323	2021	Analysis of the Level of Accessibility of Scientific Online Conferences for Blind Participants	Advances in Usability, User Experience, Wearable and Assistive Technology	https://doi.org/10.1007/978-3-030-80091-8_67	résumé Springer non libre		
+E0375	2022	Tools for an Innovative Approach to Web Accessibility	Universal Access in Human-Computer Interaction. Novel Design Approaches and Technologies	https://doi.org/10.1007/978-3-031-05028-2_6	résumé Springer non libre		
+E0396	2023	Dynamic detection of accessibility smells	Universal Access in the Information Society	https://doi.org/10.1007/s10209-023-01043-5	résumé Springer non libre		
+E0473	2024	Software, Web and Document Accessibility	Computers Helping People with Special Needs	https://doi.org/10.1007/978-3-031-62846-7_1	résumé Springer non libre		
+E0484	2025	A Conceptual Framework for Evaluating Accessible Onboarding Experiences	SSRN Electronic Journal	https://doi.org/10.2139/ssrn.5549249	aucun résumé disponible		
+E0585	2026	A Data-Driven AI Co-designer for Inclusive Web Interfaces: From Accessibility Audits to Design Actions	Springer series in design and innovation	https://doi.org/10.1007/978-3-032-13836-1_8	résumé Springer non libre		
+E0627	2026	AutoQA-MAS: An LLM-Based Multi-agent System for Autonomous Website End-to-End Testing	Lecture notes in computer science	https://doi.org/10.1007/978-3-032-37682-4_20	résumé Springer non libre		
+F0002	2003	Comparison of Guideline Review Tools	Automated Web Site Evaluation	https://doi.org/10.1007/978-94-017-0375-8_11	résumé Springer non libre		
+F0003	2004	Two Falls out of Three in the Automated Accessibility Assessment of World Wide Web Sites: A-Prompt vs. Bobby	People and Computers XVII — Designing for Society	https://doi.org/10.1007/978-1-4471-3754-2_22	résumé Springer non libre		
+F0004	2005	Chapter 15 W3C-WAI Content Accessibility Auditing	Universal Access in Health Telematics	https://doi.org/10.1007/11424628_15	résumé Springer non libre		
+F0005	2006	Test Case Management Tools for Accessibility Testing	Computers Helping People with Special Needs	https://doi.org/10.1007/11788713_32	résumé Springer non libre		

@@ -1,0 +1,3026 @@
+{
+ "base": "openalex",
+ "date": "2026-11-08T09:49:47.967509+00:00",
+ "requete": "((accessibility OR a11y OR WCAG OR \"keyboard users\" OR \"keyboard navigation\") AND (keyboard OR \"screen reader\" OR \"screen readers\" OR \"assistive technology\" OR \"assistive technologies\") AND (detect OR detecting OR detection OR \"automated testing\" OR \"automatically detect\" OR crawler OR crawling OR exploration OR \"model-based\" OR simulating OR simulation) AND (web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\")) OR ((\"accessibility issues\" OR \"accessibility failures\" OR \"accessibility barriers\" OR \"accessibility testing\" OR \"accessibility evaluation\" OR \"accessibility problems\" OR \"accessibility violations\") AND (crawler OR crawling OR crawl OR exploration OR \"dynamic analysis\" OR \"dynamic content\" OR \"dynamic web\" OR runtime OR \"single page\" OR \"single-page\" OR \"website states\" OR \"application states\" OR \"UI states\" OR \"user interaction\" OR \"user interactions\" OR agent OR agents OR \"model-based\" OR \"navigation model\") AND (web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\"))",
+ "depuis": 1900,
+ "jusqua": 2026,
+ "total": 377,
+ "notices": [
+  {
+   "openalex": "W7168931298",
+   "doi": "10.1109/icst69053.2026.00089",
+   "titre": "Lost in Navigation: Detecting Keyboard Navigation Accessibility Issues in Web Pages",
+   "annee": "2026",
+   "lieu": "IEEE International Conference on Software Testing, Verification and Validation (ICST)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7125972401",
+   "doi": "10.1109/ase63991.2025.00349",
+   "titre": "Autonomous Agents for Accessibility: Simulating Visual Impairments in Web Interfaces",
+   "annee": "2025",
+   "lieu": "IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W4384345736",
+   "doi": "10.1109/icse48619.2023.00120",
+   "titre": "Detecting Dialog-Related Keyboard Navigation Failures in Web Applications",
+   "annee": "2023",
+   "lieu": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W4394769476",
+   "doi": "10.1145/3597503.3639229",
+   "titre": "Automatically Detecting Reflow Accessibility Issues in Responsive Web Pages",
+   "annee": "2024",
+   "lieu": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W3195129309",
+   "doi": "10.1145/3468264.3468581",
+   "titre": "Detecting and localizing keyboard accessibility failures in web applications",
+   "annee": "2021",
+   "lieu": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W4366547366",
+   "doi": "10.1145/3544548.3580749",
+   "titre": "BAGEL: An Approach to Automatically Detect Navigation-Based Web Accessibility Barriers for Keyboard Users",
+   "annee": "2023",
+   "lieu": "CHI Conference on Human Factors in Computing Systems",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7125972596",
+   "doi": "10.1109/ase63991.2025.00159",
+   "titre": "Automated Detection of Web Application Navigation Barriers for Screen Reader Users",
+   "annee": "2025",
+   "lieu": "IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7155005309",
+   "doi": "10.1109/southeastcon63549.2026.11476554",
+   "titre": "Automated Evaluation of Authentication Features of Web Pages from the Low Vision User Perspective",
+   "annee": "2026",
+   "lieu": "IEEE SoutheastCon",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2099126513",
+   "doi": "10.1007/s10209-014-0399-3",
+   "titre": "An extensible environment for guideline-based accessibility evaluation of dynamic Web applications",
+   "annee": "2015",
+   "lieu": "Universal Access in the Information Society",
+   "type": "article"
+  },
+  {
+   "openalex": "W7225193833",
+   "doi": "10.1109/icsme67971.2026.00017",
+   "titre": "Assessing the User Interaction Cost of Keyboard Navigation in Web Applications",
+   "annee": "2026",
+   "lieu": "IEEE International Conference on Software Maintenance (ICSM)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2157436951",
+   "doi": "10.1145/2379636.2379682",
+   "titre": "A review of accessibility requirements in elderly users' interactions with web applications",
+   "annee": "2012",
+   "lieu": "International Conference on Human Computer Interaction (Interacción)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W4280523692",
+   "doi": "10.1111/cgf.14519",
+   "titre": "Rich Screen Reader Experiences for Accessible Data Visualization",
+   "annee": "2022",
+   "lieu": "Computer Graphics Forum",
+   "type": "article"
+  },
+  {
+   "openalex": "W4403625038",
+   "doi": "10.1145/3677846.3677851",
+   "titre": "QualState: Finding Website States for Accessibility Evaluation",
+   "annee": "2024",
+   "lieu": "International Web for All Conference (W4A)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2094386650",
+   "doi": "10.1145/1243441.1243443",
+   "titre": "Making multimedia content accessible for screen reader users",
+   "annee": "2007",
+   "lieu": "International Web for All Conference (W4A)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2171204849",
+   "doi": "10.1007/978-3-642-39191-0_78",
+   "titre": "Early Accessibility Evaluation in Web Application Development",
+   "annee": "2013",
+   "lieu": "Lecture notes in computer science",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2296408546",
+   "doi": "10.18293/seke2015-059",
+   "titre": "Finding and Emulating Keyboard, Mouse, and Touch Interactions and Gestures while Crawling RIA’s",
+   "annee": "2015",
+   "lieu": "Proceedings/Proceedings of the ... International Conference on Software Engineering and Knowledge Engineering",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2102191371",
+   "doi": "",
+   "titre": "Visualization of Accessible Multimedia Content in Web Pages",
+   "annee": "2008",
+   "lieu": "RePEc: Research Papers in Economics",
+   "type": "article"
+  },
+  {
+   "openalex": "W4366549553",
+   "doi": "10.1145/3544548.3581186",
+   "titre": "Chart Reader: Accessible Visualization Experiences Designed with Screen Reader Users",
+   "annee": "2023",
+   "lieu": "CHI Conference on Human Factors in Computing Systems",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W4244729216",
+   "doi": "10.1007/978-3-319-08816-7_59",
+   "titre": "Early Accessibility Evaluation in Web Application Development",
+   "annee": "2014",
+   "lieu": "Springer eBooks",
+   "type": "book-chapter"
+  },
+  {
+   "openalex": "W4403657279",
+   "doi": "10.36948/ijfmr.2024.v06i05.29091",
+   "titre": "Designing Inclusive Web Applications with Accessibility in Mind",
+   "annee": "2024",
+   "lieu": "International Journal For Multidisciplinary Research",
+   "type": "article"
+  },
+  {
+   "openalex": "W4238415587",
+   "doi": "10.1007/978-3-319-46916-4_53",
+   "titre": "Early Accessibility Evaluation in Web Application Development",
+   "annee": "2016",
+   "lieu": "Springer eBooks",
+   "type": "book-chapter"
+  },
+  {
+   "openalex": "W4412777883",
+   "doi": "10.30574/wjarr.2024.21.2.0484",
+   "titre": "Deep learning-enhanced accessibility compliance automation for web-based insurance platforms",
+   "annee": "2024",
+   "lieu": "World Journal of Advanced Research and Reviews",
+   "type": "article"
+  },
+  {
+   "openalex": "W4300960115",
+   "doi": "10.1007/s10209-022-00921-8",
+   "titre": "Accessibility evaluation of Arabic University websites for compliance with success criteria of WCAG 1.0 and WCAG 2.0",
+   "annee": "2022",
+   "lieu": "Universal Access in the Information Society",
+   "type": "article"
+  },
+  {
+   "openalex": "W4414979389",
+   "doi": "10.52088/ijesty.v5i3.1562",
+   "titre": "Screen Reader AI: A Conversational Web-Accessibility Assistant for Blind and Low-Vision Users",
+   "annee": "2025",
+   "lieu": "International Journal of Engineering Science and Information Technology",
+   "type": "article"
+  },
+  {
+   "openalex": "W7221654499",
+   "doi": "10.5281/zenodo.23347091",
+   "titre": "Italian Web Accessibility 2026: An Observational Analysis of 10,022 Domains and 34,641 Web Pages",
+   "annee": "2026",
+   "lieu": "Zenodo (CERN European Organization for Nuclear Research)",
+   "type": "preprint"
+  },
+  {
+   "openalex": "W2135114087",
+   "doi": "10.1109/csse.2008.59",
+   "titre": "Exploration of Chinese Website Accessibility Evaluation Model",
+   "annee": "2008",
+   "lieu": "",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W4414193677",
+   "doi": "10.1007/978-3-032-04999-5_6",
+   "titre": "Generative AI as a New Assistive Technology for Web Interaction",
+   "annee": "2025",
+   "lieu": "Lecture notes in computer science",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7220035424",
+   "doi": "",
+   "titre": "User-Controlled Accessibility Repair Engine for Context-Aware Screen-Reader Navigation",
+   "annee": "2026",
+   "lieu": "Electronics, Communications, and Computing Summit",
+   "type": "article"
+  },
+  {
+   "openalex": "W7167827942",
+   "doi": "10.5281/zenodo.21280681",
+   "titre": "Accessibility Testing for Mobile and Web Applications: A Systematic Framework, Workflow, and Evaluation Methodology",
+   "annee": "2023",
+   "lieu": "Zenodo (CERN European Organization for Nuclear Research)",
+   "type": "article"
+  },
+  {
+   "openalex": "W7167849755",
+   "doi": "10.5281/zenodo.21273063",
+   "titre": "Accessibility Testing for Mobile and Web Applications: A Systematic Framework, Workflow, and Evaluation Methodology",
+   "annee": "2023",
+   "lieu": "Zenodo (CERN European Organization for Nuclear Research)",
+   "type": "article"
+  },
+  {
+   "openalex": "W7212408695",
+   "doi": "",
+   "titre": "From Guidelines to Code: Designing Reusable Accessibility Support for Single-Page Applications",
+   "annee": "2026",
+   "lieu": "Työväentutkimus Vuosikirja",
+   "type": "article"
+  },
+  {
+   "openalex": "W2330559469",
+   "doi": "10.1016/j.csi.2016.04.001",
+   "titre": "Social4all: Definition of specific adaptations in Web applications to improve accessibility",
+   "annee": "2016",
+   "lieu": "Computer Standards & Interfaces",
+   "type": "article"
+  },
+  {
+   "openalex": "W3142238183",
+   "doi": "10.3233/tad-210329",
+   "titre": "Comparing ten WCAG tools for accessibility evaluation of websites",
+   "annee": "2021",
+   "lieu": "Technology and Disability",
+   "type": "article"
+  },
+  {
+   "openalex": "W4416873359",
+   "doi": "10.1109/issrew67781.2025.00067",
+   "titre": "Designing for Inclusion: Human-Centered Multi-Agent Accessibility Repair in Modern Web Applications",
+   "annee": "2025",
+   "lieu": "IEEE International Symposium on Software Reliability Engineering Workshops (ISSREW)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7163334083",
+   "doi": "10.1145/3800424.3800426",
+   "titre": "SATYA: An Automated Framework for Keyboard Navigation and Focus-Indicator Detection for Accessibility Testing Using Computer Vision",
+   "annee": "2026",
+   "lieu": "International Web for All Conference (W4A)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7131127709",
+   "doi": "10.48550/arxiv.2602.17887",
+   "titre": "Automated LLM-Based Accessibility Remediation: From Conventional Websites to Angular Single-Page Applications",
+   "annee": "2026",
+   "lieu": "arXiv (Cornell University)",
+   "type": "preprint"
+  },
+  {
+   "openalex": "W7162577765",
+   "doi": "10.1007/978-3-032-13836-1_8",
+   "titre": "A Data-Driven AI Co-designer for Inclusive Web Interfaces: From Accessibility Audits to Design Actions",
+   "annee": "2026",
+   "lieu": "Springer series in design and innovation",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7224583346",
+   "doi": "10.4324/9781003656999-6",
+   "titre": "Accessible Websites and Multimedia",
+   "annee": "2026",
+   "lieu": "Routledge eBooks",
+   "type": "book-chapter"
+  },
+  {
+   "openalex": "W4415208098",
+   "doi": "10.1145/3744257.3744275",
+   "titre": "AccessMenu: Enhancing Usability of Online Restaurant Menus for Screen Reader Users",
+   "annee": "2025",
+   "lieu": "International Web for All Conference (W4A)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2008111564",
+   "doi": "10.1145/1639642.1639677",
+   "titre": "Collaborative web accessibility improvement",
+   "annee": "2009",
+   "lieu": "International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7220713311",
+   "doi": "10.1145/3794786.3830742",
+   "titre": "LADar: an LLM-based Tool to Detect Web Accessibility Violations",
+   "annee": "2026",
+   "lieu": "International Conference on Information Technology for Social Good (GoodIT)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2244613645",
+   "doi": "10.1007/978-1-4471-5082-4_9",
+   "titre": "Evaluating the Accessibility of Adaptive TV Based Web Applications",
+   "annee": "2013",
+   "lieu": "Human-computer interaction series",
+   "type": "book-chapter"
+  },
+  {
+   "openalex": "W4241290389",
+   "doi": "10.1007/978-1-4471-6708-2_13",
+   "titre": "Evaluating the Accessibility of Adaptive TV Based Web Applications",
+   "annee": "2015",
+   "lieu": "Human-computer interaction series",
+   "type": "book-chapter"
+  },
+  {
+   "openalex": "W7163187001",
+   "doi": "10.1145/3800424.3800445",
+   "titre": "On the Limits for Web Accessibility Evaluation Using AI Agents",
+   "annee": "2026",
+   "lieu": "International Web for All Conference (W4A)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2088118217",
+   "doi": "10.1145/1243441.1243447",
+   "titre": "The status of using \"Big Eye\" Chinese screen reader on \"Wretch\" blog in Taiwan",
+   "annee": "2007",
+   "lieu": "International Web for All Conference (W4A)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W3085448654",
+   "doi": "10.48550/arxiv.2009.06526",
+   "titre": "Accessibility evaluation of websites using WCAG tools and Cambridge Simulator",
+   "annee": "2020",
+   "lieu": "arXiv (Cornell University)",
+   "type": "preprint"
+  },
+  {
+   "openalex": "W4404300272",
+   "doi": "10.70774/ijist.v1i1.18",
+   "titre": "The Evolution of Web Accessibility Guidelines: A Comparative Analysis of WCAG 2.0 and WCAG 3.0 in Ensuring Inclusivity on the Web.",
+   "annee": "2015",
+   "lieu": "International journal of imminent science and technology.",
+   "type": "article"
+  },
+  {
+   "openalex": "W2995595422",
+   "doi": "10.1109/scam.2019.00028",
+   "titre": "WAL: A Tool for Diagnosing Accessibility Issues and Evolving Legacy Web Systems at Runtime",
+   "annee": "2019",
+   "lieu": "IEEE International Working Conference on Source Code Analysis and Manipulation (SCAM)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2521167473",
+   "doi": "",
+   "titre": "Web Accessibility of the Higher Education Institute Websites Based on the World Wide Web Consortium and Section 508 of the Rehabilitation Act",
+   "annee": "2014",
+   "lieu": "Journal of the Arkansas Academy of Science",
+   "type": "article"
+  },
+  {
+   "openalex": "W4409657450",
+   "doi": "10.1145/3696410.3714579",
+   "titre": "Broken Access: On the Challenges of Screen Reader Assisted Two-Factor and Passwordless Authentication",
+   "annee": "2025",
+   "lieu": "International World Wide Web Conference (WWW)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2186015903",
+   "doi": "",
+   "titre": "ASSISTIVE TECHNOLOGY FOR COMPUTER-BASED MUSIC INSTRUCTION",
+   "annee": "2002",
+   "lieu": "",
+   "type": "article"
+  },
+  {
+   "openalex": "W2164278151",
+   "doi": "10.1145/1857920.1857922",
+   "titre": "Exploratory Analysis of Collaborative Web Accessibility Improvement",
+   "annee": "2010",
+   "lieu": "ACM Transactions on Accessible Computing",
+   "type": "article"
+  },
+  {
+   "openalex": "W7203607724",
+   "doi": "10.5281/zenodo.21977523",
+   "titre": "\"You Are Not Human If You Are Disabled\" Assistive Technology, Behavioral Biometrics, and Algorithmic Exclusion in Web Authentication",
+   "annee": "2026",
+   "lieu": "Zenodo (CERN European Organization for Nuclear Research)",
+   "type": "preprint"
+  },
+  {
+   "openalex": "W4415445032",
+   "doi": "10.1145/3663547.3759761",
+   "titre": "Evaluating AI-Powered Website Accessibility Overlays",
+   "annee": "2025",
+   "lieu": "International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2159916175",
+   "doi": "10.1109/depcos-relcomex.2009.9",
+   "titre": "A Concept of a Web Application Blending Thin and Fat Client Architectures",
+   "annee": "2009",
+   "lieu": "International Conference on Dependability of Computer Systems",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W4416964920",
+   "doi": "10.1109/embc58623.2025.11252783",
+   "titre": "Developing Accessible Assistive Technology for the Deaf and Hard of Hearing by Deploying a Fine-Tuned Deep Neural Network to the Web",
+   "annee": "2025",
+   "lieu": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W4386967764",
+   "doi": "10.1007/s10209-023-01043-5",
+   "titre": "Dynamic detection of accessibility smells",
+   "annee": "2023",
+   "lieu": "Universal Access in the Information Society",
+   "type": "article"
+  },
+  {
+   "openalex": "W2948781282",
+   "doi": "10.1007/978-1-4471-7440-0_21",
+   "titre": "Dynamic Web Content",
+   "annee": "2019",
+   "lieu": "Human-computer interaction series",
+   "type": "book-chapter"
+  },
+  {
+   "openalex": "W7221746859",
+   "doi": "10.1080/10447318.2026.2739767",
+   "titre": "Web Phishing Risks for Users with Disabilities: A Scoping Review of Accessibility Barriers, Assistive Technology Mediation, and Anti-Phishing Protection",
+   "annee": "2026",
+   "lieu": "International Journal of Human-Computer Interaction",
+   "type": "article"
+  },
+  {
+   "openalex": "W4390757484",
+   "doi": "10.1109/contesa61248.2023.10384953",
+   "titre": "Harnessing Web Accessibility Tools for WCAG 2.1 Migration of a Design System",
+   "annee": "2023",
+   "lieu": "International Conference on Computing, Networking, Telecommunications & Engineering Sciences Applications (CoNTESA)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7164920511",
+   "doi": "10.1057/s41599-026-07283-z",
+   "titre": "Accessible for all? A longitudinal evaluation of the digital accessibility of all Australian university websites",
+   "annee": "2026",
+   "lieu": "Humanities and Social Sciences Communications",
+   "type": "article"
+  },
+  {
+   "openalex": "W4407795453",
+   "doi": "10.1016/j.ijhcs.2025.103472",
+   "titre": "Optimising web accessibility evaluation: Population sourcing methods for web accessibility evaluation",
+   "annee": "2025",
+   "lieu": "International Journal of Human-Computer Studies",
+   "type": "article"
+  },
+  {
+   "openalex": "W245194738",
+   "doi": "",
+   "titre": "Evaluation of Website Accessibility of State Vocational Rehabilitation Agencies",
+   "annee": "2008",
+   "lieu": "Journal of rehabilitation",
+   "type": "article"
+  },
+  {
+   "openalex": "W2506827859",
+   "doi": "10.1007/978-3-319-40355-7_66",
+   "titre": "Accessibility and Usability of Websites Intended for People with Disabilities: A Preliminary Study",
+   "annee": "2016",
+   "lieu": "Lecture notes in computer science",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W4416282126",
+   "doi": "10.1145/3757980.3757989",
+   "titre": "Accessibility in the Age of Generative AI Web Based Builders: Evaluating Web Design Tools for Inclusive Practices",
+   "annee": "2025",
+   "lieu": "International Academic Mindtrek Conference (Mindtrek)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W4382644866",
+   "doi": "10.54941/ahfe1003774",
+   "titre": "Evaluating embedded semantics for accessibility description of web crawl data",
+   "annee": "2023",
+   "lieu": "AHFE international",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2088209576",
+   "doi": "10.1016/j.entcs.2005.12.048",
+   "titre": "Web Accessibility Evaluation Tools: A Survey and Some Improvements",
+   "annee": "2006",
+   "lieu": "Electronic Notes in Theoretical Computer Science",
+   "type": "article"
+  },
+  {
+   "openalex": "W2345212228",
+   "doi": "10.14699/kbiblia.2015.26.4.283",
+   "titre": "Web Accessibility of Healthcare Websites of Korean Government and Public Agencies: Automated and Expert Evaluations",
+   "annee": "2015",
+   "lieu": "Journal of the Korean BIBLIA Society for library and Information Science",
+   "type": "article"
+  },
+  {
+   "openalex": "W2153041427",
+   "doi": "10.1145/1866029.1866041",
+   "titre": "Mixture model based label association techniques for web accessibility",
+   "annee": "2010",
+   "lieu": "ACM Symposium on User Interface Software and Technology (UIST)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W4409479334",
+   "doi": "10.3390/informatics12020041",
+   "titre": "Are We Inclusive? Accessibility Challenges in Philippine E-Government Websites",
+   "annee": "2025",
+   "lieu": "Informatics",
+   "type": "article"
+  },
+  {
+   "openalex": "W7170509102",
+   "doi": "10.1007/s44523-026-00010-y",
+   "titre": "WCAG-ODC: an orthogonal defect classification framework for web accessibility defects",
+   "annee": "2026",
+   "lieu": "Scientific Journal of King Faisal University Basic and Applied Sciences",
+   "type": "article"
+  },
+  {
+   "openalex": "W4310949439",
+   "doi": "10.1007/s00403-022-02496-z",
+   "titre": "Adherence of dermatology home page websites to accessibility guidelines for persons with disabilities",
+   "annee": "2022",
+   "lieu": "Archives of Dermatological Research",
+   "type": "article"
+  },
+  {
+   "openalex": "W2791213089",
+   "doi": "10.1145/3173574.3174092",
+   "titre": "Caption Crawler",
+   "annee": "2018",
+   "lieu": "CHI Conference on Human Factors in Computing Systems",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7168039249",
+   "doi": "10.1007/s10209-026-01356-1",
+   "titre": "A comparative analysis of single-page and site-wide tools with the OPTIMAL-EM framework",
+   "annee": "2026",
+   "lieu": "Universal Access in the Information Society",
+   "type": "article"
+  },
+  {
+   "openalex": "W4406081384",
+   "doi": "10.1007/s10209-024-01183-2",
+   "titre": "Does the law make a difference? a longitudinal study on accessibility compliance of Norwegian municipality websites",
+   "annee": "2025",
+   "lieu": "Universal Access in the Information Society",
+   "type": "article"
+  },
+  {
+   "openalex": "W4408199708",
+   "doi": "10.1109/cdma61895.2025.00016",
+   "titre": "Automating Accessibility Compliance: Leveraging Machine Learning to Analyze Developer Challenges with WCAG Guidelines",
+   "annee": "2025",
+   "lieu": "International Conference on Data Science and Machine Learning Applications (CDMA)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2980725768",
+   "doi": "10.14429/djlit.39.3.14329",
+   "titre": "Provision of Assistive Technology for Students with Visual Impairment in University Libraries in India",
+   "annee": "2019",
+   "lieu": "DESIDOC Journal of Library & Information Technology",
+   "type": "article"
+  },
+  {
+   "openalex": "W4404524703",
+   "doi": "10.1016/j.ifacol.2024.11.036",
+   "titre": "Development of Assistive Technology Using Gametherapy for Congenital Clubfoot Treatment",
+   "annee": "2024",
+   "lieu": "IFAC-PapersOnLine",
+   "type": "article"
+  },
+  {
+   "openalex": "W2742963093",
+   "doi": "10.1080/09638288.2017.1362709",
+   "titre": "Website accessibility in the tourism industry: an analysis of official national tourism organization websites around the world",
+   "annee": "2017",
+   "lieu": "Disability and Rehabilitation",
+   "type": "article"
+  },
+  {
+   "openalex": "W7212124323",
+   "doi": "10.48550/arxiv.2609.09379",
+   "titre": "Agentic Web Accessibility Auditing: A Criterion-Specific Framework for Translating WCAG Requirements into Assessments",
+   "annee": "2026",
+   "lieu": "arXiv (Cornell University)",
+   "type": "preprint"
+  },
+  {
+   "openalex": "W4382559901",
+   "doi": "10.1108/f-10-2022-0132",
+   "titre": "Exploration of a Web-based accessibility tool for public facilities",
+   "annee": "2023",
+   "lieu": "Facilities",
+   "type": "article"
+  },
+  {
+   "openalex": "W4417509372",
+   "doi": "10.1109/aibthings66987.2025.11296155",
+   "titre": "Implementing AI-driven Web Accessibility: WCAG 2.2 Features to Improve Usability for Users with Disabilities",
+   "annee": "2025",
+   "lieu": "International Conference on Artificial Intelligence, Blockchain, and Internet of Things (AIBThings)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7218657698",
+   "doi": "10.63922/ijeter.v4i01.3023",
+   "titre": "Implementing Responsive Web Design to Improve Website Accessibility",
+   "annee": "2026",
+   "lieu": "International Journal of Technology and Education Research",
+   "type": "article"
+  },
+  {
+   "openalex": "W7213525409",
+   "doi": "10.48550/arxiv.2609.17959",
+   "titre": "A11yLTLNav: Automatic Detection of Accessibility Navigation Failures",
+   "annee": "2026",
+   "lieu": "arXiv (Cornell University)",
+   "type": "preprint"
+  },
+  {
+   "openalex": "W7168242875",
+   "doi": "10.1007/978-3-032-37682-4_20",
+   "titre": "AutoQA-MAS: An LLM-Based Multi-agent System for Autonomous Website End-to-End Testing",
+   "annee": "2026",
+   "lieu": "Lecture notes in computer science",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W1989200889",
+   "doi": "10.1016/j.entcs.2009.03.007",
+   "titre": "Bridging the Web Accessibility Divide",
+   "annee": "2009",
+   "lieu": "Electronic Notes in Theoretical Computer Science",
+   "type": "article"
+  },
+  {
+   "openalex": "W4414929681",
+   "doi": "10.32996/jcsts.2025.7.9.47",
+   "titre": "Emerging Trends in Accessible Web Technologies",
+   "annee": "2025",
+   "lieu": "Journal of Computer Science and Technology Studies",
+   "type": "article"
+  },
+  {
+   "openalex": "W4415524299",
+   "doi": "10.1109/ubmk67458.2025.11207053",
+   "titre": "A PA11Y Based Approach To Web Accessibility Evaluation",
+   "annee": "2025",
+   "lieu": "International Conference on Computer Science and Engineering (UBMK)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7220477874",
+   "doi": "",
+   "titre": "EVALUATING THE LIBRARY WEBSITES OF INDIAN INSTITUTES OF TECHNOLOGY (IITs): A STUDY OF WEBSITE ACCESSIBILITY",
+   "annee": "2024",
+   "lieu": "Journal of Indian Library Association",
+   "type": "article"
+  },
+  {
+   "openalex": "W2346505668",
+   "doi": "10.5120/ijca2015907002",
+   "titre": "An Audible Search Engine for Visually Impaired Users: A Prototype Developed using Assistive Technology",
+   "annee": "2015",
+   "lieu": "International Journal of Computer Applications",
+   "type": "article"
+  },
+  {
+   "openalex": "W2537686012",
+   "doi": "10.1093/iwc/iww006",
+   "titre": "GroupvsIndividual Web Accessibility Evaluations: Effects with Novice Evaluators",
+   "annee": "2016",
+   "lieu": "Interacting with Computers",
+   "type": "article"
+  },
+  {
+   "openalex": "W7133227979",
+   "doi": "10.48550/arxiv.2602.24067",
+   "titre": "Colour Contrast on the Web: A WCAG 2.1 Level AA Compliance Audit of Common Crawl's Top 500 Domains",
+   "annee": "2026",
+   "lieu": "arXiv (Cornell University)",
+   "type": "preprint"
+  },
+  {
+   "openalex": "W7163149535",
+   "doi": "10.1145/3800424.3800453",
+   "titre": "A Multi-Agent Framework for Accessible Web Code Generation",
+   "annee": "2026",
+   "lieu": "International Web for All Conference (W4A)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7204118146",
+   "doi": "10.1590/0102-4698-51304t",
+   "titre": "INCLUSIVE EDUCATIONAL ARCHITECTURES: ASSISTIVE TECHNOLOGIES IN EDUCATIONAL SPACES FOR PEOPLE WITH DISABILITIES",
+   "annee": "2026",
+   "lieu": "Educação em Revista",
+   "type": "article"
+  },
+  {
+   "openalex": "W2182942769",
+   "doi": "",
+   "titre": "Architecture for large-scale automatic web accessibility evaluation based on the UWEM methodology.",
+   "annee": "2008",
+   "lieu": "VBN Forskningsportal (Aalborg Universitet)",
+   "type": "article"
+  },
+  {
+   "openalex": "W4282842340",
+   "doi": "10.1201/9781003299431-23",
+   "titre": "Cypress Accessibility Testing using Keyboard Tests",
+   "annee": "2022",
+   "lieu": "Auerbach Publications eBooks",
+   "type": "book-chapter"
+  },
+  {
+   "openalex": "W3213047691",
+   "doi": "10.1177/1071181321651051",
+   "titre": "Internet Accessibility for Blind and Visually-Impaired Users: An Evaluation of Official U.S. State and Territory COVID-19 Websites",
+   "annee": "2021",
+   "lieu": "Proceedings of the Human Factors and Ergonomics Society Annual Meeting",
+   "type": "article"
+  },
+  {
+   "openalex": "W7203761442",
+   "doi": "10.1080/17483107.2026.2716561",
+   "titre": "Understanding AI-powered assistive technologies for visual impairment: a review of functional features",
+   "annee": "2026",
+   "lieu": "Disability and Rehabilitation Assistive Technology",
+   "type": "review"
+  },
+  {
+   "openalex": "W3208034694",
+   "doi": "10.48550/arxiv.2110.14097",
+   "titre": "Automated Evaluation of Web Site Accessibility Using A Dynamic Accessibility Measurement Crawler",
+   "annee": "2021",
+   "lieu": "arXiv (Cornell University)",
+   "type": "preprint"
+  },
+  {
+   "openalex": "W7223340827",
+   "doi": "10.1145/3797867.3841218",
+   "titre": "Auxel: A Multi-Agent Conversational Data-Analysis Assistant for Blind and Low-Vision Users",
+   "annee": "2026",
+   "lieu": "International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W4406586359",
+   "doi": "10.55041/ijsrem40889",
+   "titre": "Assistive Communication Web App: A Multi-Model Solution for Individuals with Disabilities”",
+   "annee": "2025",
+   "lieu": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+   "type": "article"
+  },
+  {
+   "openalex": "W4409953790",
+   "doi": "10.1007/s10209-025-01219-1",
+   "titre": "Web accessibility gaps in online video platforms: video services ahead of the European Accessibility Act (EAA)",
+   "annee": "2025",
+   "lieu": "Universal Access in the Information Society",
+   "type": "article"
+  },
+  {
+   "openalex": "W7112688038",
+   "doi": "",
+   "titre": "Multi-Method Evaluation of U.S. Federal Electronic Government Websites in Terms of Accessibility for Persons with Disabilities",
+   "annee": "2006",
+   "lieu": "DigiNole (Florida State University)",
+   "type": "article"
+  },
+  {
+   "openalex": "W4366762597",
+   "doi": "10.1145/3587281.3587701",
+   "titre": "Towards Optimised Population Sourcing for Web Accessibility Evaluation",
+   "annee": "2023",
+   "lieu": "International Web for All Conference (W4A)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2099414686",
+   "doi": "10.3109/17483107.2010.549897",
+   "titre": "Modeling web-based information seeking by users who are blind",
+   "annee": "2011",
+   "lieu": "Disability and Rehabilitation Assistive Technology",
+   "type": "article"
+  },
+  {
+   "openalex": "W2303552174",
+   "doi": "10.1142/s0218194015710163",
+   "titre": "Finding and Emulating Keyboard, Mouse, and Touch Interactions and Gestures while Crawling RIAs",
+   "annee": "2015",
+   "lieu": "International Journal of Software Engineering and Knowledge Engineering",
+   "type": "article"
+  },
+  {
+   "openalex": "W7164788763",
+   "doi": "10.17605/osf.io/tnhzk",
+   "titre": "A Multi-Level Perspective on Assistive Technology Implementation for Aging in Place in Korea: A Scoping Review",
+   "annee": "2026",
+   "lieu": "",
+   "type": "preprint"
+  },
+  {
+   "openalex": "W244964658",
+   "doi": "10.1371/journal.pone.0125975",
+   "titre": "Web-Based Training for Primary Healthcare Workers in Rural China: A Qualitative Exploration of Stakeholders’ Perceptions",
+   "annee": "2015",
+   "lieu": "PLoS ONE",
+   "type": "article"
+  },
+  {
+   "openalex": "W4366762599",
+   "doi": "10.1145/3587281.3587962",
+   "titre": "OPTIMAL-EM: Optimised Population Sourcing for Web Accessibility Evaluation",
+   "annee": "2023",
+   "lieu": "International Web for All Conference (W4A)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7154621096",
+   "doi": "10.1201/9781003581581-9",
+   "titre": "A Semi-Automatic Generative AI Pipeline Design to Enhance Document Accessibility, Digital Sovereignty, and Web Crawling: A Proof-of-Concept Study",
+   "annee": "2026",
+   "lieu": "Routledge eBooks",
+   "type": "book-chapter"
+  },
+  {
+   "openalex": "W2175910073",
+   "doi": "10.1016/j.procs.2015.09.251",
+   "titre": "Preliminary Web Accessibility Evaluation Method through the Identification of Critical Items with the Participation of Visually Impaired Users",
+   "annee": "2015",
+   "lieu": "Procedia Computer Science",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2611992552",
+   "doi": "10.1007/978-3-319-58753-0_94",
+   "titre": "Evaluation of Accessibility of University Websites: A Case from Turkey",
+   "annee": "2017",
+   "lieu": "Communications in computer and information science",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W4410745935",
+   "doi": "10.32782/it/2025-1-17",
+   "titre": "DETECTION AND PREVENTION OF ACCESSIBILITY CLOAKING ATTACKS",
+   "annee": "2025",
+   "lieu": "Information Technology Computer Science Software Engineering and Cyber Security",
+   "type": "article"
+  },
+  {
+   "openalex": "W7224792848",
+   "doi": "10.48550/arxiv.2610.39488",
+   "titre": "InterA11y: Interactive Web Accessibility Error Detection with LLM Agents",
+   "annee": "2026",
+   "lieu": "arXiv (Cornell University)",
+   "type": "preprint"
+  },
+  {
+   "openalex": "W7222232950",
+   "doi": "10.48550/arxiv.2610.19131",
+   "titre": "Plant Memory: Technical Language Processing and a Verified Maintenance Ontology for Agent-Accessible Failure Knowledge from SAP PM Work Orders",
+   "annee": "2026",
+   "lieu": "arXiv (Cornell University)",
+   "type": "preprint"
+  },
+  {
+   "openalex": "W4224982663",
+   "doi": "10.1145/3491102.3517469",
+   "titre": "What makes web data tables accessible? Insights and a tool for rendering accessible tables for people with visual impairments",
+   "annee": "2022",
+   "lieu": "CHI Conference on Human Factors in Computing Systems",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7125830869",
+   "doi": "10.5281/zenodo.18389612",
+   "titre": "Leveraging Artificial Intelligence to Enhance Not Replace - Web Accessibility Practices",
+   "annee": "2026",
+   "lieu": "Zenodo (CERN European Organization for Nuclear Research)",
+   "type": "article"
+  },
+  {
+   "openalex": "W7153768000",
+   "doi": "10.1145/3772363.3799364",
+   "titre": "Measuring the Semantic Accessibility Gap in LLM-Generated Web UIs",
+   "annee": "2026",
+   "lieu": "CHI Conference Extended Abstracts on Human Factors in Computing Systems (CHI EA)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W1191572643",
+   "doi": "",
+   "titre": "Enhancing Accessibility of Web Based GIS Applications through User Centered Design",
+   "annee": "2010",
+   "lieu": "",
+   "type": "article"
+  },
+  {
+   "openalex": "W7161255398",
+   "doi": "10.5281/zenodo.20195502",
+   "titre": "A Multi-Tier Accessibility Evaluation Architecture for Healthcare Web Portals",
+   "annee": "2023",
+   "lieu": "PhilPapers (PhilPapers Foundation)",
+   "type": "article"
+  },
+  {
+   "openalex": "W1994153609",
+   "doi": "10.3141/2469-11",
+   "titre": "Development of Section 508–Compliant Document Production Protocols and Websites",
+   "annee": "2014",
+   "lieu": "Transportation Research Record Journal of the Transportation Research Board",
+   "type": "article"
+  },
+  {
+   "openalex": "W7167626189",
+   "doi": "10.48550/arxiv.2607.03100",
+   "titre": "Flow-A11y: Flow-Aware Accessibility Testing",
+   "annee": "2026",
+   "lieu": "arXiv (Cornell University)",
+   "type": "preprint"
+  },
+  {
+   "openalex": "W3159229496",
+   "doi": "10.1109/contie51334.2020.00022",
+   "titre": "Application of accessibility guidelines in a virtual museum",
+   "annee": "2020",
+   "lieu": "International Conference on Inclusive Technologies and Education (CONTIE)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W4406611252",
+   "doi": "10.1109/smc54092.2024.10831040",
+   "titre": "AI-Enhanced Web Form Development: Tackling Accessibility Barriers with Generative Technologies",
+   "annee": "2024",
+   "lieu": "Conference proceedings/Conference proceedings - IEEE International Conference on Systems, Man, and Cybernetics",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W4405846223",
+   "doi": "10.1109/icitda64560.2024.10809801",
+   "titre": "Comparative Web Accessibility Compliance Evaluation of the State Universities and Colleges in the Ilocos Region Philippines",
+   "annee": "2024",
+   "lieu": "International Conference on Information Technology and Digital Applications (ICITDA)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2161947970",
+   "doi": "10.1147/sj.443.0537",
+   "titre": "A proposed architecture for integrating accessibility test tools",
+   "annee": "2005",
+   "lieu": "IBM Systems Journal",
+   "type": "article"
+  },
+  {
+   "openalex": "W7212138414",
+   "doi": "10.25740/fg457hx3385",
+   "titre": "Evaluating and Reimagining AI-Driven Image Accessibility on the Web",
+   "annee": "2026",
+   "lieu": "Stanford Digital Repository",
+   "type": "article"
+  },
+  {
+   "openalex": "W7205009449",
+   "doi": "10.2991/978-2-38476-613-0_32",
+   "titre": "Technology, Power, and Political Participation: A Critical Analysis of the Accessibility of the South Sulawesi General Election Commission (KPU) Website for Blind Voters in the 2024 South Sulawesi Governor Election",
+   "annee": "2026",
+   "lieu": "Advances in Social Science, Education and Humanities Research/Advances in social science, education and humanities research",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W4328090554",
+   "doi": "10.52278/3343",
+   "titre": "Evaluación de accesibilidad web para limitaciones visuales utilizando agentes inteligentes",
+   "annee": "2023",
+   "lieu": "",
+   "type": "article"
+  },
+  {
+   "openalex": "W2082016917",
+   "doi": "10.1016/j.ics.2005.05.167",
+   "titre": "CareerConnect®—An interactive web-based tool for job seekers with visual disabilities",
+   "annee": "2005",
+   "lieu": "International Congress Series",
+   "type": "article"
+  },
+  {
+   "openalex": "W4386411596",
+   "doi": "10.2196/49898",
+   "titre": "Parkinson Disease Recognition Using a Gamified Website: Machine Learning Development and Usability Study",
+   "annee": "2023",
+   "lieu": "JMIR Formative Research",
+   "type": "article"
+  },
+  {
+   "openalex": "W7154485634",
+   "doi": "10.1109/ic3ecsbhi67834.2026.11469140",
+   "titre": "Opening the Web to all: A Systematic Literature Review of Web Accessibility Research and Future Outlook",
+   "annee": "2026",
+   "lieu": "International Conference on Cognitive Computing in Engineering, Communications, Sciences and Biomedical Health Informatics (IC3ECSBHI)",
+   "type": "review"
+  },
+  {
+   "openalex": "W7221124123",
+   "doi": "10.82444/warw.33499948",
+   "titre": "A proposed architecture for integrating accessibility test tools",
+   "annee": "2026",
+   "lieu": "University of Warwick",
+   "type": "article"
+  },
+  {
+   "openalex": "W7204464732",
+   "doi": "10.1145/3776591.3833866",
+   "titre": "From Blind Edits to Verified Repair: Building Trustworthy User-Side LLM Agents for Web Accessibility",
+   "annee": "2026",
+   "lieu": "Companion Publication of the International Conference on Multimodal Interaction (ICMI Companion)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W1979607884",
+   "doi": "10.1007/s10209-013-0309-0",
+   "titre": "Enabling user interface developers to experience accessibility limitations through visual, hearing, physical and cognitive impairment simulation",
+   "annee": "2013",
+   "lieu": "Universal Access in the Information Society",
+   "type": "article"
+  },
+  {
+   "openalex": "W7166537121",
+   "doi": "10.48550/arxiv.2606.27506",
+   "titre": "Contextual Associations Between Webpage Elements for Web Accessibility: An Empirical Study",
+   "annee": "2026",
+   "lieu": "arXiv (Cornell University)",
+   "type": "preprint"
+  },
+  {
+   "openalex": "W7166706571",
+   "doi": "10.1145/3808136",
+   "titre": "ReFLAIR: Detecting Responsive Layout Reflow Issues using Multimodal Generative AI",
+   "annee": "2026",
+   "lieu": "Proceedings of the ACM on software engineering.",
+   "type": "article"
+  },
+  {
+   "openalex": "W7203586553",
+   "doi": "10.5281/zenodo.21967395",
+   "titre": "No Detectable Accessibility Regression from AI Coding-Tool Adoption: A Bounded Null from 446 React/TypeScript Repositories under Staggered Difference-in-Differences",
+   "annee": "2026",
+   "lieu": "Zenodo (CERN European Organization for Nuclear Research)",
+   "type": "article"
+  },
+  {
+   "openalex": "W2108329786",
+   "doi": "10.1145/1168987.1169015",
+   "titre": "Transforming flash to XML for accessibility evaluations",
+   "annee": "2006",
+   "lieu": "International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W4417229567",
+   "doi": "10.34135/communicationtoday.2025.vol.16.no.2.8",
+   "titre": "When Websites Speak Clearly: Accessibility-Driven Marketing Communication in Central European Agritourism",
+   "annee": "2025",
+   "lieu": "Communication Today",
+   "type": "article"
+  },
+  {
+   "openalex": "W7171612290",
+   "doi": "10.2139/ssrn.6645578",
+   "titre": "Design and Implementation of Dataverse: A Web-Based Dataset Management Platform for ML/DL",
+   "annee": "2026",
+   "lieu": "SSRN Electronic Journal",
+   "type": "preprint"
+  },
+  {
+   "openalex": "W4401154232",
+   "doi": "10.24294/jipd.v8i7.3520",
+   "titre": "Prediction of accessibility testing using a generalized linear model for e-government",
+   "annee": "2024",
+   "lieu": "Journal of Infrastructure Policy and Development",
+   "type": "article"
+  },
+  {
+   "openalex": "W2016341454",
+   "doi": "10.1002/bult.2010.1720360507",
+   "titre": "Helping libraries prepare for the storm with web portal technology",
+   "annee": "2010",
+   "lieu": "Bulletin of the American Society for Information Science and Technology",
+   "type": "article"
+  },
+  {
+   "openalex": "W3022816882",
+   "doi": "",
+   "titre": "A Crawljax Based Approach to Exploit Traditional Accessibility Evaluation Tools for AJAX Applications",
+   "annee": "2010",
+   "lieu": "",
+   "type": "article"
+  },
+  {
+   "openalex": "W4415108470",
+   "doi": "10.48550/arxiv.2506.13256",
+   "titre": "Accessibility Barriers in Multi-Terabyte Public Datasets: The Gap Between Promise and Practice",
+   "annee": "2025",
+   "lieu": "arXiv (Cornell University)",
+   "type": "preprint"
+  },
+  {
+   "openalex": "W4388707251",
+   "doi": "10.1109/khpiweek61412.2023.10312878",
+   "titre": "Technology of Webpages Development to Support Accessibility Requirements for Blind People Using NVDA",
+   "annee": "2023",
+   "lieu": "IEEE KhPI Week on Advanced Technology (KhPIWeek)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W4407779117",
+   "doi": "10.1016/j.jth.2025.102004",
+   "titre": "Exploring travel behaviour using a gamified web-based application “Catch the Bus©”",
+   "annee": "2025",
+   "lieu": "Journal of Transport & Health",
+   "type": "article"
+  },
+  {
+   "openalex": "W4400623118",
+   "doi": "10.21608/bjas.2024.295447.1439",
+   "titre": "An Integrated System for Accessible Summarization of Web Search Results for the Blind and Visually Impaired",
+   "annee": "2024",
+   "lieu": "Benha Journal of Applied Sciences",
+   "type": "article"
+  },
+  {
+   "openalex": "W2166799340",
+   "doi": "",
+   "titre": "An exploration into two solutions to propagating web accessibility for blind computer users",
+   "annee": "2007",
+   "lieu": "D-Scholarship@Pitt (University of Pittsburgh)",
+   "type": "article"
+  },
+  {
+   "openalex": "W1994312511",
+   "doi": "10.1145/1731849.1731851",
+   "titre": "Widget identification and modification for web 2.0 access technologies (WIMWAT)",
+   "annee": "2010",
+   "lieu": "ACM SIGACCESS Accessibility and Computing",
+   "type": "article"
+  },
+  {
+   "openalex": "W124024338",
+   "doi": "10.1007/978-3-642-35623-0_25",
+   "titre": "Model Based Simulation and Evaluation of Mobile and Web 2.0 Applications for Users with Special Needs",
+   "annee": "2012",
+   "lieu": "Lecture notes in computer science",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7216462522",
+   "doi": "10.66341/fusion.v3i1.338",
+   "titre": "Detection of Rupiah Nominal Values Based on Computer Vision and OCR for Low Vision Accessibility",
+   "annee": "2026",
+   "lieu": "Fusion Journal of Research in Engineering Technology and Applied Sciences",
+   "type": "article"
+  },
+  {
+   "openalex": "W7167841537",
+   "doi": "10.1145/3794860.3794906",
+   "titre": "A11yArgus: Automated Detection and Empirical Analysis of Accessibility Issues in Android Apps",
+   "annee": "2026",
+   "lieu": "International Workshop on Cooperative and Human Aspects of Software Engineering (CHASE)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7217392011",
+   "doi": "",
+   "titre": "Health Insurance Accessibility: Evaluating Distribution Model And Their Impact",
+   "annee": "2024",
+   "lieu": "Library Progress (International)",
+   "type": "article"
+  },
+  {
+   "openalex": "W2964363226",
+   "doi": "10.1007/978-3-030-27928-8_73",
+   "titre": "Exploring the Intersections of Web Science and Accessibility",
+   "annee": "2019",
+   "lieu": "Advances in intelligent systems and computing",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7167671268",
+   "doi": "10.1201/9781003715764-7",
+   "titre": "Designing for All: The Interplay of Accessibility, Usability, and Inclusion",
+   "annee": "2026",
+   "lieu": "CRC Press eBooks",
+   "type": "book-chapter"
+  },
+  {
+   "openalex": "W7225181104",
+   "doi": "10.5753/webmedia.2026.30841",
+   "titre": "NAVEGO: Design and Formative Evaluation of an Accessible Web Extension to Support Safe Browsing for Older Adults",
+   "annee": "2026",
+   "lieu": "Brazilian Symposium on Multimedia and the Web",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W4412836532",
+   "doi": "10.22541/au.175407960.09643230/v1",
+   "titre": "HeliXHydrAegis (HeX-HAG): A Pragmatic Framework for AI Training Using Recursive Intelligence Learning with AI Supervision and Dynamic Web Integration",
+   "annee": "2025",
+   "lieu": "",
+   "type": "preprint"
+  },
+  {
+   "openalex": "W7155061880",
+   "doi": "10.1145/3809496",
+   "titre": "Accessibility Issue Detection and Repair in Mobile Applications: A Systematic Literature Review",
+   "annee": "2026",
+   "lieu": "ACM Transactions on Software Engineering and Methodology",
+   "type": "review"
+  },
+  {
+   "openalex": "W7201846284",
+   "doi": "10.55041/ijcope.v2i8.072",
+   "titre": "TEXA OS: Self Improving Agentic AI and Safe Task Automation",
+   "annee": "2026",
+   "lieu": "International Journal of Creative and Open Research in Engineering and Management",
+   "type": "article"
+  },
+  {
+   "openalex": "W3183108701",
+   "doi": "10.1007/978-3-030-80091-8_67",
+   "titre": "Analysis of the Level of Accessibility of Scientific Online Conferences for Blind Participants",
+   "annee": "2021",
+   "lieu": "Lecture notes in networks and systems",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2529668340",
+   "doi": "",
+   "titre": "Integration of accessibility requirements in the design of multimedia user agents interfaces",
+   "annee": "2015",
+   "lieu": "Dialnet (Universidad de la Rioja)",
+   "type": "article"
+  },
+  {
+   "openalex": "W7164843700",
+   "doi": "10.1145/3816713.3819784",
+   "titre": "Phebe: A Multi-Agent Natural Language Interface for Interactive Data Visualization",
+   "annee": "2026",
+   "lieu": "",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2482286481",
+   "doi": "10.1016/b978-0-12-404705-1.00004-2",
+   "titre": "Accessibility and the Real World",
+   "annee": "2013",
+   "lieu": "Elsevier eBooks",
+   "type": "book-chapter"
+  },
+  {
+   "openalex": "W1537992399",
+   "doi": "10.1007/978-3-642-14097-6_90",
+   "titre": "Redefining Assumptions: Accessibility and Its Stakeholders",
+   "annee": "2010",
+   "lieu": "Lecture notes in computer science",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W4411568410",
+   "doi": "10.3390/fi17070274",
+   "titre": "Accessible IoT Dashboard Design with AI-Enhanced Descriptions for Visually Impaired Users",
+   "annee": "2025",
+   "lieu": "Future Internet",
+   "type": "article"
+  },
+  {
+   "openalex": "W7128794300",
+   "doi": "10.1145/3770761.3777291",
+   "titre": "Fostering Accessible Design Skills with AI-Agents and Experiential Learning in Software Engineering Education",
+   "annee": "2026",
+   "lieu": "ACM Technical Symposium on Computer Science Education (SIGCSE)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7128494432",
+   "doi": "10.3389/feduc.2026.1761456",
+   "titre": "Immersive equity: virtual reality and agentic artificial intelligence as catalysts for equity in education",
+   "annee": "2026",
+   "lieu": "Frontiers in Education",
+   "type": "article"
+  },
+  {
+   "openalex": "W1451156941",
+   "doi": "10.1007/978-3-642-29615-4_4",
+   "titre": "User Tracking on the Web via Cross-Browser Fingerprinting",
+   "annee": "2012",
+   "lieu": "Lecture notes in computer science",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W4400798902",
+   "doi": "10.1101/2024.07.17.24310585",
+   "titre": "Fair and Accessible Parkinson’s Disease Screening using a Machine Learning-Powered Web Platform: Research Protocol and Preliminary Results",
+   "annee": "2024",
+   "lieu": "medRxiv",
+   "type": "preprint"
+  },
+  {
+   "openalex": "W3187828864",
+   "doi": "10.3233/tad-200292",
+   "titre": "Eye gaze controlled adaptive virtual keyboard for users with SSMI",
+   "annee": "2021",
+   "lieu": "Technology and Disability",
+   "type": "article"
+  },
+  {
+   "openalex": "W1577890988",
+   "doi": "10.1007/978-3-642-14097-6_5",
+   "titre": "Guided Generation and Evaluation of Accessible Scalable Vector Graphics",
+   "annee": "2010",
+   "lieu": "Lecture notes in computer science",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W1569711535",
+   "doi": "10.15866/irecos.v8i11.3582",
+   "titre": "A Study on Web Accessibility in Perspective of Evaluation Tools",
+   "annee": "2013",
+   "lieu": "International Review on Computers and Software (IRECOS)",
+   "type": "article"
+  },
+  {
+   "openalex": "W7212264813",
+   "doi": "10.1109/compsystech69798.2026.11683151",
+   "titre": "A Secure Multi-Phase Accessible E-Voting System for Visually Impaired Users",
+   "annee": "2026",
+   "lieu": "International Conference on Computer Systems and Technologies (CompSysTech)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W1969675565",
+   "doi": "10.1007/bf02703316",
+   "titre": "Indian accent text-to-speech system for web browsing",
+   "annee": "2002",
+   "lieu": "Sadhana",
+   "type": "article"
+  },
+  {
+   "openalex": "W4415366917",
+   "doi": "10.1109/icimia67127.2025.11200576",
+   "titre": "AI Powered Virtual Assistant for Enhanced Accessibility in the Visually Impaired Community",
+   "annee": "2025",
+   "lieu": "International Conference on Innovative Mechanisms for Industry Applications",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7165116431",
+   "doi": "10.64823/ijter.2606010",
+   "titre": "Transforming Unstructured Data into Accessible Braille Content Using AI",
+   "annee": "2026",
+   "lieu": "International Journal of Technology & Emerging Research",
+   "type": "article"
+  },
+  {
+   "openalex": "W2032232247",
+   "doi": "10.1145/2596695.2596715",
+   "titre": "Exploratory study of web navigation strategies for users with physical disabilities",
+   "annee": "2014",
+   "lieu": "International Web for All Conference (W4A)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2218866386",
+   "doi": "10.1016/j.procs.2015.09.259",
+   "titre": "WebHelpDyslexia: A Browser Extension to Adapt Web Content for People with Dyslexia",
+   "annee": "2015",
+   "lieu": "Procedia Computer Science",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W4413839547",
+   "doi": "10.1016/j.csi.2025.104055",
+   "titre": "Artificial intelligence in web accessibility: A systematic mapping study",
+   "annee": "2025",
+   "lieu": "Computer Standards & Interfaces",
+   "type": "article"
+  },
+  {
+   "openalex": "W7211900237",
+   "doi": "10.1109/eit68936.2026.11670366",
+   "titre": "Accessibility Compliance of AI-Generated UI Components - An Empirical Study With Architectural Implications",
+   "annee": "2026",
+   "lieu": "IEEE International Conference on Electro Information Technology",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7213560479",
+   "doi": "10.29284/pak55b44",
+   "titre": "Accessibility Standards Of Digital Content In The Arab Region: Assessing The Compliance Gap And Proposing An Implementation Framework",
+   "annee": "2024",
+   "lieu": "International Journal of Advances in Signal and Image Sciences",
+   "type": "article"
+  },
+  {
+   "openalex": "W4403334466",
+   "doi": "10.1145/3654777.3676414",
+   "titre": "VizAbility: Enhancing Chart Accessibility with LLM-based Conversational Interaction",
+   "annee": "2024",
+   "lieu": "ACM Symposium on User Interface Software and Technology (UIST)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7203513830",
+   "doi": "10.1145/3834680.3834726",
+   "titre": "Developing software accessibility features and enhancing developer knowledge through a self-healing agentic framework",
+   "annee": "2026",
+   "lieu": "Research Portal (Queen's University Belfast)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2606771251",
+   "doi": "",
+   "titre": "Dialogue-based Exploration of Graphics for Users with a Visual Disability",
+   "annee": "2014",
+   "lieu": "",
+   "type": "article"
+  },
+  {
+   "openalex": "W4366588993",
+   "doi": "10.1145/3544548.3580655",
+   "titre": "A11yBoard: Making Digital Artboards Accessible to Blind and Low-Vision Users",
+   "annee": "2023",
+   "lieu": "CHI Conference on Human Factors in Computing Systems",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2143407415",
+   "doi": "10.1007/s10209-011-0251-y",
+   "titre": "The uptake of Web 2.0 technologies, and its impact on visually disabled users",
+   "annee": "2011",
+   "lieu": "Universal Access in the Information Society",
+   "type": "article"
+  },
+  {
+   "openalex": "W7125910535",
+   "doi": "10.1109/ase63991.2025.00374",
+   "titre": "EyeNav: Accessible Webpage Interaction and Testing using Eye-tracking and NLP",
+   "annee": "2025",
+   "lieu": "IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7140078970",
+   "doi": "10.1109/it67293.2026.11435681",
+   "titre": "Assessing Hallucination Risk in Accessible Image Captions",
+   "annee": "2026",
+   "lieu": "",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2027468682",
+   "doi": "10.1145/2461121.2461141",
+   "titre": "Dynamic injection of WAI-ARIA into web content",
+   "annee": "2013",
+   "lieu": "International Cross-Disciplinary Conference on Web Accessibility (W4A)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7216868155",
+   "doi": "10.65521/ijeecs.v15i1.3429",
+   "titre": "AI Smart Keyboard System: Real-Time Grammar Correction and Smart Prediction",
+   "annee": "2026",
+   "lieu": "International Journal of Electrical Electronics and Computer Systems",
+   "type": "article"
+  },
+  {
+   "openalex": "W7168039229",
+   "doi": "10.1007/978-3-032-30552-7_61",
+   "titre": "A Comparative Study of Automated Accessibility Checker Tools and Manual Evaluation on Rwanda’s E-Government Portals: Towards a Hybrid Framework for Digital Inclusion",
+   "annee": "2026",
+   "lieu": "Communications in computer and information science",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W4283275679",
+   "doi": "10.1145/3529836.3529856",
+   "titre": "A transformer-based deep learning model for evaluation of accessibility of image descriptions",
+   "annee": "2022",
+   "lieu": "International Conference on Machine Learning and Computing (ICMLC)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W4285139091",
+   "doi": "10.1007/978-3-031-05028-2_6",
+   "titre": "Tools for an Innovative Approach to Web Accessibility",
+   "annee": "2022",
+   "lieu": "Lecture notes in computer science",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W1571812236",
+   "doi": "10.1007/978-3-540-73283-9_23",
+   "titre": "Editing a Test Suite for Accessibility of Interactive Web Sites",
+   "annee": "2007",
+   "lieu": "Lecture notes in computer science",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2460489455",
+   "doi": "",
+   "titre": "Designing with Progressive Enhancement: Building the Web that Works for Everyone",
+   "annee": "2010",
+   "lieu": "International Linear Collider",
+   "type": "article"
+  },
+  {
+   "openalex": "W7154997923",
+   "doi": "10.1109/southeastcon63549.2026.11476712",
+   "titre": "Integrating Automated Accessibility Checks in Web and Mobile Workflows",
+   "annee": "2026",
+   "lieu": "IEEE SoutheastCon",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2079713010",
+   "doi": "10.1145/2745555.2746666",
+   "titre": "Look Ma, no ARIA",
+   "annee": "2015",
+   "lieu": "International Web for All Conference (W4A)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W1533010594",
+   "doi": "10.1007/b99180",
+   "titre": "Web Engineering: 4th International Conference, ICWE 2004, Munich, Germany, July 26-30, 2004, Proceedings",
+   "annee": "2004",
+   "lieu": "Digital Access to Libraries (Université catholique de Louvain (UCL), l'Université de Namur (UNamur) and the Université Saint-Louis (USL-B))",
+   "type": "article"
+  },
+  {
+   "openalex": "W7171676276",
+   "doi": "10.2139/ssrn.6638838",
+   "titre": "Brailleboard Suite:Website, Typing Tutor & Keyboard for the visually Impaired, support SDG4 Quality Education and SDG10 Reduced Inequalities",
+   "annee": "2026",
+   "lieu": "SSRN Electronic Journal",
+   "type": "preprint"
+  },
+  {
+   "openalex": "W652867042",
+   "doi": "",
+   "titre": "HTML for the World Wide Web with XHTML and CSS",
+   "annee": "2000",
+   "lieu": "CERN Document Server (European Organization for Nuclear Research)",
+   "type": "article"
+  },
+  {
+   "openalex": "W4405379862",
+   "doi": "10.22214/ijraset.2024.65823",
+   "titre": "A Review on Object Detection with Voice Support for the Visually Impaired People",
+   "annee": "2024",
+   "lieu": "International Journal for Research in Applied Science and Engineering Technology",
+   "type": "article"
+  },
+  {
+   "openalex": "W2612650040",
+   "doi": "10.1007/978-3-319-58750-9_11",
+   "titre": "Communication Model of Web Accessibility",
+   "annee": "2017",
+   "lieu": "Communications in computer and information science",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W4307485582",
+   "doi": "10.1145/3526114.3558695",
+   "titre": "A11yBoard: Using Multimodal Input and Output to Make Digital Artboards Accessible to Blind Users",
+   "annee": "2022",
+   "lieu": "ACM Symposium on User Interface Software and Technology (UIST)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W3046632536",
+   "doi": "",
+   "titre": "Interaction Strategies of Blind Web Users – A Qualitative Study",
+   "annee": "2020",
+   "lieu": "Journal of the Association for Information Systems",
+   "type": "article"
+  },
+  {
+   "openalex": "W124748974",
+   "doi": "10.1007/978-1-4302-1116-7_9",
+   "titre": "Web Development Tools and Accessibility",
+   "annee": "2002",
+   "lieu": "Apress eBooks",
+   "type": "book-chapter"
+  },
+  {
+   "openalex": "W2976733954",
+   "doi": "10.1016/j.ijhcs.2019.09.003",
+   "titre": "Unobtrusive arousal detection on the web using pupillary response",
+   "annee": "2019",
+   "lieu": "International Journal of Human-Computer Studies",
+   "type": "article"
+  },
+  {
+   "openalex": "W3199819487",
+   "doi": "10.29085/9781856047821.010",
+   "titre": "Web accessibility in the future",
+   "annee": "2018",
+   "lieu": "Facet eBooks",
+   "type": "book-chapter"
+  },
+  {
+   "openalex": "W4298105391",
+   "doi": "10.30830/tobider.sayi.11.1",
+   "titre": "ENGELLİ AKADEMİSYENLER BAĞLAMINDA AKADEMİK ATAMA/YÜKSELTME KRİTERLERİ İÇİN KULLANILAN WEB SİTELERİNİN ERİŞİLEBİLİRLİĞİNİN DEĞERLENDİRİLMESİ",
+   "annee": "2022",
+   "lieu": "TOBIDER - International Journal of Social Sciences",
+   "type": "article"
+  },
+  {
+   "openalex": "W3088646526",
+   "doi": "10.1007/978-3-030-60149-2_29",
+   "titre": "Web Accessibility in Portuguese Museums: Potential Constraints on Interaction for People with Disabilities",
+   "annee": "2020",
+   "lieu": "Lecture notes in computer science",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2200781564",
+   "doi": "10.2345/0899-8205-47.s1.20",
+   "titre": "A Question of Accessibility: Understanding Lay Users Of Medical Devices",
+   "annee": "2013",
+   "lieu": "Biomedical Instrumentation & Technology",
+   "type": "article"
+  },
+  {
+   "openalex": "W1939650919",
+   "doi": "10.1007/978-3-642-31522-0_52",
+   "titre": "Accessibility of Dynamic Adaptive Web TV Applications",
+   "annee": "2012",
+   "lieu": "Lecture notes in computer science",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7159600735",
+   "doi": "10.5281/zenodo.19434825",
+   "titre": "AI Based Moderation System to Block Inappropriate Web Media",
+   "annee": "2026",
+   "lieu": "International Journal for Modern Trends in Science and Technology",
+   "type": "article"
+  },
+  {
+   "openalex": "W7211917623",
+   "doi": "10.51483/ijaiml.6.8s.2026.437-448",
+   "titre": "Web Element Analysis: A Multi-Modal AI Framework Utilizing Structural Visual and Interaction Embeddings",
+   "annee": "2026",
+   "lieu": "International Journal of Artificial Intelligence and Machine Learning",
+   "type": "article"
+  },
+  {
+   "openalex": "W4415822312",
+   "doi": "10.1109/iccds64403.2025.11209060",
+   "titre": "Indian Currency Detection Using CNN and Transfer Learning",
+   "annee": "2025",
+   "lieu": "",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W4415544368",
+   "doi": "10.2196/76983",
+   "titre": "Exploration of Digital Interventions for Vaping Cessation: Scoping Review",
+   "annee": "2025",
+   "lieu": "Journal of Medical Internet Research",
+   "type": "review"
+  },
+  {
+   "openalex": "W7218282547",
+   "doi": "",
+   "titre": "CENTRALIZED SOLUTION FOR ALZHEIMER’S DETECTION AND CLASSIFICATION",
+   "annee": "2026",
+   "lieu": "International Journal of Engineering Research and Science & Technology",
+   "type": "article"
+  },
+  {
+   "openalex": "W7165632611",
+   "doi": "10.64751/ijdim.2026.v5.n2(3).1069",
+   "titre": "Real Time Object Detection with Auditory Alerts For Visually Impaired Individuals",
+   "annee": "2026",
+   "lieu": "International Journal of Data Science and IoT Management System",
+   "type": "article"
+  },
+  {
+   "openalex": "W3010468899",
+   "doi": "10.1145/3377325.3377540",
+   "titre": "SaIL",
+   "annee": "2020",
+   "lieu": "ACM International Conference on Intelligent User Interfaces (IUI)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2965712358",
+   "doi": "10.1016/j.ijhcs.2019.08.001",
+   "titre": "Evaluation of two virtual cursors for assisting web access to people with motor impairments",
+   "annee": "2019",
+   "lieu": "International Journal of Human-Computer Studies",
+   "type": "article"
+  },
+  {
+   "openalex": "W1523120497",
+   "doi": "10.18438/b8m90f",
+   "titre": "Making Life Easier for the Visually Impaired Web Searcher: It Is Now Clearer How This Should and Can Be Done, but Implementation Lags",
+   "annee": "2013",
+   "lieu": "Evidence Based Library and Information Practice",
+   "type": "article"
+  },
+  {
+   "openalex": "W7128299788",
+   "doi": "10.15680/ijctece.2023.0604010",
+   "titre": "Improving Enterprise Web Responsiveness through Server-Side Rendering in Next.js",
+   "annee": "2023",
+   "lieu": "International Journal of Computer Technology and Electronics Communication",
+   "type": "article"
+  },
+  {
+   "openalex": "W2893331516",
+   "doi": "10.4018/978-1-5225-4206-3.ch008",
+   "titre": "Ensuring Quality of Web Portals Through Accessibility Analysis",
+   "annee": "2018",
+   "lieu": "Advances in educational technologies and instructional design book series",
+   "type": "book-chapter"
+  },
+  {
+   "openalex": "W4241977913",
+   "doi": "10.4018/978-1-7998-7297-9.ch020",
+   "titre": "Ensuring Quality of Web Portals Through Accessibility Analysis",
+   "annee": "2021",
+   "lieu": "IGI Global eBooks",
+   "type": "book-chapter"
+  },
+  {
+   "openalex": "W7138896115",
+   "doi": "10.55041/isjem05723",
+   "titre": "EyeFlow: A Web-Enabled Eye-Tracking Mouse for Hands-Free Computer Interaction",
+   "annee": "2026",
+   "lieu": "International Scientific Journal of Engineering and Management",
+   "type": "article"
+  },
+  {
+   "openalex": "W7118880128",
+   "doi": "10.55041/ijsrem55834",
+   "titre": "VisionSpeak Object Detection and Narration System",
+   "annee": "2026",
+   "lieu": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+   "type": "article"
+  },
+  {
+   "openalex": "W1981589000",
+   "doi": "10.1633/jim.2010.41.4.187",
+   "titre": "Design and Implementation of OASIS Considering Web Accessibility",
+   "annee": "2010",
+   "lieu": "Journal of Information Management",
+   "type": "article"
+  },
+  {
+   "openalex": "W1966335851",
+   "doi": "10.1109/itng.2013.14",
+   "titre": "Web Portal Usability Tests for the Nevada Climate Change Portal",
+   "annee": "2013",
+   "lieu": "International Conference on Information Technology: New Generations",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7197940617",
+   "doi": "",
+   "titre": "Μελέτη προσβασιμότητας πανεπιστημιακών πληροφοριακών συστημάτων",
+   "annee": "2026",
+   "lieu": "Νημερτής",
+   "type": "article"
+  },
+  {
+   "openalex": "W4391250843",
+   "doi": "10.1109/icscan58655.2023.10394971",
+   "titre": "Real-Time Fire Detection in Unmanned Ground Vehicles Integrating YoloV5 and AWS IoT",
+   "annee": "2023",
+   "lieu": "International Conference on System, Computation, Automation and Networking (ICSCAN)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7164909091",
+   "doi": "10.21203/rs.3.rs-10177526/v1",
+   "titre": "Research Hotspots and Trend Analysis in AI-Enabled Accessible Design: Identification of Core Areas, Evolution of Future Trends, and Visualization through Knowledge Graphs",
+   "annee": "2026",
+   "lieu": "Research Square",
+   "type": "preprint"
+  },
+  {
+   "openalex": "W4414352309",
+   "doi": "10.3390/data10090149",
+   "titre": "The Tabular Accessibility Dataset: A Benchmark for LLM-Based Web Accessibility Auditing",
+   "annee": "2025",
+   "lieu": "Data",
+   "type": "article"
+  },
+  {
+   "openalex": "W7213748711",
+   "doi": "10.5281/zenodo.22758640",
+   "titre": "Sustaining Data-Rich Web Portals with Limited RSE Resources: A Headless CMS Pattern",
+   "annee": "2026",
+   "lieu": "Zenodo (CERN European Organization for Nuclear Research)",
+   "type": "article"
+  },
+  {
+   "openalex": "W4407392522",
+   "doi": "10.1007/s10209-025-01188-5",
+   "titre": "Improve communication of accessibility web barriers with an empathetic perspective to enhance the accessible user experience (AUX)",
+   "annee": "2025",
+   "lieu": "Universal Access in the Information Society",
+   "type": "article"
+  },
+  {
+   "openalex": "W3195722318",
+   "doi": "10.1007/978-3-030-85623-6_16",
+   "titre": "LIFT: An eLearning Introduction to Web Search for Young Adults with Intellectual Disability in Sri Lanka",
+   "annee": "2021",
+   "lieu": "Lecture notes in computer science",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7132823271",
+   "doi": "10.1145/3786304.3788841",
+   "titre": "Micro-Behavioral Analysis of Online Shopping Patterns for Blind Users",
+   "annee": "2026",
+   "lieu": "Conference on Human Information Interaction and Retrieval",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7201843659",
+   "doi": "10.1109/gseact68539.2026.11620397",
+   "titre": "NeuroNav: A Multimodal Web Navigation System Using Eye Tracking, Facial Gestures, and Voice Commands",
+   "annee": "2026",
+   "lieu": "IEEE Global Symposium on Emerging and Communication Technologies (GSEACT)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2065757434",
+   "doi": "10.1145/2745555.2746651",
+   "titre": "CAN",
+   "annee": "2015",
+   "lieu": "International Web for All Conference (W4A)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2904543546",
+   "doi": "10.1109/inciscos.2018.00037",
+   "titre": "Indoor Localization Solution for Users with Visual Disabilities",
+   "annee": "2018",
+   "lieu": "International Conference on Information Systems and Computer Science (INCISCOS)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7125648327",
+   "doi": "10.5121/csit.2026.160103",
+   "titre": "A SMART EARLY DETECTION AND PREDICTION SYSTEM FOR PARKINSON'S DISEASE USING DATA MINING AND MACHINE LEARNING",
+   "annee": "2026",
+   "lieu": "",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W1994008390",
+   "doi": "10.1145/1858477.1858516",
+   "titre": "Facilita",
+   "annee": "2009",
+   "lieu": "Brazilian Symposium on Multimedia and the Web",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2947048124",
+   "doi": "10.5210/ojphi.v11i1.9698",
+   "titre": "Cross Disciplinary Consultancy: Negation Detection Use Case",
+   "annee": "2019",
+   "lieu": "Online Journal of Public Health Informatics",
+   "type": "article"
+  },
+  {
+   "openalex": "W1506947981",
+   "doi": "10.1007/978-3-540-27817-7_53",
+   "titre": "Toward User-Centered, Scenario-Based Planning and Evaluation Tools",
+   "annee": "2004",
+   "lieu": "Lecture notes in computer science",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7128744551",
+   "doi": "10.1109/access.2026.3664072",
+   "titre": "Toward Inclusive Online Learning: AI-Driven Chart Description for Visually Impaired Learners",
+   "annee": "2026",
+   "lieu": "IEEE Access",
+   "type": "article"
+  },
+  {
+   "openalex": "W2345856055",
+   "doi": "",
+   "titre": "Design and Implementation of OASIS(Oriental Medicine Advanced Searching Integrated System) to Improve Web Accessibility for Handicapped Patrons",
+   "annee": "2009",
+   "lieu": "한국콘텐츠학회 ICCC 논문집",
+   "type": "article"
+  },
+  {
+   "openalex": "W34630502",
+   "doi": "",
+   "titre": "Chula-FungPloen: assistive software for listening to online contents",
+   "annee": "2012",
+   "lieu": "",
+   "type": "article"
+  },
+  {
+   "openalex": "W2545104683",
+   "doi": "10.5339/qfarc.2016.ictpp1902",
+   "titre": "Understanding Cross-modal Collaborative Information Seeking",
+   "annee": "2016",
+   "lieu": "Qatar Foundation Annual Research Conference (ARC)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2552523948",
+   "doi": "10.13140/rg.2.1.4563.6968",
+   "titre": "Automatic Profile Generation for Visual-Impaired Users",
+   "annee": "2013",
+   "lieu": "El Servicio de Difusión de la Creación Intelectual (National University of La Plata)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7106131171",
+   "doi": "10.5281/zenodo.17629831",
+   "titre": "Test4You: An LLM-based Framework for Enhancing the Software Testing Process",
+   "annee": "2025",
+   "lieu": "CINECA IRIS Institutional Research Information System (University of Basilicata)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7123679963",
+   "doi": "10.1109/iscc65549.2025.11326122",
+   "titre": "Sense’Z: A System for Real-Time Hand Gesture Recognition with Embedded Machine Learning and IoT Applications",
+   "annee": "2025",
+   "lieu": "IEEE Symposium on Computers and Communications (ISCC)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2100633429",
+   "doi": "10.1145/1979742.1979677",
+   "titre": "Bells, whistles, and alarms",
+   "annee": "2011",
+   "lieu": "CHI Conference Extended Abstracts on Human Factors in Computing Systems (CHI EA)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7167728167",
+   "doi": "10.1109/icadcs70036.2026.11583355",
+   "titre": "An AI-Powered Assistive Framework for Visually Impaired Users Using Transformer-Based Models",
+   "annee": "2026",
+   "lieu": "International Conference on AI, Data Science, Cyber Security and Smart Manufacturing for Sustainable Development (ICADCS)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2006769749",
+   "doi": "10.1145/1639642.1639654",
+   "titre": "TextSL",
+   "annee": "2009",
+   "lieu": "International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7124224497",
+   "doi": "10.1109/icacrs67045.2025.11324023",
+   "titre": "SpeakVision: Real-Time Object Recognition and Natural Language Audio Feedback for Assistive Vision Systems",
+   "annee": "2025",
+   "lieu": "International Conference on Automation, Computing and Renewable Systems (ICACRS)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W4414605082",
+   "doi": "10.1109/qpain66474.2025.11171861",
+   "titre": "A Multi-Modal Assistive Robot Navigation System for Physically Impaired Users",
+   "annee": "2025",
+   "lieu": "IEEE International Conference on Quantum Photonics, Artificial Intelligence & Networking (QPAIN)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2907841850",
+   "doi": "10.48550/arxiv.1812.10636",
+   "titre": "Chart-Text: A Fully Automated Chart Image Descriptor",
+   "annee": "2018",
+   "lieu": "arXiv (Cornell University)",
+   "type": "preprint"
+  },
+  {
+   "openalex": "W7117723831",
+   "doi": "10.1109/i-pact65952.2025.11307884",
+   "titre": "Air Writing Recognition System for Real-Time Mathematical Expression Interpretation",
+   "annee": "2025",
+   "lieu": "Innovations in Power and Advanced Computing Technologies (i-PACT)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2118203684",
+   "doi": "10.1145/2461121.2461136",
+   "titre": "Evaluating accessibility-in-use",
+   "annee": "2013",
+   "lieu": "International Cross-Disciplinary Conference on Web Accessibility (W4A)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2968846911",
+   "doi": "10.1145/3315002.3317555",
+   "titre": "Automatic Identification of Widgets and their Subcomponents Based on a Classification Pipeline for DOM Mutation Records",
+   "annee": "2019",
+   "lieu": "International Web for All Conference (W4A)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W4411777689",
+   "doi": "10.55041/isjem04671",
+   "titre": "Eye-Controlled Mouse for Physically Disabled Individual Using OpenCV",
+   "annee": "2025",
+   "lieu": "International Scientific Journal of Engineering and Management",
+   "type": "article"
+  },
+  {
+   "openalex": "W3184713261",
+   "doi": "",
+   "titre": "Understanding the interaction strategies of blind health IT users: a qualitative study",
+   "annee": "2018",
+   "lieu": "NC Digital Online Collection of Knowledge and Scholarship (The University of North Carolina at Greensboro)",
+   "type": "article"
+  },
+  {
+   "openalex": "W4282824753",
+   "doi": "10.1201/9781003299431-25",
+   "titre": "Summary",
+   "annee": "2022",
+   "lieu": "Auerbach Publications eBooks",
+   "type": "book-chapter"
+  },
+  {
+   "openalex": "W7217443350",
+   "doi": "",
+   "titre": "AI 2-WAY COMMUNICATION FOR SIGN LANGUAGE",
+   "annee": "2026",
+   "lieu": "International Journal of Engineering Research and Science & Technology",
+   "type": "article"
+  },
+  {
+   "openalex": "W4414659506",
+   "doi": "10.1038/s41598-025-00117-z",
+   "titre": "User cum expert judgement model for accessibility using fuzzy approach",
+   "annee": "2025",
+   "lieu": "Scientific Reports",
+   "type": "article"
+  },
+  {
+   "openalex": "W3176542599",
+   "doi": "10.23919/ilrn52045.2021.9459330",
+   "titre": "Work-In-Progress-Exploring VR Conference Navigation Employing Audio Cues",
+   "annee": "2021",
+   "lieu": "International Conference of the Immersive Learning Research Network (iLRN)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7146947490",
+   "doi": "10.1109/icei65890.2026.11447975",
+   "titre": "Vision-Aid: Intelligent Safety System Using Raspberry Pi",
+   "annee": "2026",
+   "lieu": "International Conference on Emerging Trends and Innovations in ICT (ICEI)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7164587721",
+   "doi": "10.3233/aise260011",
+   "titre": "Well-Being and Autonomy in University Life for Students with Disabilities Through LLM and BPM",
+   "annee": "2026",
+   "lieu": "Ambient intelligence and smart environments",
+   "type": "book-chapter"
+  },
+  {
+   "openalex": "W7140032658",
+   "doi": "10.5281/zenodo.19165587",
+   "titre": "Restoring Machine-Readability in the Age of AI-Synthesized Answers",
+   "annee": "2026",
+   "lieu": "Journal of Information Systems Engineering & Management",
+   "type": "article"
+  },
+  {
+   "openalex": "W7139052489",
+   "doi": "10.52783/jisem.v11i2s.14554",
+   "titre": "Restoring Machine-Readability in the Age of AI-Synthesized Answers",
+   "annee": "2026",
+   "lieu": "Journal of Information Systems Engineering & Management",
+   "type": "article"
+  },
+  {
+   "openalex": "W4413209679",
+   "doi": "10.32877/bt.v8i1.2638",
+   "titre": "BISINDO Sign Language Interpreter System Using YOLOv8 and CNN",
+   "annee": "2025",
+   "lieu": "bit-Tech",
+   "type": "article"
+  },
+  {
+   "openalex": "W4415884425",
+   "doi": "10.1109/i2itcon65200.2025.11210452",
+   "titre": "Real-Time Interpretation of Sign Language with Custom Gestures and Multi-Output",
+   "annee": "2025",
+   "lieu": "International Conference on Information, Implementation, and Innovation in Technology (I2ITCON)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7160624631",
+   "doi": "10.1109/csnt69054.2026.11502202",
+   "titre": "A Real-Time Browser-Based Assistive System for Indoor Object Narration",
+   "annee": "2026",
+   "lieu": "IEEE International Conference on Communication Systems and Network Technologies (CSNT)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W4414662674",
+   "doi": "10.2139/ssrn.5549249",
+   "titre": "A Conceptual Framework for Evaluating Accessible Onboarding Experiences",
+   "annee": "2025",
+   "lieu": "SSRN Electronic Journal",
+   "type": "preprint"
+  },
+  {
+   "openalex": "W7170426014",
+   "doi": "10.48550/arxiv.2607.20690",
+   "titre": "Learning to Detect UI Principle Violations via Reinforcement Learning",
+   "annee": "2026",
+   "lieu": "arXiv (Cornell University)",
+   "type": "preprint"
+  },
+  {
+   "openalex": "W2766241922",
+   "doi": "10.1007/s11257-017-9196-z",
+   "titre": "A knowledge-based approach to user interface adaptation from preferences and for special needs",
+   "annee": "2017",
+   "lieu": "User Modeling and User-Adapted Interaction",
+   "type": "article"
+  },
+  {
+   "openalex": "W4414410425",
+   "doi": "10.15588/1607-3274-2025-3-15",
+   "titre": "METHODS FOR EVALUATING SOFTWARE ACCESSIBILITY",
+   "annee": "2025",
+   "lieu": "Radio Electronics Computer Science Control",
+   "type": "article"
+  },
+  {
+   "openalex": "W4415004448",
+   "doi": "10.1109/ciacon65473.2025.11189338",
+   "titre": "A Comprehensive Approach for Real-Time 3D Model Manipulation Using Hand Gestures",
+   "annee": "2025",
+   "lieu": "International Conference on Computing, Intelligence, and Application (CIACON)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7207713361",
+   "doi": "10.19001/0002000152",
+   "titre": "コーディング教育における学習初期課題を軽減するための実践報告",
+   "annee": "2025",
+   "lieu": "Institutional Repositories DataBase (IRDB)",
+   "type": "article"
+  },
+  {
+   "openalex": "W4413956825",
+   "doi": "10.1108/lhtn-07-2025-0121",
+   "titre": "Implementing digital inclusion for Students with Disabilities at the University of Nairobi Library: a practical case study",
+   "annee": "2025",
+   "lieu": "Library Hi Tech News",
+   "type": "article"
+  },
+  {
+   "openalex": "W4404036139",
+   "doi": "10.1109/iceect61758.2024.10739237",
+   "titre": "Netrasparsh- An Innovative Ardino Based Smart Shoe for Visually Impaired",
+   "annee": "2024",
+   "lieu": "International Conference on Electrical Electronics and Computing Technologies (ICEECT)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7108229216",
+   "doi": "10.1108/dl-09-2011-0009",
+   "titre": "Distance Education",
+   "annee": "2011",
+   "lieu": "Distance Learning",
+   "type": "article"
+  },
+  {
+   "openalex": "W4411027169",
+   "doi": "10.1201/9781003658221-7",
+   "titre": "FRMM-LSTM multimodal fusion based caption recurrent network for vision analysis",
+   "annee": "2025",
+   "lieu": "CRC Press eBooks",
+   "type": "book-chapter"
+  },
+  {
+   "openalex": "W2594922060",
+   "doi": "",
+   "titre": "MultiAbile: a multimodal learning environment for the inclusion of impaired e-Learners using tactile feedbacks, voice, gesturing and text simplification",
+   "annee": "2005",
+   "lieu": "Virtual Community of Pathological Anatomy (University of Castilla La Mancha)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7203571232",
+   "doi": "10.17605/osf.io/pg6r5",
+   "titre": "A11Y.md Efficacy Benchmark",
+   "annee": "2026",
+   "lieu": "",
+   "type": "preprint"
+  },
+  {
+   "openalex": "W4410402051",
+   "doi": "10.55041/ijsrem47967",
+   "titre": "Real Time Sign Language Interpreter Using Live Video Feed using Deep Learning",
+   "annee": "2025",
+   "lieu": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+   "type": "article"
+  },
+  {
+   "openalex": "W4409704680",
+   "doi": "10.55041/ijsrem45616",
+   "titre": "Real Time Sign Language Interpreter Using Live Video Feed using Deep Learning",
+   "annee": "2025",
+   "lieu": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+   "type": "article"
+  },
+  {
+   "openalex": "W4410773109",
+   "doi": "10.1201/9781003588030-2",
+   "titre": "Text",
+   "annee": "2025",
+   "lieu": "CRC Press eBooks",
+   "type": "book-chapter"
+  },
+  {
+   "openalex": "W1495288660",
+   "doi": "",
+   "titre": "Accessibility in a virtual classroom : a case study for the visually impaired using WebCT",
+   "annee": "2004",
+   "lieu": "",
+   "type": "article"
+  },
+  {
+   "openalex": "W2744878710",
+   "doi": "10.12753/2066-026x-14-010",
+   "titre": "EYE TRACKING CAMERA MOUSE FOR E-LEARNING SYSTEMS",
+   "annee": "2014",
+   "lieu": "eLearning and Software for Education",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W4390649724",
+   "doi": "10.1101/2024.01.03.573994",
+   "titre": "Fast and lightweight cell atlas approximations across organs and organisms",
+   "annee": "2024",
+   "lieu": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "type": "preprint"
+  },
+  {
+   "openalex": "W2897267527",
+   "doi": "10.1145/3242587.3242616",
+   "titre": "Robust Annotation of Mobile Application Interfaces in Methods for Accessibility Repair and Enhancement",
+   "annee": "2018",
+   "lieu": "ACM Symposium on User Interface Software and Technology (UIST)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2361027450",
+   "doi": "",
+   "titre": "Accessibility Design and Production of Animation Material",
+   "annee": "2010",
+   "lieu": "Modern Computer",
+   "type": "article"
+  },
+  {
+   "openalex": "W4417316208",
+   "doi": "10.55041/ijsrem55205",
+   "titre": "AI Tool for Indian Sign Language Generator from Audio-Visual Content in English/Hindi and Vice-Versa",
+   "annee": "2025",
+   "lieu": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+   "type": "article"
+  },
+  {
+   "openalex": "W4416791264",
+   "doi": "10.5753/webmedia_estendido.2025.16355",
+   "titre": "Desenvolvimento de Software para Videolaringoscópio Assistivo de Baixo Custo Aplicado ao Treinamento e Ensino de Laringoscopia",
+   "annee": "2025",
+   "lieu": "Simpósio Brasileiro de Sistemas Multimídia e Web (WebMedia)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7162298636",
+   "doi": "10.1007/978-3-032-24926-5_28",
+   "titre": "Human Eye Based Computer Mouse",
+   "annee": "2026",
+   "lieu": "Lecture notes in networks and systems",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7224973816",
+   "doi": "",
+   "titre": "PrismPath: an inclusive multi-sensory platform for overhead costing education",
+   "annee": "2026",
+   "lieu": "UiTM Institutional Repositories (Universiti Teknologi MARA)",
+   "type": "article"
+  },
+  {
+   "openalex": "W7214902642",
+   "doi": "10.1109/ignite69592.2026.11706052",
+   "titre": "DeepSign: Real-Time Sign Language Analysis and Translation for Deaf and Dumb People Using a CNN-Based Framework",
+   "annee": "2026",
+   "lieu": "International Conference on Innovation & Growth in Next-Gen Intelligent Technology & Engineering (IGNITE)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W1826369440",
+   "doi": "10.3233/tad-1998-8303",
+   "titre": "Cross-modal access to current and next-generation Internet – fundamental and advanced topics in Internet accessibility",
+   "annee": "1998",
+   "lieu": "Technology and Disability",
+   "type": "article"
+  },
+  {
+   "openalex": "W3091786201",
+   "doi": "10.3145/epi.2020.sep.15",
+   "titre": "Accesibilidad para personas con baja visión de los gráficos estadísticos en la prensa digital: una propuesta metodológica basada en indicadores heurísticos",
+   "annee": "2020",
+   "lieu": "El Profesional de la Informacion",
+   "type": "article"
+  },
+  {
+   "openalex": "W7135374964",
+   "doi": "10.5281/zenodo.19016742",
+   "titre": "An AI-Enabled Gesture and Voice Based System for Natural Computer Interaction",
+   "annee": "2026",
+   "lieu": "Zenodo (CERN European Organization for Nuclear Research)",
+   "type": "article"
+  },
+  {
+   "openalex": "W4413823185",
+   "doi": "10.1109/sennet64220.2025.11135985",
+   "titre": "Real-Time Multi-Modal Sign Language Recognition and Emotion Interpretation System",
+   "annee": "2025",
+   "lieu": "International Conference on Sensors and Related Networks (SENNET)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2165101197",
+   "doi": "10.1109/fists.2011.5973599",
+   "titre": "OpenEnergySim: Conducting behavioral studies in virtual worlds for sustainable transportation",
+   "annee": "2011",
+   "lieu": "IEEE Forum on Integrated and Sustainable Transportation Systems (FISTS)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W116833154",
+   "doi": "",
+   "titre": "Real-time gaze tracking using low cost devices",
+   "annee": "2007",
+   "lieu": "",
+   "type": "article"
+  },
+  {
+   "openalex": "W4415652722",
+   "doi": "10.47392/irjaeh.2025.0574",
+   "titre": "Hand Gesture Recognition for Multi-Culture Sign Language Using Graph and General Deep Learning Network",
+   "annee": "2025",
+   "lieu": "International Research Journal on Advanced Engineering Hub (IRJAEH)",
+   "type": "article"
+  },
+  {
+   "openalex": "W1484218613",
+   "doi": "10.1007/978-3-642-02713-0_65",
+   "titre": "WCAG 2.0 Test Samples Repository",
+   "annee": "2009",
+   "lieu": "Lecture notes in computer science",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W4384925144",
+   "doi": "10.1186/s12877-023-04106-7",
+   "titre": "Challenges and opportunity in mobility among older adults – key determinant identification",
+   "annee": "2023",
+   "lieu": "BMC Geriatrics",
+   "type": "article"
+  },
+  {
+   "openalex": "W4406937415",
+   "doi": "10.1007/978-981-97-8336-6_11",
+   "titre": "SightAssist: A Multi-facility Machine Learning Approach for Empowering the Visually Impaired",
+   "annee": "2025",
+   "lieu": "Lecture notes in networks and systems",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7163872634",
+   "doi": "10.1109/icbdml68582.2026.11544337",
+   "titre": "Air-Drawing and Gesture Recognition using Machine Learning",
+   "annee": "2026",
+   "lieu": "International Conference Big Data and Machine Learning",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W4403939318",
+   "doi": "10.2196/58196",
+   "titre": "Exploring the Landscape of Standards and Guidelines in AgeTech Design and Development: Scoping Review and Thematic Analysis",
+   "annee": "2024",
+   "lieu": "JMIR Aging",
+   "type": "review"
+  },
+  {
+   "openalex": "W7217975105",
+   "doi": "",
+   "titre": "AI And Image Processing-Based Hand Gesture Math Problem Solver",
+   "annee": "2026",
+   "lieu": "International Journal of Engineering Research and Science & Technology",
+   "type": "article"
+  },
+  {
+   "openalex": "W7217008176",
+   "doi": "",
+   "titre": "Sign Langauge and Gesture Recognition for Deaf People",
+   "annee": "2024",
+   "lieu": "Journal of Artificial Neural Networks and Learning System",
+   "type": "article"
+  },
+  {
+   "openalex": "W1490481956",
+   "doi": "10.1007/b98382",
+   "titre": "Computer Human Interaction: 6th Asia Pacific Conference, APCHI 2004, Rotorua, New Zealand, June 29-July 2, 2004, Proceedings",
+   "annee": "2004",
+   "lieu": "DIAL (Catholic University of Leuven)",
+   "type": "article"
+  },
+  {
+   "openalex": "W4390200019",
+   "doi": "10.1002/alz.076403",
+   "titre": "Clinical validation of TAS Test automated hand motor analysis to discriminate subjective cognitive decline, mild cognitive impairment and dementia in a multidisciplinary cognitive clinic",
+   "annee": "2023",
+   "lieu": "Alzheimer s & Dementia",
+   "type": "article"
+  },
+  {
+   "openalex": "W4390196457",
+   "doi": "10.1002/alz.082129",
+   "titre": "Clinical validation of TAS Test automated hand motor analysis to discriminate subjective cognitive decline, mild cognitive impairment and dementia in a multidisciplinary cognitive clinic",
+   "annee": "2023",
+   "lieu": "Alzheimer s & Dementia",
+   "type": "article"
+  },
+  {
+   "openalex": "W3083227876",
+   "doi": "10.1101/2020.09.01.277079",
+   "titre": "starmapVR: immersive visualisation of single cell spatial omic data",
+   "annee": "2020",
+   "lieu": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "type": "preprint"
+  },
+  {
+   "openalex": "W7172405157",
+   "doi": "10.1016/j.jenvp.2026.103167",
+   "titre": "Perceptual and emotional responses to home built environments among preschool children with physical mobility impairments: A scoping review",
+   "annee": "2026",
+   "lieu": "Journal of Environmental Psychology",
+   "type": "article"
+  },
+  {
+   "openalex": "W7221459137",
+   "doi": "10.1145/3821581.3833125",
+   "titre": "Designing HCI Tools to Reduce Punitive Reliance in Anti-Social Behaviour Intervention and Management.",
+   "annee": "2026",
+   "lieu": "International Conference on Human-Computer Interaction with Mobile Devices and Services (MobileHCI)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W1528541149",
+   "doi": "",
+   "titre": "Selecting Software for Students with Learning and Other Disabilities.",
+   "annee": "2011",
+   "lieu": "The Science Teacher",
+   "type": "article"
+  },
+  {
+   "openalex": "W7111408520",
+   "doi": "10.4103/jiad.jiad_55_25",
+   "titre": "Inclusive Artificial Intelligence in Health Care: Clinically Safe Deployment",
+   "annee": "2025",
+   "lieu": "The Journal of Inclusion and Disability – Research Neuro Rehabilitation and Empowerment",
+   "type": "article"
+  },
+  {
+   "openalex": "W7159736346",
+   "doi": "",
+   "titre": "Nexus Point: The Tech & Strategy Hub",
+   "annee": "2026",
+   "lieu": "Scholar Works at Harding (Harding University Main Campus)",
+   "type": "article"
+  },
+  {
+   "openalex": "W7167921862",
+   "doi": "10.1109/cicn70047.2026.11594273",
+   "titre": "MediaPipe-Driven Real-Time Hand Gesture Recognition System for Virtual Mouse Control",
+   "annee": "2026",
+   "lieu": "International Conference on Computational Intelligence and Communication Networks (CICN)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W2999967337",
+   "doi": "10.4103/jisprm.jisprm_61_19",
+   "titre": "Disability and Rehabilitation Medicine in Bangladesh",
+   "annee": "2019",
+   "lieu": "The Journal of the International Society of Physical and Rehabilitation Medicine",
+   "type": "article"
+  },
+  {
+   "openalex": "W2336932397",
+   "doi": "",
+   "titre": "AUDIO-ONLY MODE FOR VIDEO STREAMING SERVICES",
+   "annee": "2016",
+   "lieu": "",
+   "type": "article"
+  },
+  {
+   "openalex": "W4416275969",
+   "doi": "10.1016/j.jamda.2025.105971",
+   "titre": "Best Practices for the Design and Evaluation of Bathing Spaces for Older Adults With Cognitive Impairment in Residential Care Settings: A Scoping Review",
+   "annee": "2025",
+   "lieu": "Journal of the American Medical Directors Association",
+   "type": "review"
+  },
+  {
+   "openalex": "W1975586162",
+   "doi": "10.1016/j.jsc.2010.08.008",
+   "titre": "Providing RIA user interfaces with accessibility properties",
+   "annee": "2010",
+   "lieu": "Journal of Symbolic Computation",
+   "type": "article"
+  },
+  {
+   "openalex": "W7204267568",
+   "doi": "10.17605/osf.io/yx6rn",
+   "titre": "Perceptual and Emotional Responses to Home Built Environments among School-Aged Children with Physical Mobility Impairments: A Scoping Review",
+   "annee": "2026",
+   "lieu": "",
+   "type": "preprint"
+  },
+  {
+   "openalex": "W7220743961",
+   "doi": "10.1145/3794786.3830785",
+   "titre": "A Hybrid Light-AI-based Framework for Accessibility Validation",
+   "annee": "2026",
+   "lieu": "International Conference on Information Technology for Social Good (GoodIT)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W4382991239",
+   "doi": "10.1109/chase58964.2023.00021",
+   "titre": "Addressing Age-Related Accessibility Needs of Senior Users Through Model-Driven Engineering",
+   "annee": "2023",
+   "lieu": "International Workshop on Cooperative and Human Aspects of Software Engineering (CHASE)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W4392781446",
+   "doi": "10.48550/arxiv.2403.07869",
+   "titre": "TeleMoMa: A Modular and Versatile Teleoperation System for Mobile Manipulation",
+   "annee": "2024",
+   "lieu": "arXiv (Cornell University)",
+   "type": "preprint"
+  },
+  {
+   "openalex": "W4401401613",
+   "doi": "10.52533/johs.2024.40105",
+   "titre": "Social Media Influence, Role, Challenges, and Effect on Medicine",
+   "annee": "2024",
+   "lieu": "Journal of Healthcare Sciences",
+   "type": "article"
+  },
+  {
+   "openalex": "W1977209485",
+   "doi": "10.2196/jmir.1.suppl1.e23",
+   "titre": "EMB3/389: Information Systems for Evidence-based Healthcare: status, issues and perspectives",
+   "annee": "1999",
+   "lieu": "Journal of Medical Internet Research",
+   "type": "article"
+  },
+  {
+   "openalex": "W2946050847",
+   "doi": "",
+   "titre": "User Centred Design with Disabled Participants: A New SGD Interface Supporting Narrative Prediction",
+   "annee": "2018",
+   "lieu": "Discovery Research Portal (University of Dundee)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7224429700",
+   "doi": "10.5281/zenodo.23777793",
+   "titre": "A prospective review protocol for small SVG motion handoffs",
+   "annee": "2026",
+   "lieu": "Zenodo (CERN European Organization for Nuclear Research)",
+   "type": "article"
+  },
+  {
+   "openalex": "W4405866423",
+   "doi": "10.1016/j.habitatint.2024.103273",
+   "titre": "Advancing agricultural diversification within rural regions: The dynamic role of interregional rural-rural migration",
+   "annee": "2024",
+   "lieu": "Habitat International",
+   "type": "article"
+  },
+  {
+   "openalex": "W4312651678",
+   "doi": "10.5121/csit.2022.121524",
+   "titre": "Bantu Spell Checker and Corrector using Modified Edit Distance Algorithm (MEDA)",
+   "annee": "2022",
+   "lieu": "International Conference on Data Science and Machine Learning (DSML)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W4401173913",
+   "doi": "10.17851/2237-2083.31.3.1643-1675",
+   "titre": "Systematic Review of Studies on Rhetorical Structure Theory (RST)",
+   "annee": "2024",
+   "lieu": "Revista de Estudos da Linguagem",
+   "type": "article"
+  },
+  {
+   "openalex": "W4411702773",
+   "doi": "10.30574/wjaets.2025.15.3.1173",
+   "titre": "Token-first design systems: architecting scalable multi-platform experiences",
+   "annee": "2025",
+   "lieu": "World Journal of Advanced Engineering Technology and Sciences",
+   "type": "article"
+  },
+  {
+   "openalex": "W4402375168",
+   "doi": "10.1108/rsr-05-2024-0025",
+   "titre": "Metaverse adventures into libraries: what librarians and information users need to know",
+   "annee": "2024",
+   "lieu": "Reference Services Review",
+   "type": "article"
+  },
+  {
+   "openalex": "W4413385283",
+   "doi": "10.34190/ejel.23.3.4051",
+   "titre": "Beyond the One-Size-Fits-All: A Systematic Review of Personalized and Gamified e-Learning for Neurodivergent Learners",
+   "annee": "2025",
+   "lieu": "The Electronic Journal of e-Learning",
+   "type": "review"
+  },
+  {
+   "openalex": "W2339435958",
+   "doi": "",
+   "titre": "NATURAL SCIENCE EDUCATION IN THE TIME OF VIRTUAL WORLDS",
+   "annee": "2010",
+   "lieu": "",
+   "type": "article"
+  },
+  {
+   "openalex": "W4240588224",
+   "doi": "10.1097/01.hj.0000293837.38933.ca",
+   "titre": "Manufacturers News",
+   "annee": "2001",
+   "lieu": "The Hearing Journal",
+   "type": "article"
+  },
+  {
+   "openalex": "W2054271052",
+   "doi": "10.1353/bio.2003.0037",
+   "titre": "Online Lives: Introduction",
+   "annee": "2003",
+   "lieu": "Biography",
+   "type": "article"
+  },
+  {
+   "openalex": "W2677796952",
+   "doi": "10.5204/mcj.1259",
+   "titre": "User-Generated Captions: From Hackers, to the Disability Digerati, to Fansubbers",
+   "annee": "2017",
+   "lieu": "M/C Journal",
+   "type": "article"
+  },
+  {
+   "openalex": "W7162949264",
+   "doi": "10.1111/cch.70373",
+   "titre": "Early Independent Powered Mobility in Children With Severe Neuromuscular Disorders: A Scoping Review",
+   "annee": "2026",
+   "lieu": "Child Care Health and Development",
+   "type": "review"
+  },
+  {
+   "openalex": "W1982079989",
+   "doi": "10.1002/bult.2006.1720320509",
+   "titre": "Toward an enriched (and revitalized) sense of help: Summary of an ASIS&T 2005 panel session",
+   "annee": "2006",
+   "lieu": "Bulletin of the American Society for Information Science and Technology",
+   "type": "article"
+  },
+  {
+   "openalex": "W2039707716",
+   "doi": "10.1016/s1090-820x(96)70068-7",
+   "titre": "Are You Ready for the Internet?",
+   "annee": "1996",
+   "lieu": "Aesthetic Surgery Journal",
+   "type": "article"
+  },
+  {
+   "openalex": "W7139034411",
+   "doi": "10.5204/mcj.3242",
+   "titre": "Parallel Pandemic Realities",
+   "annee": "2026",
+   "lieu": "M/C Journal",
+   "type": "article"
+  },
+  {
+   "openalex": "W7160714689",
+   "doi": "10.1093/ppar/prag009",
+   "titre": "Policy implications surrounding technology for age-friendly cities and communities",
+   "annee": "2026",
+   "lieu": "Public Policy & Aging Report",
+   "type": "article"
+  },
+  {
+   "openalex": "W4307889749",
+   "doi": "10.1097/01.hj.0000899312.07983.5c",
+   "titre": "Family Support Strategies During the Pandemic: Creating Change for Lasting Effect",
+   "annee": "2022",
+   "lieu": "The Hearing Journal",
+   "type": "article"
+  },
+  {
+   "openalex": "W2905630482",
+   "doi": "10.1044/leader.ftr1.14122009.12",
+   "titre": "Serving Students with Hearing Loss in the Schools",
+   "annee": "2009",
+   "lieu": "ASHA Leader",
+   "type": "article"
+  },
+  {
+   "openalex": "W2803617072",
+   "doi": "10.1108/dl-08-2018-0006",
+   "titre": "Developing and Implementing an Online Course Framework",
+   "annee": "2018",
+   "lieu": "Distance Learning",
+   "type": "article"
+  },
+  {
+   "openalex": "W4381591741",
+   "doi": "10.5281/zenodo.8069572",
+   "titre": "The Power of Reflection in Personal Essays: Exploring Life's Meaning",
+   "annee": "2023",
+   "lieu": "Zenodo (CERN European Organization for Nuclear Research)",
+   "type": "article"
+  },
+  {
+   "openalex": "W7160709716",
+   "doi": "10.5281/zenodo.19508520",
+   "titre": "RIGEL - Real-World Interactive Games and Electronics Link: A Universal Sensor Interface Invented by Subverting Game Design Software for Authentic STEM Learning",
+   "annee": "2026",
+   "lieu": "Zenodo (CERN European Organization for Nuclear Research)",
+   "type": "conference-paper"
+  },
+  {
+   "openalex": "W7165457135",
+   "doi": "10.17605/osf.io/ncrbu",
+   "titre": "A Comparison of Spatio-temporal Ensemble Analysis Environments",
+   "annee": "2026",
+   "lieu": "",
+   "type": "preprint"
+  },
+  {
+   "openalex": "W4307889589",
+   "doi": "10.1097/01.hj.0000899316.97773.60",
+   "titre": "Maximizing Hearing Outcomes For Children Through Improved Pediatric Audiology Practices",
+   "annee": "2022",
+   "lieu": "The Hearing Journal",
+   "type": "article"
+  },
+  {
+   "openalex": "W4405358450",
+   "doi": "10.1525/jams.2024.77.3.853",
+   "titre": "Digital Open-Access and Open Educational Resources for the Music History Classroom",
+   "annee": "2024",
+   "lieu": "Journal of the American Musicological Society",
+   "type": "article"
+  },
+  {
+   "openalex": "W1983018675",
+   "doi": "10.1002/bult.1720310309",
+   "titre": "E‐government II. Introducing user‐centered design to an E‐government software development company",
+   "annee": "2005",
+   "lieu": "Bulletin of the American Society for Information Science and Technology",
+   "type": "article"
+  },
+  {
+   "openalex": "W4399908953",
+   "doi": "10.1162/comj_r_00671",
+   "titre": "Products of Interest",
+   "annee": "2023",
+   "lieu": "Computer Music Journal",
+   "type": "article"
+  },
+  {
+   "openalex": "W4410795132",
+   "doi": "10.1162/leon_a_02700",
+   "titre": "Against Interaction Design",
+   "annee": "2025",
+   "lieu": "Leonardo",
+   "type": "article"
+  },
+  {
+   "openalex": "W3118967667",
+   "doi": "10.1525/jsah.2020.79.4.381",
+   "titre": "Curating for Whom?",
+   "annee": "2020",
+   "lieu": "Journal of the Society of Architectural Historians",
+   "type": "article"
+  },
+  {
+   "openalex": "W4409699767",
+   "doi": "10.1097/ph9.0000000000000074",
+   "titre": "Role of artificial intelligence in answering common patient queries: Osteoarthritis: A viewpoint",
+   "annee": "2025",
+   "lieu": "Journal of the International Society of Physical and Rehabilitation Medicine",
+   "type": "article"
+  },
+  {
+   "openalex": "W4416619428",
+   "doi": "10.1108/dl-01-2019-0002",
+   "titre": "Wearable Learning Environments",
+   "annee": "2019",
+   "lieu": "Distance Learning",
+   "type": "article"
+  },
+  {
+   "openalex": "W4404179054",
+   "doi": "10.1162/comj_r_00681",
+   "titre": "Products of Interest",
+   "annee": "2023",
+   "lieu": "Computer Music Journal",
+   "type": "article"
+  },
+  {
+   "openalex": "W4401206853",
+   "doi": "10.1093/jacamr/dlae113",
+   "titre": "PRO: Environmental microbiological surveillance does support infection control in veterinary hospitals",
+   "annee": "2024",
+   "lieu": "JAC-Antimicrobial Resistance",
+   "type": "article"
+  },
+  {
+   "openalex": "W2803499383",
+   "doi": "10.1093/molbev/msy098",
+   "titre": "MEGA Software Celebrates Silver Anniversary",
+   "annee": "2018",
+   "lieu": "Molecular Biology and Evolution",
+   "type": "article"
+  },
+  {
+   "openalex": "W4233561025",
+   "doi": "10.1097/opx.0000000000000149",
+   "titre": "In The News/New Products",
+   "annee": "2013",
+   "lieu": "Optometry and Vision Science",
+   "type": "article"
+  },
+  {
+   "openalex": "W2960468997",
+   "doi": "10.1002/cl2.134",
+   "titre": "Protocol for a Systematic Review: Employment Interventions for Return to Work in Working Aged Adults Following Traumatic Brain Injury",
+   "annee": "2014",
+   "lieu": "Campbell Systematic Reviews",
+   "type": "review"
+  },
+  {
+   "openalex": "W4320022468",
+   "doi": "10.1162/comj_r_00612",
+   "titre": "Products of Interest",
+   "annee": "2021",
+   "lieu": "Computer Music Journal",
+   "type": "article"
+  },
+  {
+   "openalex": "W4213052173",
+   "doi": "10.1097/01.hj.0000306252.32318.f4",
+   "titre": "Best of the Best",
+   "annee": "2008",
+   "lieu": "The Hearing Journal",
+   "type": "article"
+  },
+  {
+   "openalex": "W7222983053",
+   "doi": "10.1093/9780197779033.003.0001",
+   "titre": "Introduction",
+   "annee": "2026",
+   "lieu": "Oxford University Press eBooks",
+   "type": "book-chapter"
+  },
+  {
+   "openalex": "W4407247231",
+   "doi": "10.1162/comj_r_00690",
+   "titre": "Products of Interest",
+   "annee": "2023",
+   "lieu": "Computer Music Journal",
+   "type": "article"
+  },
+  {
+   "openalex": "W2032897507",
+   "doi": "10.1111/j.1083-6101.1996.tb00179.x",
+   "titre": "Ruling Commerce in the Networld[1]",
+   "annee": "2006",
+   "lieu": "Journal of Computer-Mediated Communication",
+   "type": "article"
+  },
+  {
+   "openalex": "W2325482532",
+   "doi": "10.1542/pir.32-4-e44",
+   "titre": "Opioids: Nonmedical Use and Abuse in Older Children",
+   "annee": "2011",
+   "lieu": "Pediatrics in Review",
+   "type": "article"
+  },
+  {
+   "openalex": "W2758966822",
+   "doi": "10.1002/bes2.1334",
+   "titre": "An Efficient Workflow for Collecting, Entering, and Proofing Field Data: Harnessing Voice Recording and Dictation Software",
+   "annee": "2017",
+   "lieu": "Bulletin of the Ecological Society of America",
+   "type": "article"
+  },
+  {
+   "openalex": "W1989482439",
+   "doi": "10.1542/pir.28-7-e36",
+   "titre": "Caring for Children Who Have Special Health-care Needs",
+   "annee": "2007",
+   "lieu": "Pediatrics in Review",
+   "type": "article"
+  },
+  {
+   "openalex": "W2905310928",
+   "doi": "10.1093/dh/dhy081",
+   "titre": "“The Authority of Academics in a Time of Turbulence”",
+   "annee": "2018",
+   "lieu": "Diplomatic History",
+   "type": "article"
+  },
+  {
+   "openalex": "W4391463821",
+   "doi": "10.1093/lril/lrae002",
+   "titre": "Actuality of pure surface",
+   "annee": "2023",
+   "lieu": "London Review of International Law",
+   "type": "article"
+  }
+ ]
+}

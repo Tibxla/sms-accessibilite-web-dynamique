@@ -1,0 +1,4 @@
+id	decision	critere	justification
+V0201	G		Titre ambigu : un « cadre attentif à l'accessibilité » avec lignes directrices et déploiement peut relever de la conception (E5) comme d'un outil d'évaluation ; le doute se règle au résumé.
+V0202	E	E6	Guide animé pour patients atteints de leucémie aiguë myéloïde, résumé de congrès dans Blood : éducation thérapeutique, sans rapport avec le test de l'accessibilité web (le type « Conference abstract » relèverait aussi de E7).
+V0203	G		Évaluation multicritère de l'accessibilité de plateformes de réservation aérienne par TOPSIS et LLM : probablement un audit classé (E4), mais le titre ne dit pas comment les mesures sont obtenues ; doute, gardé.

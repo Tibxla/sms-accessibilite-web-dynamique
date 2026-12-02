@@ -1,0 +1,719 @@
+id	decision	critere	justification
+E0001	G		Métrique et méthode à préciser
+E0002	G		Nouvelle méthode d’évaluation possible
+E0003	G		Sujet trop général pour exclure
+E0004	G		Tactiques pouvant éclairer une méthode
+E0005	E	E6	Gestion de données de fusion
+E0006	E	E5	Adaptation du web aux utilisateurs
+E0007	G		Rôle de la ressource à préciser
+E0008	E	E6	Introduction générale à Internet en chirurgie
+E0009	E	E5	Accès multimodal à Internet
+E0010	E	E6	Informatique de santé fondée sur les preuves
+E0011	E	E6	Manuel des langages du web
+E0012	E	E6	Actualités des fabricants en audiologie
+E0013	E	E5	Assistance à l’enseignement musical
+E0014	E	E4	Audit de sites universitaires britanniques
+E0015	E	E5	Interfaces auditives et tactiles d’accès
+E0016	E	E5	Synthèse vocale pour naviguer
+E0017	G		Fonction des outils à préciser
+E0018	E	E6	Démonstration de visualisation de données cancérologiques
+E0019	E	E5	Amélioration de l’accès aux données
+E0020	E	E6	Introduction biographique aux vies en ligne
+E0021	G		Étude de cas pouvant évaluer une approche
+E0022	G		Actes généraux en interaction humain-machine
+E0023	G		Outils d’évaluation de portée ambiguë
+E0024	G		Actes généraux d’ingénierie web
+E0025	G		Modèle de qualité potentiellement pertinent
+E0026	G		Intégration d’outils de test
+E0027	G		Documentation pouvant être publiée sur le web
+E0028	G		Approche d’ingénierie web à préciser
+E0029	G		Évaluation automatique de pages dynamiques
+E0030	E	E5	Aide à la recherche d’emploi
+E0031	E	E5	Conception d’un portail pédagogique accessible
+E0032	E	E5	Conception centrée utilisateur
+E0033	E	E6	Actes sur la conception pour enfants
+E0034	G		Comparaison de méthodes d’évaluation
+E0035	E	E5	Accès aux mathématiques sur le web
+E0036	E	E5	Environnement pédagogique adapté
+E0037	G		Détection associée à la réparation possible
+E0038	E	E7	Lieu explicitement Extended Abstracts
+E0039	G		Objet et méthode non précisés
+E0040	E	E5	Interpréteur pour accès non visuel
+E0041	E	E5	Développement d’applications d’aide à l’accès
+E0042	E	E5	Adaptation aux utilisateurs daltoniens
+E0043	E	E5	Assistance haptique pour accéder au web
+E0044	E	E6	Actes généraux sur le suivi oculaire
+E0045	G		Outil d’évaluation potentiellement pertinent
+E0046	G		Modèle d’analyse des interactions
+E0047	E	E4	Évaluation de sites fédéraux américains
+E0048	G		Portée méthodologique non précisée
+E0049	E	E5	Exigences de conception de sites sonores
+E0050	E	E6	Commerce et gouvernance du réseau
+E0051	E	E6	Compte rendu général sur l’aide
+E0052	G		Transformation pour évaluer l’accessibilité
+E0053	G		Revue avec améliorations originales possibles
+E0054	E	E5	Extension d’une interface d’assistance
+E0055	E	E5	Navigateur multimédia d’assistance
+E0056	E	E5	Régions accessibles avec lecteur d’écran
+E0057	E	E5	Plateforme de conférences accessible
+E0058	G		Nature des deux solutions indéterminée
+E0059	E	E6	Soins pédiatriques spécifiques
+E0060	G		Suite de tests de sites interactifs
+E0061	E	E5	Adaptation du multimédia aux lecteurs d’écran
+E0062	E	E5	Accès aux mathématiques sur le web
+E0063	E	E6	Technique générale de suivi du regard
+E0064	G		Méthode et objet de l’étude à préciser
+E0065	G		Analyse du comportement de navigation
+E0066	G		Infrastructure pouvant soutenir une évaluation
+E0067	G		Plateforme d’évaluation de l’accessibilité
+E0068	G		Difficultés étudiées sans méthode précisée
+E0069	G		Architecture d’évaluation automatique
+E0070	G		Actes généraux sur l’accessibilité
+E0071	E	E6	Actualités en audiologie
+E0072	E	E6	Actes généraux sur le suivi oculaire
+E0073	E	E4	Audit de sites d’agences de réadaptation
+E0074	G		Proposition de modèle d’évaluation
+E0075	E	E5	Navigateur adapté aux handicaps moteurs
+E0076	E	E5	Technologies d’assistance et accès universel
+E0077	G		Visualisation de contenus de fonction indéterminée
+E0078	G		Actes consacrés à l’accessibilité web
+E0079	E	E5	Accès aux mises à jour des pages
+E0080	E	E6	Architecture de clients web légers et lourds
+E0081	G		Méthodologie d’amélioration à préciser
+E0082	G		Enquête utilisateurs possiblement primaire
+E0083	G		Analyse des obstacles à préciser
+E0084	G		Objet insuffisamment explicite
+E0085	G		Modalités d’amélioration collaborative à préciser
+E0086	E	E5	Conception d’un service de recherche accessible
+E0087	E	E1	Environnement pédagogique en réalité mixte
+E0088	G		Étude de modération de méthode indéterminée
+E0089	G		Titre non informatif
+E0090	E	E5	Description de diagrammes pour utilisateurs aveugles
+E0091	E	E5	Accès adapté à un laboratoire distant
+E0092	E	E6	Accompagnement scolaire des élèves malentendants
+E0093	E	E5	Navigation téléphonique d’assistance
+E0094	E	E1	Interface de monde virtuel
+E0095	G		Référentiel de tests WCAG
+E0096	E	E5	Conception d’un système pédagogique accessible
+E0097	G		Exploration AJAX avec Crawljax
+E0098	G		Fonctionnalités d’outils à préciser
+E0099	E	E5	Conception de supports d’animation accessibles
+E0100	E	E5	Inventaire de logiciels d’assistance
+E0101	G		Infrastructure inclusive de fonction indéterminée
+E0102	E	E5	Conception accessible du système OASIS
+E0103	E	E5	Conception pour l’accès auditif
+E0104	E	E5	Construction de sites accessibles
+E0105	E	E5	Conception centrée utilisateur de SIG web
+E0106	G		Nature de l’amélioration collaborative à préciser
+E0107	E	E4	Audit de sites gouvernementaux saoudiens
+E0108	E	E5	Aide à la lecture
+E0109	G		Génération et évaluation de SVG accessibles
+E0110	E	E6	Gestion de portails de bibliothèques
+E0111	E	E6	Pratiques pédagogiques professionnelles en informatique
+E0112	G		Sens et méthode de l’accessibilité à préciser
+E0113	E	E6	Vocabulaire général du génie logiciel
+E0114	G		Technique d’association d’étiquettes à préciser
+E0115	G		Enquête sur les stratégies possiblement primaire
+E0116	E	E5	Application de rééducation pour l’aphasie
+E0117	E	E6	Enseignement scientifique dans les mondes virtuels
+E0118	E	E5	Ajout de propriétés accessibles aux interfaces
+E0119	G		Sujet général à préciser
+E0120	E	E5	Production de podcasts par synthèse vocale
+E0121	E	E5	Présentation adaptée de contenus dynamiques
+E0122	G		Identification et modification de widgets à préciser
+E0123	G		Évaluation avec lecteur d’écran
+E0124	G		Ajout d’ARIA pouvant inclure une détection
+E0125	G		Actes généraux sur l’accessibilité
+E0126	E	E7	Lieu explicitement Extended Abstracts
+E0127	E	E6	Enseignement à distance en général
+E0128	E	E5	Correspondances haptiques pour l’accès utilisateur
+E0129	E	E4	Évaluation du site Google News
+E0130	E	E5	Recherche sémantique d’informations de voyage
+E0131	E	E5	Exploration spatiale assistée des pages
+E0132	G		Modélisation de la recherche web
+E0133	E	E1	Simulation de transport en monde virtuel
+E0134	E	E6	Usage abusif d’opioïdes
+E0135	E	E5	Choix de logiciels adaptés aux élèves
+E0136	G		Effets du web dynamique à préciser
+E0137	G		Évaluation d’applications de messagerie de cible ambiguë
+E0138	G		Actes consacrés à l’accessibilité web
+E0139	E	E8	Revue des exigences d’accessibilité
+E0140	E	E4	Audit de sites gouvernementaux bangladais
+E0141	G		Accessibilité d’applications web dynamiques
+E0142	E	E5	Accélération de la lecture d’écran
+E0143	E	E5	Agent d’assistance à la navigation
+E0144	E	E5	Raccourcis de navigation pour utilisateurs
+E0145	E	E5	Logiciel d’écoute de contenus en ligne
+E0146	G		Évaluation d’un outil d’audit
+E0147	E	E5	Accès autonome aux itinéraires
+E0148	E	E5	Adaptation des contrastes aux utilisateurs
+E0149	G		Sens de l’accès aux données ambigu
+E0150	E	E4	Évaluation de sites de candidature
+E0151	G		Simulation et évaluation web et mobile
+E0152	E	E5	Accès aux images par écran vibrant
+E0153	E	E6	Traçage des utilisateurs par empreinte numérique
+E0154	E	E5	Accélération de la lecture d’écran
+E0155	E	E1	Dispositifs médicaux
+E0156	G		Étude d’outils d’évaluation à préciser
+E0157	G		Titre général insuffisant pour exclure
+E0158	E	E5	Génération de profils utilisateurs adaptés
+E0159	E	E5	Visites guidées pour lecteurs d’écran
+E0160	E	E5	Architecture de sites adaptée aux utilisateurs
+E0161	G		Recherche collaborative multimodale de portée ambiguë
+E0162	G		Injection d’ARIA de fonction à préciser
+E0163	G		Évaluation précoce d’applications web
+E0164	E	E5	Sensibilisation des concepteurs par simulation
+E0165	G		Évaluation de l’accessibilité en usage
+E0166	G		Évaluation d’applications web adaptatives
+E0167	G		Proposition de recherche de portée ambiguë
+E0168	E	E5	Personnalisation du navigateur pour la dyslexie
+E0169	E	E6	Actualités et produits en optométrie
+E0170	E	E5	Aide à la recherche web
+E0171	E	E5	Assistant d’automatisation pour utilisateurs
+E0172	G		Marchés publics et méthodologie à préciser
+E0173	E	E5	Assistant de conception d’interfaces
+E0174	G		Perspectives d’évaluation des applications riches
+E0175	G		Rôle des attentes dans l’accessibilité perçue
+E0176	E	E5	Accélération de la navigation par audio
+E0177	G		Évaluation de portail de méthode indéterminée
+E0178	E	E5	Visites guidées pour lecteurs d’écran
+E0179	G		Enquête sur des données possiblement primaire
+E0180	E	E5	Navigation assistée par dispositif haptique
+E0181	E	E1	Jeu d’action
+E0182	E	E5	Production de documents et sites accessibles
+E0183	E	E5	Exploration graphique assistée par dialogue
+E0184	G		Stratégies de navigation potentiellement modélisables
+E0185	E	E5	Commande par suivi du regard
+E0186	E	E5	Amélioration d’interfaces pour les utilisateurs
+E0187	E	E5	Automatisation prédictive au service des utilisateurs
+E0188	E	E6	Interventions de retour à l’emploi après traumatisme
+E0189	E	E5	Accès adapté aux laboratoires distants
+E0190	E	E4	Audit de sites d’enseignement supérieur
+E0191	E	E5	Évaluation d’une interface de navigation vocale
+E0192	E	E5	Moteur de recherche sonore d’assistance
+E0193	G		Environnement d’évaluation du web dynamique
+E0194	G		Infrastructure collaborative de fonction ambiguë
+E0195	G		Approche de conformité à préciser
+E0196	E	E5	Accès adapté aux diagrammes chimiques
+E0197	G		Difficultés du web multilingue à préciser
+E0198	G		Technologies pouvant contribuer aux contrôles WCAG
+E0199	E	E5	Conception d’interfaces haptiques de navigation
+E0200	G		Exploration avec émulation d’interactions
+E0201	E	E5	Gants haptiques pour accéder au web
+E0202	E	E5	Gants haptiques pour naviguer
+E0203	E	E5	Conception accessible d’interfaces multimédias
+E0204	E	E5	Interfaces accessibles pour widgets web
+E0205	E	E5	Ressources pédagogiques adaptées
+E0206	G		Interaction avec tâches web à préciser
+E0207	G		Proposition de méthode d’évaluation
+E0208	E	E1	Appareil oral braille
+E0209	E	E1	Fauteuil roulant intelligent
+E0210	E	E5	Accès aux données grâce à la foule
+E0211	G		Comparaison de normes sans méthode précisée
+E0212	E	E5	Conception d’interfaces de pointage adaptatives
+E0213	E	E4	Audit de sites de santé coréens
+E0214	G		Évaluation de crédibilité de portée ambiguë
+E0215	E	E6	Formation des soignants ruraux chinois
+E0216	E	E5	Extension adaptant les pages à la dyslexie
+E0217	E	E5	Stratégies de conception de simulation accessible
+E0218	G		Étude de sites de méthode indéterminée
+E0219	E	E5	Cartes intérieures accessibles aux utilisateurs
+E0220	G		Usage mobile sans cible native explicite
+E0221	E	E5	Mode audio pour services vidéo
+E0222	E	E1	Documents PDF
+E0223	G		Comparaison de modalités d’évaluation
+E0224	G		Perceptions étudiées sans méthode précisée
+E0225	G		Contenu numérique et modalités d’étude ambigus
+E0226	G		Difficultés des widgets de recherche
+E0227	E	E5	Adaptation d’applications web
+E0228	G		Recherche collaborative multimodale de portée ambiguë
+E0229	E	E5	Conception de technologies d’assistance
+E0230	E	E5	Adaptation de l’interface aux besoins
+E0231	E	E6	Collecte de données écologiques de terrain
+E0232	G		Actes généraux sur l’accessibilité
+E0233	G		Modèle d’accessibilité web à préciser
+E0234	E	E4	Audit de sites universitaires turcs
+E0235	G		Méthodologies d’accessibilité à préciser
+E0236	G		Comparaison par modèles de tâches
+E0237	E	E5	Ajout de signaux sonores accessibles
+E0238	E	E5	Souris de substitution pour naviguer
+E0239	G		Sujet général d’accès numérique à préciser
+E0240	G		Effets des connaissances sur la navigation
+E0241	G		Évaluation d’extensions de navigateur à préciser
+E0242	E	E5	Sous-titrage produit pour les utilisateurs
+E0243	E	E5	Assistance à la lecture d’écran
+E0244	E	E4	Audit de sites nationaux de tourisme
+E0245	G		Enquête auprès des développeurs possiblement primaire
+E0246	E	E8	Revue des outils d’évaluation mobile
+E0247	E	E4	État de l’accessibilité des services latino-américains
+E0248	G		IA pour évaluer la conformité
+E0249	G		Actes généraux sur l’accessibilité
+E0250	G		Détection automatique pour évaluer l’accessibilité
+E0251	E	E5	Résumés facilitant la navigation
+E0252	E	E5	Génération de descriptions alternatives d’images
+E0253	E	E5	Description automatique de graphiques
+E0254	G		Identification automatique de widgets
+E0255	E	E6	Cadre de cours en ligne
+E0256	G		Analyse d’accessibilité de méthode indéterminée
+E0257	G		Étude de stratégies de navigation
+E0258	G		Proposition de cadre d’évaluation
+E0259	E	E5	Amélioration d’éditeurs mathématiques
+E0260	E	E1	Localisation en intérieur
+E0261	E	E5	Solutions de conception de simulations accessibles
+E0262	E	E5	Pratiques de fabrication accessibles
+E0263	E	E6	Anniversaire d’un logiciel de biologie
+E0264	E	E1	Applications mobiles
+E0265	E	E5	Techniques d’interaction non visuelles
+E0266	E	E5	Architecture de simulations accessibles
+E0267	E	E7	Titre explicitement Poster
+E0268	E	E1	Interfaces d’applications mobiles
+E0269	G		Processus administratifs et méthode à préciser
+E0270	G		Stratégies d’interaction de cible ambiguë
+E0271	E	E5	Conception d’une interface de communication
+E0272	G		Perspectives générales sans objet précis
+E0273	E	E6	Autorité des universitaires en histoire diplomatique
+E0274	G		Accessibilité en usage de services publics
+E0275	E	E5	Exploration multimodale de fonctions mathématiques
+E0276	G		Identification de widgets par mutations DOM
+E0277	E	E6	Détection de négation en santé publique
+E0278	E	E6	Médecine de réadaptation au Bangladesh
+E0279	G		Contenu web dynamique sans méthode précisée
+E0280	E	E4	Audit de sites gouvernementaux émiratis
+E0281	E	E5	Curseurs d’assistance à la navigation
+E0282	E	E1	Interaction avec dispositifs portables
+E0283	G		Relations entre science du web et accessibilité
+E0284	G		Impact de la navigation dans les tableaux
+E0285	E	E5	Assistance humaine distante par visioconférence
+E0286	E	E5	Adaptation immédiate des pages
+E0287	E	E5	Mise à disposition de technologies d’assistance
+E0288	E	E6	Détection de l’éveil par réponse pupillaire
+E0289	E	E5	Recherche web assistée vocalement
+E0290	G		Diagnostic d’accessibilité à l’exécution
+E0291	E	E1	Environnements pédagogiques sur dispositifs portables
+E0292	G		Évaluation de descriptions d’images à préciser
+E0293	E	E10	Titre en espagnol
+E0294	G		Combinaison d’outils et de simulateur
+E0295	E	E5	Mise en œuvre de cartes accessibles
+E0296	E	E5	Interfaces audio pour les utilisateurs
+E0297	E	E5	Application de règles de conception accessible
+E0298	E	E4	Audit de sites de commerce électronique
+E0299	E	E5	Assistance aux utilisateurs par apprentissage
+E0300	E	E1	Formulaires PDF
+E0301	E	E6	Sécurité urbaine et tourisme
+E0302	E	E7	Lieu explicitement Extended Abstracts
+E0303	E	E6	Muséographie en histoire de l’architecture
+E0304	E	E1	Signalisation routière
+E0305	G		Accessibilité d’interfaces conversationnelles à préciser
+E0306	E	E4	Évaluation de services publics philippins
+E0307	G		Stratégies d’interaction et méthode à préciser
+E0308	G		Mesure de complexité potentiellement originale
+E0309	G		Enquête auprès des professionnels possiblement primaire
+E0310	E	E5	Mise en œuvre de fonctions pour lecteurs d’écran
+E0311	G		Automatisation d’actions d’interface de cible ambiguë
+E0312	E	E5	Injection de repères ARIA
+E0313	E	E6	Visualisation de données biologiques
+E0314	E	E5	Planification de trajets par interface auditive
+E0315	E	E5	Annotations facilitant la lecture d’écran
+E0316	E	E1	Applications de filtrage d’appels téléphoniques
+E0317	E	E5	Extension adaptant les images de Twitter
+E0318	E	E5	Environnement de développement inclusif
+E0319	E	E4	Audit de sites de musées portugais
+E0320	E	E5	Éditeur LaTeX adapté
+E0321	E	E8	Revue des pratiques de test
+E0322	E	E5	Formation et pratique du développement accessible
+E0323	G		Accessibilité de conférences de méthode indéterminée
+E0324	G		Évaluation automatisée par exploration dynamique
+E0325	G		Comparaison d’outils d’évaluation
+E0326	E	E6	Expériences de cybersécurité
+E0327	G		Détection de défauts d’accessibilité clavier
+E0328	G		Compréhension visuelle et méthode à préciser
+E0329	E	E5	Clavier adapté commandé par le regard
+E0330	E	E6	Jeu de données de saisie gestuelle
+E0331	E	E6	Exploration virtuelle d’un site archéologique
+E0332	E	E4	Audit de sites officiels COVID-19
+E0333	E	E1	Documents LaTeX pédagogiques
+E0334	E	E5	Formation à la recherche web adaptée
+E0335	G		Stratégie et outils de rôle indéterminé
+E0336	G		Services mobiles sans cible native explicite
+E0337	E	E6	Produits de musique informatique
+E0338	G		Protocole d’accessibilité web à préciser
+E0339	E	E5	Lecteur d’écran hybride
+E0340	G		Effets législatifs de méthode indéterminée
+E0341	E	E5	Coconception de technologies adaptées
+E0342	E	E5	Interprétation automatique de graphiques
+E0343	G		Évaluation d’interface de cible ambiguë
+E0344	E	E5	Adaptation de la recherche à la dyslexie
+E0345	G		Évaluation d’une traduction dynamique à préciser
+E0346	E	E1	Navigation de conférence en réalité virtuelle
+E0347	E	E8	Revue des techniques de reconnaissance gestuelle
+E0348	G		Modèle d’évaluation de descriptions d’images
+E0349	E	E5	Accès multimodal aux planches graphiques
+E0350	E	E4	Audit de sites universitaires arabes
+E0351	G		Algorithme de calcul de barrières à préciser
+E0352	G		Progiciels de cible et méthode ambiguës
+E0353	E	E4	Conformité de pages de dermatologie
+E0354	E	E5	Génération de descriptions d’images
+E0355	G		Évaluation algorithmique de pages web
+E0356	E	E5	Conception accessible selon les perceptions
+E0357	E	E5	Technologies d’assistance pour personnes autistes
+E0358	E	E6	Correction orthographique en langues bantoues
+E0359	E	E5	Résumés facilitant la recherche web
+E0360	G		Comparaison de l’efficacité des outils
+E0361	E	E5	Exploration de formules pour utilisateurs
+E0362	G		Tests d’accessibilité au clavier avec Cypress
+E0363	E	E10	Titre en turc
+E0364	E	E6	Soutien familial pendant la pandémie
+E0365	E	E5	Description auditive pour contenus pédagogiques
+E0366	E	E5	Programmation adaptée aux développeurs aveugles
+E0367	E	E1	Applications bancaires mobiles
+E0368	E	E5	Technologies d’assistance à bas coût
+E0369	E	E6	Pratiques d’audiologie pédiatrique
+E0370	E	E4	Audit de sites universitaires nigérians
+E0371	E	E6	Manuel de conception web responsive
+E0372	E	E5	Visualisation adaptée aux lecteurs d’écran
+E0373	G		Pratiques de gestion d’exigences à préciser
+E0374	G		Titre non informatif
+E0375	G		Outils d’accessibilité de fonction indéterminée
+E0376	G		Contrôle de qualité des descriptions à préciser
+E0377	E	E5	Expérience des dispositifs d’assistance
+E0378	E	E5	Outil de présentation de tableaux accessibles
+E0379	E	E5	Aide à l’exploration par étiquetage
+E0380	E	E5	Facilitation de l’accès aux fonctions web
+E0381	E	E5	Personnalisation de l’interface utilisateur
+E0382	G		Architecture d’évaluation potentiellement originale
+E0383	E	E5	Planches graphiques accessibles aux utilisateurs
+E0384	E	E5	Lecteur de bandes dessinées adapté
+E0385	G		Cadre de tests web et mobile
+E0386	E	E6	Analyse en droit international
+E0387	E	E5	Conception adaptée aux personnes âgées
+E0388	G		Algorithmes d’extraction web de rôle indéterminé
+E0389	E	E1	Canne connectée
+E0390	E	E5	Consultation facilitée des données web
+E0391	G		Détection automatique de barrières de navigation
+E0392	E	E6	Mobilité des personnes âgées
+E0393	E	E5	Lecture adaptée de visualisations
+E0394	E	E6	Diagnostic clinique de troubles cognitifs
+E0395	G		Détection de défauts de navigation clavier
+E0396	G		Détection dynamique de défauts d’accessibilité
+E0397	E	E5	Traduction et reconnaissance de langue des signes
+E0398	E	E10	Titre en espagnol
+E0399	G		Description d’accessibilité de données explorées
+E0400	E	E1	Accessibilité des équipements publics physiques
+E0401	E	E7	Lieu explicitement Extended Abstracts
+E0402	G		Usage d’outils de conformité à préciser
+E0403	E	E6	Performance web par rendu serveur
+E0404	E	E1	Robot de navigation
+E0405	G		Gestion d’exigences de méthode indéterminée
+E0406	G		Proposition d’approche d’évaluation
+E0407	E	E6	Détection médicale de Parkinson
+E0408	E	E6	Produits de musique informatique
+E0409	E	E6	Produits de musique informatique
+E0410	E	E6	Produits de musique informatique
+E0411	E	E1	Détection d’incendie par véhicule autonome
+E0412	E	E5	Interface de consultation de graphiques
+E0413	E	E5	Gestionnaire de tâches accessible
+E0414	E	E5	Lecture facilitée de fils de forum
+E0415	E	E5	Développement de pages pour lecteurs d’écran
+E0416	G		Pratiques et expériences de méthode indéterminée
+E0417	E	E6	Réflexion littéraire dans les essais personnels
+E0418	G		Optimisation d’une approche d’évaluation
+E0419	E	E5	Extraction d’informations pour lecteurs d’écran
+E0420	E	E5	Visualisation multimodale adaptée
+E0421	E	E5	Génération de cartes-images accessibles
+E0422	G		Étude d’expériences de méthode indéterminée
+E0423	E	E5	Reconnaissance gestuelle pour réunions accessibles
+E0424	E	E5	Détection d’objets avec assistance vocale
+E0425	E	E8	Revue de reconnaissance de gestes
+E0426	G		Formulaire de retour pouvant soutenir l’évaluation
+E0427	E	E1	Interfaces mobiles Flutter et React Native
+E0428	G		Cadre de conformité numérique à préciser
+E0429	E	E6	Diversification agricole et migration rurale
+E0430	G		Développement et traitement des barrières à préciser
+E0431	E	E5	Langage de programmation adapté
+E0432	E	E5	Résumés de résultats de recherche accessibles
+E0433	G		Analyse d’annonces de méthode indéterminée
+E0434	G		Évaluation d’archives web à préciser
+E0435	G		Détection automatique de défauts de redistribution
+E0436	E	E1	Fauteuil roulant autonome
+E0437	G		Nouveau cadre d’évaluation de cible ambiguë
+E0438	E	E4	Audit de sites universitaires philippins
+E0439	E	E6	Confidentialité des technologies d’assistance
+E0440	G		Automatisation de conformité par apprentissage
+E0441	E	E5	Conception d’applications web inclusives
+E0442	E	E5	Traduction de langues des signes
+E0443	E	E1	Jeu thérapeutique pour pied bot
+E0444	E	E6	Ressources ouvertes en histoire de la musique
+E0445	E	E5	Assistance à la création de dessins
+E0446	E	E4	Audit de sites de bibliothèques indiennes
+E0447	E	E6	Disparités d’un modèle de vision
+E0448	E	E1	Accessibilité de dispositifs mobiles
+E0449	E	E4	Évaluation de sites municipaux
+E0450	E	E8	Revue des normes AgeTech
+E0451	E	E5	Conception de technologies d’assistance
+E0452	E	E6	Dépistage médical de Parkinson
+E0453	E	E6	Atlas cellulaires biologiques
+E0454	E	E5	Souris virtuelle commandée par gestes
+E0455	E	E5	Dispositif d’aide aux personnes aveugles
+E0456	E	E6	Accès à l’assurance maladie
+E0457	G		Étude de barrières sur graphiques dynamiques
+E0458	E	E5	Exploration d’images pour utilisateurs
+E0459	E	E5	Aides de navigation dans les pages
+E0460	G		Évaluation de notifications de cookies
+E0461	G		Nouvelle approche de conformité automatisée
+E0462	E	E1	Bibliothèques dans le métavers
+E0463	E	E1	Chaussure connectée
+E0464	G		Interaction avec modèles de langue à préciser
+E0465	E	E6	Manuel général HTML et CSS
+E0466	G		Modèle prédictif pour tests d’accessibilité
+E0467	E	E6	Surveillance microbiologique vétérinaire
+E0468	E	E1	Jeux de personnalisation cognitive
+E0469	G		Recherche d’états pour évaluer l’accessibilité
+E0470	E	E5	Contrôle oculaire des pages
+E0471	E	E5	Reconnaissance gestuelle pour personnes sourdes
+E0472	E	E6	Influence des réseaux sociaux en médecine
+E0473	G		Cibles multiples comprenant le web
+E0474	E	E6	Théorie de la structure rhétorique
+E0475	E	E1	Téléopération robotique
+E0476	G		Identification de causes des défauts
+E0477	E	E5	Interaction adaptée avec pavé tactile
+E0478	E	E5	Consultation conversationnelle de graphiques
+E0479	G		Rôle de l’approche IA à préciser
+E0480	G		Publicités mobiles sans cible native explicite
+E0481	E	E5	Navigation spatiale avec lecteurs d’écran
+E0482	E	E1	Support matériel pour smartphone
+E0483	E	E6	Manipulation gestuelle de modèles 3D
+E0484	G		Cadre d’évaluation de cible ambiguë
+E0485	E	E1	Navigation robotique
+E0486	E	E8	Revue systématique sur les applications adaptées
+E0487	G		Approche d’évaluation fondée sur PA11Y
+E0488	G		Extension de développement de fonction indéterminée
+E0489	E	E1	Transports publics
+E0490	G		Respect des normes et méthode à préciser
+E0491	G		Sens de l’accessibilité des données ambigu
+E0492	G		Évaluation d’outils de création web
+E0493	G		Défauts d’accessibilité d’applications avec annonces
+E0494	E	E5	Conception de tableaux de bord accessibles
+E0495	E	E8	Revue des technologies accessibles
+E0496	E	E5	Menus de restaurant adaptés
+E0497	E	E5	Navigation par interface cerveau-ordinateur
+E0498	E	E6	Critique générale de la conception d’interaction
+E0499	E	E5	Assistant virtuel pour utilisateurs aveugles
+E0500	E	E5	Génération et traduction de langue des signes
+E0501	E	E5	Traduction avec sortie vocale
+E0502	E	E1	Canne intelligente
+E0503	E	E6	Reconnaissance de formules écrites en l’air
+E0504	E	E1	Questions-réponses sur documents
+E0505	E	E4	Évaluation de sites gouvernementaux philippins
+E0506	E	E8	Cartographie systématique sur l’IA
+E0507	E	E5	Application web d’assistance visuelle
+E0508	E	E5	Application web d’aide à la communication
+E0509	E	E5	Technologies pédagogiques pour utilisateurs daltoniens
+E0510	E	E1	Applications mobiles
+E0511	G		Détection automatique de barrières de navigation
+E0512	G		Production automatique de rapports de test
+E0513	G		Automatisation de conformité et analyse à préciser
+E0514	G		Simulation par agents dans les interfaces web
+E0515	E	E1	Espaces de bain en établissement
+E0516	E	E5	Personnalisation pédagogique pour apprenants neurodivergents
+E0517	E	E5	Interprétation de langue des signes
+E0518	G		Difficultés de l’authentification avec lecteur d’écran
+E0519	G		Assistants de développement de fonction indéterminée
+E0520	E	E5	Conversion de langue des signes en texte
+E0521	E	E5	Sonification pour utilisateurs de lecteurs d’écran
+E0522	E	E1	Logiciel de vidéolaryngoscope
+E0523	G		Réparation pouvant inclure une détection
+E0524	G		Détection d’attaques liées à l’accessibilité à préciser
+E0525	G		Pratiques et barrières linguistiques à préciser
+E0526	E	E5	Technologie d’assistance auditive sur le web
+E0527	E	E4	Suivi de conformité de sites municipaux norvégiens
+E0528	E	E6	Visualisation de données décisionnelles
+E0529	E	E5	Réservations par interface vocale
+E0530	G		Tendances sans nature d’étude explicite
+E0531	G		Évaluation de surcouches d’accessibilité à préciser
+E0532	E	E4	Évaluation de sites universitaires éthiopiens
+E0533	G		Évaluation automatisée de barrières de titres
+E0534	E	E6	Interventions d’arrêt du vapotage
+E0535	E	E5	Consultation multimodale de visualisations 3D
+E0536	E	E6	Étude des comportements de transport
+E0537	E	E5	Souris commandée par le regard
+E0538	G		Interaction et tests par suivi oculaire
+E0539	E	E6	Réseau de génération de légendes en vision
+E0540	E	E5	Conception adaptée au lecteur d’écran
+E0541	E	E5	IA comme technologie d’assistance
+E0542	E	E6	Génération de questions sur données journalistiques
+E0543	E	E1	Navigation de fauteuil roulant
+E0544	E	E5	Reconnaissance de langues des signes
+E0545	E	E6	Cadre général d’entraînement d’IA
+E0546	E	E5	Mise en œuvre de fonctionnalités adaptées
+E0547	E	E5	Inclusion numérique en bibliothèque
+E0548	G		Communication des barrières pouvant soutenir l’évaluation
+E0549	E	E6	Déploiement clinique d’IA
+E0550	E	E6	Reconnaissance de monnaie indienne
+E0551	E	E1	Système connecté de diagnostic
+E0552	E	E5	Traduction de langue des signes
+E0553	G		Méthodes d’évaluation de logiciels de cible ambiguë
+E0554	G		Mesure du web multilingue à préciser
+E0555	G		Optimisation de méthodes d’évaluation
+E0556	G		Optimisation d’analyse et d’évaluation web
+E0557	E	E1	Navigation piétonne
+E0558	E	E5	Application géographique d’aide aux utilisateurs
+E0559	E	E5	Interprétation de langue des signes
+E0560	E	E5	Interprétation de langue des signes
+E0561	E	E5	Reconnaissance de langue des signes
+E0562	E	E5	Refonte centrée utilisateur
+E0563	E	E6	Réponses médicales sur l’arthrose
+E0564	E	E5	Assistant conversationnel pour utilisateurs aveugles
+E0565	E	E1	Reconnaissance embarquée et objets connectés
+E0566	E	E5	Système d’aide aux personnes aveugles
+E0567	E	E1	Canne de navigation
+E0568	E	E1	Chapeau connecté de navigation
+E0569	E	E1	Programmation en réalité mixte
+E0570	E	E5	Reconnaissance d’objets avec retour sonore
+E0571	G		Cadre de tests logiciels de cible ambiguë
+E0572	G		Titre non informatif
+E0573	G		Banc d’essai d’évaluation de l’accessibilité
+E0574	E	E6	Architecture générale de systèmes de conception
+E0575	G		Évaluation de cours en ligne à préciser
+E0576	E	E5	Formation au développement web accessible
+E0577	G		Modèle flou d’évaluation de l’accessibilité
+E0578	E	E4	État de l’accessibilité de plateformes vidéo
+E0579	G		Communication et évaluation de sites à préciser
+E0580	E	E10	Titre en japonais
+E0581	G		Exclusion par l’authentification de méthode indéterminée
+E0582	G		Comparaison d’outils avec un cadre d’évaluation
+E0583	E	E7	Lieu explicitement Posters
+E0584	E	E6	Environnements d’analyse d’ensembles spatiotemporels
+E0585	G		Audits et actions de conception associés
+E0586	G		Cadre hybride de validation d’accessibilité
+E0587	E	E5	Génération de code web accessible
+E0588	E	E5	Mise en œuvre d’aides au maintien à domicile
+E0589	E	E6	Protocole de transmission d’animations SVG
+E0590	E	E5	Narration d’objets pour l’utilisateur
+E0591	E	E8	Revue du stress en informatique accessible
+E0592	E	E5	Système de vote adapté aux utilisateurs
+E0593	G		Documents et exploration web conjointes à préciser
+E0594	E	E1	Dispositif de détection d’obstacles
+E0595	E	E6	Diagnostic médical de Parkinson
+E0596	E	E8	Revue systématique des défauts et automatisations
+E0597	G		Banc d’essai d’efficacité à préciser
+E0598	E	E5	Génération de code web accessible
+E0599	E	E1	Applications Android
+E0600	G		Détection automatique de défauts de navigation
+E0601	G		Difficultés de rédaction dans les CMS
+E0602	G		Évaluation de conformité de composants générés
+E0603	E	E1	Applications mobiles
+E0604	E	E4	Audit longitudinal de sites universitaires australiens
+E0605	G		Sites accessibles sans approche précisée
+E0606	G		Cadre d’audit par agents
+E0607	E	E5	Communication en langue des signes
+E0608	E	E6	Résolution de problèmes mathématiques par gestes
+E0609	E	E6	Modération de médias inappropriés
+E0610	E	E6	Correction grammaticale et prédiction de saisie
+E0611	E	E5	Lecteur adapté à la dyslexie
+E0612	G		Système temps réel de fonction indéterminée
+E0613	E	E5	Apprentissage adapté aux enfants dyslexiques
+E0614	E	E6	Dessin aérien et reconnaissance gestuelle
+E0615	E	E6	Système général d’interaction gestuelle et vocale
+E0616	E	E1	Traceur et embosseuse braille
+E0617	E	E5	Cadre d’assistance aux utilisateurs
+E0618	E	E5	Technologie d’assistance aux utilisateurs
+E0619	G		Tests augmentés et conformité automatisée
+E0620	E	E5	Contrôle informatique par suivi oculaire
+E0621	E	E4	Analyse de sites de musées chinois
+E0622	G		Évaluation de chatbots de méthode indéterminée
+E0623	G		Évaluation des risques de légendes accessibles
+E0624	G		Mesure du coût de navigation clavier
+E0625	G		Évaluation automatisée de l’authentification web
+E0626	G		Réparation pouvant inclure une détection
+E0627	G		Tests autonomes de sites par agents
+E0628	E	E5	Assistant conversationnel d’analyse de données
+E0629	E	E5	Outils d’apprentissage et de saisie braille
+E0630	E	E5	Conversion de langue des signes
+E0631	E	E6	Diagnostic médical d’Alzheimer
+E0632	E	E1	Applications mobiles
+E0633	E	E5	Application communautaire inclusive avec recommandations
+E0634	E	E5	Reconnaissance de vêtements pour utilisateurs
+E0635	E	E4	Audit de contraste de 500 domaines
+E0636	G		Associations contextuelles d’éléments web
+E0637	E	E5	Reconnaissance d’objets avec alerte vocale
+E0638	E	E5	Traduction de langue des signes
+E0639	E	E6	Gestion de jeux de données pour apprentissage
+E0640	E	E5	Conception inclusive
+E0641	E	E6	Gestion des comportements antisociaux
+E0642	E	E5	Conception d’interfaces inclusives
+E0643	E	E5	Reconnaissance de monnaie pour utilisateurs
+E0644	G		Cadre agentique de correction à préciser
+E0645	E	E1	Mobilité motorisée pédiatrique
+E0646	E	E6	Prise en charge médicale d’Alzheimer
+E0647	G		Évaluation de l’accessibilité d’images à préciser
+E0648	E	E5	Souris commandée par le regard
+E0649	G		Tests d’accessibilité sensibles aux parcours
+E0650	E	E5	Formation à la conception accessible
+E0651	G		Réparation vérifiée pouvant inclure des tests
+E0652	G		Support réutilisable aux applications riches à préciser
+E0653	E	E5	Guide de refonte de sites accessibles
+E0654	E	E5	Reconnaissance et apprentissage de langue des signes
+E0655	G		Tests automatisés d’applications web
+E0656	E	E5	Assistant d’achat pour utilisateurs aveugles
+E0657	E	E5	Souris commandée par le regard
+E0658	G		Comparaison de descriptions alternatives générées
+E0659	E	E1	Réalité virtuelle éducative
+E0660	E	E5	Conception web responsive
+E0661	E	E5	Cartes de suivi d’ouragans accessibles
+E0662	E	E5	Technologies d’assistance pédagogiques
+E0663	G		Contrôles automatisés web et mobile
+E0664	E	E6	Modèle général de légendage multilingue
+E0665	G		Détection interactive par agents
+E0666	G		Titre non informatif
+E0667	E	E4	Audit de domaines et pages italiens
+E0668	G		Outil de détection de violations web
+E0669	E	E8	Revue systématique sur les modèles de langue
+E0670	G		Détection de violations d’interface par apprentissage
+E0671	G		Pratiques d’accessibilité avec IA à préciser
+E0672	G		Détection de défauts de navigation clavier
+E0673	E	E7	Lieu explicitement Extended Abstracts
+E0674	E	E5	Souris virtuelle commandée par gestes
+E0675	G		Analyse des interactions d’achat en ligne
+E0676	E	E5	Extension d’aide à la navigation sûre
+E0677	E	E5	Navigation par regard gestes et voix
+E0678	E	E5	Organisation de notes pour utilisateurs
+E0679	E	E6	Portail général de technologie et stratégie
+E0680	G		Mesure des régressions de composants web
+E0681	G		Évaluation des limites des agents
+E0682	E	E8	Revue systématique de l’accessibilité web
+E0683	G		Optimisation d’évaluation par regroupement
+E0684	E	E6	Réalités de la pandémie
+E0685	E	E1	Environnement physique du domicile
+E0686	E	E1	Environnement physique du domicile
+E0687	E	E6	Interface générale de visualisation de données
+E0688	E	E6	Connaissances industrielles accessibles aux agents
+E0689	E	E6	Politiques urbaines pour le vieillissement
+E0690	E	E1	Médiateur gestuel portable embarqué
+E0691	E	E5	Plateforme pédagogique multisensorielle inclusive
+E0692	E	E5	Système de lecture assistée
+E0693	E	E5	Détection d’objets avec alertes auditives
+E0694	G		Détection de défauts de redistribution responsive
+E0695	E	E8	Analyse des tendances de recherche
+E0696	E	E6	Lisibilité par les machines
+E0697	E	E1	Jeux et interface de capteurs pédagogiques
+E0698	G		Tests automatisés de navigation et de focus
+E0699	E	E5	Technologies d’assistance par capteurs
+E0700	G		Intégration aux pratiques de développement à préciser
+E0701	E	E6	Maintenance et ressources de portails de données
+E0702	E	E4	Analyse d’un site électoral
+E0703	E	E6	Automatisation générale de tâches par agents
+E0704	E	E5	Description de graphiques pour apprenants
+E0705	E	E5	Production de contenu braille
+E0706	E	E5	Fonctions de technologies d’assistance
+E0707	E	E6	Risques de confidentialité des aides
+E0708	E	E6	Refonte d’expérience de systèmes financiers
+E0709	G		Réparation contextuelle pouvant inclure une détection
+E0710	E	E1	Application mobile de perception des couleurs
+E0711	E	E1	Dispositif de sécurité Raspberry Pi
+E0712	E	E5	Reconnaissance et narration d’objets
+E0713	G		Cadre de classification de défauts WCAG
+E0714	E	E4	Audit de sites d’agences ISBN
+E0715	G		Analyse multimodale d’éléments et interactions
+E0716	E	E8	Revue de l’hameçonnage et de l’accessibilité
+E0717	E	E5	Soutien à l’autonomie des étudiants
+E0718	E	E10	Titre en grec

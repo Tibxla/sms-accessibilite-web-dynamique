@@ -1,0 +1,45 @@
+id	decision	critere	justification
+E0038	E	E3	Étude pilote avec des personnes ayant un handicap cognitif qui naviguent sur des sites conformes : test utilisateur, aucune approche automatisée.
+E0126	E	E12	Étude de cas sur la conception d'une application AJAX (METS Navigator) et les problèmes d'accessibilité créés ; ni approche de test ni évaluation outillée.
+E0296	E	E5	Lecteur d'écran à parole simultanée et interfaces audio spatiales : technologie d'assistance, mesurée par une étude avec des utilisateurs.
+E0302	E	E12	Observation du comportement de recherche d'information de dix voyants et dix utilisateurs de lecteur d'écran : étude d'usage, pas une évaluation d'accessibilité ni une approche de test.
+E0401	E	E4	Audits de quatre plateformes d'échange de cryptomonnaies et questionnaire auprès de personnes handicapées ; aucune approche nouvelle.
+E0673	E	E2	Un LLM juge la qualité sémantique (alt, libellés) de 300 interfaces générées : analyse du code produit, sans aucune action sur l'interface.
+E0377	E	E12	Site web pour aider des ergothérapeutes à trouver des technologies d'assistance : ni test ni évaluation de l'accessibilité d'une application.
+E0583	E	E4	Trois vérificateurs existants (EqualWeb, WAVE, AChecker) comparés à des experts sur cinq portails rwandais : audit de conformité avec outils statiques, pas d'approche dynamique proposée ni évaluée.
+V0009	E	E6	Localisation de bus par GPS et cartographie web ; « accessibility » ne désigne que l'accès handicapé des arrêts de bus.
+V0174	E	E5	Réparation par LLM de violations WCAG déjà relevées par des vérificateurs existants : réparation sans détection propre, rien n'est exécuté.
+V0046	E	E6	OXPath, langage d'extraction de données web ; « accessible » au sens de joignable, aucun rapport avec le handicap.
+V0057	E	E6	WebMole explore automatiquement des applications Ajax avec des oracles, mais le résumé ne parle pas d'accessibilité au sens du handicap (« accessible » = atteignable par un lien) ; I2 non rempli.
+V0202	E	E6	Ressource d'éducation des patients atteints de leucémie ; sans rapport avec l'accessibilité web au sens du handicap.
+E0476	G		Recherche doctorale : approche pour modéliser l'origine et la propagation des défauts d'accessibilité par les bibliothèques et dépendances ; le résumé ne dit ni comment les défauts sont mesurés ni si des résultats existent : G fragile, à trancher au texte intégral (E7 thèse en cours, E2 ou E12 possibles).
+E0003	E	E7	Chapitre discursif sur le contexte juridique, commercial et d'emploi de l'accessibilité numérique ; aucune étude rapportée, et hors champ (E12).
+E0157	E	E7	Chapitre discursif sur le contexte commercial, juridique et d'emploi (procès NFB contre Target, conseils pour monter une équipe) ; aucune étude rapportée, et hors champ (E12).
+E0017	E	E12	État de l'accessibilité dans les outils d'édition de pages (authoring tools) ; ne porte pas sur le test d'une application web.
+E0279	E	E7	Chapitre de synthèse : décrit les mécanismes du contenu dynamique, discute les questions d'accessibilité et résume les tendances de recherche ; aucune étude primaire rapportée.
+E0362	G		Automatisation de tests d'accessibilité au clavier par des scripts Cypress : parcours scripté qui exécute l'application (règle du 13/11) ; reste à voir au texte intégral si le chapitre rapporte une étude ou n'est qu'un tutoriel.
+E0374	E	E7	Chapitre de conclusion d'un ouvrage pratique (rappels, renvoi à un dépôt de cas de test, conseils) ; aucune étude rapportée.
+E0605	E	E7	Chapitre de manuel qui introduit l'audit d'accessibilité pour des étudiants en communication technique (WCAG, POUR, méthodes d'audit) ; pas une étude primaire, et hors champ (enseignement).
+E0640	E	E7	Chapitre de manuel définissant accessibilité, utilisabilité et inclusion, avec une boîte à outils générale ; pas une étude primaire, sujet de conception.
+F0002	E	E2	Comparaison d'outils de revue de règles (guideline review) qui signalent les écarts d'une page à des critères : analyse statique de la page, aucune interaction.
+F0004	E	E3	L'audit WCAG présenté comme technique d'évaluation (phases sommative et formative) : inspection conduite par un évaluateur, aucune approche automatisée exécutant l'application.
+S0427	E	E7	Chapitre de présentation : obstacles des personnes à motricité réduite, règles WCAG, techniques de développement, panorama des techniques d'évaluation ; aucune étude primaire.
+S0450	E	E7	Même chapitre que S0427 (réédition, résumé identique) : présentation générale, aucune étude primaire ; doublon à noter.
+D0001	E	E7	Chapitre de manuel (même ouvrage que D0002) : démonstration de Playwright, d'axe DevTools et d'OWASP ZAP sur l'application d'exemple du livre ; tutoriel sans étude. Cas limite : le parcours scripté relèverait de I1 (règle du 13/11) si une étude était rapportée.
+D0002	E	E7	Chapitre de manuel : tutoriel sur les formulaires HTML et un retour de validation plus accessible ; aucune étude, et sujet de conception (E5).
+V0011	E	E7	Chapitre d'un guide pratique de Dreamweaver (afficher du XML avec Spry) : tutoriel sans étude ; l'accessibilité n'y est citée qu'en passant (E6).
+V0156	E	E7	Chapitre de manuel sur la conception de visualisations de données accessibles ; pas une étude primaire, et sujet de conception (E5).
+E0101	E	E7	Texte de vision sans étude : plaidoyer pour une infrastructure publique inclusive (NPII) qui distribuerait technologies d'assistance et profils de préférences ; au fond, aider l'utilisateur (E5).
+S0401	E	E7	Conférence invitée (keynote, dit dans le titre) : bilan du projet WAI-AGE sur les besoins des utilisateurs âgés à partir de travaux existants ; pas une étude primaire.
+E0167	E	E7	Le résumé se présente comme un texte de position proposant un programme de recherche sur l'accessibilité en communication technique.
+E0248	E	E7	Texte de réflexion : explore le potentiel de l'IA pour l'accessibilité, passe en revue des produits et propose l'évaluation de conformité comme piste ; aucune approche mise en œuvre ni évaluée.
+E0422	E	E7	Le résumé se présente comme un texte de position (duoethnographie du travail d'accessibilité, recommandations) ; au fond, pratiques professionnelles (E12).
+E0671	E	E7	Article d'argumentation (« this paper argues ») sur l'usage responsable de l'IA en accessibilité ; aucune approche mise en œuvre ni évaluée.
+S0345	E	E7	Texte de position, dit dans le titre, pour un atelier W3C ; pas de résumé ; porte sur des interfaces adaptatives pour la télévision hybride (E5 au fond).
+E0581	E	E7	Article d'opinion, dit dans le résumé : risque que la détection de robots rejette les utilisateurs de technologies d'assistance ; appelle à des études, n'en rapporte pas.
+E0464	G		Étudie comment employer des LLM pour évaluer et corriger l'accessibilité web ; le résumé ne dit pas si le modèle agit sur la page ou ne lit que du code (E2 probable) : G fragile, à trancher au texte intégral.
+E0525	G		Projet de recherche surtout tourné vers les pratiques des développeurs du Sud global (E12 probable), mais il annonce des audits automatisés à grande échelle et des « évaluations multilingues par lecteur d'écran » : I1 reste possible si ces évaluations sont produites par un outil ; G fragile, à trancher au texte intégral (résultats ou simple plan ?).
+E0597	E	E7	Protocole préenregistré, aucune donnée collectée : pas une étude primaire complète ; au fond, effet d'un standard sur le code généré par IA, mesuré par axe-core sur le code (E5, E2).
+E0473	E	E7	Introduction d'une session thématique (STS) d'ICCHP qui présente les contributions de la session ; pas une étude.
+E0076	E	E7	Commentaire sur un article de 1992 (dit dans le titre) : texte de réflexion sur les technologies d'assistance, sans étude.
+S0299	E	E6	Comparaison d'interfaces d'agents LLM (HTML, RAG, MCP, NLWeb) sur des boutiques simulées ; aucun rapport avec l'accessibilité au sens du handicap.

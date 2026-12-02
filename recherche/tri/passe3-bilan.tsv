@@ -1,0 +1,113 @@
+id	lot	pages	decision_fable	critere_fable	decision_codex	critere_codex	decision	critere	regle
+E0052	1	8	E	E2	E	E2	E	E2	accord
+E0069	1	13	E	E2	E	E2	E	E2	accord
+E0165	1	4	E	E3	I		E	E3	tranché par Thibaud
+E0174	1	9	I		I		I		accord
+E0200	1	8	E	E6	E	E6	E	E6	accord
+E0254	1	2	E	E7	E	E7	E	E7	accord
+E0276	1	10	E	E12	E	E12	E	E12	accord
+E0294	1	23	E	E4	E	E4	E	E4	accord
+E0324	1	10	I		I		I		accord
+E0327	1	13	I		I		I		accord
+E0382	2	5	E	E4	I		E	E4	tranché par Thibaud
+E0391	2	17	I		I		I		accord
+E0395	2	13	I		I		I		accord
+E0406	2	2	E	E7	E	E7	E	E7	accord
+E0418	2	2	E	E7	E	E7	E	E7	accord
+E0435	2	13	I		I		I		accord
+E0440	2	8	I		I		E	E2	arbitrage Thibaud 2026-11-24 (règle du 14/11, exécution nommée non décrite)
+E0469	2	10	I		I		I		accord
+E0493	2	12	E	E4	E	E4	E	E4	accord
+E0511	2	13	I		I		I		accord
+E0518	3	13	E	E3	E	E3	E	E3	accord
+E0555	3	13	E	E2	E	E2	E	E2	accord
+E0571	3	2	E	E7	E	E7	E	E7	accord
+E0582	3	17	E	E8	E	E8	E	E8	accord
+E0600	3	41	I		I		I		accord
+E0606	3	26	I		I		I		accord
+E0624	3	13	I		I		I		accord
+E0626	3	16	E	E5	I		E	E5	tranché par Thibaud
+E0649	3	11	I		I		I		accord
+E0651	3	9	I		I		I		accord
+E0665	4	12	I		I		I		accord
+E0668	4	9	I		I		I		accord
+E0672	4	12	I		I		I		accord
+E0681	4	11	I		E	E2	I		tranché par Thibaud
+E0683	4	22	E	E2	E	E2	E	E2	accord
+E0694	4	23	I		I		I		accord
+E0698	4	5	I		I		I		accord
+E0700	4	5	I		I		I		accord
+E0709	4	8	E	E5	I		E	E5	tranché par Thibaud
+E0715	4	12	E	E2	E	E3	E	E2	tranché par Thibaud
+E0625	5	6	E	E4	E	E2	E	E2	tranché par Thibaud
+E0118	6	11	E	E5	E	E5	E	E5	accord
+E0002	6	17	E	E2	I		E	E2	tranché par Thibaud
+E0430	7	3	E	E5	E	E7	E	E7	accord sur E ; code E7 fixé le 2026-12-02 par la règle : PDF de 3 pages (seuil de 4 mesuré sur le PDF), E7 avant E5 dans l'ordre de priorité
+E0023	8	6	E	E12	I		E	E7	tranché par Thibaud
+E0060	8	9	E	E3	I		E	E3	tranché par Thibaud
+E0141	8	8	I		I		E	E9	doublon : version conférence (ICCHP 2012, 8 p.) de E0166 (chapitre 2013, 17 p., plus complète), règle E9
+E0151	8	6	E	E7	E	E7	E	E7	accord
+E0163	8	8	E	E3	E	E3	E	E3	accord
+E0193	8	22	E	E3	E	E3	E	E3	accord
+E0157							E	E7	sans PDF, tranché par Thibaud sur le résumé public
+E0484							E	E3	sans PDF, tranché par Thibaud sur le résumé public
+S0018	9	8	E	E2	E	E2	E	E2	accord
+S0065	9	4	I		I		I		accord
+S0070	9	10	I		I		E	E9	doublon : version conférence de S0096 (revue UAIS, plus complète), règle E9
+S0112	9	6	E	E12	E	E12	E	E12	accord
+S0135	9	23	E	E12	E	E12	E	E12	accord
+S0145	9	14	E	E2	E	E2	E	E2	accord
+S0154	9	26	I		I		I		accord
+S0241	9	4	E	E7	E	E7	E	E7	accord
+S0248	9	16	E	E1	E	E1	E	E1	accord
+S0249	9	3	E	E7	E	E7	E	E7	accord
+S0254	9	12	E	E4	E	E5	E	E5	accord sur E, code par l'ordre de priorité (E5 avant E4)
+S0264	9	12	E	E2	I		E	E2	tranché par Thibaud
+S0285	9	6	E	E4	E	E4	E	E4	accord
+S0311	9	11	E	E4	E	E5	E	E5	accord sur E, code par l'ordre de priorité (E5 avant E4)
+S0069	10	7	I		I		I		accord
+S0092	10	6	E	E2	E	E7	E	E7	accord sur E ; E7 (l'article se dit poster, p. 226) passe avant E2
+S0096	10	25	I		I		I		accord
+S0099	10	12	I		I		I		accord
+E0627	11	17	I		I		I		accord
+E0325							E	E4	sans PDF : version publiée de E0294 (préprint lu par les deux relecteurs, E4) ; même décision
+E0166	12	17	I		I		I		accord ; version retenue de E0141 (E9)
+S0363	S2	10	E	E2	E	E5	E	E2	arbitrage Thibaud 2026-11-24 (code)
+S0389	S2	5	E	E2	E	E3	E	E2	arbitrage Thibaud 2026-11-24 (code)
+S0426	S2	2	E	E7	E	E7	E	E7	accord
+S0458	S2	11	I		I		I		accord
+S0474	S2	8	E	E12	E	E12	E	E12	accord
+S0489	S2	10	E	E2	E	E2	E	E2	accord
+S0498	S2	27	I		E	E3	E	E3	arbitrage Thibaud 2026-11-24
+V0004	V3	9	E	E2	E	E2	E	E2	accord
+V0027	V3	6	E	E3	E	E3	E	E3	accord
+V0030	V3	4	E	E7	E	E7	E	E7	accord
+V0043	V3	9	E	E2	E	E2	E	E2	accord
+V0050	V3	4	E	E3	E	E3	E	E3	accord
+V0102	V3	8	E	E2	E	E4	E	E2	code tranché par Thibaud le 2026-11-24 (E2, comme S0489)
+V0119	V3	11	E	E5	E	E5	E	E5	accord
+V0159	V3	9	E	E2	E	E2	E	E2	accord
+V0192	V3	8	I		I		I		accord ; poster (corps de 2 pages, PDF de 8 pages avec annexes) inclus par Thibaud le 2026-11-24, règle du 13/11
+S0515	S3	8	E	E9	E	E9	E	E9	accord ; doublon de S0065 (même étude QualWeb, 50 applications), S0065 gardée
+V0197	V3	6	I		I		I		accord
+V0051	V3	5	E	E5	E	E3	E	E5	code tranché par Thibaud le 2026-11-24 (E5, comme V0119)
+E0673	R7	5	E	E2	E	E2	E	E2	accord ; réexamen des E7 du 24/11 (était E7 sur le type au titre)
+E0525	R7	6	E	E7	E	E7	E	E7	accord ; réexamen des E7 du 24/11, symposium doctoral, pas une étude primaire
+E0476	R7	—	E	E7	E	E7	E	E7	accord ; réexamen des E7 du 24/11, texte HTML de 3 300 mots, présentation de thèse
+F0004	R7	22	E	E7	E	E3	E	E7	code tranché par Thibaud le 2026-11-24 (E7, pas une étude primaire ; premier relecteur Opus)
+V0176	V3	6	E	E2	E	E2	E	E2	accord (premier relecteur : Opus, en repli de Fable) ; PDF envoyé par M. Pilski le 24/11
+S0476	S2	12	E	E2	E	E2	E	E2	accord ; PDF envoyé par G. A. García-Mireles le 25/11
+E0097	gel						E	E11	E11 au gel du 2026-11-30 : Springer 2010, fermé par le proxy de la BU ; page d'auteur UCL injoignable ; demande à F. Ferrucci le 13/11 sans PDF
+E0290	gel						E	E11	E11 au gel du 2026-11-30 : IEEE, fermé à Nanterre ; demande à W. de Caldas Teotônio le 13/11, relancée, sans réponse
+E0514	gel						E	E11	E11 au gel du 2026-11-30 : IEEE, fermé à Nanterre ; demande à C. Escobar-Velásquez le 13/11, relancée, sans réponse
+E0538	gel						E	E11	E11 au gel du 2026-11-30 : IEEE, fermé à Nanterre ; demande à C. Escobar-Velásquez le 13/11, relancée, sans réponse
+E0619	gel						E	E11	E11 au gel du 2026-11-30 : IEEE, fermé à Nanterre ; demande à V. Chirumavilla le 13/11, relancée, sans réponse
+V0143	V3						E	E11	E11 au gel du 2026-11-30 : IEEE, fermé à Nanterre ; aucune adresse d'auteur publiée trouvée
+V0160	V3						E	E11	E11 au gel du 2026-11-30 : Springer 2026, hors abonnement (proxy de la BU) ; demande à S. M. Mayrhofer le 24/11 sans réponse
+E0017	R7						E	E11	E11 au gel du 2026-11-30 : chapitre Springer hors abonnement (proxy de la BU, 24/11)
+E0362	R7						E	E11	E11 au gel du 2026-11-30 : Taylor & Francis, page sans texte intégral par le proxy de la BU (24/11)
+F0002	R7						E	E11	E11 au gel du 2026-11-30 : chapitre Springer hors abonnement (proxy de la BU, 24/11)
+D0001	R7						E	E11	E11 au gel du 2026-11-30 : ScienceDirect, non souscrit par Nanterre (proxy de la BU, 24/11)
+S0345	R7						E	E11	E11 au gel du 2026-11-30 : aucun accès ni adresse d'auteur trouvés
+E0464	R7						E	E11	E11 au gel du 2026-11-30 : aucun accès ni adresse d'auteur trouvés
+E0644	gel	4	E	E5	E	E5	E	E5	accord ; PDF obtenu chez ACM le 2026-12-01, après le gel (écart déclaré) ; Fable a vu en cherchant un doublon une note de la passe résumé, pas la décision de GPT

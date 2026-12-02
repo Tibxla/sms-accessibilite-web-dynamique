@@ -1,0 +1,4 @@
+id	decision	critere	justification
+V0201	E	E5	Le cadre aide à concevoir des pages accessibles. L’essai sur le site universitaire évalue l’utilisabilité du cadre, sans décrire de vérification automatisée de l’accessibilité en interaction avec le site.
+V0202	E	E7	La notice est un résumé de conférence. L’étude mesure les effets pédagogiques d’un guide sur la leucémie à partir de données d’usage et de questionnaires.
+V0203	E	E2	TOPSIS classe les plateformes à partir de données d’audit chiffrées et le modèle de langage explique ces résultats. L’approche décrite traite des données déjà collectées, sans exécuter de parcours sur les plateformes.

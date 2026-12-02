@@ -1,0 +1,201 @@
+id	decision	critere	justification
+V0001	E	E7	Volume d'actes entier (ICWE 2005), pas une étude primaire.
+V0002	E	E12	Retour d'expérience sur le respect des règles d'accessibilité en Australie, ni approche de test ni évaluation.
+V0003	E	E7	Manuel de programmation PHP et MySQL, pas une étude primaire.
+V0004	G		Évaluation de l'accessibilité de contenus multimédias : le caractère automatisé reste à vérifier au résumé.
+V0005	E	E7	Livre technique sur Ajax, pas une étude primaire.
+V0006	G		Expériences sur l'accessibilité du web 2.0, possiblement une approche d'évaluation dynamique.
+V0007	E	E7	Rubrique « News and Notes » d'une revue d'addictologie, pas une étude primaire.
+V0008	G		Barrières dans les musées virtuels : accessibilité au sens du handicap possible, évaluation à vérifier au résumé.
+V0009	E	E6	Localisation de véhicules et cartographie web, sans rapport avec l'accessibilité au sens du handicap.
+V0010	E	E6	RIAS est un service d'analyse d'images « accessible par Internet » : accessibilité au sens de joignabilité.
+V0011	E	E7	Chapitre d'un manuel Dreamweaver, pas une étude primaire.
+V0012	E	E7	Message des présidents d'atelier, pas une étude primaire.
+V0013	E	E6	Comparaison de cadres Ajax pour Java, sans accessibilité au sens du handicap dans le titre.
+V0014	E	E6	Système de télésoins sur réseau de capteurs, sans rapport avec le sujet.
+V0015	E	E6	Exécution distante de contenu Flash sur mobile, sans accessibilité au sens du handicap.
+V0016	E	E1	Essai sur iTunes et les personnes aveugles : logiciel de bureau, pas une application web testée.
+V0017	E	E5	Vise à faciliter l'édition de Wikipédia pour les personnes aveugles : aide à l'utilisateur, pas test.
+V0018	E	E6	Accès rapide à de la vidéo mobile par Ajax, sans rapport avec le handicap.
+V0019	E	E5	Modèle d'hypermédia adaptatif accessible : conception et adaptation, pas test.
+V0020	E	E6	Usage d'Ajax pour interroger une base bibliographique, sans rapport avec le handicap.
+V0021	E	E7	Manuel jQuery, pas une étude primaire.
+V0022	E	E5	Combine SADIe et AxsJAX pour améliorer l'accessibilité du contenu : transcodage, pas test.
+V0023	E	E6	Développement d'applications avec Google Web Toolkit, sans accessibilité au sens du handicap.
+V0024	E	E6	Archive web de langues en danger, sans rapport avec le sujet.
+V0025	E	E6	Application riche de protéomique, sans rapport avec l'accessibilité.
+V0026	G		Accessibilité du web 2.0 pour les personnes aveugles : une approche d'évaluation n'est pas exclue par le titre.
+V0027	G		Étude de l'accessibilité de boîtes à outils web (widgets dynamiques), méthode à vérifier au résumé.
+V0028	E	E6	Comparaison d'outils d'évaluation par les pairs, sans rapport avec l'accessibilité.
+V0029	E	E5	Langage de patrons de conception pour sites accessibles : conception, pas test.
+V0030	G		Applique des méthodes de test logiciel à l'accessibilité web : au cœur du sujet.
+V0031	E	E5	Accès audio aux agendas : technologie d'assistance.
+V0032	E	E6	Suivi de données de capteurs en temps réel, sans rapport avec le handicap.
+V0033	E	E6	Cartographie web de données de simulateur de vol, sans rapport avec le handicap.
+V0034	E	E5	Amélioration de l'accessibilité d'un produit par WAI-ARIA : conception accessible, pas test.
+V0035	E	E6	Guide touristique multimodal, sans rapport avec le test d'accessibilité.
+V0036	E	E7	Manuel de préparation à une certification Microsoft, pas une étude primaire.
+V0037	E	E6	Services collaboratifs pour réseaux de capteurs, sans rapport avec le handicap.
+V0038	E	E6	Conception d'interfaces riches, sans accessibilité au sens du handicap dans le titre.
+V0039	E	E6	Logiciel d'interface pour un instrument d'astronomie, sans rapport avec le sujet.
+V0040	G		Test utilisateur de Google Reader et complexité des RIA (ICCHP) : manuel probable, à trancher au résumé.
+V0041	G		Étude des problèmes d'accessibilité des RIA pour les personnes aveugles, méthode à vérifier au résumé.
+V0042	G		« Accessible Rich Internet Applications » et moteurs de recherche : sens d'accessibilité ambigu, gardé dans le doute.
+V0043	G		Architecture pour des environnements d'évaluation de l'accessibilité web : approche automatisée probable.
+V0044	E	E6	Outil web de gestion de modèles animaux, sans rapport avec le sujet.
+V0045	E	E6	Langage d'extraction de données web, sans accessibilité au sens du handicap.
+V0046	E	E6	Démonstration d'OXPath, extraction de données web, sans accessibilité au sens du handicap.
+V0047	E	E6	Atlas du cerveau en ligne, sans rapport avec le sujet.
+V0048	E	E6	Mise en ligne de résultats d'essais de fils à ressort, sans rapport avec le sujet.
+V0049	E	E6	Fonctions en ligne des sites de grands distributeurs, sans accessibilité au sens du handicap.
+V0050	G		Régions dynamiques WAI-ARIA et HTML5 (W4A) : contenu dynamique, une évaluation est possible.
+V0051	G		Étude d'accessibilité de composants d'interface web riches, méthode à vérifier au résumé.
+V0052	E	E6	Interface Ajax vers un réseau de capteurs, sans rapport avec le handicap.
+V0053	E	E6	Internet comme base de connaissances en chimie et biologie, sans rapport avec le sujet.
+V0054	E	E6	Réseaux de capteurs pour signes vitaux, sans rapport avec le sujet.
+V0055	E	E4	État de l'accessibilité des sites d'administrations de l'éducation : audit d'un échantillon de sites.
+V0056	E	E5	Ressource de conception universelle pour RIA fondée sur des patrons : conception, pas test.
+V0057	G		Exploration et analyse automatisées d'applications Ajax (WebMole) : exploration dynamique, objet de l'analyse à vérifier.
+V0058	G		Construction de modèles de RIA par exploration : technique d'exploration dynamique (comme E0200 au lot 1), lien à l'accessibilité à vérifier.
+V0059	E	E6	Conception d'implantation d'usine navale, sans rapport avec le sujet.
+V0060	E	E6	Application web pour les ressources en eau, sans rapport avec le sujet.
+V0061	E	E7	Éditorial.
+V0062	E	E6	Génération d'une API REST depuis une application web ancienne, sans accessibilité au sens du handicap.
+V0063	G		Compare les problèmes d'accessibilité de sites HTML5 et antérieurs : audit possible, à trancher au résumé.
+V0064	E	E6	Carte interactive de transports publics, sans rapport avec le handicap.
+V0065	E	E8	Cartographie systématique sur les RIA : étude secondaire.
+V0066	G		Évalue et améliore l'accessibilité des plateformes de télévision connectée : part d'évaluation web à vérifier.
+V0067	G		Rendre accessibles les RIA : une approche d'évaluation n'est pas exclue par le titre.
+V0068	G		Plaidoyer pour un ARIA moins coûteux (W4A) : possible outillage de détection, gardé dans le doute.
+V0069	E	E7	Manuel Ext JS, pas une étude primaire.
+V0070	E	E6	Système de gestion des congés, sans rapport avec le sujet.
+V0071	E	E6	Analyse en ligne de données climatiques, sans rapport avec le sujet.
+V0072	E	E6	Moteur de recherche d'images, sans rapport avec le handicap.
+V0073	E	E5	Conseils aux bibliothèques pour soutenir l'accessibilité avec HTML5 et ARIA : conception accessible, pas test.
+V0074	E	E6	Intervention de communication électronique en soins primaires, sans rapport avec le sujet.
+V0075	E	E7	Tutoriel de conférence (type « tutorial »), pas une étude primaire.
+V0076	E	E6	Métriques d'accès entre pages pour la structure et la performance d'un site, sans rapport avec le handicap.
+V0077	E	E6	Métriques de services web géospatiaux, sans rapport avec le handicap.
+V0078	E	E5	Jeu de rôle en ligne accessible : conception d'un outil accessible, pas test.
+V0079	E	E7	Volume d'actes d'un congrès de santé, pas une étude primaire.
+V0080	E	E10	Écrit en espagnol, et sans rapport avec l'accessibilité.
+V0081	E	E12	Règles d'accessibilité orientées processus pour les développeurs : pratiques, ni test ni évaluation.
+V0082	E	E6	Boîte à outils d'ingénierie pétrolière, sans rapport avec le sujet.
+V0083	E	E4	Taux de conformité WAI-ARIA de sites très fréquentés : audit d'un échantillon de sites.
+V0084	E	E6	Programmation réactive pour le web, sans accessibilité au sens du handicap.
+V0085	E	E6	Calculs d'ingénierie pétrolière, sans rapport avec le sujet.
+V0086	E	E5	Éléments sonores pour utilisateurs malvoyants dans un système coopératif : aide à l'utilisateur.
+V0087	E	E6	Téléconsultation de condition physique, sans rapport avec le sujet.
+V0088	E	E6	Outils de formation en ligne pour patients, sans rapport avec le test d'accessibilité.
+V0089	G		Accessibilité web du contenu dans un système d'inclusion éducative : titre ambigu, gardé dans le doute.
+V0090	E	E6	Système d'information pour techniciens du gaz, sans rapport avec le sujet.
+V0091	E	E6	Cas clinique de pharmacologie, sans rapport avec le sujet.
+V0092	E	E10	Écrit en indonésien, et sans rapport avec l'accessibilité.
+V0093	E	E6	RIA de simulation d'une chambre de combustion, sans rapport avec le handicap.
+V0094	G		Adaptation d'applications web modulaires aux normes d'accessibilité : une vérification automatisée est possible.
+V0095	E	E4	Enquête sur l'accessibilité des sites de l'administration namibienne : audit d'un échantillon de sites.
+V0096	E	E5	Table des matières sémantique pour la lecture d'écran : aide à la navigation.
+V0097	E	E8	Revue systématique (de chirurgie orthopédique, hors sujet par ailleurs) : étude secondaire.
+V0098	E	E6	Découverte de ressources éducatives par apprentissage par transfert, sans rapport avec le handicap.
+V0099	G		Compare des outils de test d'accessibilité et leurs limites sur les RIA : au cœur du sujet.
+V0100	E	E6	Système d'examen en ligne, sans rapport avec le sujet.
+V0101	E	E5	Méthode de conception de contenu web accessible : conception, pas test.
+V0102	G		Approche de validation de l'accessibilité de pages web dynamiques : au cœur du sujet.
+V0103	E	E4	Évaluation de l'accessibilité des sites des musées nationaux chinois : audit.
+V0104	E	E6	Analyse de l'édition scientifique de revues universitaires, sans rapport avec le sujet.
+V0105	E	E4	Évaluation de l'accessibilité des sites du gouvernement du Népal : audit.
+V0106	E	E10	Écrit en ukrainien.
+V0107	E	E8	Revue de la littérature sur le test d'applications web : étude secondaire.
+V0108	E	E4	Analyse de l'accessibilité de sites éducatifs selon WCAG 2.0 : audit.
+V0109	E	E5	Graphiques SVG accessibles : outil de production de contenu accessible, pas test.
+V0110	E	E5	Portail d'emploi pour personnes handicapées : service pour l'utilisateur, pas test.
+V0111	E	E6	Site d'information sur des fonds de village, sans rapport avec le sujet.
+V0112	E	E5	Améliorer l'accessibilité d'interfaces dans les villes intelligentes : conception accessible, pas test.
+V0113	G		Examine l'accessibilité des générateurs de sites par IA : évaluation, part automatisée à vérifier.
+V0114	E	E6	Interventions de santé mentale avec un modèle de langue, sans rapport avec le sujet.
+V0115	E	E5	ChatGPT pour rendre l'information textuelle plus accessible : aide à l'utilisateur, pas test.
+V0116	E	E6	Prestations de santé pour petites entreprises, sans rapport avec le sujet.
+V0117	E	E5	Narration des liens web par IA : aide à la navigation.
+V0118	E	E10	Écrit en finnois (dépôt institutionnel de l'université d'Helsinki).
+V0119	G		Lacunes d'accessibilité d'un chat web pour malvoyants : part d'évaluation à vérifier au résumé.
+V0120	E	E5	Profil UML pour modéliser des pages accessibles : conception, pas test.
+V0121	E	E4	Accessibilité web des services d'universités du Mercosur et de la CEDEAO : audit comparatif.
+V0122	E	E4	État de l'accessibilité de revues en libre accès africaines : audit.
+V0123	E	E5	Solution ludique pour jeunes avec déficience intellectuelle : aide à l'utilisateur, pas test.
+V0124	E	E5	Aligne des LLM pour générer des interfaces accessibles : génération, pas détection.
+V0125	G		Génération et remédiation de contenu web accessible par LLM : la détection associée est à vérifier.
+V0126	E	E6	Technologies frontales pour un site simple, sans accessibilité au sens du handicap.
+V0127	G		Petits modèles de langue pour l'analyse sémantique de l'accessibilité d'interfaces web : approche automatisée.
+V0128	E	E8	Revue de jeux de données audio-langage : étude secondaire, hors sujet par ailleurs.
+V0129	E	E6	Accessibilité de l'information juridique au sens d'accès à l'information, pas test d'accessibilité web.
+V0130	E	E5	Assistant LLM dans des générateurs de sites pour une conception accessible : conception, pas test.
+V0131	E	E6	Expérience distante « accessible par le web » : accessibilité au sens de joignabilité.
+V0132	E	E6	Système de traitement de documents universitaires, sans rapport avec le sujet.
+V0133	E	E5	Développement de sites de conseil avec fonctions d'accessibilité : conception accessible, pas test.
+V0134	E	E6	Application d'enseignement de la théorie des couleurs, sans rapport avec le sujet.
+V0135	E	E10	Écrit en turc.
+V0136	G		Améliorer l'accessibilité dans des projets logiciels avec des LLM : possible détection automatisée, à vérifier.
+V0137	G		Cadre d'évaluation (FeedA11y) de l'accessibilité du code web généré par LLM : évaluation automatisée.
+V0138	G		Évalue ChatGPT pour concevoir une page conforme : détection et correction possibles, à vérifier.
+V0139	G		Approches intégrées pour assurer l'accessibilité d'applications web : une part de test est possible.
+V0140	E	E5	Application d'emploi pour personnes handicapées : service pour l'utilisateur, pas test.
+V0141	G		LLM au service de l'accessibilité web : évaluation ou réparation avec détection possibles.
+V0142	E	E5	Bonnes pratiques WAI-ARIA : conseils de conception, pas test.
+V0143	G		Agent de codage intégrant une analyse statique pour corriger les erreurs d'accessibilité : caractère dynamique à trancher au résumé.
+V0144	E	E4	Mesure de l'accessibilité de sites de bibliothèques avec l'outil WAVE : audit.
+V0145	G		Données synthétiques pour évaluer la similarité sémantique des libellés d'interface web : lié à la vérification d'accessibilité, à vérifier.
+V0146	E	E5	Génération de textes alternatifs : production de contenu, pas détection.
+V0147	E	E6	Boutique en ligne de plantes, sans rapport avec le sujet.
+V0148	E	E8	Analyse bibliométrique : étude secondaire.
+V0149	E	E10	Écrit en portugais.
+V0150	E	E8	Revue systématique sur l'évaluation de l'accessibilité web : étude secondaire, utile au chapitre 2.
+V0151	E	E6	Système conversationnel d'analyse de données, sans rapport avec le sujet.
+V0152	G		Évalue l'accessibilité de jeux éducatifs générés par IA : cible web et méthode à vérifier.
+V0153	E	E10	Écrit en portugais.
+V0154	G		Régressions d'accessibilité dans le développement React assisté par IA : mesure automatisée probable.
+V0155	E	E6	Émergence du concept d'« accessibilité » dans des modèles Pythia : interprétabilité, pas test d'accessibilité web.
+V0156	E	E12	Chapitre sur l'usage de visualisations accessibles : ni approche de test ni évaluation.
+V0157	E	E8	Revue de la littérature (« A Review ») : étude secondaire.
+V0158	E	E10	Écrit en portugais, et cible des environnements de développement.
+V0159	G		Outil à base de LLM pour l'évaluation d'interfaces selon des règles d'accessibilité : approche automatisée.
+V0160	G		Augmentation web et LLM pour améliorer l'accessibilité : réparation, détection associée à vérifier.
+V0161	G		Évaluation automatisée de l'alignement sémantique pour l'accessibilité web par LLM : approche automatisée.
+V0162	G		Petits modèles multimodaux pour valider les textes alternatifs : approche automatisée, caractère dynamique à vérifier.
+V0163	E	E1	Génération d'EPUB accessibles : la cible est un document, pas le web.
+V0164	G		Détecte des incohérences d'interface entre modes clair et sombre d'applications web : test dynamique, lien à l'accessibilité à vérifier.
+V0165	G		Jeu de données et cadre d'évaluation de l'accessibilité cognitive de contenus générés (W4A) : gardé dans le doute.
+V0166	E	E6	Système de gestion du personnel universitaire, sans rapport avec le sujet.
+V0167	E	E5	Génération de textes alternatifs en portugais : production de contenu, pas détection.
+V0168	G		Détecte des violations d'accessibilité dans les bandeaux de cookies : approche automatisée sur un composant dynamique.
+V0169	E	E6	Bras robotique piloté par le web, sans rapport avec le sujet.
+V0170	E	E5	Chatbot de comparaison de technologies d'assistance : aide à l'utilisateur, pas test d'accessibilité web.
+V0171	E	E6	Évaluation d'interventions de santé publique numériques, sans rapport avec le sujet.
+V0172	G		Outil d'amélioration du code par LLM pour l'accessibilité web : réparation, détection associée à vérifier.
+V0173	E	E5	Classification et adaptation du niveau de langue : adaptation de contenu pour l'utilisateur.
+V0174	G		Évalue des LLM pour la remédiation d'accessibilité sur des sites réels : détection à vérifier ; longueur mesurée plus tard.
+V0175	G		Évalue l'accessibilité de ChatGPT pour des personnes dyslexiques : manuel probable, à trancher au résumé.
+V0176	G		Évalue des modèles d'IA pour détecter les violations d'accessibilité numérique : approche automatisée.
+V0177	G		Automatisation par LLM des tests WCAG manuels : au cœur du sujet.
+V0178	E	E6	Résolution de problèmes de performance web par LLM, sans accessibilité au sens du handicap.
+V0179	G		Étend la couverture des tests WCAG avec une IA native du navigateur : au cœur du sujet.
+V0180	E	E4	Analyse de l'accessibilité de sites de bibliothèques universitaires indiennes : audit.
+V0181	E	E4	Accessibilité et performance de sites de revues en libre accès : audit.
+V0182	E	E8	Revue de cadrage (« scoping review ») : étude secondaire.
+V0183	G		Agents lecteurs d'écran pilotés par IA sur l'arbre d'accessibilité : assistance ou simulation de lecteur d'écran, à trancher au résumé.
+V0184	E	E6	« Accessibilité » des applications web pour les agents d'IA, pas pour les personnes handicapées.
+V0185	E	E6	Écosystème hospitalier à base de LLM, sans rapport avec le sujet.
+V0186	E	E8	Revue systématique sur MCP dans le test logiciel : étude secondaire.
+V0187	E	E6	Génération augmentée par récupération hors ligne, sans rapport avec le sujet.
+V0188	E	E7	Dépôt de données, de code et d'analyses supplémentaires, pas une étude primaire.
+V0189	E	E5	Simplification de textes par LLM : adaptation de contenu, pas test.
+V0190	E	E4	Typologie des violations d'accessibilité de sites de marques de luxe : audit.
+V0191	E	E6	Émergence du concept d'« accessibilité » dans des réseaux profonds : interprétabilité, pas test d'accessibilité web.
+V0192	G		Agents d'interaction ciblée pour l'évaluation de l'accessibilité web : au cœur du sujet ; longueur mesurée plus tard.
+V0193	E	E6	Assistant conversationnel textuel, sans rapport avec le sujet.
+V0194	E	E12	Régulation publique de l'accessibilité numérique dans les marchés publics : politique publique.
+V0195	G		Outil d'évaluation et de remédiation semi-automatiques selon WCAG 2.2 : type de document à vérifier.
+V0196	G		Agent d'évaluation d'interfaces assistée par IA : l'accessibilité n'est pas nommée mais reste possible, gardé dans le doute.
+V0197	G		Modèles vision-langage comme auditeurs autonomes de l'accessibilité cognitive : approche automatisée.
+V0198	E	E4	Évaluation de l'accessibilité de sites d'institutions spatiales indiennes : audit.
+V0199	E	E4	Audit WCAG 2.1 de sites d'universités kényanes.
+V0200	E	E4	Accessibilité des sites de ministères de la Santé africains avant et après la COVID-19 : audit comparatif.

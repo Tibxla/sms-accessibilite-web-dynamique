@@ -1,0 +1,21 @@
+liste	id	decision	critere	note
+controle3	E0007	E		
+controle3	E0106	E		
+controle3	E0125	E		
+controle3	E0177	E		
+controle3	E0225	E		
+controle3	E0228	E		
+controle3	E0416	E		
+controle3	E0460	E		
+controle3	E0518	G		Doute : cadre AWARE, évaluation systématique des parcours d'authentification web au lecteur d'écran ; pas sûr que ce soit automatique
+controle3	E0623	E		
+controle3	E0045	G		Doute : outil d'évaluation, titre seul ; on ne sait pas s'il interagit avec le site
+controle3	E0083	E		
+controle3	E0093	E		
+controle3	E0181	E		
+controle3	E0186	E		
+controle3	E0365	E		
+controle3	E0391	G		
+controle3	E0559	E		
+controle3	E0659	E		
+controle3	E0663	G		Doute : vérifs auto web, mais on ne sait pas si l'outil interagit (titre seul)

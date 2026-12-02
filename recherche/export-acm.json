@@ -1,0 +1,1863 @@
+{
+ "base": "acm",
+ "date": "2026-11-08T09:48:32.187Z",
+ "requete": "((Title:(accessibility OR a11y OR WCAG OR \"keyboard users\" OR \"keyboard navigation\") OR Abstract:(accessibility OR a11y OR WCAG OR \"keyboard users\" OR \"keyboard navigation\") OR Keyword:(accessibility OR a11y OR WCAG OR \"keyboard users\" OR \"keyboard navigation\")) AND (Title:(keyboard OR \"screen reader\" OR \"screen readers\" OR \"assistive technology\" OR \"assistive technologies\") OR Abstract:(keyboard OR \"screen reader\" OR \"screen readers\" OR \"assistive technology\" OR \"assistive technologies\") OR Keyword:(keyboard OR \"screen reader\" OR \"screen readers\" OR \"assistive technology\" OR \"assistive technologies\")) AND (Title:(detect OR detecting OR detection OR \"automated testing\" OR \"automatically detect\" OR crawler OR crawling OR exploration OR \"model-based\" OR simulating OR simulation) OR Abstract:(detect OR detecting OR detection OR \"automated testing\" OR \"automatically detect\" OR crawler OR crawling OR exploration OR \"model-based\" OR simulating OR simulation) OR Keyword:(detect OR detecting OR detection OR \"automated testing\" OR \"automatically detect\" OR crawler OR crawling OR exploration OR \"model-based\" OR simulating OR simulation)) AND (Title:(web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\") OR Abstract:(web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\") OR Keyword:(web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\"))) OR ((Title:(\"accessibility issues\" OR \"accessibility failures\" OR \"accessibility barriers\" OR \"accessibility testing\" OR \"accessibility evaluation\" OR \"accessibility problems\" OR \"accessibility violations\") OR Abstract:(\"accessibility issues\" OR \"accessibility failures\" OR \"accessibility barriers\" OR \"accessibility testing\" OR \"accessibility evaluation\" OR \"accessibility problems\" OR \"accessibility violations\") OR Keyword:(\"accessibility issues\" OR \"accessibility failures\" OR \"accessibility barriers\" OR \"accessibility testing\" OR \"accessibility evaluation\" OR \"accessibility problems\" OR \"accessibility violations\")) AND (Title:(crawler OR crawling OR crawl OR exploration OR \"dynamic analysis\" OR \"dynamic content\" OR \"dynamic web\" OR runtime OR \"single page\" OR \"single-page\" OR \"website states\" OR \"application states\" OR \"UI states\" OR \"user interaction\" OR \"user interactions\" OR agent OR agents OR \"model-based\" OR \"navigation model\") OR Abstract:(crawler OR crawling OR crawl OR exploration OR \"dynamic analysis\" OR \"dynamic content\" OR \"dynamic web\" OR runtime OR \"single page\" OR \"single-page\" OR \"website states\" OR \"application states\" OR \"UI states\" OR \"user interaction\" OR \"user interactions\" OR agent OR agents OR \"model-based\" OR \"navigation model\") OR Keyword:(crawler OR crawling OR crawl OR exploration OR \"dynamic analysis\" OR \"dynamic content\" OR \"dynamic web\" OR runtime OR \"single page\" OR \"single-page\" OR \"website states\" OR \"application states\" OR \"UI states\" OR \"user interaction\" OR \"user interactions\" OR agent OR agents OR \"model-based\" OR \"navigation model\")) AND (Title:(web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\") OR Abstract:(web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\") OR Keyword:(web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\")))",
+ "total": 265,
+ "notices": [
+  {
+   "doi": "10.1145/3677846.3677851",
+   "titre": "QualState: Finding Website States for Accessibility Evaluation",
+   "annee": "2024",
+   "lieu": "W4A '24: Proceedings of the 21st International Web for All Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3544548.3580749",
+   "titre": "BAGEL: An Approach to Automatically Detect Navigation-Based Web Accessibility Barriers for Keyboard Users",
+   "annee": "2023",
+   "lieu": "CHI '23: Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/1061811.1061826",
+   "titre": "Automatic accessibility evaluation of dynamic web pages generated through XSLT",
+   "annee": "2005",
+   "lieu": "W4A '05: Proceedings of the 2005 International Cross-Disciplinary Workshop on Web Accessibility (W4A)",
+   "type": "Article"
+  },
+  {
+   "doi": "10.1109/ICSE48619.2023.00120",
+   "titre": "Detecting Dialog-Related Keyboard Navigation Failures in Web Applications",
+   "annee": "2023",
+   "lieu": "ICSE '23: Proceedings of the 45th International Conference on Software Engineering",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3192714.3196827",
+   "titre": "Automatic Role Detection of Visual Elements of Web Pages for Automatic Accessibility Evaluation",
+   "annee": "2018",
+   "lieu": "W4A '18: Proceedings of the 15th International Web for All Conference",
+   "type": "short-paper"
+  },
+  {
+   "doi": "10.1145/3779208.3807913",
+   "titre": "Unintended Privacy Risks of Using Assistive Technology on Web Applications",
+   "annee": "2026",
+   "lieu": "ASIA CCS '26: Proceedings of the ACM Asia Conference on Computer and Communications Security",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3794786.3830742",
+   "titre": "LADar: an LLM-based Tool to Detect Web Accessibility Violations",
+   "annee": "2026",
+   "lieu": "GoodIT '26: Proceedings of the 2026 International Conference on Information Technology for Social Good",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3597503.3639229",
+   "titre": "Automatically Detecting Reflow Accessibility Issues in Responsive Web Pages",
+   "annee": "2024",
+   "lieu": "ICSE '24: Proceedings of the IEEE/ACM 46th International Conference on Software Engineering",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3468264.3468581",
+   "titre": "Detecting and localizing keyboard accessibility failures in web applications",
+   "annee": "2021",
+   "lieu": "ESEC/FSE 2021: Proceedings of the 29th ACM Joint Meeting on European Software Engineering Conference and Symposium on the Foundations of Software Engineering",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/2384916.2384918",
+   "titre": "Back navigation shortcuts for screen reader users",
+   "annee": "2012",
+   "lieu": "ASSETS '12: Proceedings of the 14th international ACM SIGACCESS conference on Computers and accessibility",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/1243441.1243443",
+   "titre": "Making multimedia content accessible for screen reader users",
+   "annee": "2007",
+   "lieu": "W4A '07: Proceedings of the 2007 international cross-disciplinary conference on Web accessibility (W4A)",
+   "type": "Article"
+  },
+  {
+   "doi": "10.1145/3544548.3581186",
+   "titre": "Chart Reader: Accessible Visualization Experiences Designed with Screen Reader Users",
+   "annee": "2023",
+   "lieu": "CHI '23: Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3649223",
+   "titre": "In-Page Navigation Aids for Screen-Reader Users with Automatic Topicalisation and Labelling",
+   "annee": "2024",
+   "lieu": "ACM Transactions on Accessible Computing (TACCESS), Volume 17, Issue 2",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3744257.3744275",
+   "titre": "AccessMenu: Enhancing Usability of Online Restaurant Menus for Screen Reader Users",
+   "annee": "2025",
+   "lieu": "W4A '25: Proceedings of the 22nd International Web for All Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3800424.3800426",
+   "titre": "SATYA: An Automated Framework for Keyboard Navigation and Focus-Indicator Detection for Accessibility Testing Using Computer Vision",
+   "annee": "2026",
+   "lieu": "W4A '26: Proceedings of the 23rd International Web for All Conference",
+   "type": "short-paper"
+  },
+  {
+   "doi": "10.1145/1054972.1054979",
+   "titre": "Is your web page accessible?: a comparative study of methods for assessing web page accessibility for the blind",
+   "annee": "2005",
+   "lieu": "CHI '05: Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+   "type": "Article"
+  },
+  {
+   "doi": "10.1145/3706598.3714125",
+   "titre": "\"It Brought Me Joy\": Opportunities for Spatial Browsing in Desktop Screen Readers",
+   "annee": "2025",
+   "lieu": "CHI '25: Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3696410.3714579",
+   "titre": "Broken Access: On the Challenges of Screen Reader Assisted Two-Factor and Passwordless Authentication",
+   "annee": "2025",
+   "lieu": "WWW '25: Proceedings of the ACM on Web Conference 2025",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3372923.3404815",
+   "titre": "Towards Personalized Annotation of Webpages for Efficient Screen-Reader Interaction",
+   "annee": "2020",
+   "lieu": "HT '20: Proceedings of the 31st ACM Conference on Hypertext and Social Media",
+   "type": "short-paper"
+  },
+  {
+   "doi": "10.1145/3677846.3677867",
+   "titre": "Touchpad Mapper: Exploring Non-Visual Touchpad Interactions for Screen-Reader Users",
+   "annee": "2024",
+   "lieu": "W4A '24: Proceedings of the 21st International Web for All Conference",
+   "type": "technical-note"
+  },
+  {
+   "doi": "10.1145/3586182.3616669",
+   "titre": "VizAbility: Multimodal Accessible Data Visualization with Keyboard Navigation and Conversational Interaction",
+   "annee": "2023",
+   "lieu": "UIST '23 Adjunct: Adjunct Proceedings of the 36th Annual ACM Symposium on User Interface Software and Technology",
+   "type": "poster"
+  },
+  {
+   "doi": "10.1145/3799797",
+   "titre": "OPTIMAL-EM: Complexity-Driven Clustering for Optimised Web Accessibility Evaluation",
+   "annee": "2026",
+   "lieu": "ACM Transactions on the Web (TWEB), Volume 20, Issue 2",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3587281.3587284",
+   "titre": "Understanding and Improving Drilled-Down Information Extraction from Online Data Visualizations for Screen-Reader Users",
+   "annee": "2023",
+   "lieu": "W4A '23: Proceedings of the 20th International Web for All Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3160504.3160549",
+   "titre": "How Much Effort is Necessary for Blind Users to Read Web-based Mathematical Formulae?: A comparison using task models with different screen readers",
+   "annee": "2017",
+   "lieu": "IHC '17: Proceedings of the XVI Brazilian Symposium on Human Factors in Computing Systems",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/1408760.1408764",
+   "titre": "Ubiquitous Accessibility, Common Technology Core, and Micro Assistive Technology: Commentary on “Computers and People with Disabilities”",
+   "annee": "2008",
+   "lieu": "ACM Transactions on Accessible Computing (TACCESS), Volume 1, Issue 2",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3663547.3746353",
+   "titre": "From Cluttered to Clear: Improving the Web Accessibility Design for Screen Reader Users in E-commerce With Generative AI",
+   "annee": "2025",
+   "lieu": "ASSETS '25: Proceedings of the 27th International ACM SIGACCESS Conference on Computers and Accessibility",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3334480.3381440",
+   "titre": "Accessible Spatial Audio Interfaces: A Pilot Study into Screen Readers with Concurrent Speech",
+   "annee": "2020",
+   "lieu": "CHI EA '20: Extended Abstracts of the 2020 CHI Conference on Human Factors in Computing Systems",
+   "type": "abstract"
+  },
+  {
+   "doi": "10.1145/1805986.1806005",
+   "titre": "More than meets the eye: a survey of screen-reader browsing strategies",
+   "annee": "2010",
+   "lieu": "W4A '10: Proceedings of the 2010 International Cross Disciplinary Conference on Web Accessibility (W4A)",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/1368044.1368067",
+   "titre": "An accessibility evaluation platform: borrowing from web 2.0",
+   "annee": "2008",
+   "lieu": "W4A '08: Proceedings of the 2008 international cross-disciplinary conference on Web accessibility (W4A)",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3744257.3744263",
+   "titre": "Data Sonification for Screen-Reader Users: When and When Not to Use",
+   "annee": "2025",
+   "lieu": "W4A '25: Proceedings of the 22nd International Web for All Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3458024",
+   "titre": "Accessible Web Development: Opportunities to Improve the Education and Practice of web Development with a Screen Reader",
+   "annee": "2021",
+   "lieu": "ACM Transactions on Accessible Computing (TACCESS), Volume 14, Issue 2",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3554364.3559134",
+   "titre": "Contextual exploration of mathematical formulae on the web for people with visual disabilities in brazil with an open-source screen reader",
+   "annee": "2022",
+   "lieu": "IHC '22: Proceedings of the 21st Brazilian Symposium on Human Factors in Computing Systems",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/2380116.2380164",
+   "titre": "Accessible skimming: faster screen reading of web pages",
+   "annee": "2012",
+   "lieu": "UIST '12: Proceedings of the 25th annual ACM symposium on User interface software and technology",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3800424.3800445",
+   "titre": "On the Limits for Web Accessibility Evaluation Using AI Agents",
+   "annee": "2026",
+   "lieu": "W4A '26: Proceedings of the 23rd International Web for All Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3557899",
+   "titre": "The Accessibility of Data Visualizations on the Web for Screen Reader Users: Practices and Experiences During COVID-19",
+   "annee": "2023",
+   "lieu": "ACM Transactions on Accessible Computing (TACCESS), Volume 16, Issue 1",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3677846.3677850",
+   "titre": "Decoding the Privacy Policies of Assistive Technologies",
+   "annee": "2024",
+   "lieu": "W4A '24: Proceedings of the 21st International Web for All Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/1243441.1243447",
+   "titre": "The status of using \"Big Eye\" Chinese screen reader on \"Wretch\" blog in Taiwan",
+   "annee": "2007",
+   "lieu": "W4A '07: Proceedings of the 2007 international cross-disciplinary conference on Web accessibility (W4A)",
+   "type": "Article"
+  },
+  {
+   "doi": "10.1145/2508468.2514722",
+   "titre": "WebNexter: dynamic guided tours for screen readers",
+   "annee": "2013",
+   "lieu": "UIST '13 Adjunct: Adjunct Proceedings of the 26th Annual ACM Symposium on User Interface Software and Technology",
+   "type": "poster"
+  },
+  {
+   "doi": "10.5555/3533747.3533756",
+   "titre": "User experience and visualization of assistive technology devices: poster session",
+   "annee": "2022",
+   "lieu": "Journal of Computing Sciences in Colleges (JCSC), Volume 37, Issue 8",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3340017.3340035",
+   "titre": "E-Accessibility Evaluation of UAE Governmental Websites: Findings and Implications",
+   "annee": "2019",
+   "lieu": "ICEEG '19: Proceedings of the 3rd International Conference on E-commerce, E-Business and E-Government",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3587281.3587961",
+   "titre": "Understanding and Improving Drilled-Down Information Extraction from Online Data Visualizations for Screen-Reader Users",
+   "annee": "2023",
+   "lieu": "W4A '23: Proceedings of the 20th International Web for All Conference",
+   "type": "extended-abstract"
+  },
+  {
+   "doi": "10.1145/2461121.2461122",
+   "titre": "Three web accessibility evaluation perspectives for RIA",
+   "annee": "2013",
+   "lieu": "W4A '13: Proceedings of the 10th International Cross-Disciplinary Conference on Web Accessibility",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/1866029.1866041",
+   "titre": "Mixture model based label association techniques for web accessibility",
+   "annee": "2010",
+   "lieu": "UIST '10: Proceedings of the 23nd annual ACM symposium on User interface software and technology",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3233824.3233845",
+   "titre": "Exploring the Web navigation strategies of people with low vision",
+   "annee": "2018",
+   "lieu": "Interacción '18: Proceedings of the XIX International Conference on Human Computer Interaction",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3657242.3658591",
+   "titre": "Exploring the accessibility evaluation of city council websites by computer science students using a service-learning approach",
+   "annee": "2024",
+   "lieu": "Interacción '24: Proceedings of the XXIV International Conference on Human Computer Interaction",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3587281.3587701",
+   "titre": "Towards Optimised Population Sourcing for Web Accessibility Evaluation",
+   "annee": "2023",
+   "lieu": "W4A '23: Proceedings of the 20th International Web for All Conference",
+   "type": "extended-abstract"
+  },
+  {
+   "doi": "10.1145/3757980.3757989",
+   "titre": "Accessibility in the Age of Generative AI Web Based Builders: Evaluating Web Design Tools for Inclusive Practices",
+   "annee": "2025",
+   "lieu": "Mindtrek '25: Proceedings of the 28th International Academic Mindtrek Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3587281.3587962",
+   "titre": "OPTIMAL-EM: Optimised Population Sourcing for Web Accessibility Evaluation",
+   "annee": "2023",
+   "lieu": "W4A '23: Proceedings of the 20th International Web for All Conference",
+   "type": "extended-abstract"
+  },
+  {
+   "doi": "10.1145/3794860.3794906",
+   "titre": "A11yArgus: Automated Detection and Empirical Analysis of Accessibility Issues in Android Apps",
+   "annee": "2026",
+   "lieu": "CHASE'26: Proceedings of the 19th International Conference on Cooperative and Human Aspects of Software Engineering",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3654768.3654773",
+   "titre": "The Epidemiology of Web Accessibility: Improving Internet Health by Identifying and Tackling the Root Cause of Web Accessibility Issues",
+   "annee": "2024",
+   "lieu": "ACM SIGACCESS Accessibility and Computing (SIGACCESS), Issue 137",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/2513383.2513435",
+   "titre": "Bypassing lists: accelerating screen-reader fact-finding with guided tours",
+   "annee": "2013",
+   "lieu": "ASSETS '13: Proceedings of the 15th International ACM SIGACCESS Conference on Computers and Accessibility",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.5555/2655780.2655882",
+   "titre": "Call for library websites with a separate information architecture for visually impaired users",
+   "annee": "2013",
+   "lieu": "ASIST '13: Proceedings of the 76th ASIS&T Annual Meeting: Beyond the Cloud: Rethinking Information Boundaries",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/2899475.2899501",
+   "titre": "Using data from social media websites to inspire the design of assistive technology",
+   "annee": "2016",
+   "lieu": "W4A '16: Proceedings of the 13th International Web for All Conference",
+   "type": "extended-abstract"
+  },
+  {
+   "doi": "10.1145/3539637.3557063",
+   "titre": "Assistive Technology as an aid to individuals with Autism Spectrum Disorder: A Systematic Literature Mapping",
+   "annee": "2022",
+   "lieu": "WebMedia '22: Proceedings of the Brazilian Symposium on Multimedia and the Web",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3663548.3688506",
+   "titre": "Exploring the Potential of Generative AI in DIY Assistive Technology Design by Occupational Therapists",
+   "annee": "2024",
+   "lieu": "ASSETS '24: Proceedings of the 26th International ACM SIGACCESS Conference on Computers and Accessibility",
+   "type": "poster"
+  },
+  {
+   "doi": "10.1145/2740908.2743010",
+   "titre": "Exploring Current Accessibility Challenges in the Multilingual Web for Visually-Impaired Users",
+   "annee": "2015",
+   "lieu": "WWW '15 Companion: Proceedings of the 24th International Conference on World Wide Web",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/1414471.1414499",
+   "titre": "What's new?: making web page updates accessible",
+   "annee": "2008",
+   "lieu": "Assets '08: Proceedings of the 10th international ACM SIGACCESS conference on Computers and accessibility",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3308561.3353773",
+   "titre": "VERSE: Bridging Screen Readers and Voice Assistants for Enhanced Eyes-Free Web Search",
+   "annee": "2019",
+   "lieu": "ASSETS '19: Proceedings of the 21st International ACM SIGACCESS Conference on Computers and Accessibility",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/1878803.1878867",
+   "titre": "Naming practice for people with aphasia in a mobile web application: early user experience",
+   "annee": "2010",
+   "lieu": "ASSETS '10: Proceedings of the 12th international ACM SIGACCESS conference on Computers and accessibility",
+   "type": "poster"
+  },
+  {
+   "doi": "10.1145/1857920.1857922",
+   "titre": "Exploratory Analysis of Collaborative Web Accessibility Improvement",
+   "annee": "2010",
+   "lieu": "ACM Transactions on Accessible Computing (TACCESS), Volume 3, Issue 2",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/2700648.2811385",
+   "titre": "Feel the Web: Towards the Design of Haptic Screen Interfaces for Accessible Web Browsing",
+   "annee": "2015",
+   "lieu": "ASSETS '15: Proceedings of the 17th International ACM SIGACCESS Conference on Computers & Accessibility",
+   "type": "poster"
+  },
+  {
+   "doi": "10.1145/3373625.3417009",
+   "titre": "Web-ALAP: A Web-based LaTeX Editor for Blind Individuals",
+   "annee": "2020",
+   "lieu": "ASSETS '20: Proceedings of the 22nd International ACM SIGACCESS Conference on Computers and Accessibility",
+   "type": "short-paper"
+  },
+  {
+   "doi": "10.1145/1535654.1535659",
+   "titre": "A survey of technology accessibility problems faced by older users in China",
+   "annee": "2009",
+   "lieu": "W4A '09: Proceedings of the 2009 International Cross-Disciplinary Conference on Web Accessibililty (W4A)",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3173574.3174092",
+   "titre": "Caption Crawler: Enabling Reusable Alternative Text Descriptions using Reverse Image Search",
+   "annee": "2018",
+   "lieu": "CHI '18: Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/1243441.1243448",
+   "titre": "Ajax live regions: ReefChat using the fire vox screen reader as a case example",
+   "annee": "2007",
+   "lieu": "W4A '07: Proceedings of the 2007 international cross-disciplinary conference on Web accessibility (W4A)",
+   "type": "Article"
+  },
+  {
+   "doi": "10.1145/2700648.2811329",
+   "titre": "Haptic Gloves Prototype for Audio-Tactile Web Browsing",
+   "annee": "2015",
+   "lieu": "ASSETS '15: Proceedings of the 17th International ACM SIGACCESS Conference on Computers & Accessibility",
+   "type": "abstract"
+  },
+  {
+   "doi": "10.1145/3342282",
+   "titre": "Find and Seek: Assessing the Impact of Table Navigation on Information Look-up with a Screen Reader",
+   "annee": "2019",
+   "lieu": "ACM Transactions on Accessible Computing (TACCESS), Volume 12, Issue 3",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/1090785.1090831",
+   "titre": "MathPlayer: web-based math accessibility",
+   "annee": "2005",
+   "lieu": "Assets '05: Proceedings of the 7th international ACM SIGACCESS conference on Computers and accessibility",
+   "type": "Article"
+  },
+  {
+   "doi": "10.1145/1639642.1639677",
+   "titre": "Collaborative web accessibility improvement: challenges and possibilities",
+   "annee": "2009",
+   "lieu": "Assets '09: Proceedings of the 11th international ACM SIGACCESS conference on Computers and accessibility",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3663547.3759761",
+   "titre": "Evaluating AI-Powered Website Accessibility Overlays",
+   "annee": "2025",
+   "lieu": "ASSETS '25: Proceedings of the 27th International ACM SIGACCESS Conference on Computers and Accessibility",
+   "type": "poster"
+  },
+  {
+   "doi": "10.1145/2745555.2746666",
+   "titre": "Look Ma, no ARIA: generic accessible interfaces for web widgets",
+   "annee": "2015",
+   "lieu": "W4A '15: Proceedings of the 12th International Web for All Conference",
+   "type": "short-paper"
+  },
+  {
+   "doi": "10.1145/2596695.2596715",
+   "titre": "Exploratory study of web navigation strategies for users with physical disabilities",
+   "annee": "2014",
+   "lieu": "W4A '14: Proceedings of the 11th Web for All Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3377325.3377540",
+   "titre": "SaIL: saliency-driven injection of ARIA landmarks",
+   "annee": "2020",
+   "lieu": "IUI '20: Proceedings of the 25th International Conference on Intelligent User Interfaces",
+   "type": "short-paper"
+  },
+  {
+   "doi": "10.1145/3581641.3584049",
+   "titre": "AutoDesc: Facilitating Convenient Perusal of Web Data Items for Blind Users",
+   "annee": "2023",
+   "lieu": "IUI '23: Proceedings of the 28th International Conference on Intelligent User Interfaces",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/2093328.2093333",
+   "titre": "Approaching web accessibility through the browser: automatically applying aria attributes",
+   "annee": "2011",
+   "lieu": "PLASTIC '11: Proceedings of the 1st ACM SIGPLAN international workshop on Programming language and systems technologies for internet clients",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/2745555.2746671",
+   "titre": "Haptic gloves for audio-tactile web accessibility",
+   "annee": "2015",
+   "lieu": "W4A '15: Proceedings of the 12th International Web for All Conference",
+   "type": "extended-abstract"
+  },
+  {
+   "doi": "10.1145/1133219.1133238",
+   "titre": "A Semantic-web based framework for developing applications to improve accessibility in the WWW",
+   "annee": "2006",
+   "lieu": "W4A '06: Proceedings of the 2006 international cross-disciplinary workshop on Web accessibility (W4A): Building the mobile web: rediscovering accessibility?",
+   "type": "Article"
+  },
+  {
+   "doi": "10.1145/3730567.3764505",
+   "titre": "Not All Visitors are Bilingual: A Measurement Study of the Multilingual Web from an Accessibility Perspective",
+   "annee": "2025",
+   "lieu": "IMC '25: Proceedings of the 2025 ACM Internet Measurement Conference",
+   "type": "short-paper"
+  },
+  {
+   "doi": "10.1145/1060745.1060799",
+   "titre": "Accessibility: a Web engineering approach",
+   "annee": "2005",
+   "lieu": "WWW '05: Proceedings of the 14th international conference on World Wide Web",
+   "type": "Article"
+  },
+  {
+   "doi": "10.1145/3677846.3677853",
+   "titre": "A Universal Web Accessibility Feedback Form: A Participatory Design Study",
+   "annee": "2024",
+   "lieu": "W4A '24: Proceedings of the 21st International Web for All Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/1296843.1296900",
+   "titre": "MathPlayer v2.1: web-based math accessibility",
+   "annee": "2007",
+   "lieu": "Assets '07: Proceedings of the 9th international ACM SIGACCESS conference on Computers and accessibility",
+   "type": "Article"
+  },
+  {
+   "doi": "10.1145/2638404.2638466",
+   "titre": "Creating a web-based, 2-D action game in JavaScript with HTML5",
+   "annee": "2014",
+   "lieu": "ACMSE '14: Proceedings of the 2014 ACM Southeast Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3019943.3019952",
+   "titre": "Search Engines: new widgets, new accessibility challenges",
+   "annee": "2016",
+   "lieu": "DSAI '16: Proceedings of the 7th International Conference on Software Development and Technologies for Enhancing Accessibility and Fighting Info-exclusion",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3493612.3520470",
+   "titre": "When headers are not there: design and user evaluation of an automatic topicalisation and labelling tool to aid the exploration of web documents by blind users",
+   "annee": "2022",
+   "lieu": "W4A '22: Proceedings of the 19th International Web for All Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/1805986.1806029",
+   "titre": "Accessibility challenges and tool features: an IBM Web developer perspective",
+   "annee": "2010",
+   "lieu": "W4A '10: Proceedings of the 2010 International Cross Disciplinary Conference on Web Accessibility (W4A)",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3800424.3800434",
+   "titre": "A11yAgent: A Multi-Agent Tool for Accessible Web Code Generation",
+   "annee": "2026",
+   "lieu": "W4A '26: Proceedings of the 23rd International Web for All Conference",
+   "type": "extended-abstract"
+  },
+  {
+   "doi": "10.1145/3334480.3383025",
+   "titre": "Comparing Non-Visual and Visual Information Foraging on The Web",
+   "annee": "2020",
+   "lieu": "CHI EA '20: Extended Abstracts of the 2020 CHI Conference on Human Factors in Computing Systems",
+   "type": "abstract"
+  },
+  {
+   "doi": "10.1145/3313831.3376728",
+   "titre": "Twitter A11y: A Browser Extension to Make Twitter Images Accessible",
+   "annee": "2020",
+   "lieu": "CHI '20: Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3526113.3545620",
+   "titre": "Grid-Coding: An Accessible, Efficient, and Structured Coding Paradigm for Blind and Low-Vision Programmers",
+   "annee": "2022",
+   "lieu": "UIST '22: Proceedings of the 35th Annual ACM Symposium on User Interface Software and Technology",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/2487788.2487791",
+   "titre": "Quill: a collaborative design assistant for cross platform web application user interfaces",
+   "annee": "2013",
+   "lieu": "WWW '13 Companion: Proceedings of the 22nd International Conference on World Wide Web",
+   "type": "abstract"
+  },
+  {
+   "doi": "10.5555/2501134.2501146",
+   "titre": "Chula-FungPloen: assistive software for listening to online contents",
+   "annee": "2012",
+   "lieu": "i-CREATe '12: Proceedings of the 6th International Conference on Rehabilitation Engineering & Assistive Technology",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/1731849.1731851",
+   "titre": "Widget identification and modification for web 2.0 access technologies (WIMWAT)",
+   "annee": "2010",
+   "lieu": "ACM SIGACCESS Accessibility and Computing (SIGACCESS), Issue 96",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/1979742.1979677",
+   "titre": "Bells, whistles, and alarms: HCI lessons using AJAX for a page-turning web application",
+   "annee": "2011",
+   "lieu": "CHI EA '11: CHI '11 Extended Abstracts on Human Factors in Computing Systems",
+   "type": "abstract"
+  },
+  {
+   "doi": "10.1145/1168987.1168998",
+   "titre": "Measuring website usability for visually impaired people-a modified GOMS analysis",
+   "annee": "2006",
+   "lieu": "Assets '06: Proceedings of the 8th international ACM SIGACCESS conference on Computers and accessibility",
+   "type": "Article"
+  },
+  {
+   "doi": "10.1145/3581641.3584073",
+   "titre": "Taming Entangled Accessibility Forum Threads for Efficient Screen Reading",
+   "annee": "2023",
+   "lieu": "IUI '23: Proceedings of the 28th International Conference on Intelligent User Interfaces",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3132525.3132533",
+   "titre": "The Effects of \"Not Knowing What You Don't Know\" on Web Accessibility for Blind Web Users",
+   "annee": "2017",
+   "lieu": "ASSETS '17: Proceedings of the 19th International ACM SIGACCESS Conference on Computers and Accessibility",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3473856.3473867",
+   "titre": "WCAG and Dyslexia — Improving the Search Function of Websites for Users With Dyslexia (Without Making It Worse for Everyone Else)",
+   "annee": "2021",
+   "lieu": "MuC '21: Proceedings of Mensch und Computer 2021",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3797867.3841218",
+   "titre": "Auxel: A Multi-Agent Conversational Data-Analysis Assistant for Blind and Low-Vision Users",
+   "annee": "2026",
+   "lieu": "ASSETS '26: Proceedings of the 28th International ACM SIGACCESS Conference on Computers and Accessibility",
+   "type": "poster"
+  },
+  {
+   "doi": "10.1145/3641281",
+   "titre": "Invisible, Unreadable, and Inaudible Cookie Notices: An Evaluation of Cookie Notices for Users with Visual Impairments",
+   "annee": "2024",
+   "lieu": "ACM Transactions on Accessible Computing (TACCESS), Volume 17, Issue 1",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3519032",
+   "titre": "“Every Website Is a Puzzle!”: Facilitating Access to Common Website Features for People with Visual Impairments",
+   "annee": "2022",
+   "lieu": "ACM Transactions on Accessible Computing (TACCESS), Volume 15, Issue 3",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3772363.3799364",
+   "titre": "Measuring the Semantic Accessibility Gap in LLM-Generated Web UIs",
+   "annee": "2026",
+   "lieu": "CHI EA '26: Proceedings of the Extended Abstracts of the 2026 CHI Conference on Human Factors in Computing Systems",
+   "type": "extended-abstract"
+  },
+  {
+   "doi": "10.1145/3800424.3800436",
+   "titre": "Inclusive Climate Communications: Accessible Hurricane Tracking Maps for the Web",
+   "annee": "2026",
+   "lieu": "W4A '26: Proceedings of the 23rd International Web for All Conference",
+   "type": "extended-abstract"
+  },
+  {
+   "doi": "10.1145/2513383.2513411",
+   "titre": "Uncovering the role of expectations on perceived web accessibility",
+   "annee": "2013",
+   "lieu": "ASSETS '13: Proceedings of the 15th International ACM SIGACCESS Conference on Computers and Accessibility",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3274192.3274202",
+   "titre": "Automatically Generated Summaries as In-Page Web Navigation Accelerators for Blind Users",
+   "annee": "2018",
+   "lieu": "IHC '18: Proceedings of the 17th Brazilian Symposium on Human Factors in Computing Systems",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3325917.3325931",
+   "titre": "Instant Adaptation Enrichment Technique to Improve Web Accessibility for Blind Users",
+   "annee": "2019",
+   "lieu": "ICISDM '19: Proceedings of the 2019 3rd International Conference on Information System and Data Mining",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3129757.3129768",
+   "titre": "Global ICT accessibility methodologies for persons with disabilities and initiatives in India",
+   "annee": "2017",
+   "lieu": "eGose '17: Proceedings of the Internationsl Conference on Electronic Governance and Open Society: Challenges in Eurasia",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3132525.3132531",
+   "titre": "Speed-Dial: A Surrogate Mouse for Non-Visual Web Browsing",
+   "annee": "2017",
+   "lieu": "ASSETS '17: Proceedings of the 19th International ACM SIGACCESS Conference on Computers and Accessibility",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/2700648.2811349",
+   "titre": "Web Search Credibility Assessment for Individuals who are Blind",
+   "annee": "2015",
+   "lieu": "ASSETS '15: Proceedings of the 17th International ACM SIGACCESS Conference on Computers & Accessibility",
+   "type": "poster"
+  },
+  {
+   "doi": "10.1145/3786304.3788841",
+   "titre": "Micro-Behavioral Analysis of Online Shopping Patterns for Blind Users",
+   "annee": "2026",
+   "lieu": "CHIIR '26: Proceedings of the 2026 Conference on Human Information Interaction and Retrieval",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3397868",
+   "titre": "Breaking the Accessibility Barrier in Non-Visual Interaction with PDF Forms",
+   "annee": "2020",
+   "lieu": "Proceedings of the ACM on Human-Computer Interaction (PACMHCI), Volume 4, Issue EICS",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3192714.3192715",
+   "titre": "Making \"Making\" Accessible",
+   "annee": "2018",
+   "lieu": "W4A '18: Proceedings of the 15th International Web for All Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/1805986.1805993",
+   "titre": "Designing for auditory web access: accessibility and cellphone users",
+   "annee": "2010",
+   "lieu": "W4A '10: Proceedings of the 2010 International Cross Disciplinary Conference on Web Accessibility (W4A)",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3786484.3786552",
+   "titre": "Designing Inclusive Interfaces: Accessibility Challenges and Solutions in Digital Products",
+   "annee": "2026",
+   "lieu": "ICAISD '25: Proceedings of the 2025 International Conference on Artificial Intelligence and Sustainable Development",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3800424.3800453",
+   "titre": "A Multi-Agent Framework for Accessible Web Code Generation",
+   "annee": "2026",
+   "lieu": "W4A '26: Proceedings of the 23rd International Web for All Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/1930321.1930378",
+   "titre": "Exploring the accessibility of Saudi Arabia e-government websites: a preliminary results",
+   "annee": "2010",
+   "lieu": "ICEGOV '10: Proceedings of the 4th International Conference on Theory and Practice of Electronic Governance",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3708557.3716329",
+   "titre": "Expanding Automated Accessibility Evaluations: Leveraging Large Language Models for Heading-Related Barriers",
+   "annee": "2025",
+   "lieu": "IUI '25 Companion: Companion Proceedings of the 30th International Conference on Intelligent User Interfaces",
+   "type": "Work in Progress"
+  },
+  {
+   "doi": "10.1145/1296843.1296854",
+   "titre": "WebinSitu: a comparative analysis of blind and sighted browsing behavior",
+   "annee": "2007",
+   "lieu": "Assets '07: Proceedings of the 9th international ACM SIGACCESS conference on Computers and accessibility",
+   "type": "Article"
+  },
+  {
+   "doi": "10.1145/2038476.2038523",
+   "titre": "Google news: how user-friendly is it for the blind?",
+   "annee": "2011",
+   "lieu": "SIGDOC '11: Proceedings of the 29th ACM international conference on Design of communication",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3800424.3800457",
+   "titre": "Human vs LLM-Generated Alt Text for STEM Image Accessibility: A Comparative Study",
+   "annee": "2026",
+   "lieu": "W4A '26: Proceedings of the 23rd International Web for All Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/2461121.2461137",
+   "titre": "Firefixia: an accessibility web browser customization toolbar for people with dyslexia",
+   "annee": "2013",
+   "lieu": "W4A '13: Proceedings of the 10th International Cross-Disciplinary Conference on Web Accessibility",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/1056808.1057024",
+   "titre": "Web accessibility for people with cognitive disabilities",
+   "annee": "2005",
+   "lieu": "CHI EA '05: CHI '05 Extended Abstracts on Human Factors in Computing Systems",
+   "type": "Article"
+  },
+  {
+   "doi": "10.1145/1632149.1632155",
+   "titre": "A lightweight methodology to improve web accessibility",
+   "annee": "2009",
+   "lieu": "SAICSIT '09: Proceedings of the 2009 Annual Research Conference of the South African Institute of Computer Scientists and Information Technologists",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3800424.3800429",
+   "titre": "A Sensory Device for Obstacle Detection and Semantic Environment Recognition via SLM",
+   "annee": "2026",
+   "lieu": "W4A '26: Proceedings of the 23rd International Web for All Conference",
+   "type": "short-paper"
+  },
+  {
+   "doi": "10.1145/3646547.3688427",
+   "titre": "Analyzing the (In)Accessibility of Online Advertisements",
+   "annee": "2024",
+   "lieu": "IMC '24: Proceedings of the 2024 ACM on Internet Measurement Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3706598.3713335",
+   "titre": "CodeA11y: Making AI Coding Assistants Useful for Accessible Web Development",
+   "annee": "2025",
+   "lieu": "CHI '25: Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3274192.3274224",
+   "titre": "Mobile Application Accessibility in the Context of Visually Impaired Users",
+   "annee": "2018",
+   "lieu": "IHC '18: Proceedings of the 17th Brazilian Symposium on Human Factors in Computing Systems",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/1240866.1241061",
+   "titre": "A grid-based extension to an assistive multimodal interface",
+   "annee": "2007",
+   "lieu": "CHI EA '07: CHI '07 Extended Abstracts on Human Factors in Computing Systems",
+   "type": "Article"
+  },
+  {
+   "doi": "10.1145/1805986.1805997",
+   "titre": "Facilita: reading assistance to the functionally illiterate",
+   "annee": "2010",
+   "lieu": "W4A '10: Proceedings of the 2010 International Cross Disciplinary Conference on Web Accessibility (W4A)",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3756681.3757049",
+   "titre": "Developers' Practices, Web Accessibility, and Language Barriers: Analyzing Challenges and Opportunities for Inclusive Digital Development",
+   "annee": "2025",
+   "lieu": "EASE '25: Proceedings of the 29th International Conference on Evaluation and Assessment in Software Engineering",
+   "type": "short-paper"
+  },
+  {
+   "doi": "10.5555/2835476.2835479",
+   "titre": "Investigating the accessibility and usability of job application web sites for blind users",
+   "annee": "2012",
+   "lieu": "Journal of Usability Studies (JUS), Volume 7, Issue 2",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1109/JCDL57899.2023.00048",
+   "titre": "Assessing the Accessibility of Web Archives",
+   "annee": "2024",
+   "lieu": "JCDL '23: Proceedings of the 2023 ACM/IEEE Joint Conference on Digital Libraries",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3776591.3833866",
+   "titre": "From Blind Edits to Verified Repair: Building Trustworthy User-Side LLM Agents for Web Accessibility",
+   "annee": "2026",
+   "lieu": "ICMI Companion '26: Companion Publication of the 28th International Conference on Multimodal Interaction",
+   "type": "short-paper"
+  },
+  {
+   "doi": "10.1145/3800424.3800456",
+   "titre": "ChartAccessMobile: An Intelligent System for Accessible Chart Navigation on Mobile Applications",
+   "annee": "2026",
+   "lieu": "W4A '26: Proceedings of the 23rd International Web for All Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/2745555.2746651",
+   "titre": "CAN: composable accessibility infrastructure via data-driven crowdsourcing",
+   "annee": "2015",
+   "lieu": "W4A '15: Proceedings of the 12th International Web for All Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3025171.3025229",
+   "titre": "Web Screen Reading Automation Assistance Using Semantic Abstraction",
+   "annee": "2017",
+   "lieu": "IUI '17: Proceedings of the 22nd International Conference on Intelligent User Interfaces",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/1639642.1639654",
+   "titre": "TextSL: a command-based virtual world interface for the visually impaired",
+   "annee": "2009",
+   "lieu": "Assets '09: Proceedings of the 11th international ACM SIGACCESS conference on Computers and accessibility",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/1414471.1414500",
+   "titre": "Accessibility commons: a metadata infrastructure for web accessibility",
+   "annee": "2008",
+   "lieu": "Assets '08: Proceedings of the 10th international ACM SIGACCESS conference on Computers and accessibility",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3491102.3517469",
+   "titre": "What makes web data tables accessible? Insights and a tool for rendering accessible tables for people with visual impairments",
+   "annee": "2022",
+   "lieu": "CHI '22: Proceedings of the 2022 CHI Conference on Human Factors in Computing Systems",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3192714.3192817",
+   "titre": "Parallel DOM Architecture for Accessible Interactive Simulations",
+   "annee": "2018",
+   "lieu": "W4A '18: Proceedings of the 15th International Web for All Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3658271.3658277",
+   "titre": "How to promote descriptions in dynamic charts in light of transparency? A study on the accessibility barriers faced by citizens with severe visual impairment: Como promover descrições em gráficos dinâmicos à luz da transparência? Um estudo sobre as barreiras de acessibilidade enfrentadas por cidadãos com deficiência visual grave",
+   "annee": "2024",
+   "lieu": "SBSI '24: Proceedings of the 20th Brazilian Symposium on Information Systems",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3677846.3677861",
+   "titre": "ImageExplorer Deployment: Understanding Text-Based and Touch-Based Image Exploration in the Wild",
+   "annee": "2024",
+   "lieu": "W4A '24: Proceedings of the 21st International Web for All Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3192714.3192834",
+   "titre": "Artificial Intelligence (AI) for Web Accessibility: Is Conformance Evaluation a Way Forward?",
+   "annee": "2018",
+   "lieu": "W4A '18: Proceedings of the 15th International Web for All Conference",
+   "type": "short-paper"
+  },
+  {
+   "doi": "10.1145/3539618.3591920",
+   "titre": "An Empirical Comparison of Web Content Extraction Algorithms",
+   "annee": "2023",
+   "lieu": "SIGIR '23: Proceedings of the 46th International ACM SIGIR Conference on Research and Development in Information Retrieval",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/1061811.1061813",
+   "titre": "What's the web like if you can't see it?",
+   "annee": "2005",
+   "lieu": "W4A '05: Proceedings of the 2005 International Cross-Disciplinary Workshop on Web Accessibility (W4A)",
+   "type": "Article"
+  },
+  {
+   "doi": "10.5555/2010380.2010384",
+   "titre": "Usability Evaluation of Email Applications by Blind Users",
+   "annee": "2011",
+   "lieu": "Journal of Usability Studies (JUS), Volume 6, Issue 2",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/2488388.2488478",
+   "titre": "Predictive web automation assistant for people with vision impairments",
+   "annee": "2013",
+   "lieu": "WWW '13: Proceedings of the 22nd international conference on World Wide Web",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/1772690.1772902",
+   "titre": "Structured audio podcasts via web text-to-speech system",
+   "annee": "2010",
+   "lieu": "WWW '10: Proceedings of the 19th international conference on World wide web",
+   "type": "demonstration"
+  },
+  {
+   "doi": "10.1145/3704637.3734775",
+   "titre": "Training Students to Support Accessible Web Development in Higher Education: An Experience Report",
+   "annee": "2025",
+   "lieu": "RESPECT 2025: Proceedings of the 2025 Conference on Research on Equitable and Sustained Participation in Engineering, Computing, and Technology",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3800424.3800592",
+   "titre": "Shifting Accessibility Left: Embedding Inclusive Design into Frontend Developer Workflows",
+   "annee": "2026",
+   "lieu": "W4A '26: Proceedings of the 23rd International Web for All Conference",
+   "type": "short-paper"
+  },
+  {
+   "doi": "10.1145/2596695.2596721",
+   "titre": "Predictive, accessible web automation: a longitudinal study",
+   "annee": "2014",
+   "lieu": "W4A '14: Proceedings of the 11th Web for All Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/2596695.2596721",
+   "titre": "Predictive, accessible web automation: a longitudinal study",
+   "annee": "2014",
+   "lieu": "W4A '14: Proceedings of the 11th Web for All Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/2207016.2207044",
+   "titre": "Evaluation of the effectiveness of a tool to support novice auditors",
+   "annee": "2012",
+   "lieu": "W4A '12: Proceedings of the International Cross-Disciplinary Conference on Web Accessibility",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/1952388.1952389",
+   "titre": "Evaluation of Haptic HTML Mappings Derived from a Novel Methodology",
+   "annee": "2011",
+   "lieu": "ACM Transactions on Accessible Computing (TACCESS), Volume 3, Issue 4",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3477314.3507041",
+   "titre": "Studying industry practices of accessibility requirements in agile development",
+   "annee": "2022",
+   "lieu": "SAC '22: Proceedings of the 37th ACM/SIGAPP Symposium on Applied Computing",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3192714.3192835",
+   "titre": "Improving Usability of Math Editors",
+   "annee": "2018",
+   "lieu": "W4A '18: Proceedings of the 15th International Web for All Conference",
+   "type": "short-paper"
+  },
+  {
+   "doi": "10.1145/2637487.2637488",
+   "titre": "Augmenting the non-visual web browsing process using the geomagic touch haptic device",
+   "annee": "2014",
+   "lieu": "ACM SIGACCESS Accessibility and Computing (SIGACCESS), Issue 109",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/2461121.2461136",
+   "titre": "Evaluating accessibility-in-use",
+   "annee": "2013",
+   "lieu": "W4A '13: Proceedings of the 10th International Cross-Disciplinary Conference on Web Accessibility",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3770761.3777291",
+   "titre": "Fostering Accessible Design Skills with AI-Agents and Experiential Learning in Software Engineering Education",
+   "annee": "2026",
+   "lieu": "SIGCSE TS 2026: Proceedings of the 57th ACM Technical Symposium on Computer Science Education V.2",
+   "type": "poster"
+  },
+  {
+   "doi": "10.1145/3430263.3452444",
+   "titre": "LaTeX as an inclusive accessibility instrument for highschool mathematical education",
+   "annee": "2021",
+   "lieu": "W4A '21: Proceedings of the 18th International Web for All Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3748333",
+   "titre": "Accessible Technology for Adults with Down Syndrome: A Scoping Review",
+   "annee": "2025",
+   "lieu": "ACM Transactions on Accessible Computing (TACCESS), Volume 18, Issue 3",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3808136",
+   "titre": "ReFLAIR: Detecting Responsive Layout Reflow Issues using Multimodal Generative AI",
+   "annee": "2026",
+   "lieu": "Proceedings of the ACM on Software Engineering (PACMSE), Volume 3, Issue FSE",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/2596695.2596699",
+   "titre": "Wizard-of-Oz evaluation of speech-driven web browsing interface for people with vision impairments",
+   "annee": "2014",
+   "lieu": "W4A '14: Proceedings of the 11th Web for All Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3419249.3420119",
+   "titre": "Perspectives and Practices of Digital Accessibility: A Survey of User Experience Professionals in Nordic Countries",
+   "annee": "2020",
+   "lieu": "NordiCHI '20: Proceedings of the 11th Nordic Conference on Human-Computer Interaction: Shaping Experiences, Shaping Society",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3816713.3819784",
+   "titre": "Phebe: A Multi-Agent Natural Language Interface for Interactive Data Visualization",
+   "annee": "2026",
+   "lieu": "IAIT '26: Proceedings of the 14th International Conference on Advances in Information Technology",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/2049536",
+   "titre": "ASSETS '11: The proceedings of the 13th international ACM SIGACCESS conference on Computers and accessibility",
+   "annee": "2011",
+   "lieu": "",
+   "type": "proceeding"
+  },
+  {
+   "doi": "10.1145/1368044",
+   "titre": "W4A '08: Proceedings of the 2008 international cross-disciplinary conference on Web accessibility (W4A)",
+   "annee": "2008",
+   "lieu": "",
+   "type": "proceeding"
+  },
+  {
+   "doi": "10.1145/2380296.2380319",
+   "titre": "An interface agent for non-visual, accessible web automation",
+   "annee": "2012",
+   "lieu": "UIST Adjunct Proceedings '12: Adjunct proceedings of the 25th annual ACM symposium on User interface software and technology",
+   "type": "abstract"
+  },
+  {
+   "doi": "10.5555/2567429.2567445",
+   "titre": "Public procurement and ICT accessibility",
+   "annee": "2013",
+   "lieu": "i-CREATe '13: Proceedings of the 7th International Convention on Rehabilitation Engineering and Assistive Technology",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.5555/3017447.3017567",
+   "titre": "Perceptions of accessibility and usability by blind or visually impaired persons: a pilot study",
+   "annee": "2016",
+   "lieu": "ASIST '16: Proceedings of the 79th ASIS&T Annual Meeting: Creating Knowledge, Enhancing Lives through Information & Technology",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/2982142.2982201",
+   "titre": "Accessible Online Indoor Maps for Blind and Visually Impaired Users",
+   "annee": "2016",
+   "lieu": "ASSETS '16: Proceedings of the 18th International ACM SIGACCESS Conference on Computers and Accessibility",
+   "type": "poster"
+  },
+  {
+   "doi": "10.1145/2745555.2746667",
+   "titre": "End-to-end solution for accessible chemical diagrams",
+   "annee": "2015",
+   "lieu": "W4A '15: Proceedings of the 12th International Web for All Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/2461121.2461154",
+   "titre": "Using simultaneous audio sources to speed-up blind people's web scanning",
+   "annee": "2013",
+   "lieu": "W4A '13: Proceedings of the 10th International Cross-Disciplinary Conference on Web Accessibility",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/1167350.1167434",
+   "titre": "Developing a universally accessible web portal for traditional and distance learning versions of a computer literacy course: an Auburn University case study",
+   "annee": "2005",
+   "lieu": "ACMSE '05 vol 1: Proceedings of the 43rd annual ACM Southeast Conference - Volume 1",
+   "type": "Article"
+  },
+  {
+   "doi": "10.1145/3173574.3173585",
+   "titre": "Nonvisual Interaction Techniques at the Keyboard Surface",
+   "annee": "2018",
+   "lieu": "CHI '18: Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/2461121.2461141",
+   "titre": "Dynamic injection of WAI-ARIA into web content",
+   "annee": "2013",
+   "lieu": "W4A '13: Proceedings of the 10th International Cross-Disciplinary Conference on Web Accessibility",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/1535654.1535678",
+   "titre": "TeleWeb: accessible service for web browsing via phone",
+   "annee": "2009",
+   "lieu": "W4A '09: Proceedings of the 2009 International Cross-Disciplinary Conference on Web Accessibililty (W4A)",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3626252.3630775",
+   "titre": "An Accessible Blocks Language for Students with and without Visual Impairments",
+   "annee": "2024",
+   "lieu": "SIGCSE 2024: Proceedings of the 55th ACM Technical Symposium on Computer Science Education V. 1",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3663548.3688543",
+   "titre": "\"Slipping through the cracks\": A Duoethnography of Web Accessibility",
+   "annee": "2024",
+   "lieu": "ASSETS '24: Proceedings of the 26th International ACM SIGACCESS Conference on Computers and Accessibility",
+   "type": "short-paper"
+  },
+  {
+   "doi": "10.1145/3160504.3160569",
+   "titre": "Implementation of sound perception elements for visually impaired people in collaborative and synchronous Web systems",
+   "annee": "2017",
+   "lieu": "IHC '17: Proceedings of the XVI Brazilian Symposium on Human Factors in Computing Systems",
+   "type": "short-paper"
+  },
+  {
+   "doi": "10.1145/1535654.1535682",
+   "titre": "About the relevance of accessibility barriers in the everyday interactions of older people with the web",
+   "annee": "2009",
+   "lieu": "W4A '09: Proceedings of the 2009 International Cross-Disciplinary Conference on Web Accessibililty (W4A)",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3529836.3529856",
+   "titre": "A transformer-based deep learning model for evaluation of accessibility of image descriptions",
+   "annee": "2022",
+   "lieu": "ICMLC '22: Proceedings of the 2022 14th International Conference on Machine Learning and Computing",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/2207016.2207052",
+   "titre": "Why read if you can skim: towards enabling faster screen reading",
+   "annee": "2012",
+   "lieu": "W4A '12: Proceedings of the International Cross-Disciplinary Conference on Web Accessibility",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/2745555.2746675",
+   "titre": "Refreshable Braille oral appliance",
+   "annee": "2015",
+   "lieu": "W4A '15: Proceedings of the 12th International Web for All Conference",
+   "type": "extended-abstract"
+  },
+  {
+   "doi": "10.1145/1969289",
+   "titre": "W4A '11: Proceedings of the International Cross-Disciplinary Conference on Web Accessibility",
+   "annee": "2011",
+   "lieu": "",
+   "type": "proceeding"
+  },
+  {
+   "doi": "10.1145/1085313.1085320",
+   "titre": "Accessibility of graphics in technical documentation for the cognitive and visually impaired",
+   "annee": "2005",
+   "lieu": "SIGDOC '05: Proceedings of the 23rd annual international conference on Design of communication: documenting & designing for pervasive information",
+   "type": "Article"
+  },
+  {
+   "doi": "10.1145/3472714.3473905",
+   "titre": "Pandemic Crisis Brings More Digital Governmental Services to Mobile Devices - But Are They Accessible to People with Disabilities?",
+   "annee": "2021",
+   "lieu": "SIGDOC '21: Proceedings of the 39th ACM International Conference on Design of Communication",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3234695",
+   "titre": "ASSETS '18: Proceedings of the 20th International ACM SIGACCESS Conference on Computers and Accessibility",
+   "annee": "2018",
+   "lieu": "",
+   "type": "proceeding"
+  },
+  {
+   "doi": "10.1145/3701716.3715173",
+   "titre": "EFF BI: Effortless Business Intelligence -Text-to-Vis from LLM Agents",
+   "annee": "2025",
+   "lieu": "WWW '25: Companion Proceedings of the ACM on Web Conference 2025",
+   "type": "short-paper"
+  },
+  {
+   "doi": "10.1145/1168987.1169066",
+   "titre": "A flexible VXML interpreter for non-visual web access",
+   "annee": "2006",
+   "lieu": "Assets '06: Proceedings of the 8th international ACM SIGACCESS conference on Computers and accessibility",
+   "type": "Article"
+  },
+  {
+   "doi": "10.1145/3555720",
+   "titre": "AccessComics2: Understanding the User Experience of an Accessible Comic Book Reader for Blind People with Textual Sound Effects",
+   "annee": "2023",
+   "lieu": "ACM Transactions on Accessible Computing (TACCESS), Volume 16, Issue 1",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3493612.3520449",
+   "titre": "Toward supporting quality alt text in computing publications",
+   "annee": "2022",
+   "lieu": "W4A '22: Proceedings of the 19th International Web for All Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/2745555.2746652",
+   "titre": "SmartWrap: seeing datasets with the crowd's eyes",
+   "annee": "2015",
+   "lieu": "W4A '15: Proceedings of the 12th International Web for All Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3750069.3757721",
+   "titre": "Advancing Boggle - Taking BCI Web-Browsing Out of the Lab",
+   "annee": "2025",
+   "lieu": "CHItaly '25: Proceedings of the 16th Biannual Conference of the Italian SIGCHI Chapter",
+   "type": "demonstration"
+  },
+  {
+   "doi": "10.1145/2899475.2899482",
+   "titre": "An empirical investigation of the situationally-induced impairments experienced by blind mobile device users",
+   "annee": "2016",
+   "lieu": "W4A '16: Proceedings of the 13th International Web for All Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3581641.3584099",
+   "titre": "SeeChart: Enabling Accessible Visualizations Through Interactive Natural Language Interface For People with Visual Impairments",
+   "annee": "2023",
+   "lieu": "IUI '23: Proceedings of the 28th International Conference on Intelligent User Interfaces",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/1805986.1806018",
+   "titre": "Tailored presentation of dynamic content",
+   "annee": "2010",
+   "lieu": "W4A '10: Proceedings of the 2010 International Cross Disciplinary Conference on Web Accessibility (W4A)",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/1168987.1168996",
+   "titre": "Accommodating color blind computer users",
+   "annee": "2006",
+   "lieu": "Assets '06: Proceedings of the 8th international ACM SIGACCESS conference on Computers and accessibility",
+   "type": "Article"
+  },
+  {
+   "doi": "10.1145/2745555.2746645",
+   "titre": "Understanding design considerations for adaptive user interfaces for accessible pointing with older and younger adults",
+   "annee": "2015",
+   "lieu": "W4A '15: Proceedings of the 12th International Web for All Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3167132.3167460",
+   "titre": "Classification pipeline for automatic identification of widgets and its parts",
+   "annee": "2018",
+   "lieu": "SAC '18: Proceedings of the 33rd Annual ACM Symposium on Applied Computing",
+   "type": "abstract"
+  },
+  {
+   "doi": "10.1145/1196148.1196152",
+   "titre": "Developing an assistive haptic framework for improving non-visual access to the web",
+   "annee": "2006",
+   "lieu": "ACM SIGACCESS Accessibility and Computing (SIGACCESS), Issue 86",
+   "type": "article"
+  },
+  {
+   "doi": "10.1145/3654777.3676414",
+   "titre": "VizAbility: Enhancing Chart Accessibility with LLM-based Conversational Interaction",
+   "annee": "2024",
+   "lieu": "UIST '24: Proceedings of the 37th Annual ACM Symposium on User Interface Software and Technology",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/1367497.1367502",
+   "titre": "Keysurf: a character controlled browser for people with physical disabilities",
+   "annee": "2008",
+   "lieu": "WWW '08: Proceedings of the 17th international conference on World Wide Web",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3218585.3218598",
+   "titre": "A survey on accessibility awareness of Brazilian web developers",
+   "annee": "2018",
+   "lieu": "DSAI '18: Proceedings of the 8th International Conference on Software Development and Technologies for Enhancing Accessibility and Fighting Info-exclusion",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3308558.3313605",
+   "titre": "“It's almost like they're trying to hide it”: How User-Provided Image Descriptions Have Failed to Make Twitter Accessible",
+   "annee": "2019",
+   "lieu": "WWW '19: The World Wide Web Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3800424.3800452",
+   "titre": "Large Language Models for Web Accessibility: A Systematic Literature Review",
+   "annee": "2026",
+   "lieu": "W4A '26: Proceedings of the 23rd International Web for All Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3132525",
+   "titre": "ASSETS '17: Proceedings of the 19th International ACM SIGACCESS Conference on Computers and Accessibility",
+   "annee": "2017",
+   "lieu": "",
+   "type": "proceeding"
+  },
+  {
+   "doi": "10.1145/3369457.3369499",
+   "titre": "Towards an Immersive Auditory-based Journey Planner for the Visually Impaired",
+   "annee": "2020",
+   "lieu": "OzCHI '19: Proceedings of the 31st Australian Conference on Human-Computer-Interaction",
+   "type": "short-paper"
+  },
+  {
+   "doi": "10.1145/3493612.3520465",
+   "titre": "AIDE: an automatic image description engine for review imagery",
+   "annee": "2022",
+   "lieu": "W4A '22: Proceedings of the 19th International Web for All Conference",
+   "type": "extended-abstract"
+  },
+  {
+   "doi": "10.1145/3655608",
+   "titre": "Remapping the Document Object Model using Geometric and Hierarchical Data Structures for Efficient Eye Control",
+   "annee": "2024",
+   "lieu": "Proceedings of the ACM on Human-Computer Interaction (PACMHCI), Volume 8, Issue ETRA",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/638249.638263",
+   "titre": "Auditory and tactile interfaces for representing the visual effects on the web",
+   "annee": "2002",
+   "lieu": "Assets '02: Proceedings of the fifth international ACM conference on Assistive technologies",
+   "type": "Article"
+  },
+  {
+   "doi": "10.1145/2822910",
+   "titre": "Scanning for Digital Content: How Blind and Sighted People Perceive Concurrent Speech",
+   "annee": "2016",
+   "lieu": "ACM Transactions on Accessible Computing (TACCESS), Volume 8, Issue 1",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3493612.3520456",
+   "titre": "For one or for all?: survey of educator perceptions of web speech-based auditory description in science interactives",
+   "annee": "2022",
+   "lieu": "W4A '22: Proceedings of the 19th International Web for All Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3613904.3642526",
+   "titre": "Exploring Mobile Device Accessibility: Challenges, Insights, and Recommendations for Evaluation Methodologies",
+   "annee": "2024",
+   "lieu": "CHI '24: Proceedings of the 2024 CHI Conference on Human Factors in Computing Systems",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3544549.3585746",
+   "titre": "Exploring the Accessibility of Crypto Technologies",
+   "annee": "2023",
+   "lieu": "CHI EA '23: Extended Abstracts of the 2023 CHI Conference on Human Factors in Computing Systems",
+   "type": "Work in Progress"
+  },
+  {
+   "doi": "10.1145/3663547.3759765",
+   "titre": "Explore, Listen, Inspect: Supporting Multimodal Interaction with 3D Surface and Point Data Visualizations",
+   "annee": "2025",
+   "lieu": "ASSETS '25: Proceedings of the 27th International ACM SIGACCESS Conference on Computers and Accessibility",
+   "type": "poster"
+  },
+  {
+   "doi": "10.1145/1805986.1806014",
+   "titre": "Building national public infrastructures on our way to a global inclusive infrastructure",
+   "annee": "2010",
+   "lieu": "W4A '10: Proceedings of the 2010 International Cross Disciplinary Conference on Web Accessibility (W4A)",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3568162.3576952",
+   "titre": "Interaction Techniques with a Navigation Robot for the Visually Impaired",
+   "annee": "2023",
+   "lieu": "HRI '23: Proceedings of the 2023 ACM/IEEE International Conference on Human-Robot Interaction",
+   "type": "keynote"
+  },
+  {
+   "doi": "10.1145/3315002.3317570",
+   "titre": "Exploring feasibility of wrist gestures for non-visual interactions with wearables",
+   "annee": "2019",
+   "lieu": "W4A '19: Proceedings of the 16th International Web for All Conference",
+   "type": "short-paper"
+  },
+  {
+   "doi": "10.1145/3242587.3242616",
+   "titre": "Robust Annotation of Mobile Application Interfaces in Methods for Accessibility Repair and Enhancement",
+   "annee": "2018",
+   "lieu": "UIST '18: Proceedings of the 31st Annual ACM Symposium on User Interface Software and Technology",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3411764.3445040",
+   "titre": "Examining Visual Semantic Understanding in Blind and Low-Vision Technology Users",
+   "annee": "2021",
+   "lieu": "CHI '21: Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/2829875.2829927",
+   "titre": "Exploring language technologies to provide support to WCAG 2.0 and E2R guidelines",
+   "annee": "2015",
+   "lieu": "Interacción '15: Proceedings of the XVI International Conference on Human Computer Interaction",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3357236.3395553",
+   "titre": "Voiceye: A Multimodal Inclusive Development Environment",
+   "annee": "2020",
+   "lieu": "DIS '20: Proceedings of the 2020 ACM Designing Interactive Systems Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.5555/1123196.1123261",
+   "titre": "Improving accessibility and usability of geo-referenced statistical data",
+   "annee": "2003",
+   "lieu": "dg.o '03: Proceedings of the 2003 annual national conference on Digital government research",
+   "type": "Article"
+  },
+  {
+   "doi": "10.5555/1123196.1123262",
+   "titre": "Improving accessibility and usability of geo-referenced statistical data",
+   "annee": "2003",
+   "lieu": "dg.o '03: Proceedings of the 2003 annual national conference on Digital government research",
+   "type": "Article"
+  },
+  {
+   "doi": "10.1145/3218585.3218673",
+   "titre": "A survey on the tool support for the automatic evaluation of mobile accessibility",
+   "annee": "2018",
+   "lieu": "DSAI '18: Proceedings of the 8th International Conference on Software Development and Technologies for Enhancing Accessibility and Fighting Info-exclusion",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3450355",
+   "titre": "Toward a Competency-based Approach to Co-designing Technologies with People with Intellectual Disability",
+   "annee": "2021",
+   "lieu": "ACM Transactions on Accessible Computing (TACCESS), Volume 14, Issue 2",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3315002.3332442",
+   "titre": "GuideCall: Affordable and Trustworthy Video Call-Based Remote Assistance for People with Visual Impairments",
+   "annee": "2019",
+   "lieu": "W4A '19: Proceedings of the 16th International Web for All Conference",
+   "type": "demonstration"
+  },
+  {
+   "doi": "10.1145/2745555.2746654",
+   "titre": "Complementing standards by demonstrating commitment and progress",
+   "annee": "2015",
+   "lieu": "W4A '15: Proceedings of the 12th International Web for All Conference",
+   "type": "short-paper"
+  },
+  {
+   "doi": "10.1145/2207016.2207041",
+   "titre": "Increasing access to the web of \"broad data\"",
+   "annee": "2012",
+   "lieu": "W4A '12: Proceedings of the International Cross-Disciplinary Conference on Web Accessibility",
+   "type": "keynote"
+  },
+  {
+   "doi": "10.1145/3526114.3558695",
+   "titre": "A11yBoard: Using Multimodal Input and Output to Make Digital Artboards Accessible to Blind Users",
+   "annee": "2022",
+   "lieu": "UIST '22 Adjunct: Adjunct Proceedings of the 35th Annual ACM Symposium on User Interface Software and Technology",
+   "type": "poster"
+  },
+  {
+   "doi": "10.1145/3821581.3833125",
+   "titre": "Designing HCI Tools to Reduce Punitive Reliance in Anti-Social Behaviour Intervention and Management.",
+   "annee": "2026",
+   "lieu": "MobileHCI '26: Proceedings of the 28th International Conference on Mobile Human-Computer Interaction",
+   "type": "extended-abstract"
+  },
+  {
+   "doi": "10.1145/1414471",
+   "titre": "Assets '08: Proceedings of the 10th international ACM SIGACCESS conference on Computers and accessibility",
+   "annee": "2008",
+   "lieu": "",
+   "type": "proceeding"
+  },
+  {
+   "doi": "10.1145/3544548.3580655",
+   "titre": "A11yBoard: Making Digital Artboards Accessible to Blind and Low-Vision Users",
+   "annee": "2023",
+   "lieu": "CHI '23: Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3794786.3830785",
+   "titre": "A Hybrid Light-AI-based Framework for Accessibility Validation",
+   "annee": "2026",
+   "lieu": "GoodIT '26: Proceedings of the 2026 International Conference on Information Technology for Social Good",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.5555/1123196.1123306",
+   "titre": "Demonstration for The State Cancer Profiles Web Site and extensions of linked micromap plots and conditioned choropleth map plots",
+   "annee": "2003",
+   "lieu": "dg.o '03: Proceedings of the 2003 annual national conference on Digital government research",
+   "type": "Article"
+  },
+  {
+   "doi": "10.1145/1296843.1296860",
+   "titre": "Aibrowser for multimedia: introducing multimedia content accessibility for visually impaired users",
+   "annee": "2007",
+   "lieu": "Assets '07: Proceedings of the 9th international ACM SIGACCESS conference on Computers and accessibility",
+   "type": "Article"
+  },
+  {
+   "doi": "10.14236/ewic/BCSHCI2023.3",
+   "titre": "Breaking Barriers: A Novel Framework to Evaluate Usability of Accessibility Applications",
+   "annee": "2024",
+   "lieu": "BCS HCI '23: Proceedings of the 36th International BCS Human-Computer Interaction Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/2829875.2829897",
+   "titre": "Performing universal tasks on the Web: interaction with digital content by people with intellectual disabilities",
+   "annee": "2015",
+   "lieu": "Interacción '15: Proceedings of the XVI International Conference on Human Computer Interaction",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3335595.3335653",
+   "titre": "Accessibility-in-use of public e-services: An exploratory study including users with low vision",
+   "annee": "2019",
+   "lieu": "Interacción '19: Proceedings of the XX International Conference on Human Computer Interaction",
+   "type": "short-paper"
+  },
+  {
+   "doi": "10.1145/3485444.3487646",
+   "titre": "In Ersilia's Footsteps: Toward an Interactive WebGL Application for Exploring the Villa Romana del Casale at Piazza Armerina, Sicily",
+   "annee": "2021",
+   "lieu": "Web3D '21: Proceedings of the 26th International Conference on 3D Web Technology",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/1639642.1639691",
+   "titre": "End-user moderation of cognitive accessibility in online communities: case study of brain fog in the lyme community",
+   "annee": "2009",
+   "lieu": "Assets '09: Proceedings of the 11th international ACM SIGACCESS conference on Computers and accessibility",
+   "type": "poster"
+  },
+  {
+   "doi": "10.1145/3315002.3317560",
+   "titre": "AudioFunctions.web: Multimodal Exploration of Mathematical Function Graphs",
+   "annee": "2019",
+   "lieu": "W4A '19: Proceedings of the 16th International Web for All Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.5555/2578048.2578071",
+   "titre": "Cross-modal collaborative information seeking (CCIS): an exploratory study",
+   "annee": "2013",
+   "lieu": "BCS-HCI '13: Proceedings of the 27th International BCS Human Computer Interaction Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/2524248.2524261",
+   "titre": "Exploring accessibility as a potential area of research for technical communication: a modest proposal",
+   "annee": "2013",
+   "lieu": "Communication Design Quarterly (SIGDOC-CDQ), Volume 1, Issue 4",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3472301.3484343",
+   "titre": "When just Ok, is not Ok: An Experimental Study through Sequential Chronological Cuts, with Prescriptive and Semantic Analyzes on the Dynamic Translation by VLibras Avatar",
+   "annee": "2021",
+   "lieu": "IHC '21: Proceedings of the XX Brazilian Symposium on Human Factors in Computing Systems",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3539637.3558048",
+   "titre": "I can’t pay! Accessibility analysis of mobile banking apps",
+   "annee": "2022",
+   "lieu": "WebMedia '22: Proceedings of the Brazilian Symposium on Multimedia and the Web",
+   "type": "short-paper"
+  },
+  {
+   "doi": "10.1145/2559206.2567823",
+   "titre": "Improving the user interface for people with disabilities",
+   "annee": "2014",
+   "lieu": "CHI EA '14: CHI '14 Extended Abstracts on Human Factors in Computing Systems",
+   "type": "abstract"
+  },
+  {
+   "doi": "10.1145/3371300.3383350",
+   "titre": "Measuring complexity of e-government services for people with low vision",
+   "annee": "2020",
+   "lieu": "W4A '20: Proceedings of the 17th International Web for All Conference",
+   "type": "short-paper"
+  },
+  {
+   "doi": "10.5555/1926058.1926066",
+   "titre": "Innovation or diffusion?: three scenarios of vocational education settings in ICT practices for people with learning difficulties in China",
+   "annee": "2010",
+   "lieu": "iCREATe '10: Proceedings of the 4th International Convention on Rehabilitation Engineering & Assistive Technology",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/2596695.2596708",
+   "titre": "A survey of open accessibility data",
+   "annee": "2014",
+   "lieu": "W4A '14: Proceedings of the 11th Web for All Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3809496",
+   "titre": "Accessibility Issue Detection and Repair in Mobile Applications: A Systematic Literature Review",
+   "annee": "2026",
+   "lieu": "ACM Transactions on Software Engineering and Methodology (TOSEM), Just Accepted",
+   "type": "survey"
+  },
+  {
+   "doi": "10.1145/3629296.3629363",
+   "titre": "Enabling visually disabled persons to create technical drawings: a review with a preliminary contribution",
+   "annee": "2024",
+   "lieu": "ICETC '23: Proceedings of the 15th International Conference on Education Technology and Computers",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/1117309",
+   "titre": "ETRA '06: Proceedings of the 2006 symposium on Eye tracking research & applications",
+   "annee": "2006",
+   "lieu": "",
+   "type": "proceeding"
+  },
+  {
+   "doi": "10.1145/3192714.3192820",
+   "titre": "The accessibility of administrative processes: Assessing the impacts on students in higher education",
+   "annee": "2018",
+   "lieu": "W4A '18: Proceedings of the 15th International Web for All Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3468920.3468942",
+   "titre": "Conducting Malicious Cybersecurity Experiments on Crowdsourcing Platforms",
+   "annee": "2021",
+   "lieu": "BDE '21: Proceedings of the 2021 3rd International Conference on Big Data Engineering",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1109/ICSE55347.2025.00043",
+   "titre": "Automated Generation of Accessibility Test Reports from Recorded User Transcripts",
+   "annee": "2025",
+   "lieu": "ICSE '25: Proceedings of the IEEE/ACM 47th International Conference on Software Engineering",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3535511.3535530",
+   "titre": "Accessibility in Enterprise Resource Planning systems: Who is Responsible For It and What Are the Main Difficulties to Put It Into Practice?",
+   "annee": "2022",
+   "lieu": "SBSI '22: Proceedings of the XVIII Brazilian Symposium on Information Systems",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3397329",
+   "titre": "Rataplan: Resilient Automation of User Interface Actions with Multi-modal Proxies",
+   "annee": "2020",
+   "lieu": "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), Volume 4, Issue 2",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3447526.3472059",
+   "titre": "How We Swipe: A Large-scale Shape-writing Dataset and Empirical Findings",
+   "annee": "2021",
+   "lieu": "MobileHCI '21: Proceedings of the 23rd International Conference on Mobile Human-Computer Interaction",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/3058555.3058557",
+   "titre": "Technology, Education and Access: A 'Fair Go' for People with Disabilities",
+   "annee": "2017",
+   "lieu": "W4A '17: Proceedings of the 14th International Web for All Conference",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/1597956.1597965",
+   "titre": "Embodied and mediated learning in SMALLab: a student-centered mixed-reality environment",
+   "annee": "2009",
+   "lieu": "SIGGRAPH '09: ACM SIGGRAPH 2009 Emerging Technologies",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/1344471",
+   "titre": "ETRA '08: Proceedings of the 2008 symposium on Eye tracking research & applications",
+   "annee": "2008",
+   "lieu": "",
+   "type": "proceeding"
+  },
+  {
+   "doi": "10.1145/3721244.3742451",
+   "titre": "Spatial p5 - Live-coding for Mixed Reality with p5.js",
+   "annee": "2025",
+   "lieu": "SIGGRAPH Spatial Storytelling '25: Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Spatial Storytelling",
+   "type": "demonstration"
+  },
+  {
+   "doi": "10.1145/2095697.2095716",
+   "titre": "Improving travel information access with semantic search application on mobile environment",
+   "annee": "2011",
+   "lieu": "MoMM '11: Proceedings of the 9th International Conference on Advances in Mobile Computing and Multimedia",
+   "type": "research-article"
+  },
+  {
+   "doi": "10.1145/1109540",
+   "titre": "IDC '05: Proceedings of the 2005 conference on Interaction design and children",
+   "annee": "2005",
+   "lieu": "",
+   "type": "proceeding"
+  }
+ ]
+}

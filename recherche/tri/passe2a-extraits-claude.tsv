@@ -1,0 +1,227 @@
+id	decision	critere	justification
+E0021	E	E7	thèse
+E0025	E	E2	modèle de qualité mesuré par des outils statiques
+E0026	E	E2	intégration d'outils de test statiques
+E0027	E	E1	documentation technique
+E0028	E	E5	méthode de conception pour lecteurs d'écran
+E0029	E	E2	évaluation des gabarits XSLT, sans exécution
+E0034	E	E3	comparaison de méthodes d'évaluation
+E0037	E	E5	réécriture par proxy
+E0039	E	E5	adaptations
+E0045	E	E2	outil d'évaluation statique
+E0046	E	E3	analyse GOMS par l'analyste
+E0048	E	E6	position sur l'e-administration
+E0052	E	E2	conversion de Flash pour évaluation statique
+E0053	E	E8	revue d'outils
+E0058	E	E7	thèse
+E0064	E	E3	étude d'usage
+E0065	E	E3	étude d'usagers
+E0066	E	E5	infrastructure de métadonnées
+E0067	E	E3	évaluation participative
+E0069	G		exploration de sites par robot, cas limite
+E0070	E	E7	volume d'actes
+E0074	E	E2	modèle d'indicateurs
+E0077	E	E5	contenu multimédia
+E0078	E	E7	volume d'actes
+E0081	E	E4	méthode avec outils existants
+E0082	E	E3	enquête
+E0083	E	E3	étude ethnographique
+E0084	E	E5	aide à la navigation
+E0085	E	E5	amélioration collaborative
+E0088	E	E5	modération
+E0089	E	E5	assistance à la lecture
+E0097	G		
+E0098	E	E3	enquête auprès de développeurs
+E0101	E	E6	infrastructures
+E0106	E	E5	amélioration collaborative
+E0112	G		outil d'évaluation des services web, doute
+E0114	E	E5	étiquetage pour l'assistance
+E0115	E	E3	enquête
+E0122	E	E5	adaptation de widgets
+E0123	E	E4	évaluation manuelle avec lecteur d'écran
+E0124	E	E5	réparation par ajout d'ARIA
+E0125	E	E7	volume d'actes
+E0129	E	E3	évaluation avec des usagers
+E0132	E	E3	étude d'usagers
+E0137	E	E3	évaluation avec des usagers
+E0138	E	E7	volume d'actes
+E0146	E	E3	outil d'aide à l'audit manuel
+E0149	E	E6	billet
+E0156	E	E8	revue de 127 outils
+E0161	E	E3	étude d'usagers
+E0162	E	E5	injection d'ARIA
+E0165	E	E3	évaluation avec des usagers
+E0167	E	E7	article de position
+E0172	E	E6	marchés publics
+E0174	G		évaluation des applications riches, doute
+E0175	E	E3	étude d'usagers
+E0177	E	E4	tests d'un portail
+E0179	E	E6	données ouvertes de voyage
+E0184	E	E3	étude d'usagers
+E0194	E	E5	réparation participative
+E0195	E	E6	organisation
+E0197	G		doute
+E0198	E	E5	lisibilité des textes
+E0200	G		exploration d'applications riches au clavier et à la souris
+E0206	E	E3	étude d'usagers
+E0207	E	E3	méthode avec des usagers
+E0211	E	E6	comparaison de lignes directrices
+E0214	E	E5	crédibilité pour aveugles
+E0220	E	E1	appareils mobiles
+E0223	E	E3	évaluateurs humains
+E0224	E	E3	entretiens
+E0225	E	E5	parole simultanée
+E0226	E	E4	évaluation de widgets de moteurs de recherche
+E0228	E	E3	étude d'usagers
+E0232	E	E7	volume d'actes
+E0235	E	E6	politiques
+E0236	E	E3	modèles de tâches construits par l'analyste
+E0239	E	E6	discours
+E0240	E	E3	étude d'usagers
+E0241	E	E3	évaluation avec des usagers
+E0245	E	E3	enquête
+E0248	E	E7	article de position
+E0249	E	E7	volume d'actes
+E0250	E	E2	détection de rôles sur la page chargée
+E0254	G		identification de widgets, doute
+E0256	E	E6	chapitre sur la conception
+E0257	E	E3	étude d'usagers
+E0258	E	E4	cadre d'audit de sites hospitaliers
+E0269	E	E6	processus administratifs
+E0270	E	E7	thèse
+E0272	E	E6	chapitre de perspective
+E0274	E	E3	étude d'usagers
+E0276	G		classification de widgets par mutations du DOM déclenchées par les interactions
+E0284	E	E5	transcodage de tableaux
+E0290	G		diagnostic à l'exécution
+E0292	E	E4	mesure de l'usage des textes alternatifs
+E0294	G		simulation d'interaction par modèle d'usager, doute
+E0305	E	E6	opinion
+E0307	E	E3	étude d'usagers
+E0308	G		mesure de complexité, doute
+E0309	E	E3	enquête
+E0311	E	E6	automatisation d'interface sans rapport au test d'accessibilité
+E0322	E	E3	étude de développeurs
+E0324	G		
+E0325	E	E4	comparaison d'outils sur des pages d'accueil
+E0327	G		
+E0328	E	E3	étude d'usagers
+E0335	E	E5	outils de production
+E0336	E	E1	applications mobiles
+E0338	E	E5	authentification adaptée
+E0340	E	E4	sites croates
+E0343	E	E1	application mobile
+E0345	E	E5	avatars en langue des signes
+E0348	E	E2	qualité des descriptions d'images
+E0351	E	E4	sites de santé
+E0352	E	E3	étude de terrain
+E0355	E	E4	pages d'aides techniques
+E0360	E	E4	comparaison d'outils
+E0362	E	E7	chapitre d'ouvrage pratique
+E0373	E	E3	étude de pratiques
+E0374	E	E7	résumé d'ouvrage
+E0376	E	E1	figures de publications
+E0382	G		architecture d'évaluation avec analyse des parcours au clavier, doute
+E0385	E	E3	méthodologie combinant outils, experts et usagers
+E0388	E	E6	extraction de contenu
+E0391	G		
+E0395	G		
+E0399	E	E2	sémantique embarquée
+E0402	E	E4	outils existants pour un système de design
+E0405	E	E6	gestion des exigences
+E0406	G		choix des pages à évaluer par exploration, cas limite
+E0415	E	E5	développement pour NVDA
+E0416	E	E3	étude de pratiques
+E0418	G		choix des pages à évaluer, cas limite
+E0422	E	E3	duoethnographie
+E0426	E	E5	formulaire de retour
+E0428	E	E8	revue de portée
+E0430	E	E5	conception de formulaires
+E0433	G		mesure automatisée des publicités, doute
+E0434	E	E4	évaluation d'archives web
+E0435	G		
+E0437	E	E3	cadre d'évaluation de l'utilisabilité
+E0440	G		scénarios d'interaction, doute
+E0457	E	E3	étude de barrières
+E0460	G		études systèmes et outils, doute
+E0461	G		détection par IA, doute
+E0464	G		LLM et test d'accessibilité, doute
+E0466	E	E6	performance de l'e-administration
+E0469	G		
+E0476	E	E7	article de position
+E0479	E	E5	description d'images
+E0480	E	E1	applications Android
+E0487	G		contenu dynamique, doute
+E0488	E	E2	extension d'IDE sur le code
+E0490	E	E6	adoption des normes
+E0491	E	E6	jeux de données
+E0492	E	E4	sites générés évalués avec des outils
+E0493	G		
+E0511	G		
+E0512	G		rapports de test depuis des transcriptions, doute
+E0513	E	E6	difficultés des développeurs
+E0514	G		
+E0518	E	E3	étude de l'authentification
+E0519	E	E5	assistant de code
+E0523	G		réparation multi-agents, doute
+E0524	E	E6	sécurité
+E0525	E	E3	étude de développeurs
+E0530	E	E6	tendances
+E0531	E	E5	surcouches de réparation
+E0533	E	E2	analyse des titres par LLM
+E0538	G		
+E0548	E	E5	sensibilisation
+E0553	E	E6	méthodes générales d'évaluation logicielle
+E0554	E	E4	mesure à grande échelle
+E0555	G		choix des pages à évaluer, cas limite
+E0556	E	E2	contraste dans les images
+E0571	G		agents synthétiques pilotés par LLM
+E0572	E	E6	chapitre de manuel
+E0573	E	E2	jeu de données de code source
+E0575	E	E4	évaluation de plateformes de cours
+E0577	E	E3	jugement d'usagers et d'experts
+E0579	E	E4	audit avec AChecker et WAVE
+E0581	E	E7	article d'opinion
+E0582	G		choix des pages à évaluer, cas limite
+E0586	G		validation par LLM, doute
+E0593	E	E1	documents
+E0597	E	E7	protocole préenregistré sans résultat
+E0600	G		
+E0601	E	E3	étude d'usagers
+E0602	E	E2	conformité de composants générés
+E0605	E	E7	chapitre de manuel
+E0606	G		
+E0612	E	E6	salles de classe
+E0619	G		intégration continue avec tests augmentés par IA, doute
+E0622	E	E5	assistants conversationnels
+E0623	E	E5	légendes d'images
+E0624	G		
+E0625	G		évaluation automatisée de l'authentification, doute
+E0626	G		réparation des applications monopages, doute
+E0636	E	E2	arbre d'accessibilité statique
+E0640	E	E7	chapitre de manuel
+E0644	G		détection et correction par agents, doute
+E0647	E	E7	thèse
+E0649	G		
+E0651	E	E5	réparation côté usager
+E0652	E	E7	mémoire
+E0655	E	E7	ouvrage pratique
+E0658	E	E5	textes alternatifs
+E0663	E	E4	intégration d'outils existants
+E0665	G		
+E0666	E	E6	introduction d'ouvrage
+E0668	G		détection par LLM, doute
+E0670	E	E2	audit d'interfaces générées
+E0671	E	E7	article de position
+E0672	G		
+E0675	E	E3	étude d'usagers
+E0680	E	E2	qualité statique du code source
+E0681	G		
+E0683	G		choix des pages à évaluer, cas limite
+E0694	G		
+E0698	G		
+E0700	E	E4	retour d'expérience avec des outils existants
+E0707	E	E6	vie privée
+E0709	E	E5	réparation contrôlée par l'usager
+E0713	E	E2	classification des résultats d'outils
+E0715	G		représentations d'interaction, doute

@@ -1,0 +1,914 @@
+{
+ "base": "sciencedirect",
+ "champ": "tak",
+ "requetes": "sciencedirect-v3-requetes.json",
+ "debut": "2026-11-23T20:50:16.333Z",
+ "parRequete": {
+  "C1-1": {
+   "branche": "C1",
+   "requete": "(accessibility OR a11y OR WCAG) AND (keyboard OR \"screen reader\" OR \"assistive technology\") AND \"acceptance test\" AND (web OR website)",
+   "total": 0,
+   "recuperes": 0,
+   "source": "api",
+   "pii": [],
+   "date": "2026-11-23T20:50:17.633Z"
+  },
+  "C1-2": {
+   "branche": "C1",
+   "requete": "(accessibility OR a11y OR WCAG) AND (keyboard OR \"screen reader\" OR \"assistive technology\") AND \"acceptance tests\" AND (web OR website)",
+   "total": 0,
+   "recuperes": 0,
+   "source": "api",
+   "pii": [],
+   "date": "2026-11-23T20:50:36.118Z"
+  },
+  "C1-3": {
+   "branche": "C1",
+   "requete": "(accessibility OR a11y OR WCAG) AND (keyboard OR \"screen reader\" OR \"assistive technology\") AND \"acceptance testing\" AND (web OR website)",
+   "total": 0,
+   "recuperes": 0,
+   "source": "api",
+   "pii": [],
+   "date": "2026-11-23T20:50:54.655Z"
+  },
+  "C1-4": {
+   "branche": "C1",
+   "requete": "(accessibility OR a11y OR WCAG) AND (keyboard OR \"screen reader\" OR \"assistive technology\") AND \"automated verification\" AND (web OR website)",
+   "total": 0,
+   "recuperes": 0,
+   "source": "api",
+   "pii": [],
+   "date": "2026-11-23T20:51:13.173Z"
+  },
+  "C1-5": {
+   "branche": "C1",
+   "requete": "(accessibility OR a11y OR WCAG) AND (keyboard OR \"screen reader\" OR \"assistive technology\") AND \"automatic verification\" AND (web OR website)",
+   "total": 0,
+   "recuperes": 0,
+   "source": "api",
+   "pii": [],
+   "date": "2026-11-23T20:51:31.657Z"
+  },
+  "C1u-1": {
+   "branche": "C1",
+   "requete": "(accessibility OR a11y OR WCAG) AND (\"screen readers\" OR \"assistive technologies\") AND (\"acceptance test\" OR \"acceptance tests\") AND (web OR website)",
+   "total": 0,
+   "recuperes": 0,
+   "source": "api",
+   "pii": [],
+   "date": "2026-11-23T20:51:50.671Z"
+  },
+  "C1u-2": {
+   "branche": "C1",
+   "requete": "(accessibility OR a11y OR WCAG) AND (\"screen readers\" OR \"assistive technologies\") AND (\"acceptance testing\" OR \"automated verification\") AND (web OR website)",
+   "total": 0,
+   "recuperes": 0,
+   "source": "api",
+   "pii": [],
+   "date": "2026-11-23T20:52:09.328Z"
+  },
+  "C1u-3": {
+   "branche": "C1",
+   "requete": "(accessibility OR a11y OR WCAG) AND (\"screen readers\" OR \"assistive technologies\") AND \"automatic verification\" AND (web OR website)",
+   "total": 0,
+   "recuperes": 0,
+   "source": "api",
+   "pii": [],
+   "date": "2026-11-23T20:52:28.009Z"
+  },
+  "C1k-1": {
+   "branche": "C1",
+   "requete": "(\"keyboard users\" OR \"keyboard navigation\") AND (\"acceptance test\" OR \"acceptance tests\" OR \"acceptance testing\" OR \"automated verification\") AND (web OR website)",
+   "total": 0,
+   "recuperes": 0,
+   "source": "api",
+   "pii": [],
+   "date": "2026-11-23T20:52:46.574Z"
+  },
+  "C1k-2": {
+   "branche": "C1",
+   "requete": "(\"keyboard users\" OR \"keyboard navigation\") AND \"automatic verification\" AND (web OR website)",
+   "total": 0,
+   "recuperes": 0,
+   "source": "api",
+   "pii": [],
+   "date": "2026-11-23T20:53:05.055Z"
+  },
+  "C2-1": {
+   "branche": "C2",
+   "requete": "(\"accessibility issues\" OR \"accessibility failures\" OR \"accessibility barriers\" OR \"accessibility testing\") AND (\"rich internet application\" OR \"rich internet applications\" OR RIA) AND (web OR website)",
+   "total": 1,
+   "recuperes": 1,
+   "source": "api",
+   "pii": [
+    "S0747717110001380"
+   ],
+   "date": "2026-11-23T20:53:23.647Z"
+  },
+  "C2-2": {
+   "branche": "C2",
+   "requete": "(\"accessibility issues\" OR \"accessibility failures\" OR \"accessibility barriers\" OR \"accessibility testing\") AND (RIAs OR Ajax OR \"WAI-ARIA\") AND (web OR website)",
+   "total": 1,
+   "recuperes": 1,
+   "source": "api",
+   "pii": [
+    "S0747717110001380"
+   ],
+   "date": "2026-11-23T20:53:42.235Z"
+  },
+  "C2-3": {
+   "branche": "C2",
+   "requete": "(\"accessibility issues\" OR \"accessibility failures\" OR \"accessibility barriers\" OR \"accessibility testing\") AND (\"acceptance test\" OR \"acceptance tests\" OR \"acceptance testing\") AND (web OR website)",
+   "total": 0,
+   "recuperes": 0,
+   "source": "api",
+   "pii": [],
+   "date": "2026-11-23T20:54:00.839Z"
+  },
+  "C2-4": {
+   "branche": "C2",
+   "requete": "(\"accessibility issues\" OR \"accessibility failures\" OR \"accessibility barriers\" OR \"accessibility testing\") AND (LLM OR LLMs OR \"language model\") AND (web OR website)",
+   "total": 1,
+   "recuperes": 1,
+   "source": "api",
+   "pii": [
+    "S0920548925000844"
+   ],
+   "date": "2026-11-23T20:54:19.559Z"
+  },
+  "C2-5": {
+   "branche": "C2",
+   "requete": "(\"accessibility issues\" OR \"accessibility failures\" OR \"accessibility barriers\" OR \"accessibility testing\") AND \"language models\" AND (web OR website)",
+   "total": 1,
+   "recuperes": 1,
+   "source": "api",
+   "pii": [
+    "S0920548925000844"
+   ],
+   "date": "2026-11-23T20:54:38.183Z"
+  },
+  "C2-6": {
+   "branche": "C2",
+   "requete": "(\"accessibility evaluation\" OR \"accessibility problems\" OR \"accessibility violations\") AND (\"rich internet application\" OR \"rich internet applications\" OR RIA) AND (web OR website)",
+   "total": 1,
+   "recuperes": 1,
+   "source": "api",
+   "pii": [
+    "S0965997812001512"
+   ],
+   "date": "2026-11-23T20:54:56.737Z"
+  },
+  "C2-7": {
+   "branche": "C2",
+   "requete": "(\"accessibility evaluation\" OR \"accessibility problems\" OR \"accessibility violations\") AND (RIAs OR Ajax OR \"WAI-ARIA\") AND (web OR website)",
+   "total": 1,
+   "recuperes": 1,
+   "source": "api",
+   "pii": [
+    "S0965997812001512"
+   ],
+   "date": "2026-11-23T20:55:15.308Z"
+  },
+  "C2-8": {
+   "branche": "C2",
+   "requete": "(\"accessibility evaluation\" OR \"accessibility problems\" OR \"accessibility violations\") AND (\"acceptance test\" OR \"acceptance tests\" OR \"acceptance testing\") AND (web OR website)",
+   "total": 0,
+   "recuperes": 0,
+   "source": "api",
+   "pii": [],
+   "date": "2026-11-23T20:55:34.025Z"
+  },
+  "C2-9": {
+   "branche": "C2",
+   "requete": "(\"accessibility evaluation\" OR \"accessibility problems\" OR \"accessibility violations\") AND (LLM OR LLMs OR \"language model\") AND (web OR website)",
+   "total": 1,
+   "recuperes": 1,
+   "source": "api",
+   "pii": [
+    "S0950584926002041"
+   ],
+   "date": "2026-11-23T20:55:52.555Z"
+  },
+  "C2-10": {
+   "branche": "C2",
+   "requete": "(\"accessibility evaluation\" OR \"accessibility problems\" OR \"accessibility violations\") AND \"language models\" AND (web OR website)",
+   "total": 1,
+   "recuperes": 1,
+   "source": "api",
+   "pii": [
+    "S0950584926002041"
+   ],
+   "date": "2026-11-23T20:56:11.130Z"
+  },
+  "C3-1": {
+   "branche": "C3",
+   "requete": "(accessibility OR a11y OR WCAG) AND (\"rich internet application\" OR \"rich internet applications\") AND (evaluate OR evaluating) AND (web OR website)",
+   "total": 3,
+   "recuperes": 3,
+   "source": "api",
+   "pii": [
+    "S0965997812001512",
+    "S0360131525000624",
+    "S1744008417000106"
+   ],
+   "date": "2026-11-23T20:56:29.700Z"
+  },
+  "C3-2": {
+   "branche": "C3",
+   "requete": "(accessibility OR a11y OR WCAG) AND (\"rich internet application\" OR \"rich internet applications\") AND (evaluation OR test) AND (web OR website)",
+   "total": 3,
+   "recuperes": 3,
+   "source": "api",
+   "pii": [
+    "S0965997812001512",
+    "S1744008417000106",
+    "S0360131525000624"
+   ],
+   "date": "2026-11-23T20:56:48.323Z"
+  },
+  "C3-3": {
+   "branche": "C3",
+   "requete": "(accessibility OR a11y OR WCAG) AND (\"rich internet application\" OR \"rich internet applications\") AND (tests OR testing) AND (web OR website)",
+   "total": 2,
+   "recuperes": 2,
+   "source": "api",
+   "pii": [
+    "S0965997812001512",
+    "S1744008417000106"
+   ],
+   "date": "2026-11-23T20:57:06.912Z"
+  },
+  "C3-4": {
+   "branche": "C3",
+   "requete": "(accessibility OR a11y OR WCAG) AND (\"rich internet application\" OR \"rich internet applications\") AND (validate OR validating) AND (web OR website)",
+   "total": 2,
+   "recuperes": 2,
+   "source": "api",
+   "pii": [
+    "S0747717110001380",
+    "S1744008417000106"
+   ],
+   "date": "2026-11-23T20:57:25.557Z"
+  },
+  "C3-5": {
+   "branche": "C3",
+   "requete": "(accessibility OR a11y OR WCAG) AND (\"rich internet application\" OR \"rich internet applications\") AND (validation OR verify) AND (web OR website)",
+   "total": 2,
+   "recuperes": 2,
+   "source": "api",
+   "pii": [
+    "S0747717110001380",
+    "S1744008417000106"
+   ],
+   "date": "2026-11-23T20:57:44.173Z"
+  },
+  "C3-6": {
+   "branche": "C3",
+   "requete": "(accessibility OR a11y OR WCAG) AND (\"rich internet application\" OR \"rich internet applications\") AND (verifying OR verification) AND (web OR website)",
+   "total": 0,
+   "recuperes": 0,
+   "source": "api",
+   "pii": [],
+   "date": "2026-11-23T20:58:02.832Z"
+  },
+  "C3-7": {
+   "branche": "C3",
+   "requete": "(accessibility OR a11y OR WCAG) AND (RIA OR RIAs) AND (evaluate OR evaluating) AND (web OR website)",
+   "total": 2,
+   "recuperes": 2,
+   "source": "api",
+   "pii": [
+    "S0965997812001512",
+    "S0738399115301208"
+   ],
+   "date": "2026-11-23T20:58:21.469Z"
+  },
+  "C3-8": {
+   "branche": "C3",
+   "requete": "(accessibility OR a11y OR WCAG) AND (RIA OR RIAs) AND (evaluation OR test) AND (web OR website)",
+   "total": 2,
+   "recuperes": 2,
+   "source": "api",
+   "pii": [
+    "S0965997812001512",
+    "S0738399115301208"
+   ],
+   "date": "2026-11-23T20:58:40.042Z"
+  },
+  "C3-9": {
+   "branche": "C3",
+   "requete": "(accessibility OR a11y OR WCAG) AND (RIA OR RIAs) AND (tests OR testing) AND (web OR website)",
+   "total": 1,
+   "recuperes": 1,
+   "source": "api",
+   "pii": [
+    "S0965997812001512"
+   ],
+   "date": "2026-11-23T20:58:58.593Z"
+  },
+  "C3-10": {
+   "branche": "C3",
+   "requete": "(accessibility OR a11y OR WCAG) AND (RIA OR RIAs) AND (validate OR validating) AND (web OR website)",
+   "total": 1,
+   "recuperes": 1,
+   "source": "api",
+   "pii": [
+    "S0747717110001380"
+   ],
+   "date": "2026-11-23T20:59:17.342Z"
+  },
+  "C3-11": {
+   "branche": "C3",
+   "requete": "(accessibility OR a11y OR WCAG) AND (RIA OR RIAs) AND (validation OR verify) AND (web OR website)",
+   "total": 1,
+   "recuperes": 1,
+   "source": "api",
+   "pii": [
+    "S0747717110001380"
+   ],
+   "date": "2026-11-23T20:59:35.982Z"
+  },
+  "C3-12": {
+   "branche": "C3",
+   "requete": "(accessibility OR a11y OR WCAG) AND (RIA OR RIAs) AND (verifying OR verification) AND (web OR website)",
+   "total": 0,
+   "recuperes": 0,
+   "source": "api",
+   "pii": [],
+   "date": "2026-11-23T20:59:54.551Z"
+  },
+  "C3-13": {
+   "branche": "C3",
+   "requete": "(accessibility OR a11y OR WCAG) AND (Ajax OR \"WAI-ARIA\") AND (evaluate OR evaluating) AND (web OR website)",
+   "total": 3,
+   "recuperes": 3,
+   "source": "api",
+   "pii": [
+    "S0965997812001512",
+    "S0098300416300978",
+    "S0006497125071812"
+   ],
+   "date": "2026-11-23T21:00:13.202Z"
+  },
+  "C3-14": {
+   "branche": "C3",
+   "requete": "(accessibility OR a11y OR WCAG) AND (Ajax OR \"WAI-ARIA\") AND (evaluation OR test) AND (web OR website)",
+   "total": 4,
+   "recuperes": 4,
+   "source": "api",
+   "pii": [
+    "S0965997812001512",
+    "S0098300416300978",
+    "S0098300413002525",
+    "S0006497125071812"
+   ],
+   "date": "2026-11-23T21:00:31.843Z"
+  },
+  "C3-15": {
+   "branche": "C3",
+   "requete": "(accessibility OR a11y OR WCAG) AND (Ajax OR \"WAI-ARIA\") AND (tests OR testing) AND (web OR website)",
+   "total": 2,
+   "recuperes": 2,
+   "source": "api",
+   "pii": [
+    "S0965997812001512",
+    "S0098300413002525"
+   ],
+   "date": "2026-11-23T21:00:50.442Z"
+  },
+  "C3-16": {
+   "branche": "C3",
+   "requete": "(accessibility OR a11y OR WCAG) AND (Ajax OR \"WAI-ARIA\") AND (validate OR validating) AND (web OR website)",
+   "total": 2,
+   "recuperes": 2,
+   "source": "api",
+   "pii": [
+    "S0747717110001380",
+    "S0006497125071812"
+   ],
+   "date": "2026-11-23T21:01:08.967Z"
+  },
+  "C3-17": {
+   "branche": "C3",
+   "requete": "(accessibility OR a11y OR WCAG) AND (Ajax OR \"WAI-ARIA\") AND (validation OR verify) AND (web OR website)",
+   "total": 2,
+   "recuperes": 2,
+   "source": "api",
+   "pii": [
+    "S0747717110001380",
+    "S0006497125071812"
+   ],
+   "date": "2026-11-23T21:01:27.558Z"
+  },
+  "C3-18": {
+   "branche": "C3",
+   "requete": "(accessibility OR a11y OR WCAG) AND (Ajax OR \"WAI-ARIA\") AND (verifying OR verification) AND (web OR website)",
+   "total": 0,
+   "recuperes": 0,
+   "source": "api",
+   "pii": [],
+   "date": "2026-11-23T21:01:46.166Z"
+  },
+  "C3k-1": {
+   "branche": "C3",
+   "requete": "(\"keyboard users\" OR \"keyboard navigation\") AND (\"rich internet application\" OR \"rich internet applications\") AND (evaluate OR evaluating OR evaluation) AND (web OR website)",
+   "total": 0,
+   "recuperes": 0,
+   "source": "api",
+   "pii": [],
+   "date": "2026-11-23T21:02:04.744Z"
+  },
+  "C3k-2": {
+   "branche": "C3",
+   "requete": "(\"keyboard users\" OR \"keyboard navigation\") AND (\"rich internet application\" OR \"rich internet applications\") AND (test OR tests OR testing) AND (web OR website)",
+   "total": 0,
+   "recuperes": 0,
+   "source": "api",
+   "pii": [],
+   "date": "2026-11-23T21:02:23.513Z"
+  },
+  "C3k-3": {
+   "branche": "C3",
+   "requete": "(\"keyboard users\" OR \"keyboard navigation\") AND (\"rich internet application\" OR \"rich internet applications\") AND (validate OR validating OR validation) AND (web OR website)",
+   "total": 0,
+   "recuperes": 0,
+   "source": "api",
+   "pii": [],
+   "date": "2026-11-23T21:02:42.179Z"
+  },
+  "C3k-4": {
+   "branche": "C3",
+   "requete": "(\"keyboard users\" OR \"keyboard navigation\") AND (\"rich internet application\" OR \"rich internet applications\") AND (verify OR verifying OR verification) AND (web OR website)",
+   "total": 0,
+   "recuperes": 0,
+   "source": "api",
+   "pii": [],
+   "date": "2026-11-23T21:03:00.725Z"
+  },
+  "C3k-5": {
+   "branche": "C3",
+   "requete": "(\"keyboard users\" OR \"keyboard navigation\") AND (RIA OR RIAs) AND (evaluate OR evaluating OR evaluation) AND (web OR website)",
+   "total": 0,
+   "recuperes": 0,
+   "source": "api",
+   "pii": [],
+   "date": "2026-11-23T21:03:19.257Z"
+  },
+  "C3k-6": {
+   "branche": "C3",
+   "requete": "(\"keyboard users\" OR \"keyboard navigation\") AND (RIA OR RIAs) AND (test OR tests OR testing) AND (web OR website)",
+   "total": 0,
+   "recuperes": 0,
+   "source": "api",
+   "pii": [],
+   "date": "2026-11-23T21:03:37.853Z"
+  },
+  "C3k-7": {
+   "branche": "C3",
+   "requete": "(\"keyboard users\" OR \"keyboard navigation\") AND (RIA OR RIAs) AND (validate OR validating OR validation) AND (web OR website)",
+   "total": 0,
+   "recuperes": 0,
+   "source": "api",
+   "pii": [],
+   "date": "2026-11-23T21:03:56.469Z"
+  },
+  "C3k-8": {
+   "branche": "C3",
+   "requete": "(\"keyboard users\" OR \"keyboard navigation\") AND (RIA OR RIAs) AND (verify OR verifying OR verification) AND (web OR website)",
+   "total": 0,
+   "recuperes": 0,
+   "source": "api",
+   "pii": [],
+   "date": "2026-11-23T21:04:15.100Z"
+  },
+  "C3k-9": {
+   "branche": "C3",
+   "requete": "(\"keyboard users\" OR \"keyboard navigation\") AND (Ajax OR \"WAI-ARIA\") AND (evaluate OR evaluating OR evaluation) AND (web OR website)",
+   "total": 0,
+   "recuperes": 0,
+   "source": "api",
+   "pii": [],
+   "date": "2026-11-23T21:04:33.757Z"
+  },
+  "C3k-10": {
+   "branche": "C3",
+   "requete": "(\"keyboard users\" OR \"keyboard navigation\") AND (Ajax OR \"WAI-ARIA\") AND (test OR tests OR testing) AND (web OR website)",
+   "total": 0,
+   "recuperes": 0,
+   "source": "api",
+   "pii": [],
+   "date": "2026-11-23T21:04:52.322Z"
+  },
+  "C3k-11": {
+   "branche": "C3",
+   "requete": "(\"keyboard users\" OR \"keyboard navigation\") AND (Ajax OR \"WAI-ARIA\") AND (validate OR validating OR validation) AND (web OR website)",
+   "total": 0,
+   "recuperes": 0,
+   "source": "api",
+   "pii": [],
+   "date": "2026-11-23T21:05:11.138Z"
+  },
+  "C3k-12": {
+   "branche": "C3",
+   "requete": "(\"keyboard users\" OR \"keyboard navigation\") AND (Ajax OR \"WAI-ARIA\") AND (verify OR verifying OR verification) AND (web OR website)",
+   "total": 0,
+   "recuperes": 0,
+   "source": "api",
+   "pii": [],
+   "date": "2026-11-23T21:05:30.006Z"
+  },
+  "C5-1": {
+   "branche": "C5",
+   "requete": "WCAG AND (LLM OR LLMs) AND (evaluate OR evaluating OR evaluation OR test) AND (web OR website)",
+   "total": 4,
+   "recuperes": 4,
+   "source": "api",
+   "pii": [
+    "S0950584926002041",
+    "S1877050926040032",
+    "S0950584925001600",
+    "S0920548925000844"
+   ],
+   "date": "2026-11-23T21:05:48.653Z"
+  },
+  "C5-2": {
+   "branche": "C5",
+   "requete": "WCAG AND (LLM OR LLMs) AND (tests OR testing OR validate OR validating) AND (web OR website)",
+   "total": 3,
+   "recuperes": 3,
+   "source": "api",
+   "pii": [
+    "S0950584926002041",
+    "S1877050926040032",
+    "S0920548925000844"
+   ],
+   "date": "2026-11-23T21:06:07.213Z"
+  },
+  "C5-3": {
+   "branche": "C5",
+   "requete": "WCAG AND (LLM OR LLMs) AND (validation OR verify OR verifying OR verification) AND (web OR website)",
+   "total": 2,
+   "recuperes": 2,
+   "source": "api",
+   "pii": [
+    "S0950584926002041",
+    "S1877050926040032"
+   ],
+   "date": "2026-11-23T21:06:25.822Z"
+  },
+  "C5-4": {
+   "branche": "C5",
+   "requete": "WCAG AND (\"language model\" OR \"language models\") AND (evaluate OR evaluating OR evaluation OR test) AND (web OR website)",
+   "total": 5,
+   "recuperes": 5,
+   "source": "api",
+   "pii": [
+    "S1570826826000132",
+    "S0950584926002041",
+    "S0920548925000844",
+    "S1877050926040032",
+    "S0950584925001600"
+   ],
+   "date": "2026-11-23T21:06:44.538Z"
+  },
+  "C5-5": {
+   "branche": "C5",
+   "requete": "WCAG AND (\"language model\" OR \"language models\") AND (tests OR testing OR validate OR validating) AND (web OR website)",
+   "total": 4,
+   "recuperes": 4,
+   "source": "api",
+   "pii": [
+    "S1570826826000132",
+    "S0950584926002041",
+    "S0920548925000844",
+    "S1877050926040032"
+   ],
+   "date": "2026-11-23T21:07:03.125Z"
+  },
+  "C5-6": {
+   "branche": "C5",
+   "requete": "WCAG AND (\"language model\" OR \"language models\") AND (validation OR verify OR verifying OR verification) AND (web OR website)",
+   "total": 3,
+   "recuperes": 3,
+   "source": "api",
+   "pii": [
+    "S1570826826000132",
+    "S0950584926002041",
+    "S1877050926040032"
+   ],
+   "date": "2026-11-23T21:07:21.671Z"
+  }
+ },
+ "articles": {
+  "S0747717110001380": {
+   "pii": "S0747717110001380",
+   "titre": "Providing RIA user interfaces with accessibility properties",
+   "doi": "10.1016/j.jsc.2010.08.008",
+   "annee": "2011",
+   "date": "February 2011",
+   "lieu": "Journal of Symbolic Computation",
+   "type": "Research article",
+   "auteurs": [
+    "Marino Linaje",
+    "Adolfo Lozano-Tello",
+    "Fernando Sanchez-Figueroa"
+   ],
+   "requetes": [
+    "C2-1",
+    "C2-2",
+    "C3-4",
+    "C3-5",
+    "C3-10",
+    "C3-11",
+    "C3-16",
+    "C3-17"
+   ],
+   "branches": [
+    "C2",
+    "C3"
+   ]
+  },
+  "S0920548925000844": {
+   "pii": "S0920548925000844",
+   "titre": "Artificial intelligence in web accessibility: A systematic mapping study",
+   "doi": "10.1016/j.csi.2025.104055",
+   "annee": "2026",
+   "date": "March 2026",
+   "lieu": "Computer Standards & Interfaces",
+   "type": "Review article",
+   "auteurs": [
+    "Milton Campoverde-Molina",
+    "Sergio Luján-Mora"
+   ],
+   "requetes": [
+    "C2-4",
+    "C2-5",
+    "C5-1",
+    "C5-2",
+    "C5-4",
+    "C5-5"
+   ],
+   "branches": [
+    "C2",
+    "C5"
+   ]
+  },
+  "S0965997812001512": {
+   "pii": "S0965997812001512",
+   "titre": "The design of RIA accessibility evaluation tool",
+   "doi": "10.1016/j.advengsoft.2012.11.004",
+   "annee": "2013",
+   "date": "March 2013",
+   "lieu": "Advances in Engineering Software",
+   "type": "Research article",
+   "auteurs": [
+    "Iyad Abu Doush",
+    "Faisal Alkhateeb",
+    "Mohammed Azmi Al-Betar"
+   ],
+   "requetes": [
+    "C2-6",
+    "C2-7",
+    "C3-1",
+    "C3-2",
+    "C3-3",
+    "C3-7",
+    "C3-8",
+    "C3-9",
+    "C3-13",
+    "C3-14",
+    "C3-15"
+   ],
+   "branches": [
+    "C2",
+    "C3"
+   ]
+  },
+  "S0950584926002041": {
+   "pii": "S0950584926002041",
+   "titre": "An empirical investigation of Large Language Models for automated software compliance testing: Evidence from web accessibility",
+   "doi": "10.1016/j.infsof.2026.108215",
+   "annee": "2026",
+   "date": "October 2026",
+   "lieu": "Information and Software Technology",
+   "type": "Research article",
+   "auteurs": [
+    "Juan-Miguel López-Gil",
+    "Juanan Pereira"
+   ],
+   "requetes": [
+    "C2-9",
+    "C2-10",
+    "C5-1",
+    "C5-2",
+    "C5-3",
+    "C5-4",
+    "C5-5",
+    "C5-6"
+   ],
+   "branches": [
+    "C2",
+    "C5"
+   ]
+  },
+  "S0360131525000624": {
+   "pii": "S0360131525000624",
+   "titre": "Design and evaluation of a repository of toolkits based on design thinking for socio-educational intervention with vulnerable migrant women",
+   "doi": "10.1016/j.compedu.2025.105294",
+   "annee": "2025",
+   "date": "July 2025",
+   "lieu": "Computers & Education",
+   "type": "Research article",
+   "auteurs": [
+    "M. P. (María del Pino) Díaz-Pereira",
+    "J. (Joseba) Delgado-Parada",
+    "M. J. (Manuel José) Fernández-Iglesias"
+   ],
+   "requetes": [
+    "C3-1",
+    "C3-2"
+   ],
+   "branches": [
+    "C3"
+   ]
+  },
+  "S1744008417000106": {
+   "pii": "S1744008417000106",
+   "titre": "Guidelines and deployment of accessibility-aware framework approach",
+   "doi": "10.1108/IJWIS-08-2016-0043",
+   "annee": "2017",
+   "date": "19 June 2017",
+   "lieu": "International Journal of Web Information Systems",
+   "type": "Research article",
+   "auteurs": [
+    "Saqib Ali",
+    "Taiseera AlBalushi",
+    "Ali AlBadi"
+   ],
+   "requetes": [
+    "C3-1",
+    "C3-2",
+    "C3-3",
+    "C3-4",
+    "C3-5"
+   ],
+   "branches": [
+    "C3"
+   ]
+  },
+  "S0738399115301208": {
+   "pii": "S0738399115301208",
+   "titre": "The impact of a primary care e-communication intervention on the participation of chronic disease patients who had not reached guideline suggested treatment goals",
+   "doi": "10.1016/j.pec.2015.11.007",
+   "annee": "2016",
+   "date": "April 2016",
+   "lieu": "Patient Education and Counseling",
+   "type": "Research article",
+   "auteurs": [
+    "Marie-Thérèse Lussier",
+    "Claude Richard",
+    "Denis Roberge"
+   ],
+   "requetes": [
+    "C3-7",
+    "C3-8"
+   ],
+   "branches": [
+    "C3"
+   ]
+  },
+  "S0098300416300978": {
+   "pii": "S0098300416300978",
+   "titre": "Investigating metrics of geospatial web services: The case of a CEOS federated catalog service for earth observation data",
+   "doi": "10.1016/j.cageo.2016.04.005",
+   "annee": "2016",
+   "date": "July 2016",
+   "lieu": "Computers & Geosciences",
+   "type": "Research article",
+   "auteurs": [
+    "Weiguo Han",
+    "Liping Di",
+    "Lingjun Kang"
+   ],
+   "requetes": [
+    "C3-13",
+    "C3-14"
+   ],
+   "branches": [
+    "C3"
+   ]
+  },
+  "S0006497125071812": {
+   "pii": "S0006497125071812",
+   "titre": "Animated Patient's guide to Acute Myeloid Leukemia: Assessing patient understanding, shared decision-making, and health outcomes.",
+   "doi": "10.1182/blood-2025-4434",
+   "annee": "2025",
+   "date": "3 November 2025",
+   "lieu": "Blood",
+   "type": "Conference abstract",
+   "auteurs": [
+    "Sandra Kurtin",
+    "Jamile Shammo",
+    "Stephanie Searle"
+   ],
+   "requetes": [
+    "C3-13",
+    "C3-14",
+    "C3-16",
+    "C3-17"
+   ],
+   "branches": [
+    "C3"
+   ]
+  },
+  "S0098300413002525": {
+   "pii": "S0098300413002525",
+   "titre": "Development of a web application for water resources based on open source software",
+   "doi": "10.1016/j.cageo.2013.09.012",
+   "annee": "2014",
+   "date": "January 2014",
+   "lieu": "Computers & Geosciences",
+   "type": "Research article",
+   "auteurs": [
+    "Blagoj Delipetrev",
+    "Andreja Jonoski",
+    "Dimitri P. Solomatine"
+   ],
+   "requetes": [
+    "C3-14",
+    "C3-15"
+   ],
+   "branches": [
+    "C3"
+   ]
+  },
+  "S1877050926040032": {
+   "pii": "S1877050926040032",
+   "titre": "Explainable Multi-Criteria Accessibility Assessment of Airline Booking Platforms Through LLM-Augmented TOPSIS",
+   "doi": "10.1016/j.procs.2026.10.342",
+   "annee": "2026",
+   "date": "2026",
+   "lieu": "Procedia Computer Science",
+   "type": "Research article",
+   "auteurs": [
+    "Kinga Kulawik",
+    "Adam Wasilewski"
+   ],
+   "requetes": [
+    "C5-1",
+    "C5-2",
+    "C5-3",
+    "C5-4",
+    "C5-5",
+    "C5-6"
+   ],
+   "branches": [
+    "C5"
+   ]
+  },
+  "S0950584925001600": {
+   "pii": "S0950584925001600",
+   "titre": "Towards accessible website design through artificial intelligence: A systematic literature review",
+   "doi": "10.1016/j.infsof.2025.107821",
+   "annee": "2025",
+   "date": "October 2025",
+   "lieu": "Information and Software Technology",
+   "type": "Review article",
+   "auteurs": [
+    "Guillermo Vera-Amaro",
+    "José Rafael Rojano-Cáceres"
+   ],
+   "requetes": [
+    "C5-1",
+    "C5-4"
+   ],
+   "branches": [
+    "C5"
+   ]
+  },
+  "S1570826826000132": {
+   "pii": "S1570826826000132",
+   "titre": "Beyond the DOM: Visual-first web accessibility auditing using vision–language models and semantically-grounded reports",
+   "doi": "10.1016/j.websem.2026.100887",
+   "annee": "2026",
+   "date": "December 2026",
+   "lieu": "Journal of Web Semantics",
+   "type": "Research article",
+   "auteurs": [
+    "Francisco Pinto-Santos",
+    "Carolina Zato",
+    "Pablo Chamoso"
+   ],
+   "requetes": [
+    "C5-4",
+    "C5-5",
+    "C5-6"
+   ],
+   "branches": [
+    "C5"
+   ]
+  }
+ },
+ "union": 13,
+ "fin": "2026-11-23T21:07:39.676Z"
+}

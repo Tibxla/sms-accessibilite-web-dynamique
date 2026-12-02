@@ -1,0 +1,4 @@
+id	doi	annee	titre	decision_fable	critere_fable	decision_codex	critere_codex	decision	regle
+S0515	10.1016/j.procs.2012.10.004	2012	Evaluating the Accessibility of Web Applications	G		G		G	accord
+S0516	10.1007/978-3-642-31522-0_59	2012	Integrating Manual and Automatic Evaluations to Measure Accessibility Barriers	E	E2	E	E2	E	accord
+S0517	10.1145/3424953.3426633	2020	Accessibility of mobile applications: evaluation by users with visual impairment and by automated tools	E	E1	E	E1	E	accord

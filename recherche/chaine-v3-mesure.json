@@ -1,0 +1,2108 @@
+{
+ "base": "openalex",
+ "champ": "title_and_abstract.search",
+ "filtres": "publication_year:1900-2026,type:article|conference-paper|book-chapter|review|preprint",
+ "appels": {
+  "premier": "2026-11-23T15:36:58+00:00",
+  "dernier": "2026-11-23T15:42:59+00:00"
+ },
+ "requetes": {
+  "V2": "((accessibility OR a11y OR WCAG OR \"keyboard users\" OR \"keyboard navigation\") AND (keyboard OR \"screen reader\" OR \"screen readers\" OR \"assistive technology\" OR \"assistive technologies\") AND (detect OR detecting OR detection OR \"automated testing\" OR \"automatically detect\" OR crawler OR crawling OR exploration OR \"model-based\" OR simulating OR simulation) AND (web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\")) OR ((\"accessibility issues\" OR \"accessibility failures\" OR \"accessibility barriers\" OR \"accessibility testing\" OR \"accessibility evaluation\" OR \"accessibility problems\" OR \"accessibility violations\") AND (crawler OR crawling OR crawl OR exploration OR \"dynamic analysis\" OR \"dynamic content\" OR \"dynamic web\" OR runtime OR \"single page\" OR \"single-page\" OR \"website states\" OR \"application states\" OR \"UI states\" OR \"user interaction\" OR \"user interactions\" OR agent OR agents OR \"model-based\" OR \"navigation model\") AND (web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\"))",
+  "C1": "(accessibility OR a11y OR WCAG OR \"keyboard users\" OR \"keyboard navigation\") AND (keyboard OR \"screen reader\" OR \"screen readers\" OR \"assistive technology\" OR \"assistive technologies\") AND (\"acceptance test\" OR \"acceptance tests\" OR \"acceptance testing\" OR \"automated verification\" OR \"automatic verification\") AND (web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\")",
+  "C2": "(\"accessibility issues\" OR \"accessibility failures\" OR \"accessibility barriers\" OR \"accessibility testing\" OR \"accessibility evaluation\" OR \"accessibility problems\" OR \"accessibility violations\") AND (\"rich internet application\" OR \"rich internet applications\" OR RIA OR RIAs OR Ajax OR \"WAI-ARIA\" OR \"acceptance test\" OR \"acceptance tests\" OR \"acceptance testing\" OR LLM OR LLMs OR \"language model\" OR \"language models\") AND (web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\")",
+  "C3": "(accessibility OR a11y OR WCAG OR \"keyboard users\" OR \"keyboard navigation\") AND (\"rich internet application\" OR \"rich internet applications\" OR RIA OR RIAs OR Ajax OR \"WAI-ARIA\") AND (evaluate OR evaluating OR evaluation OR test OR tests OR testing OR validate OR validating OR validation OR verify OR verifying OR verification) AND (web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\")",
+  "C4": "(\"keyboard accessibility\" OR \"focus order\" OR \"focus management\" OR \"focus indicator\" OR \"keyboard trap\" OR \"keyboard traps\" OR \"tab order\" OR \"keyboard operability\") AND (evaluate OR evaluating OR evaluation OR test OR tests OR testing OR validate OR validating OR validation OR verify OR verifying OR verification) AND (web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\")",
+  "C5": "(WCAG) AND (LLM OR LLMs OR \"language model\" OR \"language models\") AND (evaluate OR evaluating OR evaluation OR test OR tests OR testing OR validate OR validating OR validation OR verify OR verifying OR verification) AND (web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\")",
+  "V3": "((accessibility OR a11y OR WCAG OR \"keyboard users\" OR \"keyboard navigation\") AND (keyboard OR \"screen reader\" OR \"screen readers\" OR \"assistive technology\" OR \"assistive technologies\") AND (detect OR detecting OR detection OR \"automated testing\" OR \"automatically detect\" OR crawler OR crawling OR exploration OR \"model-based\" OR simulating OR simulation) AND (web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\")) OR ((\"accessibility issues\" OR \"accessibility failures\" OR \"accessibility barriers\" OR \"accessibility testing\" OR \"accessibility evaluation\" OR \"accessibility problems\" OR \"accessibility violations\") AND (crawler OR crawling OR crawl OR exploration OR \"dynamic analysis\" OR \"dynamic content\" OR \"dynamic web\" OR runtime OR \"single page\" OR \"single-page\" OR \"website states\" OR \"application states\" OR \"UI states\" OR \"user interaction\" OR \"user interactions\" OR agent OR agents OR \"model-based\" OR \"navigation model\") AND (web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\")) OR ((accessibility OR a11y OR WCAG OR \"keyboard users\" OR \"keyboard navigation\") AND (keyboard OR \"screen reader\" OR \"screen readers\" OR \"assistive technology\" OR \"assistive technologies\") AND (\"acceptance test\" OR \"acceptance tests\" OR \"acceptance testing\" OR \"automated verification\" OR \"automatic verification\") AND (web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\")) OR ((\"accessibility issues\" OR \"accessibility failures\" OR \"accessibility barriers\" OR \"accessibility testing\" OR \"accessibility evaluation\" OR \"accessibility problems\" OR \"accessibility violations\") AND (\"rich internet application\" OR \"rich internet applications\" OR RIA OR RIAs OR Ajax OR \"WAI-ARIA\" OR \"acceptance test\" OR \"acceptance tests\" OR \"acceptance testing\" OR LLM OR LLMs OR \"language model\" OR \"language models\") AND (web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\")) OR ((accessibility OR a11y OR WCAG OR \"keyboard users\" OR \"keyboard navigation\") AND (\"rich internet application\" OR \"rich internet applications\" OR RIA OR RIAs OR Ajax OR \"WAI-ARIA\") AND (evaluate OR evaluating OR evaluation OR test OR tests OR testing OR validate OR validating OR validation OR verify OR verifying OR verification) AND (web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\")) OR ((\"keyboard accessibility\" OR \"focus order\" OR \"focus management\" OR \"focus indicator\" OR \"keyboard trap\" OR \"keyboard traps\" OR \"tab order\" OR \"keyboard operability\") AND (evaluate OR evaluating OR evaluation OR test OR tests OR testing OR validate OR validating OR validation OR verify OR verifying OR verification) AND (web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\")) OR ((WCAG) AND (LLM OR LLMs OR \"language model\" OR \"language models\") AND (evaluate OR evaluating OR evaluation OR test OR tests OR testing OR validate OR validating OR validation OR verify OR verifying OR verification) AND (web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\"))"
+ },
+ "comptes": {
+  "V2 le 2026-11-08 (export-openalex.json)": 377,
+  "V2 aujourd'hui": 389,
+  "V2 aujourd'hui, compte rendu par l'API pour la requête entière": 389,
+  "V3 (union des exports)": 655,
+  "V3, compte rendu par l'API pour la requête entière": 655,
+  "nouvelles (V3 moins V2)": 266,
+  "nouvelles jamais passées au tri": 208,
+  "V2 aujourd'hui, jamais passées au tri (parues ou indexées depuis le 2026-11-08)": 23
+ },
+ "par_branche": {
+  "C1": {
+   "requete": "(accessibility OR a11y OR WCAG OR \"keyboard users\" OR \"keyboard navigation\") AND (keyboard OR \"screen reader\" OR \"screen readers\" OR \"assistive technology\" OR \"assistive technologies\") AND (\"acceptance test\" OR \"acceptance tests\" OR \"acceptance testing\" OR \"automated verification\" OR \"automatic verification\") AND (web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\")",
+   "notices": 6,
+   "hors V2": 6,
+   "hors V2 et jamais triées": 2,
+   "propres à cette branche": 2
+  },
+  "C2": {
+   "requete": "(\"accessibility issues\" OR \"accessibility failures\" OR \"accessibility barriers\" OR \"accessibility testing\" OR \"accessibility evaluation\" OR \"accessibility problems\" OR \"accessibility violations\") AND (\"rich internet application\" OR \"rich internet applications\" OR RIA OR RIAs OR Ajax OR \"WAI-ARIA\" OR \"acceptance test\" OR \"acceptance tests\" OR \"acceptance testing\" OR LLM OR LLMs OR \"language model\" OR \"language models\") AND (web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\")",
+   "notices": 122,
+   "hors V2": 90,
+   "hors V2 et jamais triées": 62,
+   "propres à cette branche": 43
+  },
+  "C3": {
+   "requete": "(accessibility OR a11y OR WCAG OR \"keyboard users\" OR \"keyboard navigation\") AND (\"rich internet application\" OR \"rich internet applications\" OR RIA OR RIAs OR Ajax OR \"WAI-ARIA\") AND (evaluate OR evaluating OR evaluation OR test OR tests OR testing OR validate OR validating OR validation OR verify OR verifying OR verification) AND (web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\")",
+   "notices": 141,
+   "hors V2": 127,
+   "hors V2 et jamais triées": 99,
+   "propres à cette branche": 94
+  },
+  "C4": {
+   "requete": "(\"keyboard accessibility\" OR \"focus order\" OR \"focus management\" OR \"focus indicator\" OR \"keyboard trap\" OR \"keyboard traps\" OR \"tab order\" OR \"keyboard operability\") AND (evaluate OR evaluating OR evaluation OR test OR tests OR testing OR validate OR validating OR validation OR verify OR verifying OR verification) AND (web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\")",
+   "notices": 67,
+   "hors V2": 56,
+   "hors V2 et jamais triées": 49,
+   "propres à cette branche": 51
+  },
+  "C5": {
+   "requete": "(WCAG) AND (LLM OR LLMs OR \"language model\" OR \"language models\") AND (evaluate OR evaluating OR evaluation OR test OR tests OR testing OR validate OR validating OR validation OR verify OR verifying OR verification) AND (web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\")",
+   "notices": 53,
+   "hors V2": 42,
+   "hors V2 et jamais triées": 30,
+   "propres à cette branche": 23
+  }
+ },
+ "nouvelles_par_type": {
+  "article": 139,
+  "book-chapter": 8,
+  "conference-paper": 93,
+  "preprint": 19,
+  "review": 7
+ },
+ "a_trier_par_type": {
+  "article": 121,
+  "book-chapter": 8,
+  "conference-paper": 60,
+  "preprint": 15,
+  "review": 4
+ },
+ "a_trier_par_annee": {
+  "1995": 1,
+  "1996": 1,
+  "1998": 1,
+  "2000": 1,
+  "2001": 1,
+  "2003": 1,
+  "2005": 1,
+  "2006": 3,
+  "2007": 7,
+  "2008": 6,
+  "2009": 5,
+  "2010": 13,
+  "2011": 8,
+  "2012": 6,
+  "2013": 8,
+  "2014": 3,
+  "2015": 8,
+  "2016": 7,
+  "2017": 3,
+  "2018": 3,
+  "2019": 2,
+  "2020": 2,
+  "2021": 3,
+  "2022": 5,
+  "2023": 7,
+  "2024": 15,
+  "2025": 34,
+  "2026": 53
+ },
+ "temoins": {
+  "chiou2021fse": "V2 et V3",
+  "chiou2023chi": "V2 et V3",
+  "chiou2023icse": "V2 et V3",
+  "chiou2024icse": "V2 et V3",
+  "he2026fse": "V2 et V3",
+  "jain2025ase": "V2 et V3",
+  "yepesparra2025ase": "V2 et V3",
+  "rosamartins2024w4a": "V2 et V3",
+  "bhagat2026w4a": "V2 et V3",
+  "ramachandra2018icse": "non retrouvée",
+  "fliti2026arxiv": "V2 et V3",
+  "winn2026icst": "V2 et V3",
+  "chaniotaki2026icsme": "V2 et V3"
+ },
+ "snowball": {
+  "S0065": "V3 seule (C2+C3)",
+  "S0069": "V3 seule (C2+C3)",
+  "S0096": "V3 seule (C1+C3+C4)",
+  "S0099": "V3 seule (C1+C2)",
+  "S0154": "V3 seule (C1)",
+  "S0070 (version conférence de S0096, écartée en E9)": "V3 seule (C1+C3+C4)"
+ },
+ "titres_signales_audit_A2": {
+  "Fona: Quantitative Metric to Measure Focus Navigation on Rich Internet Applications": "V3 seule (C3)",
+  "Using acceptance tests to validate accessibility requirements in RIA": "V3 seule (C1+C3+C4)",
+  "The design of RIA accessibility evaluation tool": "V3 seule (C2+C3)",
+  "Evaluating Web accessibility at different processing phases": "V3 seule (C2+C3)",
+  "Keyboard navigation mechanisms in tab widgets: an investigation on ARIA's conformance": "V3 seule (C3+C4)",
+  "Accessibility and Usability Evaluation of Rich Internet Applications": "V3 seule (C2+C3)",
+  "Automated Accessibility Evaluation Software for Authenticated Environments": "non retrouvé",
+  "Expanding WCAG Success Criteria Testing Coverage with Browser-Native AI": "V3 seule (C5)",
+  "Towards Scalable Web Accessibility Audit with MLLMs as Copilots": "V3 seule (C5)",
+  "Evaluating the Feasibility of LLM-Based Automation of Manual WCAG Compliance Testing": "V3 seule (C5)",
+  "An empirical investigation of Large Language Models for automated software compliance testing": "V3 seule (C5)",
+  "A11YRepair": "V3 seule (C2+C5)",
+  "LLM Based Web Accessibility Repair: An Empirical Study of Detection, Remediation, and Cost": "non retrouvé"
+ },
+ "ecartees": {
+  "ACC&RIA&EVA&WEB": {
+   "pourquoi": "S3 avec « ARIA », « widget » et « widgets »",
+   "requete": "(accessibility OR a11y OR WCAG OR \"keyboard users\" OR \"keyboard navigation\") AND (\"rich internet application\" OR \"rich internet applications\" OR RIA OR RIAs OR Ajax OR ARIA OR \"WAI-ARIA\" OR widget OR widgets) AND (evaluate OR evaluating OR evaluation OR test OR tests OR testing OR validate OR validating OR validation OR verify OR verifying OR verification) AND (web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\")",
+   "notices": 268,
+   "hors V3": 108,
+   "jamais triées": 215
+  },
+  "ACC&RIC&EVA": {
+   "pourquoi": "S3 sans le bloc WEB",
+   "requete": "(accessibility OR a11y OR WCAG OR \"keyboard users\" OR \"keyboard navigation\") AND (\"rich internet application\" OR \"rich internet applications\" OR RIA OR RIAs OR Ajax OR \"WAI-ARIA\") AND (evaluate OR evaluating OR evaluation OR test OR tests OR testing OR validate OR validating OR validation OR verify OR verifying OR verification)",
+   "notices": 210,
+   "hors V3": 69,
+   "jamais triées": 167
+  },
+  "DEF&RIC": {
+   "pourquoi": "DEF et RIC sans le bloc WEB",
+   "requete": "(\"accessibility issues\" OR \"accessibility failures\" OR \"accessibility barriers\" OR \"accessibility testing\" OR \"accessibility evaluation\" OR \"accessibility problems\" OR \"accessibility violations\") AND (\"rich internet application\" OR \"rich internet applications\" OR RIA OR RIAs OR Ajax OR \"WAI-ARIA\")",
+   "notices": 50,
+   "hors V3": 5,
+   "jamais triées": 30
+  },
+  "DEF&RIW": {
+   "pourquoi": "DEF et RIC plus « ARIA », sans le bloc WEB",
+   "requete": "(\"accessibility issues\" OR \"accessibility failures\" OR \"accessibility barriers\" OR \"accessibility testing\" OR \"accessibility evaluation\" OR \"accessibility problems\" OR \"accessibility violations\") AND (\"rich internet application\" OR \"rich internet applications\" OR RIA OR RIAs OR Ajax OR ARIA OR \"WAI-ARIA\")",
+   "notices": 79,
+   "hors V3": 28,
+   "jamais triées": 57
+  },
+  "ACC&USR&WID&EVA&WEB": {
+   "pourquoi": "branche « widget, widgets, ARIA » avec l'utilisateur nommé",
+   "requete": "(accessibility OR a11y OR WCAG OR \"keyboard users\" OR \"keyboard navigation\") AND (keyboard OR \"screen reader\" OR \"screen readers\" OR \"assistive technology\" OR \"assistive technologies\") AND (widget OR widgets OR ARIA) AND (evaluate OR evaluating OR evaluation OR test OR tests OR testing OR validate OR validating OR validation OR verify OR verifying OR verification) AND (web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\")",
+   "notices": 59,
+   "hors V3": 18,
+   "jamais triées": 37
+  },
+  "ACC&ACT&WEB": {
+   "pourquoi": "« acceptance tests » sans utilisateur ni défaut nommé",
+   "requete": "(accessibility OR a11y OR WCAG OR \"keyboard users\" OR \"keyboard navigation\") AND (\"acceptance test\" OR \"acceptance tests\" OR \"acceptance testing\") AND (web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\")",
+   "notices": 153
+  },
+  "ACC&USR&VER&WEB": {
+   "pourquoi": "AUT avec « automatic evaluation », « automated evaluation », « automatically evaluate »",
+   "requete": "(accessibility OR a11y OR WCAG OR \"keyboard users\" OR \"keyboard navigation\") AND (keyboard OR \"screen reader\" OR \"screen readers\" OR \"assistive technology\" OR \"assistive technologies\") AND (\"automated verification\" OR \"automatic verification\" OR \"automatically evaluate\" OR \"automatic evaluation\" OR \"automated evaluation\") AND (web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\")",
+   "notices": 18,
+   "hors V3": 7,
+   "jamais triées": 9
+  },
+  "ACC&USR&t:verification&WEB": {
+   "pourquoi": "AUT avec « verification » seul",
+   "requete": "(accessibility OR a11y OR WCAG OR \"keyboard users\" OR \"keyboard navigation\") AND (keyboard OR \"screen reader\" OR \"screen readers\" OR \"assistive technology\" OR \"assistive technologies\") AND (verification) AND (web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\")",
+   "notices": 61
+  },
+  "ACC&USR&LLM&WEB": {
+   "pourquoi": "LLM dans AUT (branche S1)",
+   "requete": "(accessibility OR a11y OR WCAG OR \"keyboard users\" OR \"keyboard navigation\") AND (keyboard OR \"screen reader\" OR \"screen readers\" OR \"assistive technology\" OR \"assistive technologies\") AND (LLM OR LLMs OR \"language model\" OR \"language models\") AND (web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\")",
+   "notices": 53,
+   "hors V3": 34,
+   "jamais triées": 37
+  },
+  "FOC&WEB": {
+   "pourquoi": "S4 sans le bloc EVA",
+   "requete": "(\"keyboard accessibility\" OR \"focus order\" OR \"focus management\" OR \"focus indicator\" OR \"keyboard trap\" OR \"keyboard traps\" OR \"tab order\" OR \"keyboard operability\") AND (web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\")",
+   "notices": 102,
+   "hors V3": 33,
+   "jamais triées": 81
+  },
+  "ACC&USR&AUTO&WEB": {
+   "pourquoi": "AUT avec automated, automatic, automatically",
+   "requete": "(accessibility OR a11y OR WCAG OR \"keyboard users\" OR \"keyboard navigation\") AND (keyboard OR \"screen reader\" OR \"screen readers\" OR \"assistive technology\" OR \"assistive technologies\") AND (automated OR automatic OR automatically) AND (web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\")",
+   "notices": 305,
+   "hors V3": 192,
+   "jamais triées": 183
+  },
+  "DEF&AUTO&WEB": {
+   "pourquoi": "DYN avec automated, automatic, automatically",
+   "requete": "(\"accessibility issues\" OR \"accessibility failures\" OR \"accessibility barriers\" OR \"accessibility testing\" OR \"accessibility evaluation\" OR \"accessibility problems\" OR \"accessibility violations\") AND (automated OR automatic OR automatically) AND (web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\")",
+   "notices": 593,
+   "hors V3": 468,
+   "jamais triées": 445
+  },
+  "ACC&USR&AUTN&WEB|DEF&DYNN&WEB": {
+   "pourquoi": "V3 naïve : correction (a) de l'audit A2, tous les termes versés dans AUT et DYN",
+   "requete": "((accessibility OR a11y OR WCAG OR \"keyboard users\" OR \"keyboard navigation\") AND (keyboard OR \"screen reader\" OR \"screen readers\" OR \"assistive technology\" OR \"assistive technologies\") AND (detect OR detecting OR detection OR \"automated testing\" OR \"automatically detect\" OR crawler OR crawling OR exploration OR \"model-based\" OR simulating OR simulation OR automated OR automatic OR automatically) AND (web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\")) OR ((\"accessibility issues\" OR \"accessibility failures\" OR \"accessibility barriers\" OR \"accessibility testing\" OR \"accessibility evaluation\" OR \"accessibility problems\" OR \"accessibility violations\") AND (crawler OR crawling OR crawl OR exploration OR \"dynamic analysis\" OR \"dynamic content\" OR \"dynamic web\" OR runtime OR \"single page\" OR \"single-page\" OR \"website states\" OR \"application states\" OR \"UI states\" OR \"user interaction\" OR \"user interactions\" OR agent OR agents OR \"model-based\" OR \"navigation model\" OR Ajax OR \"rich internet\" OR RIA OR JavaScript OR ARIA OR interactive OR \"keyboard accessibility\" OR focus OR LLM OR \"language model\" OR browser) AND (web OR website OR websites OR \"web page\" OR \"web pages\" OR \"web application\" OR \"web applications\" OR \"web apps\" OR \"web interface\" OR \"web interfaces\" OR \"web UI\" OR \"web-based\"))",
+   "notices": 1265
+  }
+ },
+ "a_trier": [
+  {
+   "openalex": "W2519243407",
+   "doi": "",
+   "titre": "Development of a risk-based approach for management of an estuarine watershed",
+   "annee": "1995",
+   "lieu": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+   "type": "conference-paper",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W1494886014",
+   "doi": "",
+   "titre": "HTML 4 for the World Wide Web",
+   "annee": "1996",
+   "lieu": "CERN Document Server (European Organization for Nuclear Research)",
+   "type": "article",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W585152761",
+   "doi": "",
+   "titre": "FileMaker Pro 5 for Windows and Macintosh",
+   "annee": "1998",
+   "lieu": "CERN Document Server (European Organization for Nuclear Research)",
+   "type": "article",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W4206186699",
+   "doi": "10.1097/00001888-200009001-00005",
+   "titre": "The University of Arizona College of Medicine",
+   "annee": "2000",
+   "lieu": "Academic Medicine",
+   "type": "article",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W1984679540",
+   "doi": "10.1109/5992.919272",
+   "titre": "Teaching computational methods for partial differential equations using the Web",
+   "annee": "2001",
+   "lieu": "Computing in Science & Engineering",
+   "type": "article",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W3149133592",
+   "doi": "",
+   "titre": "Windows Forms Programming in C",
+   "annee": "2003",
+   "lieu": "CERN Document Server (European Organization for Nuclear Research)",
+   "type": "article",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W1599634652",
+   "doi": "10.1007/978-3-540-31484-4",
+   "titre": "Web Engineering: 5th International Conference, ICWE 2005, Sydney, Australia, July 27-29, 2005, Proceedings",
+   "annee": "2005",
+   "lieu": "DIAL (Catholic University of Leuven)",
+   "type": "article",
+   "branches": "C5"
+  },
+  {
+   "openalex": "W2006342201",
+   "doi": "10.1063/1.2435689",
+   "titre": "Focus on nanoscale science and technology",
+   "annee": "2006",
+   "lieu": "Physics Today",
+   "type": "article",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W2142188921",
+   "doi": "10.1504/ijceell.2006.009196",
+   "titre": "Meeting accessibility guidelines: lessons from Australia",
+   "annee": "2006",
+   "lieu": "International Journal of Continuing Engineering Education and Life-Long Learning",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W63903720",
+   "doi": "",
+   "titre": "Practical PHP and MySQL(R): Building Eight Dynamic Web Applications (Negus Live Linux Series)",
+   "annee": "2006",
+   "lieu": "CERN Document Server (European Organization for Nuclear Research)",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W43821748",
+   "doi": "10.1007/978-3-540-73283-9_2",
+   "titre": "Accessibility Evaluation for Multimedia Content",
+   "annee": "2007",
+   "lieu": "Lecture notes in computer science",
+   "type": "conference-paper",
+   "branches": "C2+C3"
+  },
+  {
+   "openalex": "W580551837",
+   "doi": "",
+   "titre": "Advanced Ajax: Architecture and Best Practices",
+   "annee": "2007",
+   "lieu": "International Linear Collider",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W4240710501",
+   "doi": "10.1111/j.1360-0443.2007.01749.x",
+   "titre": "News and Notes",
+   "annee": "2007",
+   "lieu": "Addiction",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W7132634490",
+   "doi": "",
+   "titre": "Overcoming barriers in virtual museums",
+   "annee": "2007",
+   "lieu": "Archeologia e Calcolatori",
+   "type": "article",
+   "branches": "C2"
+  },
+  {
+   "openalex": "W131440499",
+   "doi": "",
+   "titre": "Poster: Developing low-cost AVL and Web Mapping for Real-Time Intermodal Customer Information Using a GPS Cell Phones and Google Maps",
+   "annee": "2007",
+   "lieu": "Journal of international women's studies",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W2017675540",
+   "doi": "10.3173/air.16.212",
+   "titre": "RIAS: an Approach to Provide Internet-Accessible Image Analysis Service",
+   "annee": "2007",
+   "lieu": "Agricultural Information Research",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W4205205356",
+   "doi": "10.1007/978-1-4302-0288-2_19",
+   "titre": "Using Spry to Display XML",
+   "annee": "2007",
+   "lieu": "Apress eBooks",
+   "type": "book-chapter",
+   "branches": "C2"
+  },
+  {
+   "openalex": "W2161517594",
+   "doi": "10.1109/apscc.2008.197",
+   "titre": "Development of a Novel Bidirectional Control Telecare System over a Wireless Sensor Network and the Internet",
+   "annee": "2008",
+   "lieu": "IEEE Asia-Pacific Services Computing Conference (APSCC)",
+   "type": "conference-paper",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W563028160",
+   "doi": "",
+   "titre": "HTML, XHTML, and CSS: Your Visual Blueprint for Designing Effective Web Pages",
+   "annee": "2008",
+   "lieu": "CERN Document Server (European Organization for Nuclear Research)",
+   "type": "article",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W2043451716",
+   "doi": "10.1080/15475770802059545",
+   "titre": "How Do Extra-Role Behaviors Affect Salespeople's Performance? An Empirical Examination",
+   "annee": "2008",
+   "lieu": "Journal of Transnational Management",
+   "type": "article",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W2062129003",
+   "doi": "10.1145/1368044.1368052",
+   "titre": "The CISNA model of accessible adaptive hypermedia",
+   "annee": "2008",
+   "lieu": "International Cross-Disciplinary Conference on Web Accessibility (W4A)",
+   "type": "conference-paper",
+   "branches": "C2"
+  },
+  {
+   "openalex": "W1507134962",
+   "doi": "10.1108/00330330810892686",
+   "titre": "The use of AJAX in searching a bibliographic database",
+   "annee": "2008",
+   "lieu": "Data Technologies and Applications",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W2106784638",
+   "doi": "10.5204/mcj.55",
+   "titre": "iTunes Is Pretty (Useless) When You’re Blind: Digital Design Is Triggering Disability When It Could Be a Solution",
+   "annee": "2008",
+   "lieu": "M/C Journal",
+   "type": "article",
+   "branches": "C2"
+  },
+  {
+   "openalex": "W580943111",
+   "doi": "",
+   "titre": "Beginning JavaScript and CSS Development with jQuery",
+   "annee": "2009",
+   "lieu": "CERN Document Server (European Organization for Nuclear Research)",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W2504658034",
+   "doi": "10.1142/9789814280099_0017",
+   "titre": "Conclusions and Actions to Take",
+   "annee": "2009",
+   "lieu": "WORLD SCIENTIFIC eBooks",
+   "type": "book-chapter",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W3012767524",
+   "doi": "",
+   "titre": "Preserving Endangered Languages using a Layered Web-based Archive",
+   "annee": "2009",
+   "lieu": "",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W2103076007",
+   "doi": "10.1093/bioinformatics/btp568",
+   "titre": "Qupe—a Rich Internet Application to take a step forward in the analysis of mass spectrometry-based quantitative proteomics experiments",
+   "annee": "2009",
+   "lieu": "Bioinformatics",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W201176560",
+   "doi": "",
+   "titre": "Utilización de la metodología seis sigma para reducir el tiempo de respuesta vía telefónica, en la resolución de problemas sobre el manejo del sistema informático para clientes de una compañía de desarrollo de software en la ciudad de Guayaquil",
+   "annee": "2009",
+   "lieu": "Americanae (AECID Library)",
+   "type": "article",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W1526568935",
+   "doi": "",
+   "titre": "A Comparison of Peer Evaluation: The Evaluation App versus DeviantArt",
+   "annee": "2010",
+   "lieu": "Purdue e-Pubs (Purdue University System)",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W906496330",
+   "doi": "",
+   "titre": "A Study on Current State of Web Content Accessibility on General Hospital Websites in Korea",
+   "annee": "2010",
+   "lieu": "",
+   "type": "article",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W2087100355",
+   "doi": "10.1145/1842993.1843048",
+   "titre": "A design pattern language for accessible web sites",
+   "annee": "2010",
+   "lieu": "International Conference on Advanced Visual Interfaces (AVI)",
+   "type": "conference-paper",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W2010089518",
+   "doi": "10.1145/1805986.1806002",
+   "titre": "Application of traditional software testing methodologies to web accessibility",
+   "annee": "2010",
+   "lieu": "International Cross-Disciplinary Conference on Web Accessibility (W4A)",
+   "type": "conference-paper",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W2610571809",
+   "doi": "",
+   "titre": "Collaborative Web-Based Mapping of Real-Time Flight Simulator and Sensor Data",
+   "annee": "2010",
+   "lieu": "",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W2065063350",
+   "doi": "10.1109/eesms.2010.5634177",
+   "titre": "Collaborative web-based architecture for real-time monitoring of sensor data",
+   "annee": "2010",
+   "lieu": "IEEE Workshop on Environmental, Energy, and Structural Monitoring Systems (EESMS)",
+   "type": "conference-paper",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W2050364539",
+   "doi": "10.1109/icsip.2010.5697475",
+   "titre": "IMTS- an Interactive Multimodal Tourist-Guide System",
+   "annee": "2010",
+   "lieu": "",
+   "type": "conference-paper",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W148443810",
+   "doi": "10.1007/978-3-642-14097-6_76",
+   "titre": "Improving the Accessibility of Fabasoft Folio by Means of WAI-ARIA",
+   "annee": "2010",
+   "lieu": "Lecture notes in computer science",
+   "type": "conference-paper",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W2742592548",
+   "doi": "",
+   "titre": "MCTS Self-Paced Training Kit (Exam 70-515): Web Applications Development with Microsoft .NET Framework 4",
+   "annee": "2010",
+   "lieu": "CERN Document Server (European Organization for Nuclear Research)",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W2097016224",
+   "doi": "10.1109/icccyb.2010.5491218",
+   "titre": "Real-time collaborative intelligent services for sensor networks",
+   "annee": "2010",
+   "lieu": "IEEE International Conference on Computational Cybernetics (ICCC)",
+   "type": "conference-paper",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W1516298315",
+   "doi": "10.1007/978-3-642-14097-6_71",
+   "titre": "User Testing of Google Reader and RIA Complexity – A Warning",
+   "annee": "2010",
+   "lieu": "Lecture notes in computer science",
+   "type": "conference-paper",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W2068488294",
+   "doi": "10.1117/12.857319",
+   "titre": "User interface software development for the WIYN One Degree Imager (ODI)",
+   "annee": "2010",
+   "lieu": "Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE",
+   "type": "conference-paper",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W2043737590",
+   "doi": "10.3109/17483100903387424",
+   "titre": "Web accessibility: A longitudinal study of college and university home pages in the northwestern United States",
+   "annee": "2010",
+   "lieu": "Disability and Rehabilitation Assistive Technology",
+   "type": "article",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W1488688904",
+   "doi": "10.21427/nmm2-yj14",
+   "titre": "Accessible Rich Internet Applications: the Search Engine Challenge",
+   "annee": "2011",
+   "lieu": "Arrow - TU Dublin (Technological University Dublin)",
+   "type": "conference-paper",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W2113458705",
+   "doi": "10.1007/978-3-642-21672-5_23",
+   "titre": "An Architecture for Multiple Web Accessibility Evaluation Environments",
+   "annee": "2011",
+   "lieu": "Lecture notes in computer science",
+   "type": "conference-paper",
+   "branches": "C2+C3"
+  },
+  {
+   "openalex": "W2071618587",
+   "doi": "10.1186/1471-2105-12-s7-a11",
+   "titre": "ColonyTrak: a web tool and database system for managing experimental animal models",
+   "annee": "2011",
+   "lieu": "BMC Bioinformatics",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W2406964989",
+   "doi": "10.5220/0003135005040507",
+   "titre": "MODELING DECISIONS FOR HOSPITAL BED MANAGEMENT - A Review",
+   "annee": "2011",
+   "lieu": "International Conference on Health Informatics",
+   "type": "conference-paper",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W2328994883",
+   "doi": "10.3389/conf.fninf.2011.08.00066",
+   "titre": "Plugin architecture for the INCF Scalable Brain Atlas: CoCoMac and beyond",
+   "annee": "2011",
+   "lieu": "Frontiers in Neuroinformatics",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W2346117130",
+   "doi": "",
+   "titre": "Supply of measurement results of spring wire tests on the internet",
+   "annee": "2011",
+   "lieu": "Common Library Network (Der Gemeinsame Bibliotheksverbund)",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W1496696027",
+   "doi": "",
+   "titre": "Top 250 Global Retailers: On-Line Features of Retailer Websites",
+   "annee": "2011",
+   "lieu": "Journal of international business research",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W2012474280",
+   "doi": "10.1145/1969289.1969324",
+   "titre": "WAI-ARIA live regions and HTML5",
+   "annee": "2011",
+   "lieu": "International Cross-Disciplinary Conference on Web Accessibility (W4A)",
+   "type": "conference-paper",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W2596621377",
+   "doi": "10.13140/rg.2.2.25335.42408",
+   "titre": "Accessibility Study of Rich Web Interface Components",
+   "annee": "2012",
+   "lieu": "",
+   "type": "article",
+   "branches": "C2+C3"
+  },
+  {
+   "openalex": "W972953120",
+   "doi": "",
+   "titre": "BeeSecured Web - An AJAX web interface to a sensor network for occupational safety",
+   "annee": "2012",
+   "lieu": "Summit (Simon Fraser University)",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W2024594931",
+   "doi": "10.1002/minf.201200037",
+   "titre": "The Internet as Scientific Knowledge Base: Navigating the Chem‐Bio Space",
+   "annee": "2012",
+   "lieu": "Molecular Informatics",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W4233224482",
+   "doi": "10.1097/nhh.0b013e31827e4891",
+   "titre": "Uncertainties of the Heart: Palliative Care and Adult Heart Failure",
+   "annee": "2012",
+   "lieu": "Home Healthcare Now",
+   "type": "article",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W2001564636",
+   "doi": "10.6109/jkiice.2012.16.3.399",
+   "titre": "Web Accessibility Evaluation of Professional Sports Clubs in Korea",
+   "annee": "2012",
+   "lieu": "The Journal of the Korean Institute of Information and Communication Engineering",
+   "type": "article",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W2059108821",
+   "doi": "10.1155/2012/685107",
+   "titre": "Wireless Sensor Networks for Vital Signs Monitoring: Application in a Nursing Home",
+   "annee": "2012",
+   "lieu": "International Journal of Distributed Sensor Networks",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W2974462660",
+   "doi": "10.14400/jdpm.2013.11.5.405",
+   "titre": "A Study on Web Accessibility Status of Metropolitan and Provincial Offices of Education from the Universal Design View",
+   "annee": "2013",
+   "lieu": "Journal of Digital Convergence",
+   "type": "article",
+   "branches": "C1"
+  },
+  {
+   "openalex": "W1966713146",
+   "doi": "10.1007/s10209-013-0291-6",
+   "titre": "A universal design resource for rich Internet applications based on design patterns",
+   "annee": "2013",
+   "lieu": "Universal Access in the Information Society",
+   "type": "article",
+   "branches": "C2+C3"
+  },
+  {
+   "openalex": "W2315925438",
+   "doi": "10.5849/jof.13-040",
+   "titre": "Alternative Views of a Restoration Framework for Federal Forests in the Pacific Northwest",
+   "annee": "2013",
+   "lieu": "Journal of Forestry",
+   "type": "article",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W82701747",
+   "doi": "10.1145/2487788.2487913",
+   "titre": "Automated exploration and analysis of ajax web applications with WebMole",
+   "annee": "2013",
+   "lieu": "International World Wide Web Conference (WWW)",
+   "type": "conference-paper",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W2188371768",
+   "doi": "10.1007/978-3-642-39200-9_25",
+   "titre": "Building Rich Internet Applications Models: Example of a Better Strategy",
+   "annee": "2013",
+   "lieu": "Lecture notes in computer science",
+   "type": "conference-paper",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W2004295619",
+   "doi": "10.3744/snak.2013.50.1.14",
+   "titre": "Development of a Factory Layout Design System using Leisure-Boat Building Process",
+   "annee": "2013",
+   "lieu": "Journal of the Society of Naval Architects of Korea",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W2003522902",
+   "doi": "10.1016/j.cageo.2013.09.012",
+   "titre": "Development of a web application for water resources based on open source software",
+   "annee": "2013",
+   "lieu": "Computers & Geosciences",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W1576676987",
+   "doi": "",
+   "titre": "From Learner to Scholar. An editorial",
+   "annee": "2013",
+   "lieu": "The Journal of Undergraduate Research",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W584170482",
+   "doi": "",
+   "titre": "Accessibility Issues in HTML5:A comparison of HTML5 websites and those coded in earlier versions",
+   "annee": "2014",
+   "lieu": "Edge Hill University",
+   "type": "article",
+   "branches": "C2+C3"
+  },
+  {
+   "openalex": "W2183757504",
+   "doi": "",
+   "titre": "INTERACTIVE MAP ROUTES FOR PUBLIC TRANSPORTATION IN SURABAYA RUNNING ON SMARTPHONES AND TABLETS",
+   "annee": "2014",
+   "lieu": "",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W2014016202",
+   "doi": "10.1145/2626369",
+   "titre": "Ten Years of Rich Internet Applications: A Systematic Mapping Study, and Beyond",
+   "annee": "2014",
+   "lieu": "ACM Transactions on the Web",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W2242558794",
+   "doi": "",
+   "titre": "Achieving Accessible Rich Internet Applications",
+   "annee": "2015",
+   "lieu": "Norsk IKT-konferanse for forskning og utdanning",
+   "type": "article",
+   "branches": "C2+C3"
+  },
+  {
+   "openalex": "W2599893560",
+   "doi": "",
+   "titre": "Ext JS 6 By Example",
+   "annee": "2015",
+   "lieu": "CERN Document Server (European Organization for Nuclear Research)",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W2136486662",
+   "doi": "10.21460/inf.2014.102.329",
+   "titre": "HUMAN RESOURCE E-LEAVE MANAGEMENT: A DECISION SUPPORT SYSTEM",
+   "annee": "2015",
+   "lieu": "Jurnal Informatika",
+   "type": "article",
+   "branches": "C2+C3"
+  },
+  {
+   "openalex": "W2397377813",
+   "doi": "",
+   "titre": "Information-computational system for online analysis of georeferenced climatological data",
+   "annee": "2015",
+   "lieu": "DAMDID/RCDL",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W1549026447",
+   "doi": "10.1108/oclc-03-2014-0020",
+   "titre": "SINCERITY: the making of a search engine for images indexed with a bilingual taxonomy",
+   "annee": "2015",
+   "lieu": "OCLC Systems & Services",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W2479927660",
+   "doi": "10.1108/s0065-283020150000040016",
+   "titre": "Supporting Web Accessibility with HTML5 and Accessible Rich Internet Applications: Insights for Libraries",
+   "annee": "2015",
+   "lieu": "Emerald Group Publishing Limited eBooks",
+   "type": "book-chapter",
+   "branches": "C2"
+  },
+  {
+   "openalex": "W2180744491",
+   "doi": "10.1016/j.pec.2015.11.007",
+   "titre": "The impact of a primary care e-communication intervention on the participation of chronic disease patients who had not reached guideline suggested treatment goals",
+   "annee": "2015",
+   "lieu": "Patient Education and Counseling",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W2738786027",
+   "doi": "",
+   "titre": "Web accessibility of the Malaysian public university websites",
+   "annee": "2015",
+   "lieu": "Universiti Utara Malaysia Institutional Repository (Universiti Utara Malaysia)",
+   "type": "conference-paper",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W2552955401",
+   "doi": "10.1145/2976796.2988221",
+   "titre": "Accessibility and Usability Evaluation of Rich Internet Applications",
+   "annee": "2016",
+   "lieu": "Brazilian Symposium on Multimedia and the Web",
+   "type": "conference-paper",
+   "branches": "C2+C3"
+  },
+  {
+   "openalex": "W4230389775",
+   "doi": "10.1108/978-1-78635-290-320161025",
+   "titre": "Conclusions: Issues and Challenges for Managing and Marketing Tourism Experiences",
+   "annee": "2016",
+   "lieu": "Emerald Group Publishing Limited eBooks",
+   "type": "book-chapter",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W2740579855",
+   "doi": "10.32890/jict.15.2.2016.6703",
+   "titre": "EVALUATING ACCESSIBILITY OF MALAYSIAN PUBLIC UNIVERSITIES WEBSITES USING ACHECKER AND WAVE",
+   "annee": "2016",
+   "lieu": "Journal of Information and Communication Technology",
+   "type": "article",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W4247095297",
+   "doi": "10.2139/ssrn.3550314",
+   "titre": "Evaluating Accessibility of Malaysian Public Universities Websites using AChecker and WAVE",
+   "annee": "2016",
+   "lieu": "SSRN Electronic Journal",
+   "type": "preprint",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W2329007677",
+   "doi": "10.1016/j.cageo.2016.04.005",
+   "titre": "Investigating metrics of geospatial web services: The case of a CEOS federated catalog service for earth observation data",
+   "annee": "2016",
+   "lieu": "Computers & Geosciences",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W2339360131",
+   "doi": "",
+   "titre": "Software como servicio web, con comunicación hacia dispositivos móviles, para el control y reserva de boletería",
+   "annee": "2016",
+   "lieu": "",
+   "type": "article",
+   "branches": "C2"
+  },
+  {
+   "openalex": "W2509682478",
+   "doi": "10.3233/978-1-61499-684-2-439",
+   "titre": "The Importance of Process-Oriented Accessibility Guidelines for Web Developers",
+   "annee": "2016",
+   "lieu": "Studies in health technology and informatics",
+   "type": "book-chapter",
+   "branches": "C2+C3"
+  },
+  {
+   "openalex": "W2763361460",
+   "doi": "10.2118/187646-ms",
+   "titre": "A Practical Petroleum Engineering Toolkit",
+   "annee": "2017",
+   "lieu": "SPE Kuwait Oil & Gas Show and Conference (KOGS)",
+   "type": "conference-paper",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W2777829541",
+   "doi": "10.1166/asl.2017.9764",
+   "titre": "A Study on WAI-ARIA Compliance Rate of the Domestic and Foreign Websites with Many Users",
+   "annee": "2017",
+   "lieu": "Advanced Science Letters",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W2613074988",
+   "doi": "10.2118/187469-ms",
+   "titre": "PTLBX: Petroleum Engineering Formula Calculation Toolbox for Oil and Gas Industry",
+   "annee": "2017",
+   "lieu": "",
+   "type": "conference-paper",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W2888238150",
+   "doi": "10.4172/2165-7866.1000240",
+   "titre": "Design, Implementation and Evaluation of a Web-Based Physical Fitness Teleconsultation System",
+   "annee": "2018",
+   "lieu": "Journal of Information Technology & Software Engineering",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W4321847773",
+   "doi": "10.12753/2066-026x-18-214",
+   "titre": "PATIENT E-LEARNING TOOLS FOR ADULTS WITH CYSTIC FIBROSIS",
+   "annee": "2018",
+   "lieu": "eLearning and Software for Education",
+   "type": "conference-paper",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W2883031795",
+   "doi": "10.1007/s10209-018-0625-5",
+   "titre": "Web accessibility of healthcare Web sites of Korean government and public agencies: a user test for persons with visual impairment",
+   "annee": "2018",
+   "lieu": "Universal Access in the Information Society",
+   "type": "article",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W2981091071",
+   "doi": "10.1016/j.chest.2019.08.1615",
+   "titre": "PHENAZOPYRIDINE: A LARGE PRICE TO PAY FOR PAIN RELIEF",
+   "annee": "2019",
+   "lieu": "CHEST Journal",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W2996752623",
+   "doi": "",
+   "titre": "Sistem Monitoring Proyek Dan Manajemen Alat Produksi Unit Survey Drawing Inventory Pada PT Telkom Akses Area Samarinda",
+   "annee": "2019",
+   "lieu": "Sebatik",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W3082823906",
+   "doi": "10.1097/01.cot.0000697452.54447.95",
+   "titre": "Community Oncologists Take on the Pandemic's Challenges",
+   "annee": "2020",
+   "lieu": "Oncology Times",
+   "type": "article",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W2616958594",
+   "doi": "10.18260/1-2--16921",
+   "titre": "Design And Implementation Of A Rich Internet Application (Ria) For The Simulation Of A Combustion Chamber",
+   "annee": "2020",
+   "lieu": "ASEE Annual Conference & Exposition",
+   "type": "conference-paper",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W3182871611",
+   "doi": "10.1007/s10209-021-00825-z",
+   "titre": "Accessibility of university websites worldwide: a systematic literature review",
+   "annee": "2021",
+   "lieu": "Universal Access in the Information Society",
+   "type": "review",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W3214262771",
+   "doi": "10.23919/mipro52101.2021.9596750",
+   "titre": "Adapting Modularized Web Applications to Web Accessibility Standards",
+   "annee": "2021",
+   "lieu": "International Convention on Information and Communication Technology, Electronics and Microelectronics",
+   "type": "conference-paper",
+   "branches": "C2+C3"
+  },
+  {
+   "openalex": "W3159474216",
+   "doi": "10.1145/3412841.3442066",
+   "titre": "Semantic table-of-contents for efficient web screen reading",
+   "annee": "2021",
+   "lieu": "ACM Symposium on Applied Computing",
+   "type": "conference-paper",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W4308983077",
+   "doi": "10.1177/2473011421s00705",
+   "titre": "A Systematic Review Comparing Bone Graft Harvest From the Iliac Crest, Tibia, and Calcaneus Donor Sites in Foot and Ankle Surgery",
+   "annee": "2022",
+   "lieu": "Foot & Ankle Orthopaedics",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W4221141621",
+   "doi": "10.48550/arxiv.2201.02312",
+   "titre": "A Transfer Learning Pipeline for Educational Resource Discovery with Application in Leading Paragraph Generation",
+   "annee": "2022",
+   "lieu": "arXiv (Cornell University)",
+   "type": "preprint",
+   "branches": "C2"
+  },
+  {
+   "openalex": "W4313147979",
+   "doi": "10.1007/978-3-031-17902-0_34",
+   "titre": "Comparative Analysis of Accessibility Testing Tools and Their Limitations in RIAs",
+   "annee": "2022",
+   "lieu": "Lecture notes in computer science",
+   "type": "conference-paper",
+   "branches": "C2+C3"
+  },
+  {
+   "openalex": "W4402323807",
+   "doi": "10.61453/intij.202222",
+   "titre": "Design and Implementation of Online Examination System for a Higher Educational Institution",
+   "annee": "2022",
+   "lieu": "INTI JOURNAL.",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W4309209857",
+   "doi": "10.3991/ijet.v17i21.34307",
+   "titre": "Method for Designing Accessible Web Content in The Web Space of “Paisii Hilenarski” Plovdiv University",
+   "annee": "2022",
+   "lieu": "International Journal of Emerging Technologies in Learning (iJET)",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W4322734464",
+   "doi": "10.18421/tem121-30",
+   "titre": "An Approach to Validating theAccessibility of Dynamic Web Pages",
+   "annee": "2023",
+   "lieu": "TEM Journal",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W4383533553",
+   "doi": "10.1080/10286632.2023.2224362",
+   "titre": "An evaluation of the web accessibility of China’s national-level museums",
+   "annee": "2023",
+   "lieu": "International Journal of Cultural Policy",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W4380360303",
+   "doi": "10.3897/ese.2023.e99151",
+   "titre": "Analysis of academic publishing in Trakya University journals",
+   "annee": "2023",
+   "lieu": "European Science Editing",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W7211974927",
+   "doi": "10.63125/nxh4gp19",
+   "titre": "Impact of Accessibility-First Design Systems on WCAG 2.1 Compliance and Inclusive User Experience in Enterprise Software Platforms: A Mixed-Methods Evaluation",
+   "annee": "2023",
+   "lieu": "",
+   "type": "article",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W4389762445",
+   "doi": "10.1007/s10209-023-01076-w",
+   "titre": "Website accessibility evaluation of the federal government of Nepal",
+   "annee": "2023",
+   "lieu": "Universal Access in the Information Society",
+   "type": "article",
+   "branches": "C2+C3"
+  },
+  {
+   "openalex": "W4384339438",
+   "doi": "10.26642/ten-2023-1(91)-172-177",
+   "titre": "Безбарʼєрність вебпорталів освітніх навчальних закладів України",
+   "annee": "2023",
+   "lieu": "Технічна інженерія",
+   "type": "article",
+   "branches": "C2+C3"
+  },
+  {
+   "openalex": "W7215302525",
+   "doi": "",
+   "titre": "การประเมินโครงการส่งเสริมความสัมพันธ์ระหว่างโรงเรียนกับชุมชนของสถานศึกษาขนาดเล็ก สังกัดสำนักงานเขตพื้นที่การศึกษามัธยมศึกษากำแพงเพชร",
+   "annee": "2023",
+   "lieu": "Journal for Community Development and Life Quality",
+   "type": "article",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W4405468117",
+   "doi": "10.48550/arxiv.2412.10476",
+   "titre": "A Survey on Web Application Testing: Over a Decade of Evolution",
+   "annee": "2024",
+   "lieu": "arXiv (Cornell University)",
+   "type": "preprint",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W4402920585",
+   "doi": "10.1145/3696318",
+   "titre": "Accessibility Analysis of Educational Websites Using WCAG 2.0",
+   "annee": "2024",
+   "lieu": "Digital Government Research and Practice",
+   "type": "article",
+   "branches": "C2+C5"
+  },
+  {
+   "openalex": "W7219478444",
+   "doi": "",
+   "titre": "Design and Development of a Transparency Information Website on the Use of Village Funds in Durian IV Mbelang Village",
+   "annee": "2024",
+   "lieu": "Instal Jurnal Komputer",
+   "type": "article",
+   "branches": "C2"
+  },
+  {
+   "openalex": "W4405570357",
+   "doi": "10.1201/9781003459835-3",
+   "titre": "Enhancing Digital Accessibility for AI-Powered Interfaces in Smart Cities",
+   "annee": "2024",
+   "lieu": "Chapman & Hall/CRC eBooks",
+   "type": "book-chapter",
+   "branches": "C2"
+  },
+  {
+   "openalex": "W4402711783",
+   "doi": "10.69889/0vxzzm07",
+   "titre": "Evolution of Financial, Non-Financial, and Macroeconomic Predictors in Corporate Bankruptcy: A Comprehensive Review",
+   "annee": "2024",
+   "lieu": "Economic Sciences.",
+   "type": "article",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W4396832979",
+   "doi": "10.1145/3613904.3642761",
+   "titre": "Facilitating Self-Guided Mental Health Interventions Through Human-Language Model Interaction: A Case Study of Cognitive Restructuring",
+   "annee": "2024",
+   "lieu": "CHI Conference on Human Factors in Computing Systems",
+   "type": "conference-paper",
+   "branches": "C2"
+  },
+  {
+   "openalex": "W4399266975",
+   "doi": "10.1007/978-3-031-60875-9_22",
+   "titre": "Investigating OpenAI’s ChatGPT Capabilities to Improve Accessibility of Textual Information: An Explorative Study",
+   "annee": "2024",
+   "lieu": "Lecture notes in computer science",
+   "type": "conference-paper",
+   "branches": "C2"
+  },
+  {
+   "openalex": "W4391598943",
+   "doi": "10.18260/1-2--43555",
+   "titre": "Matilda: A Machine Learning Software Application to Virtually Assist with Skincare for Visually Acute and Impaired—A Capstone Design Project",
+   "annee": "2024",
+   "lieu": "ASEE Annual Conference & Exposition",
+   "type": "conference-paper",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W4404283890",
+   "doi": "10.21275/sr241108211051",
+   "titre": "Optimizing RM Solutions for Small Business Health Care Benefits",
+   "annee": "2024",
+   "lieu": "International Journal of Science and Research (IJSR)",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W4400772290",
+   "doi": "10.2139/ssrn.4866448",
+   "titre": "Real-time Accessibility Optimization: Enhancing Web Accessibility Through on-device Machine Learning and Automated Adaptation",
+   "annee": "2024",
+   "lieu": "SSRN Electronic Journal",
+   "type": "preprint",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W4405719003",
+   "doi": "10.1109/etncc63262.2024.10767564",
+   "titre": "StorySpinner: AI Based Technique to Narrate the Web Links",
+   "annee": "2024",
+   "lieu": "International Conference on Emerging Trends in Networks and Computer Communications (ETNCC)",
+   "type": "conference-paper",
+   "branches": "C2"
+  },
+  {
+   "openalex": "W7199163119",
+   "doi": "",
+   "titre": "Suurten kielimallien kyvykkyydet verkkosivujen saavutettavuuden arvioinnissa: Design Science -lähestymistapa.",
+   "annee": "2024",
+   "lieu": "Helda - University of Helsinki Institutional Repository",
+   "type": "article",
+   "branches": "C2+C5"
+  },
+  {
+   "openalex": "W4405891384",
+   "doi": "10.61186/publij.30.3.294",
+   "titre": "Usability of the Management System of Public Libraries of Iran (SAMAN) from the perspective of Visually Impaired Users",
+   "annee": "2024",
+   "lieu": "Research on Information Science and Public Libraries",
+   "type": "article",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W4392707508",
+   "doi": "10.21125/inted.2024.1294",
+   "titre": "WEB ACCESSIBILITY OF INFORMATION SERVICES AT UNIVERSITIES IN MERCOSUR AND THE ECONOMIC COMMUNITY OF AFRICAN STATES: A COMPARATIVE STUDY",
+   "annee": "2024",
+   "lieu": "INTED proceedings",
+   "type": "conference-paper",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W4405913684",
+   "doi": "10.35784/jcsi.6327",
+   "titre": "Web Accessibility Status of Open Access Journals in Africa: A 2024 Snapshot",
+   "annee": "2024",
+   "lieu": "Journal of Computer Sciences Institute",
+   "type": "article",
+   "branches": "C2+C3"
+  },
+  {
+   "openalex": "W4414693562",
+   "doi": "10.5753/jis.2025.5644",
+   "titre": "A gamified solution to promote positive habits in children and adolescents with Intellectual Disabilities",
+   "annee": "2025",
+   "lieu": "Journal on Interactive Systems",
+   "type": "article",
+   "branches": "C5"
+  },
+  {
+   "openalex": "W4416145568",
+   "doi": "10.48550/arxiv.2510.13914",
+   "titre": "A11yn: Aligning LLMs for Web Accessibility-Aware UI Generation",
+   "annee": "2025",
+   "lieu": "arXiv (Cornell University)",
+   "type": "preprint",
+   "branches": "C5"
+  },
+  {
+   "openalex": "W4415445000",
+   "doi": "10.1145/3663547.3759729",
+   "titre": "Accessibility Heuristics for Vibe Coding Interfaces",
+   "annee": "2025",
+   "lieu": "International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)",
+   "type": "conference-paper",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W4416010301",
+   "doi": "10.1109/tla.2025.11231224",
+   "titre": "Accessible Web Content Generation Using LLMs: An Empirical Study on Prompting Strategies and Template-Guided Remediation",
+   "annee": "2025",
+   "lieu": "IEEE Latin America Transactions",
+   "type": "article",
+   "branches": "C2"
+  },
+  {
+   "openalex": "W4413858544",
+   "doi": "10.2991/978-94-6463-823-3_89",
+   "titre": "An In-Depth Exploration of Frontend Technologies in Simple Website Development",
+   "annee": "2025",
+   "lieu": "Advances in computer science research",
+   "type": "book-chapter",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W4415588163",
+   "doi": "10.15407/pp2025.02.077",
+   "titre": "Application of small language models for semantic analysis of Web interface accessibility",
+   "annee": "2025",
+   "lieu": "PROBLEMS IN PROGRAMMING",
+   "type": "article",
+   "branches": "C2"
+  },
+  {
+   "openalex": "W4409293193",
+   "doi": "10.1007/978-3-031-84681-6_22",
+   "titre": "Conversational AI for Accessible Website Design: Integrating LLM Assistants in Website Builders",
+   "annee": "2025",
+   "lieu": "Springer eBooks",
+   "type": "conference-paper",
+   "branches": "C2"
+  },
+  {
+   "openalex": "W7116732907",
+   "doi": "10.1088/1742-6596/3151/1/012013",
+   "titre": "Cross Platform Web Accessible Remote Experiment Architecture using NI PXI, LabVIEW Web Server and Javascript Libraries",
+   "annee": "2025",
+   "lieu": "Journal of Physics Conference Series",
+   "type": "conference-paper",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W4406764874",
+   "doi": "10.26877/asset.v7i1.1157",
+   "titre": "Development of Counseling Sites with Digital Accessibility Features for the Blind and Visually Impaired Students",
+   "annee": "2025",
+   "lieu": "Advance Sustainable Science Engineering and Technology",
+   "type": "article",
+   "branches": "C2"
+  },
+  {
+   "openalex": "W4417404376",
+   "doi": "10.1109/democon65705.2025.11282582",
+   "titre": "Digital Design Interactive Real-Time Color Theory Application in Digital Education",
+   "annee": "2025",
+   "lieu": "IEEE Digital Education and MOOCS Conference (DEMOcon)",
+   "type": "conference-paper",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W7117569796",
+   "doi": "10.15612/bd.2025.855",
+   "titre": "Dijital Beşerî Bilimler Perspektifinde Engelli Bireylerin Dijital Kültürel Mirasa Erişimi: Yeni Teknolojiler ve Dijital Erişilebilirlik",
+   "annee": "2025",
+   "lieu": "Bilgi Dünyası",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W4407681642",
+   "doi": "10.1145/3641554.3701841",
+   "titre": "Enhancing Accessibility in Software Engineering Projects with Large Language Models (LLMs)",
+   "annee": "2025",
+   "lieu": "ACM Technical Symposium on Computer Science Education (SIGCSE)",
+   "type": "conference-paper",
+   "branches": "C2"
+  },
+  {
+   "openalex": "W7138306326",
+   "doi": "10.1145/3789037.3789044",
+   "titre": "Enhancing Digital Accessibility through Language-Level Classification and Adaptation: Exploring the Role of Large Language Models for Inclusive Language",
+   "annee": "2025",
+   "lieu": "International Conference on Software and e-Business (ICSEB)",
+   "type": "conference-paper",
+   "branches": "C5"
+  },
+  {
+   "openalex": "W7197961733",
+   "doi": "",
+   "titre": "Enhancing Web Accessibility: Developing an Inclusive Web Application for People with Disabilities",
+   "annee": "2025",
+   "lieu": "University of Debrecen Electronic Archive (University of Debrecen)",
+   "type": "article",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W4408253715",
+   "doi": "10.33022/ijcs.v14i1.4515",
+   "titre": "Evaluasi Aksesibilitas Website Akademik bagi Pengguna Disabilitas Menggunakan Website Accessibility Conformance Evaluation Methodology (WCAG-EM)",
+   "annee": "2025",
+   "lieu": "Indonesian Journal of Computer Science",
+   "type": "article",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W4411464181",
+   "doi": "10.36948/ijfmr.2025.v07i03.48051",
+   "titre": "Evaluating Large Language Models for Accessible Web Code Generation: A Comparative Study Using the FeedA11y Framework",
+   "annee": "2025",
+   "lieu": "International Journal For Multidisciplinary Research",
+   "type": "article",
+   "branches": "C5"
+  },
+  {
+   "openalex": "W4416557271",
+   "doi": "10.1007/978-3-032-06668-8_17",
+   "titre": "Evaluating Unified Mobile Application for New-Age Governance (UMANG) Compliance with Web Content Accessibility Guidelines (WCAG) 2.2: A Study on Web Accessibility",
+   "annee": "2025",
+   "lieu": "Lecture notes in networks and systems",
+   "type": "conference-paper",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W4406191628",
+   "doi": "10.48550/arxiv.2501.03572",
+   "titre": "From Code to Compliance: Assessing ChatGPT's Utility in Designing an Accessible Webpage -- A Case Study",
+   "annee": "2025",
+   "lieu": "arXiv (Cornell University)",
+   "type": "preprint",
+   "branches": "C2+C5"
+  },
+  {
+   "openalex": "W4409973177",
+   "doi": "10.9734/air/2025/v26i31325",
+   "titre": "Integrated Adaptive Approaches to Ensuring Accessibility of Web Applications for Users with Disabilities",
+   "annee": "2025",
+   "lieu": "Advances in Research",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W4414534422",
+   "doi": "10.3390/bdcc9100247",
+   "titre": "Leveraging Large Language Models for Sustainable and Inclusive Web Accessibility",
+   "annee": "2025",
+   "lieu": "Big Data and Cognitive Computing",
+   "type": "article",
+   "branches": "C2"
+  },
+  {
+   "openalex": "W7129700109",
+   "doi": "10.35546/kntu2078-4481.2025.4.2.12",
+   "titre": "MULTI-MODEL APPROACH TO SYNTHETIC DATA GENERATION FOR SEMANTIC SIMILARITY ASSESSMENT OF WEB INTERFACE TEXT LABELS",
+   "annee": "2025",
+   "lieu": "Вісник Херсонського національного технічного університету",
+   "type": "article",
+   "branches": "C2+C5"
+  },
+  {
+   "openalex": "W7109202157",
+   "doi": "10.20533/ijels.2046.4568.2025.0085",
+   "titre": "Mastering WAI-ARIA: Best Practices and Common Missteps",
+   "annee": "2025",
+   "lieu": "International Journal for e-Learning Security",
+   "type": "article",
+   "branches": "C3+C4"
+  },
+  {
+   "openalex": "W4413089898",
+   "doi": "10.1080/24750158.2025.2522472",
+   "titre": "Measuring Digital Accessibility in New Zealand Public Libraries: A Protocol-Based Web Evaluation Using the WAVE Tool",
+   "annee": "2025",
+   "lieu": "Journal of the Australian Library and Information Association",
+   "type": "article",
+   "branches": "C2+C3"
+  },
+  {
+   "openalex": "W4415675190",
+   "doi": "10.15276/imms.v15.no3.303",
+   "titre": "Methods for implementing accessibility in user interface design",
+   "annee": "2025",
+   "lieu": "INFORMATICS AND MATHEMATICAL METHODS IN SIMULATION",
+   "type": "article",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W4415550989",
+   "doi": "10.5220/0013673800003985",
+   "titre": "Multimodal Large Language Models for Portuguese Alternative Text Generation for Images",
+   "annee": "2025",
+   "lieu": "International Conference on Web Information Systems and Technologies",
+   "type": "conference-paper",
+   "branches": "C2+C5"
+  },
+  {
+   "openalex": "W4415536652",
+   "doi": "10.1080/07853890.2025.2576638",
+   "titre": "Prevalence and risk factors of frailty among cardiac surgery patients: a systematic review and meta-analysis",
+   "annee": "2025",
+   "lieu": "Annals of Medicine",
+   "type": "review",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W4410918087",
+   "doi": "10.37745/ejcsit.2013/vol13n3199109",
+   "titre": "ReactJS and Accessibility: Designing Inclusive Web Applications for Broader Social Impact",
+   "annee": "2025",
+   "lieu": "European Journal of Computer Science and Information Technology",
+   "type": "article",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W7224724111",
+   "doi": "",
+   "titre": "SANJEEVINI: THE ONLINE PLANT SHOP",
+   "annee": "2025",
+   "lieu": "International Journal of Sciences and Innovation Engineering",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W4410622712",
+   "doi": "",
+   "titre": "Systematically Evaluating Digital Map Tools Based on the WCAG.",
+   "annee": "2025",
+   "lieu": "PubMed",
+   "type": "conference-paper",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W4417169780",
+   "doi": "10.1109/sita67914.2025.11273744",
+   "titre": "The Evolving Role of Large Language Models in UX Design: A Bibliometric Analysis Study",
+   "annee": "2025",
+   "lieu": "International Conference on Intelligent Systems: Theories and Applications",
+   "type": "conference-paper",
+   "branches": "C2"
+  },
+  {
+   "openalex": "W4415157209",
+   "doi": "10.1145/3750069.3750138",
+   "titre": "The State of Web Accessibility for Italian Local Health Authorities",
+   "annee": "2025",
+   "lieu": "Biannual Conference of the Italian SIGCHI Chapter (CHItaly)",
+   "type": "conference-paper",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W4416744759",
+   "doi": "10.5753/webmedia.2025.16064",
+   "titre": "Um Estudo Sobre o Uso de Prompts LLM para a Avaliação da Acessibilidade Web dos Portais das Prefeituras da Região dos Sertões dos Crateús",
+   "annee": "2025",
+   "lieu": "Brazilian Symposium on Multimedia and the Web",
+   "type": "conference-paper",
+   "branches": "C2+C5"
+  },
+  {
+   "openalex": "W4407422819",
+   "doi": "10.1007/978-3-031-80832-6_14",
+   "titre": "User Experience for Inclusion: Analysis of WCAG 2.2 in Pharmacy App for Visually Impaired Group",
+   "annee": "2025",
+   "lieu": "Communications in computer and information science",
+   "type": "conference-paper",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W7124437401",
+   "doi": "10.1109/icitda68167.2025.11332348",
+   "titre": "Web Accessibility Evaluation in the AI Era: A Systematic Review on Conventional Tools and the Emerging Use of Large Language Models (LLMs)",
+   "annee": "2025",
+   "lieu": "International Conference on Information Technology and Digital Applications (ICITDA)",
+   "type": "review",
+   "branches": "C2"
+  },
+  {
+   "openalex": "W7140013969",
+   "doi": "",
+   "titre": "A Cross-Model Evaluation of Accessibility in AI-Generated Educational Games",
+   "annee": "2026",
+   "lieu": "OSF Preprints (OSF Preprints)",
+   "type": "preprint",
+   "branches": "C2+C5"
+  },
+  {
+   "openalex": "W7167412272",
+   "doi": "10.30574/gjeta.2026.28.1.0166",
+   "titre": "A conversational data analysis system using large language model",
+   "annee": "2026",
+   "lieu": "Global Journal of Engineering and Technology Advances",
+   "type": "article",
+   "branches": "C2"
+  },
+  {
+   "openalex": "W7128772950",
+   "doi": "10.31891/2307-5732-2026-361-28",
+   "titre": "AUTOMATED SEMANTIC ALIGNMENT ASSESSMENT FOR WEB ACCESSIBILITY USING LARGE LANGUAGE MODELS",
+   "annee": "2026",
+   "lieu": "Herald of Khmelnytskyi National University Technical sciences",
+   "type": "article",
+   "branches": "C1+C5"
+  },
+  {
+   "openalex": "W7225172425",
+   "doi": "10.5753/webmedia.2026.30915",
+   "titre": "Abordagem Híbrida de Inspeção: Avaliação da Eficácia de Grandes Modelos de Linguagem no Diagnóstico de Acessibilidade Web",
+   "annee": "2026",
+   "lieu": "Brazilian Symposium on Multimedia and the Web",
+   "type": "conference-paper",
+   "branches": "C2"
+  },
+  {
+   "openalex": "W7162248973",
+   "doi": "10.5281/zenodo.20360787",
+   "titre": "Accessibility Concept Emergence in the Pythia Suite: Thresholds, Binding, and the Declarative-Evaluative Gap",
+   "annee": "2026",
+   "lieu": "Zenodo (CERN European Organization for Nuclear Research)",
+   "type": "preprint",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W7140301786",
+   "doi": "10.22541/au.177282002.24340653/v2",
+   "titre": "Accessibility Concept Emergence in the Pythia Suite: Thresholds, Binding, and the Declarative-Evaluative Gap",
+   "annee": "2026",
+   "lieu": "Authorea",
+   "type": "preprint",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W7163002493",
+   "doi": "10.5281/zenodo.20482306",
+   "titre": "Accessibility and Semantic Quality Regressions in AI-Assisted React Development: An Empirical Study",
+   "annee": "2026",
+   "lieu": "Zenodo (CERN European Organization for Nuclear Research)",
+   "type": "preprint",
+   "branches": "C2"
+  },
+  {
+   "openalex": "W7224355190",
+   "doi": "10.4324/9781003656999-7",
+   "titre": "Accessible Data Visualization Use",
+   "annee": "2026",
+   "lieu": "Routledge eBooks",
+   "type": "book-chapter",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W7153130757",
+   "doi": "10.5753/reic.2026.6969",
+   "titre": "Ambientes de Desenvolvimento Integrado de Programação: Uma análise comparativa baseada nas diretrizes WCAG 2.2, WAI-ARIA 1.3, UAAG 2.2 e ATAG 2.0",
+   "annee": "2026",
+   "lieu": "Revista Eletrônica de Iniciação Científica em Computação",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W7160447490",
+   "doi": "10.18420/aihcd2026_029",
+   "titre": "An LLM-Based Tool for Supporting User Experience Evaluation: A Multi-Perspective Approach Using Usability Heuristics, Accessibility Guidelines, and Personas",
+   "annee": "2026",
+   "lieu": "Gesellschaft für Informatik (GI)",
+   "type": "conference-paper",
+   "branches": "C2+C5"
+  },
+  {
+   "openalex": "W7225850642",
+   "doi": "10.5281/zenodo.24173389",
+   "titre": "Are Local Government Web Maps Ready for ADA Title II? A Large-Scale Keyboard and Screen-Reader Accessibility Audit of U.S. Public GIS Applications, with an Open-Source Map-Aware Testing Tool",
+   "annee": "2026",
+   "lieu": "Zenodo (CERN European Organization for Nuclear Research)",
+   "type": "preprint",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W7165185249",
+   "doi": "10.1007/978-3-032-29372-5_28",
+   "titre": "AugmentAble: Teaming Web Augmentation and LLMs for Instant Accessibility Improvements",
+   "annee": "2026",
+   "lieu": "Lecture notes in computer science",
+   "type": "conference-paper",
+   "branches": "C2"
+  },
+  {
+   "openalex": "W7223293270",
+   "doi": "10.1145/3797867.3829029",
+   "titre": "Beyond LLMs: Small Multimodal Models for Semantic Accessibility Validation of Alternative Texts",
+   "annee": "2026",
+   "lieu": "International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)",
+   "type": "conference-paper",
+   "branches": "C2"
+  },
+  {
+   "openalex": "W7167493649",
+   "doi": "10.1007/978-3-032-29653-5_11",
+   "titre": "Can LLMs Generate Accessible EPUBs?",
+   "annee": "2026",
+   "lieu": "Lecture notes in computer science",
+   "type": "conference-paper",
+   "branches": "C2+C5"
+  },
+  {
+   "openalex": "W7215043948",
+   "doi": "10.1145/3832147",
+   "titre": "ChromaEyes: Detecting Inconsistencies of User Interface Elements between Light and Dark Modes of Web Applications",
+   "annee": "2026",
+   "lieu": "Proceedings of the ACM on software engineering.",
+   "type": "article",
+   "branches": "C2"
+  },
+  {
+   "openalex": "W7236079855",
+   "doi": "10.32627/aims.v9i2.2248",
+   "titre": "Comparative Analysis of District PPID Website Accessibility in West Java Using Public Information Disclosure Scores",
+   "annee": "2026",
+   "lieu": "Jurnal Accounting Information System (AIMS)",
+   "type": "article",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W7214428751",
+   "doi": "10.68050/jams.2026.545",
+   "titre": "Computerization of University Personnel Administration: Design and Implementation of a Web-Based Management System",
+   "annee": "2026",
+   "lieu": "",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W7221513620",
+   "doi": "10.1007/s10209-026-01395-8",
+   "titre": "Context and length effects in portuguese alternative text generation",
+   "annee": "2026",
+   "lieu": "Universal Access in the Information Society",
+   "type": "article",
+   "branches": "C5"
+  },
+  {
+   "openalex": "W7233582763",
+   "doi": "10.5281/zenodo.24242018",
+   "titre": "Deterministic Client-Side Schema.org JSON-LD & WCAG 2.2 AA Validation Specification (2026-11)",
+   "annee": "2026",
+   "lieu": "Zenodo (CERN European Organization for Nuclear Research)",
+   "type": "article",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W7162625545",
+   "doi": "10.17081/invinno.14.1.8814",
+   "titre": "Development of a Low-Cost Internet of Robotic Things (IoRT) System for Web-Based Control of a 3-DoF Robotic Arm",
+   "annee": "2026",
+   "lieu": "Investigación e Innovación en Ingenierías",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W7214282547",
+   "doi": "10.1007/978-3-032-37739-5_57",
+   "titre": "Development of a RAG-Powered Chatbot for Assistive Technologies Benchmarking",
+   "annee": "2026",
+   "lieu": "World Congress on Medical Physics and Biomedical Engineering, September 7 - 12, 2009, Munich, Germany",
+   "type": "conference-paper",
+   "branches": "C5"
+  },
+  {
+   "openalex": "W7223685854",
+   "doi": "10.1093/eurpub/ckag169.1241",
+   "titre": "DigiPhrame AI: Automating Evidence-Based Evaluation of Digital Public Health Interventions",
+   "annee": "2026",
+   "lieu": "European Journal of Public Health",
+   "type": "article",
+   "branches": "C5"
+  },
+  {
+   "openalex": "W7167248436",
+   "doi": "10.1007/978-3-032-20609-1_39",
+   "titre": "Empowering Web Accessibility with LLM Powered Code Improvement Tool",
+   "annee": "2026",
+   "lieu": "Lecture notes in networks and systems",
+   "type": "conference-paper",
+   "branches": "C2"
+  },
+  {
+   "openalex": "W7223289680",
+   "doi": "10.1145/3797867.3841243",
+   "titre": "Evaluating Large Language Models for Web Accessibility Remediation in Real-World Websites",
+   "annee": "2026",
+   "lieu": "International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)",
+   "type": "conference-paper",
+   "branches": "C5"
+  },
+  {
+   "openalex": "W7159868770",
+   "doi": "10.36838/ijhsr87.301",
+   "titre": "Evaluating the Accessibility of ChatGPT for Individuals with Dyslexia",
+   "annee": "2026",
+   "lieu": "International journal of high school research",
+   "type": "article",
+   "branches": "C5"
+  },
+  {
+   "openalex": "W7233975409",
+   "doi": "10.1109/cisit70267.2026.11779449",
+   "titre": "Evaluating the Effectiveness of AI Models in Detecting Digital Accessibility Violations: An Experiment in a Standardized Test Environment",
+   "annee": "2026",
+   "lieu": "",
+   "type": "conference-paper",
+   "branches": "C2+C5"
+  },
+  {
+   "openalex": "W7164023566",
+   "doi": "10.18690/um.fov.4.2026.67",
+   "titre": "Evaluating the Feasibility of LLM-Based Automation of Manual WCAG Compliance Testing",
+   "annee": "2026",
+   "lieu": "Bled eConference",
+   "type": "conference-paper",
+   "branches": "C5"
+  },
+  {
+   "openalex": "W7171941462",
+   "doi": "10.1145/3793302.3793361",
+   "titre": "Evaluating the Use of LLMs for Automated DOM-Level Resolution of Web Performance Issues",
+   "annee": "2026",
+   "lieu": "International Conference on Mining Software Repositories (MSR)",
+   "type": "conference-paper",
+   "branches": "C2"
+  },
+  {
+   "openalex": "W7203824533",
+   "doi": "10.1109/compsac69091.2026.00262",
+   "titre": "Expanding WCAG Success Criteria Testing Coverage with Browser-Native AI",
+   "annee": "2026",
+   "lieu": "IEEE Annual International Computer Software and Applications Conference (COMPSAC)",
+   "type": "conference-paper",
+   "branches": "C5"
+  },
+  {
+   "openalex": "W7224832768",
+   "doi": "10.65180/ijemri.2026.2.4.04",
+   "titre": "Feature Density and Digital Inclusion: An Accessibility Burden Analysis of Indian Academic Library Websites",
+   "annee": "2026",
+   "lieu": "International Journal of Emerging Multidisciplinary Research and Innovation ",
+   "type": "article",
+   "branches": "C2+C3"
+  },
+  {
+   "openalex": "W7133759532",
+   "doi": "10.56042/alis.v73i1.26357",
+   "titre": "Findability, Accessibility and Performance of Open Access Journal Websites in Library and Information Science",
+   "annee": "2026",
+   "lieu": "Annals of Library and Information Studies",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W7201832356",
+   "doi": "10.57197/jdr-2026-0937",
+   "titre": "Generative Artificial Intelligence and Large Language Models in Rehabilitation and Disability Services: A Scoping Review",
+   "annee": "2026",
+   "lieu": "Journal of Disability Research",
+   "type": "article",
+   "branches": "C2"
+  },
+  {
+   "openalex": "W7154149377",
+   "doi": "10.2139/ssrn.6282578",
+   "titre": "HTMX-Powered Progressive Enhancement for Accessibility-First Web Applications: An Empirical Study on Hypermedia Impact on WCAG Compliance and User Experience in Resource-Constrained Environments",
+   "annee": "2026",
+   "lieu": "SSRN Electronic Journal",
+   "type": "preprint",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W7172499857",
+   "doi": "10.31004/riggs.v5i2.10271",
+   "titre": "Indonesian News Website Accessibility Evaluation Based on WCAG 2.2 for Visually Impaired User",
+   "annee": "2026",
+   "lieu": "RIGGS Journal of Artificial Intelligence and Digital Business",
+   "type": "article",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W7164362269",
+   "doi": "10.25258/ijddt.16.51s.134",
+   "titre": "Lifestyle-Based Interventions for Menstrual Pain in Obese Young Women: A Narrative Review of Physiological Mechanisms and Rehabilitation Outcomes",
+   "annee": "2026",
+   "lieu": "International Journal of Drug Delivery Technology",
+   "type": "review",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W7168090328",
+   "doi": "10.5281/zenodo.21326657",
+   "titre": "MCP-Driven Accessibility Tree Standardization for AI-Powered Screen Reader Agents",
+   "annee": "2026",
+   "lieu": "PhilPapers (PhilPapers Foundation)",
+   "type": "article",
+   "branches": "C5"
+  },
+  {
+   "openalex": "W7214903372",
+   "doi": "10.48175/ijarsct-38520",
+   "titre": "Measuring AI-Agent Accessibility of Web Applications: A Construct-Development Framework",
+   "annee": "2026",
+   "lieu": "International Journal of Advanced Research in Science Communication and Technology",
+   "type": "article",
+   "branches": "C5"
+  },
+  {
+   "openalex": "W7169806174",
+   "doi": "10.5281/zenodo.21455853",
+   "titre": "MedAI: An Intelligent Hospital Ecosystem Integrating Large Language Models, Multi-Provider AI Orchestration, and Clinical Decision Support for Modern Healthcare Delivery",
+   "annee": "2026",
+   "lieu": "Zenodo (CERN European Organization for Nuclear Research)",
+   "type": "article",
+   "branches": "C2+C5"
+  },
+  {
+   "openalex": "W7225227453",
+   "doi": "10.58344/jws.v5i9.1714",
+   "titre": "Realizing Inclusive Zakat Services: A Case Study of Accessibility for People with Disabilities at Baznas Bekasi Regency",
+   "annee": "2026",
+   "lieu": "Journal Of World Science",
+   "type": "article",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W7222061143",
+   "doi": "10.5281/zenodo.23385704",
+   "titre": "Semantic Language Models for WCAG — data, code and supplementary analyses",
+   "annee": "2026",
+   "lieu": "Zenodo (CERN European Organization for Nuclear Research)",
+   "type": "article",
+   "branches": "C5"
+  },
+  {
+   "openalex": "W7167485940",
+   "doi": "10.1007/978-3-032-29653-5_16",
+   "titre": "Simplifying Complex Texts via Qwen LLMs to Satisfy Content Accessibility Guidelines",
+   "annee": "2026",
+   "lieu": "Lecture notes in computer science",
+   "type": "conference-paper",
+   "branches": "C5"
+  },
+  {
+   "openalex": "W7155050324",
+   "doi": "10.3389/fspor.2026.1795257",
+   "titre": "Strategic hotel management in sport tourism: balancing economic performance and social responsibility",
+   "annee": "2026",
+   "lieu": "Frontiers in Sports and Active Living",
+   "type": "article",
+   "branches": "C4"
+  },
+  {
+   "openalex": "W7154005836",
+   "doi": "10.14695/kjsos.2026.29.2.45",
+   "titre": "Structural Typology of Accessibility Violations in Global Luxury Fashion Brand Websites",
+   "annee": "2026",
+   "lieu": "감성과학",
+   "type": "article",
+   "branches": "C2+C3"
+  },
+  {
+   "openalex": "W7133623747",
+   "doi": "10.22541/au.177272262.29393798/v1",
+   "titre": "Sustained Deep-Network Binding Is a Correlate of Accessibility Concept Emergence: Evidence from the Pythia and GPT-2 Model Suites",
+   "annee": "2026",
+   "lieu": "Authorea",
+   "type": "preprint",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W7134113327",
+   "doi": "10.22541/au.177282002.24340653/v1",
+   "titre": "Sustained Deep-Network Binding Is a Correlate of Accessibility Concept Emergence: Evidence from the Pythia and GPT-2 Model Suites",
+   "annee": "2026",
+   "lieu": "Authorea",
+   "type": "preprint",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W7160959475",
+   "doi": "10.47001/irjiet/2026.105007",
+   "titre": "TextMind: Design and Implementation of a Text-Based AI Assistant with Multi-Tier NLP Architecture and Contextual Dialogue Management",
+   "annee": "2026",
+   "lieu": "International Research Journal of Innovations in Engineering and Technology",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W7223462690",
+   "doi": "10.32983/2222-4459-2026-8-75-87",
+   "titre": "The Mechanisms of Government Regulation of Digital Accessibility in Public Procurement of Software",
+   "annee": "2026",
+   "lieu": "Business Inform",
+   "type": "article",
+   "branches": "C3"
+  },
+  {
+   "openalex": "W7204801388",
+   "doi": "10.26262/heal.auth.ir.375895",
+   "titre": "UWAT: A tool for semi-automated evaluation and remediation of web accessibility violations according to WCAG 2.2",
+   "annee": "2026",
+   "lieu": "Aristotle University of Thessaloniki",
+   "type": "article",
+   "branches": "C2+C5"
+  },
+  {
+   "openalex": "W7204571531",
+   "doi": "10.22492/issn.2758-0962.2026.48",
+   "titre": "UXMind: An Intelligent Agent for AI-Assisted Interface Evaluation in UX Education",
+   "annee": "2026",
+   "lieu": "The Paris Conference on Education, official conference proceedings",
+   "type": "conference-paper",
+   "branches": "C5"
+  },
+  {
+   "openalex": "W7225777335",
+   "doi": "10.20944/preprints202611.1280.v1",
+   "titre": "Vision-Language Models as Autonomous Cognitive-Accessibility Auditors",
+   "annee": "2026",
+   "lieu": "Preprints.org",
+   "type": "preprint",
+   "branches": "C2"
+  },
+  {
+   "openalex": "W7215448831",
+   "doi": "",
+   "titre": "Web Accessibility and Cross-Platform Compatibility of Indian Space Research Institution Websites: A Comprehensive Evaluation",
+   "annee": "2026",
+   "lieu": "Qualitative and Quantitative Methods in Libraries",
+   "type": "article",
+   "branches": "C2+C3"
+  },
+  {
+   "openalex": "W7223698234",
+   "doi": "10.1080/10572317.2026.2750325",
+   "titre": "Web Accessibility and Information Service Delivery in Academic Libraries: A WCAG 2.1 Audit of Kenyan University Websites",
+   "annee": "2026",
+   "lieu": "The International Information & Library Review",
+   "type": "article",
+   "branches": "C2+C3"
+  },
+  {
+   "openalex": "W7124763170",
+   "doi": "10.1007/978-3-032-12885-0_33",
+   "titre": "Web Accessibility of African Ministries of Health Before and After COVID-19: A Comparative Approach",
+   "annee": "2026",
+   "lieu": "Lecture notes in networks and systems",
+   "type": "conference-paper",
+   "branches": "C2+C3"
+  }
+ ]
+}

@@ -1,0 +1,345 @@
+id	decision	critere	justification
+S0001	E	E6	Évaluation générale des interfaces
+S0002	E	E6	Loi de Fitts et conception d’interfaces
+S0003	E	E6	Adaptation générale des formulaires
+S0004	E	E6	Visualisation de hiérarchies
+S0005	E	E10	Titre en portugais
+S0006	E	E5	Amélioration des interfaces pour la basse vision
+S0007	E	E6	Navigation visuelle générale
+S0008	E	E5	Aide adaptative à la navigation
+S0009	E	E5	Pointeurs d’assistance pour la basse vision
+S0010	G		Méthode d’évaluation à préciser
+S0011	E	E8	Synthèse sur la recherche de chaînes
+S0012	E	E1	Lecture de documents électroniques
+S0013	E	E8	État de l’art de l’évaluation d’utilisabilité
+S0014	E	E12	Présentation des recommandations WCAG
+S0015	E	E6	Conception d’interfaces réactives à l’attention
+S0016	E	E1	Grossissement du bureau Windows
+S0017	E	E6	Ciblage dans des vues fisheye
+S0018	G		Outil de visualisation pour l’évaluation possible
+S0019	E	E5	Aide à la lecture des hypertextes
+S0020	G		Vérification automatique du web
+S0021	G		Portée de l’approche à préciser
+S0022	G		Accessibilité des interactions JavaScript
+S0023	E	E7	Volume d’actes entier
+S0024	G		Modèle de navigation clavier web
+S0025	E	E5	Outil de grossissement d’écran
+S0026	E	E3	Évaluation d’utilisabilité par des experts
+S0027	E	E5	Génération de dialogues pour accès non visuel
+S0028	G		Évaluation de la navigation clavier
+S0029	E	E6	Extraction de données web
+S0030	E	E5	Génération d’interfaces adaptées aux capacités
+S0031	E	E6	Débogage général
+S0032	E	E6	Migration d’architecture vers AJAX
+S0033	E	E8	Revue de l’interaction multimodale
+S0034	E	E6	Efficacité des systèmes AJAX
+S0035	G		Relation accessibilité et utilisabilité à préciser
+S0036	G		Évaluation de métriques d’accessibilité
+S0037	E	E6	Exploration AJAX sans objectif d’accessibilité annoncé
+S0038	E	E5	Amélioration collaborative de l’accessibilité
+S0039	E	E8	Revue des technologies de développement web
+S0040	G		Analyse de problèmes du web interactif
+S0041	E	E12	Responsabilité sociale et contentieux
+S0042	E	E4	Audit comparatif de sites en Grèce
+S0043	E	E6	Performance de sélection dans des menus
+S0044	G		Outil d’évaluation semi-automatique
+S0045	E	E6	Test général d’interfaces AJAX
+S0046	E	E5	Conception de grossisseurs d’écran
+S0047	E	E12	Présentation des recommandations WCAG
+S0048	E	E8	Revue de recherches sur la navigation
+S0049	G		Outil de vérification d’accessibilité
+S0050	E	E6	Mises à jour d’applications web et cloud
+S0051	G		Caractérisation de l’accessibilité à préciser
+S0052	E	E6	Test général d’applications JavaScript
+S0053	G		Métriques automatiques à préciser
+S0054	G		Outil d’évaluation WCAG
+S0055	E	E1	Applications pour télévision
+S0056	E	E6	Test général par invariants
+S0057	G		Environnements d’évaluation web
+S0058	E	E6	Sélection dans des boîtes de dialogue
+S0059	E	E6	Conception de questionnaires web
+S0060	G		Évaluation des métriques à préciser
+S0061	G		Évaluation à différentes phases d’exécution possible
+S0062	E	E7	Volume d’actes entier
+S0063	E	E6	Exploration AJAX sans objectif d’accessibilité annoncé
+S0064	G		Évaluation à différentes phases d’exécution possible
+S0065	G		Évaluation d’applications web riches
+S0066	E	E3	Évaluation par des experts
+S0067	E	E3	Problèmes rencontrés par des utilisateurs aveugles
+S0068	E	E4	Audit de cent pages d’accueil
+S0069	G		Outil d’évaluation des applications riches
+S0070	G		Tests d’acceptation d’accessibilité
+S0071	G		Identification de composants pour l’accessibilité
+S0072	E	E6	Développement web multiappareil
+S0073	E	E6	Test système général du web dynamique
+S0074	G		Comparaison d’outils de test automatique
+S0075	E	E6	Génération générale de modèles de test
+S0076	E	E12	Relation entre référencement et accessibilité
+S0077	E	E7	Volume d’actes entier
+S0078	G		Méthode d’évaluation des interfaces à préciser
+S0079	E	E6	Détection d’incompatibilités entre navigateurs
+S0080	E	E12	Droit et contentieux de l’accessibilité
+S0081	G		Analyse de l’accessibilité personnalisée à préciser
+S0082	G		Comparaison des méthodes d’évaluation possible
+S0083	E	E1	Applications pour télévision
+S0084	E	E6	Segmentation de pages web
+S0085	E	E6	Conception de navigation dans les formulaires
+S0086	E	E6	Génération générale de tests JavaScript
+S0087	E	E6	Défauts de présentation HTML
+S0088	E	E3	Évaluation heuristique des systèmes web
+S0089	G		Conformité ARIA de la navigation clavier
+S0090	E	E5	Amélioration visuelle pour l’utilisateur
+S0091	E	E6	Inférence statistique en neuro-imagerie
+S0092	G		Tests fondés sur des personas
+S0093	E	E6	Maintenance de tests fonctionnels web
+S0094	E	E6	Analyse générale des événements JavaScript
+S0095	E	E6	Détection d’incompatibilités entre navigateurs
+S0096	G		Tests d’acceptation des exigences ARIA
+S0097	G		Modèle GOMS pour l’accessibilité web
+S0098	E	E6	Défauts de mise en page responsive
+S0099	G		Tests d’acceptation personnalisés possibles
+S0100	E	E6	Défauts de présentation HTML
+S0101	E	E1	Applications Android
+S0102	E	E6	Extraction de structure HTML
+S0103	G		Mesure de navigation du focus
+S0104	G		Navigation clavier et implémentations ARIA
+S0105	E	E6	Épidémiologie du handicap
+S0106	E	E6	Synthèse de localisateurs d’éléments web
+S0107	E	E6	Débogage de présentation HTML
+S0108	E	E6	Exploration et test web génériques
+S0109	G		Applications web riches sur lecteur mobile
+S0110	G		Méthode d’évaluation WCAG à préciser
+S0111	E	E6	Archivage de représentations web
+S0112	G		Identification dynamique de composants à préciser
+S0113	E	E6	Génération générale d’objets de page
+S0114	E	E6	Défauts de présentation liés à l’internationalisation
+S0115	E	E6	Incohérences visuelles générales
+S0116	G		Effet des technologies sur l’accessibilité
+S0117	G		Méthode d’évaluation de l’accessibilité à préciser
+S0118	E	E6	Débogage de présentation web
+S0119	G		Nature des problèmes et de l’approche à préciser
+S0120	E	E6	Développement général d’interfaces adaptatives
+S0121	E	E6	Défauts de mise en page responsive
+S0122	E	E6	Réparation d’incompatibilités entre navigateurs
+S0123	E	E1	Segmentation de documents de presse
+S0124	E	E1	Applications mobiles
+S0125	E	E6	Vérification de mise en page responsive
+S0126	E	E1	Applications Android
+S0127	E	E6	Génération générale de tests web
+S0128	E	E6	Segmentation visuelle de pages web
+S0129	E	E6	Réparation d’incompatibilités entre navigateurs
+S0130	E	E6	Exploration web générique
+S0131	E	E6	Synthèse générale de tests d’interface
+S0132	E	E6	Réparation de présentation liée à l’internationalisation
+S0133	E	E6	Défauts de visibilité dans les mises en page
+S0134	E	E6	Exploration dynamique web générique
+S0135	G		Identification de composants et lieu spécialisé
+S0136	E	E1	Applications Android
+S0137	G		Mesure automatique de gravité des défauts
+S0138	E	E6	Exploration web générique
+S0139	E	E6	Outil de développement pour l’utilisabilité générale
+S0140	E	E6	Détection de courses AJAX
+S0141	G		Analyse sémantique pour l’évaluation web
+S0142	E	E5	Grossissement pour la navigation de l’utilisateur
+S0143	E	E1	Applications mobiles
+S0144	E	E6	Transfert général de tests web
+S0145	G		Vérification de mises en page accessibles
+S0146	E	E6	Réparation de tests web
+S0147	E	E8	Revue de reconnaissance des émotions
+S0148	E	E6	Défauts de mise en page responsive
+S0149	E	E1	Applications Android
+S0150	G		Évaluation automatique des applications riches
+S0151	E	E6	Génération générale de tests web
+S0152	E	E6	Réparation de présentation liée à l’internationalisation
+S0153	E	E6	Conception d’interactions avec l’IA
+S0154	E	E6	Vérification générale des mises en page
+S0155	E	E1	Applications mobiles
+S0156	E	E1	Applications mobiles
+S0157	E	E1	Applications iOS et Android
+S0158	E	E1	Applications mobiles
+S0159	E	E12	Droit de la protection des consommateurs
+S0160	G		Outils d’évaluation web à préciser
+S0161	G		Détection de problèmes de navigation à préciser
+S0162	E	E6	Classement de sites web
+S0163	E	E1	Applications Android
+S0164	E	E1	Applications Android
+S0165	E	E6	Régressions de mise en page responsive
+S0166	E	E10	Titre en portugais
+S0167	E	E6	Génération générale de tests web
+S0168	E	E8	Revue systématique de l’accessibilité web
+S0169	G		Validation automatique d’accessibilité web
+S0170	E	E6	Récupération de sémantique de conception d’interfaces
+S0171	E	E6	Doublons dans l’inférence de modèles web
+S0172	E	E6	Défauts généraux d’affichage d’interfaces
+S0173	E	E8	Revue systématique de l’évaluation
+S0174	E	E6	Interaction dans la diffusion artistique
+S0175	E	E8	Synthèse épidémiologique de la déficience visuelle
+S0176	E	E1	Composants d’interfaces mobiles
+S0177	E	E12	Perspectives et difficultés des professionnels
+S0178	E	E6	Exploration et modélisation web génériques
+S0179	E	E8	Cartographie systématique des problèmes d’accessibilité
+S0180	E	E8	Revue systématique des métriques
+S0181	G		Support des frameworks à préciser
+S0182	E	E1	Applications Android
+S0183	E	E1	Applications mobiles
+S0184	E	E1	Applications mobiles
+S0185	E	E6	Défauts de présentation responsive
+S0186	E	E6	Analyse de sécurité web
+S0187	E	E1	Applications Android
+S0188	E	E6	Explications de l’IA et performance collective
+S0189	E	E1	Tests d’applications Android
+S0190	E	E12	Gestion de l’accessibilité dans les universités
+S0191	E	E6	Reconstruction de modèles d’interface
+S0192	E	E1	Applications mobiles
+S0193	G		Test sémantique d’accessibilité web
+S0194	E	E6	Confiance dans les décisions assistées par IA
+S0195	E	E1	Plateformes mobiles
+S0196	E	E12	Aide à la compréhension des règles WCAG
+S0197	E	E6	Étude générale de la navigation web
+S0198	E	E6	Prévision financière
+S0199	E	E1	Applications Android
+S0200	E	E12	Pratiques professionnelles de l’accessibilité
+S0201	E	E1	Applications Android
+S0202	E	E6	Test général par parcours préenregistrés
+S0203	E	E6	Architecture de données cloud
+S0204	E	E6	Collaboration industrielle en chimie
+S0205	E	E10	Titre en espagnol
+S0206	E	E6	Interopérabilité des données de santé
+S0207	E	E5	Production de légendes pour les images
+S0208	E	E6	Transfert général de tests entre plateformes
+S0209	E	E1	Applications mobiles
+S0210	E	E12	Compréhension des règles d’accessibilité
+S0211	G		Étude des métriques à préciser
+S0212	E	E6	Localisation de défauts généraux d’affichage
+S0213	E	E6	Cybersécurité des API
+S0214	E	E6	Stratégie générale d’exploration web
+S0215	E	E6	Raisonnement et action des modèles de langue
+S0216	E	E6	Sécurité de l’apprentissage fédéré
+S0217	E	E1	Applications mobiles
+S0218	E	E1	Applications mobiles
+S0219	E	E1	Interfaces Android
+S0220	E	E12	Pratiques professionnelles sur Twitter
+S0221	G		Comparaison de navigation dans les formulaires
+S0222	E	E1	Applications Android
+S0223	E	E1	Applications de bureau
+S0224	E	E4	Analyse de sites selon les technologies adoptées
+S0225	E	E6	Efficacité générale de l’IA et des données
+S0226	G		Comparaison de neuf outils de test
+S0227	E	E8	Revue systématique de l’évaluation web
+S0228	G		Prédiction de l’efficacité des parcours à préciser
+S0229	E	E1	Tests d’applications mobiles
+S0230	E	E1	Applications Android
+S0231	E	E6	Ingénierie de données de santé
+S0232	E	E6	Modèles de langue pour le code
+S0233	E	E3	Évaluation par des utilisateurs déficients visuels
+S0234	E	E6	Test général d’interfaces web
+S0235	E	E8	Revue de modèles juridiques
+S0236	E	E6	Architecture de microservices pour l’IA
+S0237	G		Réparation web ; détection à préciser
+S0238	G		Validation automatique d’accessibilité web
+S0239	E	E6	Agent web généraliste
+S0240	E	E1	Applications Android
+S0241	G		Combinaison de tests d’accessibilité web
+S0242	E	E1	Interfaces pour télévision connectée
+S0243	G		Automatisation des outils d’évaluation web
+S0244	E	E6	Exploration pour couverture du code
+S0245	G		Correction WCAG ; détection à préciser
+S0246	E	E6	Gestion de vulnérabilités cloud
+S0247	E	E5	Amélioration de l’accès au contenu en temps réel
+S0248	G		Rejeu de tests d’accessibilité
+S0249	G		Accessibilité du développement assisté par IA
+S0250	G		Cadre d’évaluation automatique web
+S0251	E	E6	IA appliquée aux transports
+S0252	E	E1	Applications mobiles
+S0253	E	E6	Formulation responsable des requêtes aux modèles
+S0254	G		Évaluation du code généré à préciser
+S0255	E	E1	Applications mobiles
+S0256	G		Évaluation de conformité du code web généré
+S0257	G		Évaluation de navigation clavier web
+S0258	E	E5	Évaluation de légendes d’images scientifiques
+S0259	E	E4	Audit comparatif de sites universitaires
+S0260	E	E12	Formation et besoins des professionnels
+S0261	E	E7	Fiche descriptive d’un modèle
+S0262	E	E12	Personas et expériences des lecteurs d’écran
+S0263	E	E6	Migration générale de tests d’interface
+S0264	G		Cadre de mutation pour tests d’accessibilité
+S0265	E	E1	Interfaces d’applications mobiles
+S0266	E	E7	Rapport technique déclaré
+S0267	E	E12	Usages du web publicitaire par des déficients visuels
+S0268	E	E7	Rapport technique déclaré
+S0269	E	E8	Synthèse des techniques de détection et réparation
+S0270	E	E8	Revue du test logiciel avec modèles de langue
+S0271	G		Automatisation de critères d’accessibilité
+S0272	E	E1	Applications mobiles
+S0273	E	E6	Enjeux généraux du test web
+S0274	E	E6	Tendances de conception de navigation web
+S0275	E	E6	Gestion de vulnérabilités cloud
+S0276	G		Détection et correction de défauts web
+S0277	E	E1	Environnements physiques bâtis
+S0278	E	E4	Analyse d’expositions muséales en ligne
+S0279	G		Évaluation d’audit et validation par modèles
+S0280	G		Rôle de l’IA dans l’accessibilité à préciser
+S0281	G		Évaluation des limites des tests automatiques
+S0282	E	E5	Commandes vocales pour aider la navigation
+S0283	E	E1	Évaluation de documents PDF
+S0284	E	E6	Évaluation générale d’agents de navigation
+S0285	G		Évaluation de sites générés à préciser
+S0286	E	E6	Requêtes responsables aux modèles de langue
+S0287	E	E8	Revue systématique des obstacles sur réseaux sociaux
+S0288	E	E6	Architecture de données cloud
+S0289	E	E6	Tarification des péages
+S0290	E	E6	Apprentissage du raisonnement des modèles
+S0291	G		Détection automatique de défauts web
+S0292	E	E12	Connaissances et pratiques de l’industrie
+S0293	G		Validation automatique web par modèle de langue
+S0294	G		Outil pour images ; fonction de test à préciser
+S0295	E	E5	Grossissement pour utilisateurs malvoyants
+S0296	E	E6	Adoption et maintenance de tests web généraux
+S0297	E	E6	Défauts de rendu des navigateurs
+S0298	E	E1	Applications mobiles
+S0299	E	E7	Rapport technique déclaré
+S0300	E	E6	Architecture de sécurité des données
+S0301	E	E1	Applications mobiles
+S0302	E	E12	Enseignement de l’accessibilité
+S0303	G		Audit et validation web par modèles
+S0304	E	E5	Filtrage pour aider la navigation de l’utilisateur
+S0305	E	E6	Choix d’outils par les agents
+S0306	G		Audit web par modèles multimodaux
+S0307	E	E8	Revue systématique de conception accessible
+S0308	G		Focusabilité du web mobile
+S0309	E	E6	Utilisabilité générale des claviers de saisie
+S0310	G		Modèle multimodal pour défauts web
+S0311	G		Évaluation des barrières du code généré à préciser
+S0312	E	E6	Analyse de requêtes Google
+S0313	E	E6	Développement responsive et PWA
+S0314	E	E8	Revue des grands modèles de langue
+S0315	G		Réparation web ; détection à préciser
+S0316	G		Mesure du déficit d’accessibilité des agents
+S0317	G		Évaluation du code accessible généré à préciser
+S0318	G		Test automatique de conformité web
+S0319	E	E3	Évaluation autoethnographique par l’utilisateur
+S0320	G		Accessibilité réelle des frameworks à préciser
+S0321	E	E6	Applications web accélérées par GPU
+S0322	E	E6	Modèle de langue généraliste
+S0323	E	E6	Évaluation de la perception des modèles
+S0324	E	E4	Audit de sites de transporteurs
+S0325	E	E6	Débogage logiciel général
+S0326	E	E6	Analyse générale des sorties d’outils de test
+S0327	E	E1	Tâches mobiles
+S0328	E	E5	Assistance à la programmation pour développeurs handicapés
+S0329	E	E8	Revue de l’accessibilité des enquêtes de transport
+S0330	G		Détection et réparation d’accessibilité web
+S0331	E	E6	Perception des couleurs par les modèles
+S0332	E	E6	Modélisation générale d’interactions pour agents web
+S0333	E	E5	Agents d’assistance à la navigation
+S0334	E	E5	Aide non visuelle à comprendre des structures
+S0335	E	E6	Réparation générale de programmes
+S0336	E	E1	Lecture de documents à mise en page
+S0337	E	E6	Apprentissage général d’agents web
+S0338	E	E1	Applications mobiles
+S0339	E	E10	Titre en espagnol
+S0340	G		Audit web par modèles multimodaux
+S0341	E	E1	Interfaces Android
+S0342	E	E6	Évaluation d’utilisabilité générale par agents
+S0343	E	E1	Applications mobiles
+S0344	E	E6	Test fonctionnel web par spécifications

@@ -1,0 +1,6 @@
+id	decision	critere	justification
+S0514	E	E3	Le titre présente une validation des WCAG par des tests d’utilisabilité menés avec des personnes handicapées.
+S0515	G		Le titre annonce une évaluation de l’accessibilité d’applications web dont le résumé devra préciser la méthode.
+S0516	G		Le titre annonce une évaluation en partie automatisée dont le résumé devra préciser la cible et les interactions.
+S0517	G		Le titre annonce une évaluation automatisée d’applications mobiles dont le résumé devra préciser si elles comprennent une composante web.
+S0518	E	E12	Le titre annonce une étude du point de vue des praticiens sur les difficultés et les possibilités de l’évaluation et du suivi de l’accessibilité numérique.

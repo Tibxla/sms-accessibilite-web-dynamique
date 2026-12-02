@@ -1,0 +1,719 @@
+id	decision	critere	justification
+E0001	G		
+E0002	G		
+E0003	G		titre trop général
+E0004	G		étude d'usagers, non décidable sur le titre
+E0005	E	E6	gestion de données d'un dispositif de fusion
+E0006	E	E5	adaptation du web pour aveugles
+E0007	E	E5	ressource de conception accessible
+E0008	E	E6	chirurgie esthétique
+E0009	E	E5	accès multimodal à internet
+E0010	E	E6	santé
+E0011	E	E6	manuel HTML
+E0012	E	E6	actualités audiologie
+E0013	E	E5	technologie d'assistance musicale
+E0014	E	E4	audit de sites universitaires
+E0015	E	E5	interfaces auditives et tactiles
+E0016	E	E5	synthèse vocale pour naviguer
+E0017	G		ouvrage sur les outils, doute
+E0018	E	E6	démonstration de cartes statistiques
+E0019	E	E5	accessibilité de données géographiques
+E0020	E	E6	biographie
+E0021	E	E4	évaluation d'une plateforme de cours
+E0022	E	E7	volume d'actes
+E0023	G		doute
+E0024	E	E7	volume d'actes
+E0025	G		modèle de qualité, doute
+E0026	G		
+E0027	E	E1	documentation technique
+E0028	G		
+E0029	G		
+E0030	E	E5	outil pour demandeurs d'emploi
+E0031	E	E5	conception d'un portail accessible
+E0032	E	E5	conception centrée utilisateur
+E0033	E	E7	volume d'actes
+E0034	G		
+E0035	E	E5	MathPlayer
+E0036	E	E5	environnement d'apprentissage
+E0037	E	E5	conception accessible dans un CMS
+E0038	E	E7	résumé étendu CHI
+E0039	G		doute
+E0040	E	E5	interpréteur VXML
+E0041	E	E5	cadre pour applications accessibles
+E0042	E	E5	aide aux daltoniens
+E0043	E	E5	cadre haptique
+E0044	E	E7	volume d'actes
+E0045	G		
+E0046	G		mesure par modèle GOMS
+E0047	E	E4	évaluation de sites gouvernementaux
+E0048	G		doute
+E0049	E	E5	exigences de conception
+E0050	E	E6	commerce en ligne
+E0051	E	E6	panel sur l'aide
+E0052	G		
+E0053	E	E8	revue d'outils
+E0054	E	E5	interface d'assistance
+E0055	E	E5	navigateur adapté
+E0056	E	E5	lecteur d'écran et régions dynamiques
+E0057	E	E5	plateforme accessible
+E0058	G		doute
+E0059	E	E6	pédiatrie
+E0060	G		
+E0061	E	E5	contenu multimédia accessible
+E0062	E	E5	MathPlayer
+E0063	E	E6	suivi du regard
+E0064	G		doute
+E0065	G		étude d'usagers
+E0066	E	E5	infrastructure de métadonnées
+E0067	G		
+E0068	G		étude d'usagers
+E0069	G		
+E0070	E	E7	volume d'actes
+E0071	E	E6	audiologie
+E0072	E	E7	volume d'actes
+E0073	E	E4	évaluation de sites
+E0074	G		
+E0075	E	E5	navigateur adapté
+E0076	E	E7	commentaire
+E0077	E	E5	visualisation accessible
+E0078	E	E7	volume d'actes
+E0079	E	E5	mises à jour accessibles
+E0080	E	E6	architecture client
+E0081	G		doute
+E0082	G		étude d'usagers
+E0083	G		
+E0084	G		
+E0085	E	E5	amélioration collaborative
+E0086	E	E5	système de recherche accessible
+E0087	E	E6	réalité mixte
+E0088	E	E5	modération par les usagers
+E0089	G		titre seul
+E0090	E	E5	description de diagrammes
+E0091	E	E5	laboratoire à distance
+E0092	E	E6	éducation
+E0093	E	E5	navigation par téléphone
+E0094	E	E5	interface de monde virtuel
+E0095	G		
+E0096	E	E5	conception d'un système accessible
+E0097	G		
+E0098	G		
+E0099	E	E5	production d'animations
+E0100	E	E5	inventaire de technologies d'assistance
+E0101	E	E6	infrastructures publiques
+E0102	E	E5	système accessible
+E0103	E	E5	conception pour accès auditif
+E0104	E	E5	ouvrage de conception
+E0105	E	E5	conception centrée utilisateur
+E0106	E	E5	amélioration collaborative
+E0107	E	E4	sites gouvernementaux
+E0108	E	E5	aide à la lecture
+E0109	E	E5	graphiques accessibles
+E0110	E	E6	bibliothèques
+E0111	E	E6	éducation
+E0112	G		sens d'accessibilité ambigu
+E0113	E	E6	norme de vocabulaire
+E0114	G		
+E0115	G		étude d'usagers
+E0116	E	E5	application pour aphasie
+E0117	E	E6	éducation
+E0118	G		doute
+E0119	G		doute
+E0120	E	E5	synthèse vocale
+E0121	E	E5	présentation adaptée
+E0122	G		doute
+E0123	G		
+E0124	E	E5	réparation automatique
+E0125	E	E7	volume d'actes
+E0126	E	E7	résumé étendu CHI
+E0127	E	E6	éducation
+E0128	E	E5	correspondances haptiques
+E0129	G		évaluation d'un site, doute
+E0130	E	E6	recherche sémantique
+E0131	E	E5	outil d'exploration tactile
+E0132	G		
+E0133	E	E6	transport
+E0134	E	E6	pédiatrie
+E0135	E	E5	choix de logiciels
+E0136	G		
+E0137	G		
+E0138	E	E7	volume d'actes
+E0139	E	E8	revue d'exigences
+E0140	E	E4	sites gouvernementaux
+E0141	G		
+E0142	E	E5	lecture rapide
+E0143	E	E5	agent d'assistance
+E0144	E	E5	raccourcis pour lecteur d'écran
+E0145	E	E5	logiciel d'assistance
+E0146	G		
+E0147	E	E5	itinéraires pour aveugles
+E0148	E	E5	aide aux daltoniens
+E0149	E	E6	données ouvertes
+E0150	E	E4	évaluation de sites
+E0151	G		
+E0152	E	E5	écran vibrant
+E0153	E	E6	suivi des utilisateurs
+E0154	E	E5	lecture rapide
+E0155	E	E6	dispositifs médicaux
+E0156	G		
+E0157	G		titre trop général
+E0158	E	E5	profils d'usagers
+E0159	E	E5	visites guidées
+E0160	E	E5	architecture d'information
+E0161	G		doute
+E0162	E	E5	injection d'ARIA
+E0163	G		
+E0164	G		simulation de déficiences
+E0165	G		
+E0166	G		
+E0167	E	E6	communication technique
+E0168	E	E5	barre d'outils
+E0169	E	E6	actualités
+E0170	E	E8	synthèse de pratiques
+E0171	E	E5	assistant d'automatisation
+E0172	E	E6	marchés publics
+E0173	E	E5	assistant de conception
+E0174	G		
+E0175	G		
+E0176	E	E5	sources audio simultanées
+E0177	E	E4	tests d'un portail
+E0178	E	E5	visites guidées
+E0179	E	E8	revue de données
+E0180	E	E5	navigation haptique
+E0181	E	E6	jeu vidéo
+E0182	E	E5	production conforme
+E0183	E	E5	exploration de graphiques
+E0184	G		étude d'usagers
+E0185	E	E5	souris oculaire
+E0186	E	E7	résumé étendu CHI
+E0187	E	E5	automatisation d'assistance
+E0188	E	E6	santé
+E0189	E	E5	laboratoires à distance
+E0190	E	E4	sites universitaires
+E0191	E	E5	navigation vocale
+E0192	E	E5	moteur de recherche audio
+E0193	G		
+E0194	E	E5	infrastructure participative
+E0195	E	E6	normes et engagement
+E0196	E	E5	diagrammes chimiques
+E0197	G		
+E0198	G		doute
+E0199	E	E5	interface haptique
+E0200	G		exploration d'applications riches
+E0201	E	E5	gants haptiques
+E0202	E	E5	gants haptiques
+E0203	E	E5	conception d'agents multimédias
+E0204	E	E5	widgets accessibles
+E0205	E	E6	éducation
+E0206	G		étude d'usagers
+E0207	G		
+E0208	E	E5	appareil braille
+E0209	E	E6	fauteuil connecté
+E0210	E	E5	accès aux données
+E0211	E	E8	comparaison de lignes directrices
+E0212	E	E5	interfaces adaptatives
+E0213	E	E4	sites de santé
+E0214	E	E5	recherche web pour aveugles
+E0215	E	E6	formation santé
+E0216	E	E5	extension d'adaptation
+E0217	E	E5	stratégies de conception
+E0218	E	E4	évaluation de sites
+E0219	E	E5	cartes accessibles
+E0220	E	E1	appareils mobiles
+E0221	E	E5	mode audio
+E0222	E	E1	documents PDF
+E0223	G		
+E0224	G		
+E0225	E	E5	parole simultanée
+E0226	G		
+E0227	E	E5	adaptations
+E0228	G		doute
+E0229	E	E5	conception d'assistance
+E0230	E	E5	adaptation d'interface
+E0231	E	E6	données de terrain
+E0232	E	E7	volume d'actes
+E0233	G		doute
+E0234	E	E4	sites universitaires
+E0235	E	E6	politiques publiques
+E0236	G		effort mesuré par modèles de tâches
+E0237	E	E5	éléments sonores
+E0238	E	E5	souris de substitution
+E0239	E	E6	éducation
+E0240	G		
+E0241	G		doute
+E0242	E	E6	sous-titrage
+E0243	E	E5	assistance à la lecture
+E0244	E	E4	sites touristiques
+E0245	G		
+E0246	E	E8	revue d'outils mobiles
+E0247	E	E4	services publics
+E0248	G		
+E0249	E	E7	volume d'actes
+E0250	G		
+E0251	E	E5	résumés de navigation
+E0252	E	E5	textes alternatifs
+E0253	E	E5	description de graphiques
+E0254	G		
+E0255	E	E6	cours en ligne
+E0256	G		doute
+E0257	G		
+E0258	G		cadre d'évaluation, doute
+E0259	E	E5	éditeurs mathématiques
+E0260	E	E1	localisation intérieure
+E0261	E	E5	conception de simulations
+E0262	E	E6	fabrication
+E0263	E	E6	logiciel de biologie
+E0264	E	E1	applications mobiles
+E0265	E	E5	techniques d'interaction
+E0266	E	E5	architecture accessible
+E0267	E	E7	poster
+E0268	E	E1	applications mobiles
+E0269	E	E6	processus administratifs
+E0270	G		
+E0271	E	E5	interface de synthèse vocale
+E0272	G		doute
+E0273	E	E6	histoire
+E0274	G		
+E0275	E	E5	graphes sonores
+E0276	G		
+E0277	E	E6	santé publique
+E0278	E	E6	médecine
+E0279	G		
+E0280	E	E4	sites gouvernementaux
+E0281	E	E5	curseurs virtuels
+E0282	E	E1	objets portés
+E0283	G		doute
+E0284	G		
+E0285	E	E5	assistance à distance
+E0286	E	E5	adaptation
+E0287	E	E6	bibliothèques
+E0288	E	E6	mesure physiologique
+E0289	E	E5	assistants vocaux
+E0290	G		
+E0291	E	E6	éducation
+E0292	G		doute
+E0293	E	E10	espagnol
+E0294	G		
+E0295	E	E5	cartes accessibles
+E0296	E	E7	résumé étendu CHI
+E0297	E	E5	musée virtuel
+E0298	E	E4	sites marchands
+E0299	E	E5	assistance
+E0300	E	E1	formulaires PDF
+E0301	E	E6	tourisme
+E0302	E	E7	résumé étendu CHI
+E0303	E	E6	architecture
+E0304	E	E1	feux de circulation
+E0305	G		
+E0306	E	E4	services publics
+E0307	G		
+E0308	G		
+E0309	G		
+E0310	G		
+E0311	G		doute
+E0312	E	E5	injection d'ARIA
+E0313	E	E6	biologie
+E0314	E	E5	planificateur de trajets
+E0315	E	E5	annotation de pages
+E0316	E	E1	applications téléphoniques
+E0317	E	E5	extension Twitter
+E0318	E	E5	environnement de développement
+E0319	E	E4	sites de musées
+E0320	E	E5	éditeur LaTeX
+E0321	E	E8	revue de pratiques
+E0322	G		doute
+E0323	E	E4	conférences en ligne
+E0324	G		
+E0325	G		
+E0326	E	E6	cybersécurité
+E0327	G		
+E0328	G		
+E0329	E	E5	clavier virtuel
+E0330	E	E6	jeu de données
+E0331	E	E6	patrimoine
+E0332	E	E4	sites COVID-19
+E0333	E	E5	éducation mathématique
+E0334	E	E5	apprentissage en ligne
+E0335	G		
+E0336	E	E4	services publics
+E0337	E	E6	musique
+E0338	G		doute
+E0339	E	E5	lecteur d'écran
+E0340	E	E4	sites croates
+E0341	E	E5	co-conception
+E0342	E	E5	graphiques
+E0343	G		doute
+E0344	E	E5	conception pour dyslexie
+E0345	G		doute
+E0346	E	E1	réalité virtuelle
+E0347	E	E8	revue
+E0348	G		
+E0349	E	E5	tableaux accessibles
+E0350	E	E4	sites universitaires
+E0351	E	E4	sites de santé
+E0352	G		
+E0353	E	E4	sites de dermatologie
+E0354	E	E5	description d'images
+E0355	E	E4	pages d'aides techniques
+E0356	E	E5	conception
+E0357	E	E8	cartographie
+E0358	E	E6	correcteur orthographique
+E0359	E	E5	résumés de recherche
+E0360	G		
+E0361	E	E5	exploration de formules
+E0362	G		
+E0363	E	E10	turc
+E0364	E	E6	audiologie
+E0365	E	E5	audiodescription
+E0366	E	E5	programmation pour aveugles
+E0367	E	E1	applications bancaires mobiles
+E0368	E	E8	revue systématique
+E0369	E	E6	audiologie
+E0370	E	E4	sites universitaires
+E0371	E	E6	manuel
+E0372	E	E5	visualisation accessible
+E0373	G		
+E0374	G		titre seul
+E0375	G		
+E0376	E	E5	textes alternatifs
+E0377	E	E7	poster
+E0378	E	E5	tableaux accessibles
+E0379	E	E5	outil de titrage
+E0380	E	E5	aide à la navigation
+E0381	E	E5	personnalisation
+E0382	G		
+E0383	E	E5	tableaux numériques
+E0384	E	E5	lecteur de bandes dessinées
+E0385	G		
+E0386	E	E6	droit
+E0387	E	E5	ingénierie dirigée par les modèles pour seniors
+E0388	E	E6	extraction de contenu
+E0389	E	E1	canne connectée
+E0390	E	E5	lecture de données
+E0391	G		
+E0392	E	E6	mobilité
+E0393	E	E5	visualisation accessible
+E0394	E	E6	médecine
+E0395	G		
+E0396	G		
+E0397	E	E6	langue des signes
+E0398	E	E10	espagnol
+E0399	G		doute
+E0400	E	E6	accessibilité des bâtiments
+E0401	E	E7	résumé étendu CHI
+E0402	G		doute
+E0403	E	E6	performance web
+E0404	E	E1	robot
+E0405	G		
+E0406	G		
+E0407	E	E6	médecine
+E0408	E	E6	musique
+E0409	E	E6	musique
+E0410	E	E6	musique
+E0411	E	E6	détection d'incendie
+E0412	E	E5	visualisation accessible
+E0413	E	E5	application accessible
+E0414	E	E5	lecture de forums
+E0415	G		doute
+E0416	G		doute
+E0417	E	E6	essai personnel
+E0418	G		
+E0419	E	E5	visualisation accessible
+E0420	E	E5	visualisation accessible
+E0421	E	E5	cartes d'images
+E0422	G		doute
+E0423	E	E8	revue
+E0424	E	E8	revue
+E0425	E	E8	revue
+E0426	E	E5	formulaire de retour
+E0427	E	E1	interfaces mobiles
+E0428	E	E4	conformité régionale
+E0429	E	E6	agriculture
+E0430	E	E5	conception de formulaires
+E0431	E	E5	langage de programmation
+E0432	E	E5	résumés de recherche
+E0433	G		
+E0434	G		doute
+E0435	G		
+E0436	E	E6	fauteuil
+E0437	G		doute
+E0438	E	E4	sites universitaires
+E0439	E	E6	vie privée
+E0440	G		
+E0441	E	E5	conception inclusive
+E0442	E	E6	langue des signes
+E0443	E	E6	médecine
+E0444	E	E6	musicologie
+E0445	E	E5	dessin technique
+E0446	E	E4	sites de bibliothèques
+E0447	E	E6	vision par ordinateur
+E0448	E	E1	appareils mobiles
+E0449	E	E4	sites municipaux
+E0450	E	E8	revue de portée
+E0451	E	E5	conception d'assistance
+E0452	E	E6	médecine
+E0453	E	E6	biologie
+E0454	E	E5	souris virtuelle
+E0455	E	E5	assistance
+E0456	E	E6	assurance santé
+E0457	G		doute
+E0458	E	E5	exploration d'images
+E0459	E	E5	aides à la navigation
+E0460	G		
+E0461	G		
+E0462	E	E6	bibliothèques
+E0463	E	E1	chaussure connectée
+E0464	G		
+E0465	E	E6	manuel
+E0466	G		doute
+E0467	E	E6	médecine vétérinaire
+E0468	E	E5	personnalisation
+E0469	G		
+E0470	E	E5	contrôle oculaire
+E0471	E	E6	langue des signes
+E0472	E	E6	médecine
+E0473	E	E7	introduction de session
+E0474	E	E6	linguistique
+E0475	E	E6	robotique
+E0476	G		
+E0477	E	E5	pavé tactile
+E0478	E	E5	visualisation accessible
+E0479	E	E5	assistance
+E0480	E	E1	publicités mobiles
+E0481	E	E5	navigation spatiale
+E0482	E	E6	support de téléphone
+E0483	E	E6	gestes 3D
+E0484	G		doute
+E0485	E	E1	robot
+E0486	E	E8	revue systématique
+E0487	G		
+E0488	G		
+E0489	E	E8	revue
+E0490	E	E4	sites d'entreprises
+E0491	E	E6	jeux de données
+E0492	G		doute
+E0493	G		
+E0494	E	E5	tableau de bord
+E0495	E	E8	revue de portée
+E0496	E	E5	menus accessibles
+E0497	E	E5	interface cerveau-machine
+E0498	E	E6	design
+E0499	E	E5	assistant
+E0500	E	E6	langue des signes
+E0501	E	E5	traduction OCR
+E0502	E	E1	canne connectée
+E0503	E	E6	écriture gestuelle
+E0504	E	E5	extension d'assistance
+E0505	E	E4	sites gouvernementaux
+E0506	E	E8	cartographie systématique
+E0507	E	E5	application d'assistance
+E0508	E	E5	application d'assistance
+E0509	E	E5	aide aux daltoniens
+E0510	E	E1	applications mobiles
+E0511	G		
+E0512	G		doute
+E0513	G		doute
+E0514	G		
+E0515	E	E6	soins
+E0516	E	E8	revue
+E0517	E	E6	langue des signes
+E0518	G		
+E0519	G		doute
+E0520	E	E6	langue des signes
+E0521	E	E5	sonification
+E0522	E	E6	médecine
+E0523	G		réparation avec détection, doute
+E0524	G		doute
+E0525	G		
+E0526	E	E5	assistance aux sourds
+E0527	E	E4	sites municipaux
+E0528	E	E6	visualisation de données
+E0529	E	E5	réservation vocale
+E0530	G		doute
+E0531	G		
+E0532	E	E4	sites universitaires
+E0533	G		
+E0534	E	E6	santé
+E0535	E	E5	visualisation 3D
+E0536	E	E6	transport
+E0537	E	E5	souris oculaire
+E0538	G		
+E0539	E	E6	vision par ordinateur
+E0540	E	E5	conception assistée
+E0541	E	E5	IA comme technologie d'assistance
+E0542	E	E6	journalisme de données
+E0543	E	E6	fauteuil autonome
+E0544	E	E6	langue des signes
+E0545	E	E6	entraînement d'IA
+E0546	E	E5	mise en conformité par l'IA
+E0547	E	E5	inclusion en bibliothèque
+E0548	G		doute
+E0549	E	E6	santé
+E0550	E	E6	billets de banque
+E0551	E	E6	diagnostic médical
+E0552	E	E6	langue des signes
+E0553	G		
+E0554	G		mesure à grande échelle
+E0555	G		
+E0556	G		
+E0557	E	E1	navigation piétonne
+E0558	E	E1	application mobile
+E0559	E	E6	langue des signes
+E0560	E	E6	langue des signes
+E0561	E	E6	langue des signes
+E0562	E	E5	refonte centrée utilisateur
+E0563	E	E6	médecine
+E0564	E	E5	assistant conversationnel
+E0565	E	E6	gestes
+E0566	E	E5	assistance
+E0567	E	E1	canne connectée
+E0568	E	E1	chapeau connecté
+E0569	E	E6	réalité mixte
+E0570	E	E1	reconnaissance d'objets
+E0571	G		doute
+E0572	E	E6	titre seul
+E0573	G		
+E0574	E	E6	systèmes de design
+E0575	G		doute
+E0576	E	E6	formation
+E0577	G		doute
+E0578	E	E4	plateformes vidéo
+E0579	E	E6	marketing
+E0580	E	E10	japonais
+E0581	G		doute
+E0582	G		
+E0583	E	E7	poster
+E0584	E	E6	visualisation
+E0585	G		doute
+E0586	G		
+E0587	E	E5	génération de code accessible
+E0588	E	E8	revue de portée
+E0589	E	E6	animation SVG
+E0590	E	E5	assistance
+E0591	E	E8	revue de portée
+E0592	E	E5	vote électronique
+E0593	E	E1	documents
+E0594	E	E1	capteur
+E0595	E	E6	médecine
+E0596	E	E8	revue systématique
+E0597	G		doute
+E0598	E	E5	génération de code accessible
+E0599	E	E1	applications Android
+E0600	G		
+E0601	G		doute
+E0602	G		
+E0603	E	E8	revue systématique
+E0604	E	E4	sites universitaires
+E0605	G		doute
+E0606	G		
+E0607	E	E6	langue des signes
+E0608	E	E6	gestes
+E0609	E	E6	modération
+E0610	E	E6	clavier intelligent
+E0611	E	E5	lecteur pour dyslexie
+E0612	G		doute
+E0613	E	E5	apprentissage adapté
+E0614	E	E6	gestes
+E0615	E	E5	interaction gestuelle
+E0616	E	E1	fabrication
+E0617	E	E5	assistance
+E0618	E	E5	assistance
+E0619	G		
+E0620	E	E5	suivi oculaire
+E0621	E	E4	sites de musées
+E0622	G		doute
+E0623	E	E5	légendes d'images
+E0624	G		
+E0625	G		
+E0626	G		réparation, doute
+E0627	G		doute
+E0628	E	E5	assistant d'analyse
+E0629	E	E5	suite braille
+E0630	E	E6	langue des signes
+E0631	E	E6	médecine
+E0632	E	E1	application mobile
+E0633	E	E6	application communautaire
+E0634	E	E1	reconnaissance de motifs
+E0635	E	E4	audit de domaines
+E0636	G		
+E0637	E	E1	détection d'objets
+E0638	E	E6	langue des signes
+E0639	E	E6	gestion de données
+E0640	G		doute
+E0641	E	E6	comportement
+E0642	E	E5	conception inclusive
+E0643	E	E1	billets de banque
+E0644	G		doute
+E0645	E	E8	revue de portée
+E0646	E	E6	santé
+E0647	G		doute
+E0648	E	E5	souris oculaire
+E0649	G		
+E0650	E	E6	formation
+E0651	G		réparation, doute
+E0652	E	E5	conception pour applications monopages
+E0653	E	E5	refonte
+E0654	E	E6	langue des signes
+E0655	G		doute
+E0656	E	E1	application mobile
+E0657	E	E5	souris oculaire
+E0658	E	E5	textes alternatifs
+E0659	E	E6	éducation
+E0660	E	E5	conception adaptative
+E0661	E	E5	cartes accessibles
+E0662	E	E6	éducation
+E0663	G		
+E0664	E	E6	légendes d'images
+E0665	G		
+E0666	E	E6	titre seul
+E0667	E	E4	analyse de domaines
+E0668	G		
+E0669	E	E8	revue systématique
+E0670	G		doute
+E0671	G		doute
+E0672	G		
+E0673	E	E7	résumé étendu CHI
+E0674	E	E6	gestes
+E0675	G		doute
+E0676	E	E5	extension d'aide
+E0677	E	E5	navigation multimodale
+E0678	E	E5	organisateur de notes
+E0679	E	E6	sans rapport
+E0680	G		doute
+E0681	G		
+E0682	E	E8	revue systématique
+E0683	G		
+E0684	E	E6	pandémie
+E0685	E	E8	revue de portée
+E0686	E	E8	revue de portée
+E0687	E	E6	visualisation
+E0688	E	E6	maintenance industrielle
+E0689	E	E6	politiques publiques
+E0690	E	E6	langue des signes
+E0691	E	E5	plateforme d'enseignement
+E0692	E	E1	système de lecture
+E0693	E	E1	détection d'objets
+E0694	G		
+E0695	E	E8	analyse bibliométrique
+E0696	E	E6	lisibilité par les machines
+E0697	E	E6	capteurs
+E0698	G		
+E0699	E	E8	revue
+E0700	G		doute
+E0701	E	E6	gestion de contenu
+E0702	E	E4	site électoral
+E0703	E	E6	automatisation
+E0704	E	E5	description de graphiques
+E0705	E	E5	braille
+E0706	E	E8	revue
+E0707	G		doute
+E0708	E	E5	refonte
+E0709	G		réparation, doute
+E0710	E	E1	application mobile
+E0711	E	E1	système de sécurité
+E0712	E	E1	détection d'objets
+E0713	G		
+E0714	E	E4	sites d'agences
+E0715	G		doute
+E0716	E	E8	revue de portée
+E0717	E	E6	vie universitaire
+E0718	E	E10	grec

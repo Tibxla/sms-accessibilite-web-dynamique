@@ -1,0 +1,4 @@
+id	decision	critere	justification
+V0201	G	I1	Le titre annonce un cadre lié à l’accessibilité dans une revue consacrée au web. Une vérification automatisée à l’exécution reste possible.
+V0202	E	E7	La notice est explicitement classée comme résumé de conférence.
+V0203	G	I1	L’évaluation de l’accessibilité de plateformes de réservation pourrait inclure l’exécution automatisée de parcours de réservation.

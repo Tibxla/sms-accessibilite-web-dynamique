@@ -1,0 +1,19 @@
+id	decision	critere	justification
+E0027	E	E5	Méthode de création et d’export de graphiques accessibles, dont SVG pour le Web ; aucune approche de test de l’accessibilité.
+E0064	E	E3	Constats et recommandations issus de l’usage du blog avec Big Eye par des personnes aveugles ; aucun test piloté automatiquement.
+E0067	E	E3	La plateforme proposée organise la participation communautaire à l’évaluation ; les outils automatisés sont un contexte existant, sans nouvelle approche automatisée décrite.
+E0101	E	E5	Infrastructure de distribution et de personnalisation des technologies d’assistance pour faciliter l’accès ; aucun test de l’accessibilité.
+E0124	E	E5	Ajout automatique d’attributs ARIA dans le navigateur pour améliorer l’usage avec lecteur d’écran ; aucune détection de défauts d’accessibilité décrite.
+E0137	E	E3	Tests de sept messageries par quinze utilisateurs aveugles ; évaluation humaine, sans approche automatisée.
+E0149	E	E5	Outils et pistes de données liées pour faciliter l’accès aux données et leur visualisation ; aucune approche de test de l’accessibilité web.
+E0174	G	I1	Évaluation automatique des RIA avant et après traitement du navigateur, puis après déclenchement d’événements d’interaction pour atteindre de nouveaux états.
+E0206	E	E3	Observation de participants avec déficience intellectuelle réalisant des tâches web ; mesures humaines de l’utilisabilité et de l’accessibilité.
+E0239	E	E7	Récit biographique et plaidoyer sur les technologies et l’inclusion, sans étude primaire complète décrivant une approche de test.
+E0248	E	E8	Revue de produits et services d’IA et discussion prospective de l’évaluation de conformité ; aucune approche primaire de test dynamique décrite.
+E0457	E	E3	Enquête, observation, tests de portails et entretiens avec des personnes déficientes visuelles ; aucune approche automatisée proposée.
+E0518	G	I1	AWARE évalue des parcours d’authentification web exécutés avec lecteurs d’écran ; le degré d’automatisation reste indéterminé, donc conservé par doute.
+E0525	E	E4	Analyse empirique de pratiques et de conformité avec audits automatisés et évaluations par lecteurs d’écran ; aucune nouvelle approche ni évaluation d’une approche dynamique décrite.
+E0658	E	E5	Comparaison de descriptions alternatives humaines et générées pour rendre des images accessibles ; aucune vérification d’une page web exécutée.
+E0668	G	I1	LADar planifie et exécute automatiquement des interactions dans le navigateur pour détecter des violations WCAG, dont les pièges clavier et les défauts d’ordre du focus.
+E0694	G	I1	ReFLAIR compare les mises en page originales et redistribuées, avec défilement et expansion guidée par LLM, pour détecter des pertes d’information ou de fonctionnalité relevant des WCAG.
+E0707	E	E5	Le cadre détecte des fuites de données et l’overlay protège les utilisateurs de lecteurs d’écran ; l’accessibilité est préservée, sans être l’objet d’un test ou d’une mesure.

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="406" viewBox="0 0 650 406" role="img" aria-label="Pays des affiliations">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="8" y="18" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:14px;font-weight:600" fill="#0b0b0b">Pays des affiliations</text>
+<text x="8" y="36" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:11px" fill="#52514e">30 études incluses ; une étude peut compter dans plusieurs catégories</text>
+<text x="282" y="58" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#0b0b0b">États-Unis</text>
+<path d="M290,46 h296 a4,4 0 0 1 4,4 v8 a4,4 0 0 1 -4,4 h-296 z" fill="#2a78d6"/>
+<text x="596" y="58" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#52514e">14</text>
+<text x="282" y="82" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#0b0b0b">Portugal</text>
+<path d="M290,70 h82 a4,4 0 0 1 4,4 v8 a4,4 0 0 1 -4,4 h-82 z" fill="#2a78d6"/>
+<text x="382" y="82" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#52514e">4</text>
+<text x="282" y="106" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#0b0b0b">Australie</text>
+<path d="M290,94 h39 a4,4 0 0 1 4,4 v8 a4,4 0 0 1 -4,4 h-39 z" fill="#2a78d6"/>
+<text x="339" y="106" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#52514e">2</text>
+<text x="282" y="130" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#0b0b0b">Brésil</text>
+<path d="M290,118 h39 a4,4 0 0 1 4,4 v8 a4,4 0 0 1 -4,4 h-39 z" fill="#2a78d6"/>
+<text x="339" y="130" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#52514e">2</text>
+<text x="282" y="154" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#0b0b0b">Allemagne</text>
+<path d="M290,142 h17 a4,4 0 0 1 4,4 v8 a4,4 0 0 1 -4,4 h-17 z" fill="#2a78d6"/>
+<text x="317" y="154" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#52514e">1</text>
+<text x="282" y="178" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#0b0b0b">Canada</text>
+<path d="M290,166 h17 a4,4 0 0 1 4,4 v8 a4,4 0 0 1 -4,4 h-17 z" fill="#2a78d6"/>
+<text x="317" y="178" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#52514e">1</text>
+<text x="282" y="202" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#0b0b0b">Corée du Sud</text>
+<path d="M290,190 h17 a4,4 0 0 1 4,4 v8 a4,4 0 0 1 -4,4 h-17 z" fill="#2a78d6"/>
+<text x="317" y="202" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#52514e">1</text>
+<text x="282" y="226" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#0b0b0b">Danemark</text>
+<path d="M290,214 h17 a4,4 0 0 1 4,4 v8 a4,4 0 0 1 -4,4 h-17 z" fill="#2a78d6"/>
+<text x="317" y="226" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#52514e">1</text>
+<text x="282" y="250" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#0b0b0b">Inde</text>
+<path d="M290,238 h17 a4,4 0 0 1 4,4 v8 a4,4 0 0 1 -4,4 h-17 z" fill="#2a78d6"/>
+<text x="317" y="250" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#52514e">1</text>
+<text x="282" y="274" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#0b0b0b">Italie</text>
+<path d="M290,262 h17 a4,4 0 0 1 4,4 v8 a4,4 0 0 1 -4,4 h-17 z" fill="#2a78d6"/>
+<text x="317" y="274" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#52514e">1</text>
+<text x="282" y="298" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#0b0b0b">Japon</text>
+<path d="M290,286 h17 a4,4 0 0 1 4,4 v8 a4,4 0 0 1 -4,4 h-17 z" fill="#2a78d6"/>
+<text x="317" y="298" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#52514e">1</text>
+<text x="282" y="322" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#0b0b0b">Jordanie</text>
+<path d="M290,310 h17 a4,4 0 0 1 4,4 v8 a4,4 0 0 1 -4,4 h-17 z" fill="#2a78d6"/>
+<text x="317" y="322" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#52514e">1</text>
+<text x="282" y="346" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#0b0b0b">Luxembourg</text>
+<path d="M290,334 h17 a4,4 0 0 1 4,4 v8 a4,4 0 0 1 -4,4 h-17 z" fill="#2a78d6"/>
+<text x="317" y="346" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#52514e">1</text>
+<text x="282" y="370" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#0b0b0b">Malaisie</text>
+<path d="M290,358 h17 a4,4 0 0 1 4,4 v8 a4,4 0 0 1 -4,4 h-17 z" fill="#2a78d6"/>
+<text x="317" y="370" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#52514e">1</text>
+<line x1="290" y1="40" x2="290" y2="386" stroke="#e4e3df" stroke-width="1"/>
+</svg>

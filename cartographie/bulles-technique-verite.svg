@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460pt" height="273pt" viewBox="0 0 460 273" role="img" aria-label="Techniques par vérité de terrain">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="7.00" y="17.00" text-anchor="start" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:14px;font-weight:600" fill="#0b0b0b">Techniques par vérité de terrain</text>
+<text x="7.00" y="33.00" text-anchor="start" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#52514e">30 études incluses. L’aire de chaque bulle est proportionnelle à l’effectif.</text>
+<path d="M108.00 70.00 L453.00 70.00" stroke="#e4e3df" fill="none"/>
+<path d="M108.00 98.00 L453.00 98.00" stroke="#e4e3df" fill="none"/>
+<path d="M108.00 126.00 L453.00 126.00" stroke="#e4e3df" fill="none"/>
+<path d="M108.00 154.00 L453.00 154.00" stroke="#e4e3df" fill="none"/>
+<path d="M108.00 182.00 L453.00 182.00" stroke="#e4e3df" fill="none"/>
+<path d="M108.00 210.00 L453.00 210.00" stroke="#e4e3df" fill="none"/>
+<path d="M108.00 238.00 L453.00 238.00" stroke="#e4e3df" fill="none"/>
+<path d="M108.00 266.00 L453.00 266.00" stroke="#e4e3df" fill="none"/>
+<text x="102.00" y="81.50" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">navigation au</text>
+<text x="102.00" y="92.50" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">clavier simulée</text>
+<text x="102.00" y="109.50" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">agent fondé sur un</text>
+<text x="102.00" y="120.50" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">LLM</text>
+<text x="102.00" y="143.00" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">crawler d&#x27;états</text>
+<text x="102.00" y="171.00" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">rendu multi-tailles</text>
+<text x="102.00" y="193.50" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">lecteur d&#x27;écran</text>
+<text x="102.00" y="204.50" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">piloté</text>
+<text x="102.00" y="221.50" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">rejeu ou parcours</text>
+<text x="102.00" y="232.50" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">scripté</text>
+<text x="102.00" y="255.00" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">autre</text>
+<path d="M108.00 70.00 L108.00 266.00" stroke="#e4e3df" fill="none"/>
+<path d="M165.50 70.00 L165.50 266.00" stroke="#e4e3df" fill="none"/>
+<path d="M223.00 70.00 L223.00 266.00" stroke="#e4e3df" fill="none"/>
+<path d="M280.50 70.00 L280.50 266.00" stroke="#e4e3df" fill="none"/>
+<path d="M338.00 70.00 L338.00 266.00" stroke="#e4e3df" fill="none"/>
+<path d="M395.50 70.00 L395.50 266.00" stroke="#e4e3df" fill="none"/>
+<path d="M453.00 70.00 L453.00 266.00" stroke="#e4e3df" fill="none"/>
+<text x="136.75" y="54.00" text-anchor="middle" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">annotation</text>
+<text x="136.75" y="65.00" text-anchor="middle" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">manuelle</text>
+<circle cx="132.60" cy="84.00" r="9.0000" fill="#2a78d6"/>
+<text x="144.60" y="87.00" text-anchor="start" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">8</text>
+<circle cx="132.60" cy="112.00" r="6.3640" fill="#2a78d6"/>
+<text x="141.96" y="115.00" text-anchor="start" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">4</text>
+<circle cx="132.60" cy="140.00" r="5.5114" fill="#2a78d6"/>
+<text x="141.11" y="143.00" text-anchor="start" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">3</text>
+<circle cx="132.60" cy="168.00" r="5.5114" fill="#2a78d6"/>
+<text x="141.11" y="171.00" text-anchor="start" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">3</text>
+<circle cx="132.60" cy="196.00" r="4.5000" fill="#2a78d6"/>
+<text x="140.10" y="199.00" text-anchor="start" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">2</text>
+<text x="194.25" y="65.00" text-anchor="middle" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">aucune</text>
+<circle cx="190.10" cy="84.00" r="4.5000" fill="#2a78d6"/>
+<text x="197.60" y="87.00" text-anchor="start" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">2</text>
+<circle cx="190.10" cy="112.00" r="3.1820" fill="#2a78d6"/>
+<text x="196.28" y="115.00" text-anchor="start" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">1</text>
+<circle cx="190.10" cy="140.00" r="7.1151" fill="#2a78d6"/>
+<text x="200.22" y="143.00" text-anchor="start" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">5</text>
+<circle cx="190.10" cy="168.00" r="3.1820" fill="#2a78d6"/>
+<text x="196.28" y="171.00" text-anchor="start" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">1</text>
+<circle cx="190.10" cy="224.00" r="4.5000" fill="#2a78d6"/>
+<text x="197.60" y="227.00" text-anchor="start" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">2</text>
+<circle cx="190.10" cy="252.00" r="3.1820" fill="#2a78d6"/>
+<text x="196.28" y="255.00" text-anchor="start" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">1</text>
+<text x="251.75" y="65.00" text-anchor="middle" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">experts</text>
+<circle cx="247.60" cy="84.00" r="4.5000" fill="#2a78d6"/>
+<text x="255.10" y="87.00" text-anchor="start" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">2</text>
+<circle cx="247.60" cy="112.00" r="5.5114" fill="#2a78d6"/>
+<text x="256.11" y="115.00" text-anchor="start" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">3</text>
+<circle cx="247.60" cy="140.00" r="3.1820" fill="#2a78d6"/>
+<text x="253.78" y="143.00" text-anchor="start" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">1</text>
+<circle cx="247.60" cy="196.00" r="3.1820" fill="#2a78d6"/>
+<text x="253.78" y="199.00" text-anchor="start" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">1</text>
+<circle cx="247.60" cy="224.00" r="3.1820" fill="#2a78d6"/>
+<text x="253.78" y="227.00" text-anchor="start" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">1</text>
+<text x="309.25" y="54.00" text-anchor="middle" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">injection</text>
+<text x="309.25" y="65.00" text-anchor="middle" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">de défauts</text>
+<circle cx="305.10" cy="84.00" r="3.1820" fill="#2a78d6"/>
+<text x="311.28" y="87.00" text-anchor="start" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">1</text>
+<circle cx="305.10" cy="112.00" r="3.1820" fill="#2a78d6"/>
+<text x="311.28" y="115.00" text-anchor="start" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">1</text>
+<circle cx="305.10" cy="168.00" r="4.5000" fill="#2a78d6"/>
+<text x="312.60" y="171.00" text-anchor="start" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">2</text>
+<circle cx="305.10" cy="224.00" r="3.1820" fill="#2a78d6"/>
+<text x="311.28" y="227.00" text-anchor="start" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">1</text>
+<text x="366.75" y="65.00" text-anchor="middle" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">autre</text>
+<circle cx="362.60" cy="84.00" r="3.1820" fill="#2a78d6"/>
+<text x="368.78" y="87.00" text-anchor="start" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">1</text>
+<circle cx="362.60" cy="112.00" r="3.1820" fill="#2a78d6"/>
+<text x="368.78" y="115.00" text-anchor="start" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">1</text>
+<circle cx="362.60" cy="196.00" r="3.1820" fill="#2a78d6"/>
+<text x="368.78" y="199.00" text-anchor="start" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">1</text>
+<circle cx="362.60" cy="252.00" r="3.1820" fill="#2a78d6"/>
+<text x="368.78" y="255.00" text-anchor="start" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">1</text>
+<text x="424.25" y="65.00" text-anchor="middle" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">utilisateurs</text>
+</svg>

@@ -1,0 +1,345 @@
+id	doi	annee	titre	lieu	decision_fable	critere_fable	decision_codex	critere_codex	decision	regle
+S0001	10.1145/97243.97281	1990	Heuristic evaluation of user interfaces	CHI Conference on Human Factors in Computing Systems	E	E6	E	E6	E	accord
+S0002	10.1207/s15327051hci0701_3	1992	Fitts' Law as a Research and Design Tool in Human-Computer Interaction	Human-Computer Interaction	E	E6	E	E6	E	accord
+S0003	10.1145/169891.170016	1993	Adjusting the presentation of forms to users' behavior	ACM International Conference on Intelligent User Interfaces (IUI)	E	E6	E	E6	E	accord
+S0004	10.1145/223904.223956	1995	A focus+context technique based on hyperbolic geometry for visualizing large hierarchies	CHI Conference on Human Factors in Computing Systems	E	E6	E	E6	E	accord
+S0005	10.52590/m3.p580.a3000685	1995	Faculdade de Ciências da Universidade de Lisboa	Boletim da Sociedade Portuguesa de Química	E	E10	E	E10	E	accord
+S0006	10.1145/223904.223919	1995	Improving GUI accessibility for people with low vision	CHI Conference on Human Factors in Computing Systems	E	E5	E	E5	E	accord
+S0007	10.1145/258549.258800	1997	Effective view navigation	CHI Conference on Human Factors in Computing Systems	E	E6	E	E6	E	accord
+S0008	10.1007/978-1-4471-0837-5_13	1999	Evaluating Adaptive Navigation Support	Computer supported cooperative work	E	E6	E	E5	E	accord
+S0009	10.1145/354324.354329	2000	A framework of assistive pointers for low vision users	International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)	E	E5	E	E5	E	accord
+S0010	10.1145/355460.355549	2000	Barriers to use: usability and content accessibility on the Web's most popular sites	Conference on Universal Usability	E	E4	G		G	désaccord, gardé (un relecteur garde)
+S0011	10.1145/375360.375365	2001	A guided tour to approximate string matching	ACM Computing Surveys	E	E8	E	E8	E	accord
+S0012	10.1145/365024.365118	2001	Reading of electronic documents: the usability of linear, fisheye, and overview+detail interfaces	CHI Conference on Human Factors in Computing Systems	E	E6	E	E1	E	accord
+S0013	10.1145/503112.503114	2001	The state of the art in automating usability evaluation of user interfaces	ACM Computing Surveys	E	E8	E	E8	E	accord
+S0014	10.1145/379537.379550	2001	Web content accessibility guidelines 1.0	interactions	E	E7	E	E12	E	accord
+S0015	10.1145/1556262.1556300	2002	Degree-of-interest trees: a component of an attention-reactive user interface	Working Conference on Advanced Visual Interfaces (AVI)	E	E6	E	E6	E	accord
+S0016	10.1109/tnsre.2002.806835	2002	Full-screen magnification for windows using DirectX overlays	IEEE Transactions on Neural Systems and Rehabilitation Engineering	E	E5	E	E1	E	accord
+S0017	10.1145/503376.503424	2002	Improving focus targeting in interactive fisheye views	CHI Conference on Human Factors in Computing Systems	E	E6	E	E6	E	accord
+S0018	10.1145/1029014.1028662	2003	Accessibility designer: visualizing usability for the blind	ACM SIGACCESS Accessibility and Computing	G		G		G	accord
+S0019	10.1145/1028630.1028643	2003	Middleware to expand context and preview in hypertext	International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)	E	E5	E	E5	E	accord
+S0020	10.1007/s10209-003-0069-3	2004	The use of guidelines to automatically verify Web accessibility	Universal Access in the Information Society	G		G		G	accord
+S0021	10.1145/988672.988683	2004	Web accessibility: a broader view	International World Wide Web Conference (WWW)	G		G		G	accord
+S0022	10.1145/1090785.1090830	2005	DHTML accessibility: solving the JavaScript accessibility problem	International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)	E	E5	G		G	désaccord, gardé (un relecteur garde)
+S0023		2005	Proceedings of Graphics Interface 2005		E	E7	E	E7	E	accord
+S0024	10.1007/11788713_43	2006	A GOMS Model for Keyboard Navigation in Web Pages and Web Applications	Lecture notes in computer science	G		G		G	accord
+S0025	10.1109/tnsre.2006.886728	2006	A Screen Magnifier Using ;High Level Implementation Techniques	IEEE Transactions on Neural Systems and Rehabilitation Engineering	E	E5	E	E5	E	accord
+S0026	10.1007/1-4020-4205-1_1	2006	An Expert-Based Usability Evaluation of the EvalAccess Web Service	Springer eBooks	G		E	E3	G	désaccord, gardé (un relecteur garde)
+S0027	10.1145/1196148.1196153	2006	Multi-layer dialog generation for non-visual web access	ACM SIGACCESS Accessibility and Computing	E	E5	E	E5	E	accord
+S0028	10.1007/s10209-006-0036-x	2006	On the efficiency of keyboard navigation in Web sites	Universal Access in the Information Society	G		G		G	accord
+S0029	10.1145/1150402.1150457	2006	Simultaneous record detection and attribute labeling in web data extraction	ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)	E	E6	E	E6	E	accord
+S0030	10.1145/1294211.1294253	2007	Automatically generating user interfaces adapted to users' motor and vision capabilities	ACM Symposium on User Interface Software and Technology (UIST)	E	E5	E	E5	E	accord
+S0031	10.1145/1273463.1273468	2007	Debugging in Parallel	International Symposium on Software Testing and Analysis	E	E6	E	E6	E	accord
+S0032	10.1109/csmr.2007.33	2007	Migrating Multi-page Web Applications to Single-page AJAX Interfaces	Euromicro Conference on Software Maintenance and Reengineering (CSMR)	E	E6	E	E6	E	accord
+S0033	10.1016/j.cviu.2006.10.019	2007	Multimodal human–computer interaction: A survey	Computer Vision and Image Understanding	E	E8	E	E8	E	accord
+S0034	10.1007/978-0-387-75902-9_71	2007	Research and Analysis of Ajax Technology Effect on Information System Operating Efficiency	Springer eBooks	E	E6	E	E6	E	accord
+S0035	10.1145/1240624.1240688	2007	The relationship between accessibility and usability of websites	CHI Conference on Human Factors in Computing Systems	E	E3	G		G	désaccord, gardé (un relecteur garde)
+S0036	10.1145/1456536.1456551	2008	An evaluation of web accessibility metrics based on their attributes	ACM International Conference on Design of Communication (SIGDOC)	G		G		G	accord
+S0037	10.1109/icwe.2008.24	2008	Crawling AJAX by Inferring User Interface State Changes	International Conference on Web Engineering	E	E6	E	E6	E	accord
+S0038	10.1145/1414471.1414507	2008	Social accessibility: achieving accessibility through collaborative metadata authoring	International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)	E	E5	E	E5	E	accord
+S0039	10.48550/arxiv.0801.2618	2008	Survey of Technologies for Web Application Development	arXiv (Cornell University)	E	E8	E	E8	E	accord
+S0040		2008	Web 2.0 - End of Accessibility? Analysis of Most Common Problems with Web 2.0 Based Applications Regarding Web Accessibility	University of Regensburg Publication Server (University of Regensburg)	G		G		G	accord
+S0041	10.1109/hicss.2008.497	2008	Web Accessibility for the Blind: Corporate Social Responsibility or Litigation Avoidance?	Hawaii International Conference on System Sciences (HICSS)	E	E12	E	E12	E	accord
+S0042	10.1007/s10209-009-0166-z	2009	An overview of web accessibility in Greece: a comparative study 2004–2008	Universal Access in the Information Society	E	E4	E	E4	E	accord
+S0043	10.1145/1518701.1518956	2009	Ephemeral adaptation: the use of gradual onset to improve menu selection performance	CHI Conference on Human Factors in Computing Systems	E	E6	E	E6	E	accord
+S0044	10.1145/1535654.1535661	2009	Hera-FFX: a Firefox add-on for semi-automatic web accessibility evaluation	International Web for All Conference (W4A)	G		G		G	accord
+S0045	10.1109/icse.2009.5070522	2009	Invariant-based automatic testing of AJAX user interfaces	ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)	E	E6	E	E6	E	accord
+S0046	10.1016/j.ijhcs.2009.03.006	2009	Visual search-based design and evaluation of screen magnifiers for older and visually impaired users	International Journal of Human-Computer Studies	E	E5	E	E5	E	accord
+S0047	10.1108/00330330910998048	2009	Web Content Accessibility Guidelines 2.0: A further step towards accessible digital information	Data Technologies and Applications	E	E12	E	E12	E	accord
+S0048	10.3991/ijim.v4i3.1270	2010	A Review of the Navigation HCI Research During the 2000â??s	International Journal of Interactive Mobile Technologies (iJIM)	E	E8	E	E8	E	accord
+S0049	10.1145/1805986.1806019	2010	AChecker: open, interactive, customizable, web accessibility checking	International Cross-Disciplinary Conference on Web Accessibility (W4A)	G		G		G	accord
+S0050	10.1145/1810139.1810143	2010	Dynamic updates for web and cloud applications		E	E6	E	E6	E	accord
+S0051	10.1080/13614568.2010.534185	2010	Macroscopic characterisations of Web accessibility	New Review of Hypermedia and Multimedia	G		G		G	accord
+S0052	10.1145/1985793.1985871	2011	A framework for automated testing of javascript web applications	ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)	E	E6	E	E6	E	accord
+S0053	10.1016/j.intcom.2011.01.001	2011	Automatic web accessibility metrics: Where we are and where we can go	Interacting with Computers	G		G		G	accord
+S0054	10.1145/1969289.1969294	2011	Developing Hera-FFX for WCAG 2.0	International Cross-Disciplinary Conference on Web Accessibility (W4A)	G		G		G	accord
+S0055	10.1007/978-3-642-21672-5_6	2011	Eliciting Interaction Requirements for Adaptive Multimodal TV Based Applications	Lecture notes in computer science	E	E1	E	E1	E	accord
+S0056	10.1109/tse.2011.28	2011	Invariant-Based Automatic Testing of Modern Web Applications	IEEE Transactions on Software Engineering	E	E6	E	E6	E	accord
+S0057	10.1145/1969289.1969295	2011	On web accessibility evaluation environments	International Cross-Disciplinary Conference on Web Accessibility (W4A)	G		G		G	accord
+S0058	10.1145/1978942.1979350	2011	Parameter selection in keyboard-based dialog boxes	CHI Conference on Human Factors in Computing Systems	E	E6	E	E6	E	accord
+S0059	10.29115/sp-2011-0001	2011	Placement and Design of Navigation Buttons in Web Surveys	Survey Practice	E	E6	E	E6	E	accord
+S0060	10.1145/2207016.2207028	2012	A challenge to web accessibility metrics and guidelines: putting people and processes first	International Cross-Disciplinary Conference on Web Accessibility (W4A)	E	E12	G		G	désaccord, gardé (un relecteur garde)
+S0061	10.1145/2207016.2207025	2012	A macroscopic web accessibility evaluation at different processing phases	International Cross-Disciplinary Conference on Web Accessibility (W4A)	G		G		G	accord
+S0062	10.1007/978-3-642-31534-3	2012	Computers Helping People with Special Needs: 13th International Conference, ICCHP 2012, Linz, Austria, July 11-13, 2012, Proceedings, Part II	Lecture notes in computer science	E	E7	E	E7	E	accord
+S0063	10.1145/2109205.2109208	2012	Crawling Ajax-Based Web Applications through Dynamic Analysis of User Interface State Changes	ACM Transactions on the Web	E	E6	E	E6	E	accord
+S0064	10.1080/13614568.2012.686065	2012	Evaluating Web accessibility at different processing phases	New Review of Hypermedia and Multimedia	G		G		G	accord
+S0065	10.1145/2207016.2207019	2012	Evaluating the accessibility of rich internet applications	International Cross-Disciplinary Conference on Web Accessibility (W4A)	G		G		G	accord
+S0066	10.1145/2207016.2207023	2012	Getting one voice: tuning up experts' assessment in measuring accessibility	International Cross-Disciplinary Conference on Web Accessibility (W4A)	E	E3	E	E3	E	accord
+S0067	10.1145/2207676.2207736	2012	Guidelines are only half of the story: accessibility problems encountered by blind users on the web	CHI Conference on Human Factors in Computing Systems	E	E3	E	E3	E	accord
+S0068	10.1145/2207016.2207024	2012	Guidelines, icons and marketable skills: an accessibility evaluation of 100 web development company homepages	International Cross-Disciplinary Conference on Web Accessibility (W4A)	E	E4	E	E4	E	accord
+S0069	10.1016/j.advengsoft.2012.11.004	2012	The design of RIA accessibility evaluation tool	Advances in Engineering Software	G		G		G	accord
+S0070	10.1145/2207016.2207022	2012	Using acceptance tests to validate accessibility requirements in RIA	International Cross-Disciplinary Conference on Web Accessibility (W4A)	G		G		G	accord
+S0071	10.1007/s11280-012-0156-6	2012	Widget Identification: A High-Level Approach to Accessibility	World Wide Web	G		G		G	accord
+S0072	10.1145/2494603.2480341	2013	A context-aware dialog model for multi-device web development	ACM SIGCHI Symposium on Engineering Interactive Computing Systems (EICS)	E	E6	E	E6	E	accord
+S0073	10.1007/978-3-642-36177-7_12	2013	Automated System Testing of Dynamic Web Applications	Communications in computer and information science	E	E6	E	E6	E	accord
+S0074	10.1145/2461121.2461124	2013	Benchmarking web accessibility evaluation tools: measuring the harm of sole reliance on automated tests	International Cross-Disciplinary Conference on Web Accessibility (W4A)	G		G		G	accord
+S0075	10.1109/issre.2013.6698880	2013	Feedback-directed exploration of web applications to derive test models	Proceedings/Proceedings - International Symposium on Software Reliability Engineering	E	E6	E	E6	E	accord
+S0076	10.1108/oir-04-2012-0063	2013	Overlapping factors in search engine optimization and web accessibility	Online Information Review	E	E12	E	E12	E	accord
+S0077		2013	Proceedings of the 26th International Conference on Neural Information Processing Systems		E	E7	E	E7	E	accord
+S0078	10.1007/978-3-642-39194-1_38	2013	Usability of Web Search Interfaces for Blind Users – A Review of Digital Academic Library User Interfaces	Lecture notes in computer science	E	E3	G		G	désaccord, gardé (un relecteur garde)
+S0079	10.1109/icse.2013.6606616	2013	X-PERT: Accurate identification of cross-browser issues in web applications	ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)	E	E6	E	E6	E	accord
+S0080	10.1017/cbo9781107280151.009	2014	ADA Title III and Web Equality: Litigation Begins	Cambridge University Press eBooks	E	E12	E	E12	E	accord
+S0081	10.1145/2596695.2596698	2014	An analysis of personalized web accessibility	International Web for All Conference (W4A)	G		G		G	accord
+S0082	10.1145/2596695.2596705	2014	Are users the gold standard for accessibility evaluation?	International Web for All Conference (W4A)	E	E3	G		G	désaccord, gardé (un relecteur garde)
+S0083	10.1080/13614568.2014.925004	2014	AthenaTV: an authoring tool of educational applications for TV using android-based interface design patterns	New Review of Hypermedia and Multimedia	E	E1	E	E1	E	accord
+S0084	10.1109/icmcs.2014.6911249	2014	Block-o-Matic: A web page segmentation framework		E	E6	E	E6	E	accord
+S0085	10.1145/2607023.2610272	2014	Design space for focus+context navigation in web forms	ACM SIGCHI Symposium on Engineering Interactive Computing Systems (EICS)	E	E6	E	E6	E	accord
+S0086	10.1145/2610384.2631832	2014	Effective test generation and adequacy assessment for JavaScript-based web applications	International Symposium on Software Testing and Analysis	E	E6	E	E6	E	accord
+S0087	10.1145/2642937.2642966	2014	Finding HTML presentation failures using image comparison techniques	IEEE/ACM International Conference on Automated Software Engineering (ASE)	E	E6	E	E6	E	accord
+S0088	10.1145/2596695.2596706	2014	HEUA: a heuristic evaluation with usability and accessibility requirements to assess web systems	International Web for All Conference (W4A)	E	E3	E	E3	E	accord
+S0089	10.1145/2554850.2554947	2014	Keyboard navigation mechanisms in tab widgets: an investigation on ARIA's conformance	ACM Symposium on Applied Computing	G		G		G	accord
+S0090	10.1145/2642918.2647357	2014	Making the web easier to see with opportunistic accessibility improvement	ACM Symposium on User Interface Software and Technology (UIST)	E	E5	E	E5	E	accord
+S0091	10.1016/j.neuroimage.2014.01.060	2014	Permutation inference for the general linear model	NeuroImage	E	E6	E	E6	E	accord
+S0092	10.1007/978-3-319-07854-0_40	2014	Persona Based Accessibility Testing: Towards User-Centered Accessibility Evaluation	Communications in computer and information science	G		G		G	accord
+S0093	10.1109/icsme.2014.36	2014	Prevalence and Maintenance of Automated Functional Tests for Web Applications	IEEE International Conference on Software Maintenance (ICSM)	E	E6	E	E6	E	accord
+S0094	10.1145/2568225.2568268	2014	Understanding JavaScript event-based interactions	ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)	E	E6	E	E6	E	accord
+S0095	10.1145/2610384.2628057	2014	X-PERT: a web application testing tool for cross-browser inconsistency detection	International Symposium on Software Testing and Analysis	E	E6	E	E6	E	accord
+S0096	10.1007/s10209-015-0437-9	2015	Acceptance tests for validating ARIA requirements in widgets	Universal Access in the Information Society	G		G		G	accord
+S0097	10.1007/978-3-662-48224-7_20	2015	Application Research on the Webpage Accessibility Based on the GOMS Model	Lecture notes in electrical engineering	G		G		G	accord
+S0098	10.1109/ase.2015.31	2015	Automatic Detection of Potential Layout Faults Following Changes to Responsive Web Pages (N)	IEEE/ACM International Conference on Automated Software Engineering (ASE)	E	E6	E	E6	E	accord
+S0099	10.1007/978-3-319-20892-3_32	2015	Conducting Acceptance Tests for Elderly People on the Web: Using the GPII Preference Set for a Personalized Evaluation	Lecture notes in computer science	G		G		G	accord
+S0100	10.1109/icst.2015.7102586	2015	Detection and Localization of HTML Presentation Failures Using Computer Vision-Based Techniques	IEEE International Conference on Software Testing, Verification and Validation (ICST)	E	E6	E	E6	E	accord
+S0101	10.1145/2745555.2747277	2015	Enhancing Android accessibility for users with hand tremor by reducing fine pointing and steady tapping	International Web for All Conference (W4A)	E	E1	E	E1	E	accord
+S0102	10.14778/2824032.2824058	2015	Extracting logical hierarchical structure of HTML documents based on headings	Proceedings of the VLDB Endowment	E	E6	E	E6	E	accord
+S0103	10.1145/2812812	2015	Fona: Quantitative Metric to Measure Focus Navigation on Rich Internet Applications	ACM Transactions on the Web	G		G		G	accord
+S0104		2015	Keyboard navigation mechanisms in widgets: an investigation on ARIA's implementations	Scientific Electronic Library Online (São Paulo Research Foundation, Latin American and Caribbean Center on Health Sciences Information, Conselho Nacional de Desenvolvimento Científico e Tecnológico)	G		G		G	accord
+S0105	10.15585/mmwr.mm6429a2	2015	Prevalence of Disability and Disability Type Among Adults — United States, 2013	MMWR Morbidity and Mortality Weekly Report	E	E6	E	E6	E	accord
+S0106	10.1109/ase.2015.23	2015	Synthesizing Web Element Locators (T)	IEEE/ACM International Conference on Automated Software Engineering (ASE)	E	E6	E	E6	E	accord
+S0107	10.1109/icst.2015.7102638	2015	WebSee: A Tool for Debugging HTML Presentation Failures	IEEE International Conference on Software Testing, Verification and Validation (ICST)	E	E6	E	E6	E	accord
+S0108	10.1007/978-3-319-26362-5_14	2015	jÄk: Using Dynamic Analysis to Crawl and Test Modern Web Applications	Lecture notes in computer science	E	E6	E	E6	E	accord
+S0109	10.1145/2851613.2851680	2016	Accessibility evaluation of rich internet applications interface components for mobile screen readers	ACM Symposium on Applied Computing	G		G		G	accord
+S0110	10.1109/iuser.2016.7857924	2016	Accessibility evaluation using Web Content Accessibility Guidelines (WCAG) 2.0	International Conference on User Science and Engineering	G		G		G	accord
+S0111	10.48550/arxiv.1601.05142	2016	Adapting the Hypercube Model to Archive Deferred Representations and Their Descendants	arXiv (Cornell University)	E	E6	E	E6	E	accord
+S0112	10.1145/2851613.2851860	2016	Automatic identification of drop-down menu widgets using mutation observers and visibility changes	ACM Symposium on Applied Computing	G		G		G	accord
+S0113	10.1007/978-3-319-38791-8_8	2016	Clustering-Aided Page Object Generation for Web Testing	Lecture notes in computer science	E	E6	E	E6	E	accord
+S0114	10.1109/icst.2016.36	2016	Detecting and Localizing Internationalization Presentation Failures in Web Applications	IEEE International Conference on Software Testing, Verification and Validation (ICST)	E	E6	E	E6	E	accord
+S0115	10.1109/apsec.2016.060	2016	Detecting and Localizing Visual Inconsistencies in Web Applications	Asia-Pacific Software Engineering Conference (APSEC)	E	E6	E	E6	E	accord
+S0116	10.1145/2899475.2899498	2016	Development technologies impact in web accessibility	International Web for All Conference (W4A)	G		G		G	accord
+S0117	10.1016/j.ijhcs.2016.03.008	2016	Exploring the relationship between web accessibility and user experience	International Journal of Human-Computer Studies	E	E3	G		G	désaccord, gardé (un relecteur garde)
+S0118	10.1109/icst.2016.35	2016	Using Visual Symptoms for Debugging Presentation Failures in Web Applications	IEEE International Conference on Software Testing, Verification and Validation (ICST)	E	E6	E	E6	E	accord
+S0119	10.14569/ijacsa.2016.071023	2016	Web Accessibility Challenges	International Journal of Advanced Computer Science and Applications	G		G		G	accord
+S0120	10.1145/3102113.3102144	2017	Adapt-UI: an IDE supporting model-driven development of self-adaptive UIs	ACM SIGCHI Symposium on Engineering Interactive Computing Systems (EICS)	E	E6	E	E6	E	accord
+S0121	10.1145/3092703.3092712	2017	Automated layout failure detection for responsive web pages without an explicit oracle	ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)	E	E6	E	E6	E	accord
+S0122	10.1145/3092703.3092726	2017	Automated repair of layout cross browser issues using search-based techniques	ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)	E	E6	E	E6	E	accord
+S0123	10.1109/icdar.2017.75	2017	Fully Convolutional Neural Networks for Newspaper Article Segmentation	IAPR International Conference on Document Analysis and Recognition (ICDAR)	E	E6	E	E1	E	accord
+S0124	10.1145/3025453.3025846	2017	Interaction Proxies for Runtime Repair and Enhancement of Mobile Application Accessibility	CHI Conference on Human Factors in Computing Systems	E	E1	E	E1	E	accord
+S0125	10.1145/3092703.3098221	2017	ReDeCheck: an automatic layout failure checking tool for responsively designed web pages	ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)	E	E6	E	E6	E	accord
+S0126	10.1145/3127005.3127008	2017	Scripted GUI Testing of Android Apps: A Study on Diffusion, Evolution and Fragility		E	E1	E	E1	E	accord
+S0127	10.1007/978-3-319-66299-2_2	2017	Search Based Path and Input Data Generation for Web Application Testing	Lecture notes in computer science	E	E6	E	E6	E	accord
+S0128	10.1109/crv.2017.38	2017	Towards an Improved Vision-Based Web Page Segmentation Algorithm	Canadian Conference on Computer and Robot Vision	E	E6	E	E6	E	accord
+S0129	10.1145/3092703.3098223	2017	XFix: an automated tool for the repair of layout cross browser issues	ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)	E	E6	E	E6	E	accord
+S0130	10.1007/978-981-10-7398-4_7	2018	A Web Crawler Supporting Interactive and Incremental User Directives	Lecture notes in electrical engineering	E	E6	E	E6	E	accord
+S0131	10.1145/3236024.3236055	2018	AppFlow: using machine learning to synthesize robust, reusable UI tests	ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)	E	E6	E	E6	E	accord
+S0132	10.1109/icst.2018.00030	2018	Automated Repair of Internationalization Presentation Failures in Web Pages Using Style Similarity Clustering and Search-Based Techniques	IEEE International Conference on Software Testing, Verification and Validation (ICST)	E	E6	E	E6	E	accord
+S0133	10.1109/icst.2018.00027	2018	Automatic Detection of Visibility Faults by Layout Changes in HTML5 Web Pages	IEEE International Conference on Software Testing, Verification and Validation (ICST)	E	E6	E	E6	E	accord
+S0134	10.1109/dsc.2018.00042	2018	Automatically Crawling Dynamic Web Applications via Proxy-Based JavaScript Injection and Runtime Analysis	IEEE International Conference on Data Science in Cyberspace	E	E6	E	E6	E	accord
+S0135	10.1145/3178854	2018	Drop-Down Menu Widget Identification Using HTML Structure Changes Classification	ACM Transactions on Accessible Computing	G		G		G	accord
+S0136	10.1145/3234695.3236364	2018	Examining Image-Based Button Labeling for Accessibility in Android Apps through Large-Scale Analysis	International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)	E	E1	E	E1	E	accord
+S0137	10.1145/3234695.3241001	2018	Feasibility of Automatically Assigning Severity Scores to Web Accessibility Problems	International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)	G		G		G	accord
+S0138	10.1007/s11227-018-2335-4	2018	GUIDE: an interactive and incremental approach for crawling Web applications	The Journal of Supercomputing	E	E6	E	E6	E	accord
+S0139	10.1145/3227609.3227667	2018	Guideliner: a Tool to Improve Web UI Development for Better Usability	International Conference on Web Intelligence, Mining and Semantics	E	E6	E	E6	E	accord
+S0140	10.1145/3236024.3236038	2018	Practical AJAX race detection for JavaScript web applications	ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)	E	E6	E	E6	E	accord
+S0141	10.1145/3192714.3196828	2018	Semantic Content Analysis Supporting Web Accessibility Evaluation	International Web for All Conference (W4A)	G		G		G	accord
+S0142	10.1145/3173574.3173594	2018	SteeringWheel: A Locality-Preserving Magnification Interface for Low Vision Web Browsing	CHI Conference on Human Factors in Computing Systems	E	E5	E	E5	E	accord
+S0143	10.1145/3213846.3213854	2018	Test migration for efficient large-scale assessment of mobile app coding assignments	ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)	E	E1	E	E1	E	accord
+S0144	10.1007/978-3-319-91662-0_4	2018	Transferring Tests Across Web Applications	Lecture notes in computer science	E	E6	E	E6	E	accord
+S0145	10.1145/3192366.3192407	2018	Verifying that web pages have accessible layout	ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)	G		G		G	accord
+S0146	10.1145/3236024.3236063	2018	Visual web test repair	ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)	E	E6	E	E6	E	accord
+S0147	10.1016/j.jnca.2019.102423	2019	A survey of emotion recognition methods with emphasis on E-Learning environments	Journal of Network and Computer Applications	E	E8	E	E8	E	accord
+S0148	10.1109/icst.2019.00027	2019	Automatic Visual Verification of Layout Failures in Responsively Designed Web Pages	IEEE International Conference on Software Testing, Verification and Validation (ICST)	E	E6	E	E6	E	accord
+S0149	10.1109/icsme.2019.00014	2019	Can Everyone use my app? An Empirical Study on Accessibility in Android Apps	IEEE International Conference on Software Maintenance (ICSM)	E	E1	E	E1	E	accord
+S0150	10.1145/3328020.3353950	2019	Challenges of automatically evaluating rich internet applications accessibility	ACM International Conference on Design of Communication (SIGDOC)	G		G		G	accord
+S0151	10.1145/3338906.3338970	2019	Diversity-based web test generation	ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)	E	E6	E	E6	E	accord
+S0152	10.1109/icst.2019.00026	2019	Efficiently Repairing Internationalization Presentation Failures by Solving Layout Constraints	IEEE International Conference on Software Testing, Verification and Validation (ICST)	E	E6	E	E6	E	accord
+S0153	10.1145/3290605.3300233	2019	Guidelines for Human-AI Interaction	CHI Conference on Human Factors in Computing Systems	E	E6	E	E6	E	accord
+S0154	10.1145/3360577	2019	Modular verification of web page layout	Proceedings of the ACM on Programming Languages	G		E	E6	G	désaccord, gardé (un relecteur garde)
+S0155	10.1109/ase.2019.00016	2019	Test Migration Between Mobile Apps with Similar Functionality	IEEE/ACM International Conference on Automated Software Engineering (ASE)	E	E1	E	E1	E	accord
+S0156	10.1109/ase.2019.00015	2019	Test Transfer Across Mobile Apps Through Semantic Mapping	IEEE/ACM International Conference on Automated Software Engineering (ASE)	E	E1	E	E1	E	accord
+S0157	10.1145/3293882.3330575	2019	TestMig: migrating GUI test cases from iOS to Android	ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)	E	E1	E	E1	E	accord
+S0158	10.1145/3300176	2019	The Current Status of Accessibility in Mobile Apps	ACM Transactions on Accessible Computing	E	E1	E	E1	E	accord
+S0159		2019	The Potential Role of US Consumer Protection Laws in Improving Digital Accessibility for People with Disabilities	University of Pennsylvania Journal of Law and Social Change	E	E12	E	E12	E	accord
+S0160	10.1007/978-1-4471-7440-0_26	2019	Tools for Web Accessibility Evaluation	Human-computer interaction series	G		G		G	accord
+S0161	10.1145/3335595.3335642	2019	Towards automatic problem detection in web navigation based on client-side interaction data	International Conference on Human Computer Interaction (Interacción)	G		G		G	accord
+S0162	10.14722/ndss.2019.23386	2019	Tranco: A Research-Oriented Top Sites Ranking Hardened Against Manipulation	Network and Distributed System Security Symposium	E	E6	E	E6	E	accord
+S0163	10.1145/3377811.3380392	2020	Accessibility issues in Android apps: state of affairs, sentiments, and ways forward	ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)	E	E1	E	E1	E	accord
+S0164	10.1145/3348797	2020	An Epidemiology-inspired Large-scale Analysis of Android App Accessibility	ACM Transactions on Accessible Computing	E	E1	E	E1	E	accord
+S0165	10.1002/stvr.1748	2020	Automatically identifying potential regressions in the layout of responsive web pages	Software Testing Verification and Reliability	E	E6	E	E6	E	accord
+S0166	10.5753/reic.2020.1717	2020	CIC - mecanismo para identificação automática de widgets Calendários em Rich Internet Applications	Revista Eletrônica de Iniciação Científica em Computação	E	E10	E	E10	E	accord
+S0167	10.1109/icst46399.2020.00027	2020	Dependency-Aware Web Test Generation	IEEE International Conference on Software Testing, Verification and Validation (ICST)	E	E6	E	E6	E	accord
+S0168	10.1109/access.2020.2994288	2020	Empirical Studies on Web Accessibility of Educational Websites: A Systematic Literature Review	IEEE Access	E	E8	E	E8	E	accord
+S0169	10.1145/3397871	2020	Flexible Automatic Support for Web Accessibility Validation	Proceedings of the ACM on Human-Computer Interaction	G		G		G	accord
+S0170	10.1145/3415194	2020	From Lost to Found: Discover Missing UI Design Semantics through Recovering Missing Tags	Proceedings of the ACM on Human-Computer Interaction	E	E6	E	E6	E	accord
+S0171	10.1145/3377811.3380416	2020	Near-duplicate detection in web app model inference	ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)	E	E6	E	E6	E	accord
+S0172	10.1145/3324884.3416547	2020	Owl eyes: spotting UI display issues via visual understanding	IEEE/ACM International Conference on Automated Software Engineering (ASE)	E	E6	E	E6	E	accord
+S0173	10.1007/s10209-020-00759-y	2020	Semantic web technologies applied to software accessibility evaluation: a systematic literature review	Universal Access in the Information Society	E	E8	E	E8	E	accord
+S0174	10.1145/3313831.3376390	2020	Snapstream: Snapshot-based Interaction in Live Streaming for Visual Art	CHI Conference on Human Factors in Computing Systems	E	E6	E	E6	E	accord
+S0175	10.1016/s2214-109x(20)30425-3	2020	Trends in prevalence of blindness and distance and near vision impairment over 30 years: an analysis for the Global Burden of Disease Study	The Lancet Global Health	E	E6	E	E8	E	accord
+S0176	10.1145/3377811.3380327	2020	Unblind your apps: predicting natural-language labels for mobile GUI components by deep learning	ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)	E	E1	E	E1	E	accord
+S0177	10.1145/3334480.3383103	2020	Why Software is Not Accessible: Technology Professionals' Perspectives and Challenges	CHI Conference Extended Abstracts on Human Factors in Computing Systems (CHI EA)	E	E12	E	E12	E	accord
+S0178	10.1145/3341105.3373885	2020	XIEv: dynamic analysis for crawling and modeling of web applications	ACM Symposium on Applied Computing	E	E6	E	E6	E	accord
+S0179	10.5753/jis.2021.1778	2021	A Systematic Mapping of Accessibility Problems Encountered on Websites and Mobile Apps: A Comparison Between Automated Tests, Manual Inspections and User Evaluations	Journal on Interactive Systems	E	E8	E	E8	E	accord
+S0180	10.4018/978-1-7998-7848-3.ch004	2021	A Systematic Review of Web Accessibility Metrics	Advances in web technologies and engineering book series	E	E8	E	E8	E	accord
+S0181	10.1145/3441852.3476531	2021	Accessibility Support in Web Frameworks	International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)	G		G		G	accord
+S0182	10.1109/tse.2021.3108162	2021	Accessible or Not? An Empirical Investigation of Android App Accessibility	IEEE Transactions on Software Engineering	E	E1	E	E1	E	accord
+S0183	10.1109/ast52587.2021.00016	2021	An Evolutionary Approach to Adapt Tests Across Mobile Apps		E	E1	E	E1	E	accord
+S0184	10.1109/ase51524.2021.9678625	2021	Automated Repair of Size-Based Inaccessibility Issues in Mobile Applications	IEEE/ACM International Conference on Automated Software Engineering (ASE)	E	E1	E	E1	E	accord
+S0185	10.1002/stvr.1756	2021	Automated visual classification of DOM‐based presentation failure reports for responsive web pages	Software Testing Verification and Reliability	E	E6	E	E6	E	accord
+S0186	10.1109/sp40001.2021.00022	2021	Black Widow: Blackbox Data-driven Web Scanning	IEEE Symposium on Security and Privacy (S&P)	E	E6	E	E6	E	accord
+S0187	10.1145/3468264.3468604	2021	Data-driven accessibility repair revisited: on the effectiveness of generating labels for icons in Android apps	ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)	E	E1	E	E1	E	accord
+S0188	10.1145/3411764.3445717	2021	Does the Whole Exceed its Parts? The Effect of AI Explanations on Complementary Team Performance	CHI Conference on Human Factors in Computing Systems	E	E6	E	E6	E	accord
+S0189	10.1145/3411764.3445455	2021	Latte: Use-Case and Assistive-Service Driven Automated Accessibility Testing Framework for Android	CHI Conference on Human Factors in Computing Systems	E	E1	E	E1	E	accord
+S0190	10.1007/s10209-021-00792-5	2021	Managing digital accessibility at universities during the COVID-19 pandemic	Universal Access in the Information Society	E	E12	E	E12	E	accord
+S0191	10.1145/3472749.3474763	2021	Screen Parsing: Towards Reverse Engineering of UI Models from Screenshots	ACM Symposium on User Interface Software and Technology (UIST)	E	E6	E	E6	E	accord
+S0192	10.1145/3411764.3445186	2021	Screen Recognition: Creating Accessibility Metadata for Mobile Applications from Pixels	CHI Conference on Human Factors in Computing Systems	E	E1	E	E1	E	accord
+S0193	10.1109/icse43902.2021.00143	2021	Semantic Web Accessibility Testing via Hierarchical Visual Analysis	ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)	G		G		G	accord
+S0194	10.1145/3449287	2021	To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making	Proceedings of the ACM on Human-Computer Interaction	E	E6	E	E6	E	accord
+S0195	10.1109/ase51524.2021.9678643	2021	UI Test Migration Across Mobile Platforms	IEEE/ACM International Conference on Automated Software Engineering (ASE)	E	E1	E	E1	E	accord
+S0196	10.1109/ccnc49032.2021.9369484	2021	WCAG4All, a tool for making web accessibility rules accessible	IEEE Consumer Communications and Networking Conference	E	E12	E	E12	E	accord
+S0197	10.1145/3517745.3561418	2022	A world wide view of browsing the world wide web	ACM Internet Measurement Conference (IMC)	E	E6	E	E6	E	accord
+S0198	10.34218/ijcet_13_02_024	2022	AI-POWERED RATE ENGINES: MODERNIZING FINANCIAL FORECASTING USING MICROSERVICES AND PREDICTIVE ANALYTICS	INTERNATIONAL JOURNAL OF COMPUTER ENGINEERING & TECHNOLOGY	E	E6	E	E6	E	accord
+S0199	10.1145/3540250.3549118	2022	AccessiText: automated detection of text accessibility issues in Android apps	ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)	E	E1	E	E1	E	accord
+S0200	10.1145/3503508	2022	Accessibility in Software Practice: A Practitioner’s Perspective	ACM Transactions on Software Engineering and Methodology	E	E12	E	E12	E	accord
+S0201	10.1109/icst53961.2022.00033	2022	Automated Detection of TalkBack Interactive Accessibility Failures in Android Applications	IEEE International Conference on Software Testing, Verification and Validation (ICST)	E	E1	E	E1	E	accord
+S0202	10.1016/j.jss.2022.111441	2022	Automated Web application testing driven by pre-recorded test cases	Journal of Systems and Software	E	E6	E	E6	E	accord
+S0203	10.34218/ijcet_13_03_015	2022	BUILDING A UNIFIED AND SCALABLE DATA ECOSYSTEM: AI-DRIVEN SOLUTION ARCHITECTURE FOR CLOUD DATA ANALYTICS	INTERNATIONAL JOURNAL OF COMPUTER ENGINEERING & TECHNOLOGY	E	E6	E	E6	E	accord
+S0204	10.1016/j.focat.2022.11.019	2022	Conclusion of memorandum of understanding with LOTTE Chemical for collaboration in hydrogen and ammonia fields	Focus on Catalysts	E	E6	E	E6	E	accord
+S0205	10.5753/cibse.2022.20968	2022	Detección automática de problemas de accesibilidad a partir de eventos de interacción de usuario	Congresso Ibero-Americano em Engenharia de Software (CIbSE)	E	E10	E	E10	E	accord
+S0206	10.34218/ijcet_13_03_018	2022	ENHANCING HEALTHCARE INTEROPERABILITY THROUGH ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING: A PREDICTIVE ANALYTICS FRAMEWORK FOR UNIFIED PATIENT CARE	INTERNATIONAL JOURNAL OF COMPUTER ENGINEERING & TECHNOLOGY	E	E6	E	E6	E	accord
+S0207	10.1007/s10209-022-00906-7	2022	Evaluating the effectiveness of automatic image captioning for web accessibility	Universal Access in the Information Society	E	E5	E	E5	E	accord
+S0208	10.1109/icst53961.2022.00011	2022	GUI Test Transfer from Web to Android	IEEE International Conference on Software Testing, Verification and Validation (ICST)	E	E6	E	E6	E	accord
+S0209	10.1145/3551349.3556905	2022	Groundhog: An Automated Accessibility Crawler for Mobile Apps	IEEE/ACM International Conference on Automated Software Engineering (ASE)	E	E1	E	E1	E	accord
+S0210	10.1145/3524458.3547267	2022	Improving accessibility of web accessibility rules	International Conference on Information Technology for Social Good (GoodIT)	E	E12	E	E12	E	accord
+S0211	10.1007/s10209-022-00956-x	2022	Large-scale study of web accessibility metrics	Universal Access in the Information Society	G		G		G	accord
+S0212	10.1109/tse.2022.3150876	2022	Nighthawk: Fully Automated Localizing UI Display Issues via Visual Understanding	IEEE Transactions on Software Engineering	E	E6	E	E6	E	accord
+S0213	10.34218/ijrcait_05_01_004	2022	PROACTIVE CYBERSECURITY FOR ENTERPRISE APIS: LEVERAGING AI-DRIVEN INTRUSION DETECTION SYSTEMS IN DISTRIBUTED JAVA ENVIRONMENTS	INTERNATIONAL JOURNAL OF RESEARCH IN COMPUTER APPLICATIONS AND INFORMATION TECHNOLOGY	E	E6	E	E6	E	accord
+S0214	10.1016/j.jss.2022.111512	2022	QExplore: An exploration strategy for dynamic web applications using guided search	Journal of Systems and Software	E	E6	E	E6	E	accord
+S0215	10.48550/arxiv.2210.03629	2022	ReAct: Synergizing Reasoning and Acting in Language Models	arXiv (Cornell University)	E	E6	E	E6	E	accord
+S0216	10.34218/ijcet_13_03_017	2022	SERVERLESS INTELLIGENCE: SECURING J2EE-BASED FEDERATED LEARNING PIPELINES ON AWS	INTERNATIONAL JOURNAL OF COMPUTER ENGINEERING & TECHNOLOGY	E	E6	E	E6	E	accord
+S0217	10.1145/3551349.3556935	2022	The Metamorphosis: Automatic Detection of Scaling Issues for Mobile Apps	IEEE/ACM International Conference on Automated Software Engineering (ASE)	E	E1	E	E1	E	accord
+S0218	10.1145/3551349.3560424	2022	Too Much Accessibility is Harmful! Automated Detection and Analysis of Overly Accessible Elements in Mobile Apps	IEEE/ACM International Conference on Automated Software Engineering (ASE)	E	E1	E	E1	E	accord
+S0219	10.1145/3510454.3522681	2022	Woodpecker: Identifying and Fixing Android UI Display Issues	ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)	E	E1	E	E1	E	accord
+S0220	10.1145/3544548.3581455	2023	#A11yDev: Understanding Contemporary Software Accessibility Practices from Twitter Conversations	CHI Conference on Human Factors in Computing Systems	E	E12	E	E12	E	accord
+S0221	10.1007/978-3-031-35681-0_20	2023	A Comparison of Form Navigation with Tabbing and Pointing	Lecture notes in computer science	E	E6	G		G	désaccord, gardé (un relecteur garde)
+S0222	10.1145/3604607	2023	A First Look at Dark Mode in Real-world Android Apps	ACM Transactions on Software Engineering and Methodology	E	E1	E	E1	E	accord
+S0223	10.1145/3544548.3581400	2023	A Probabilistic Model and Metrics for Estimating Perceived Accessibility of Desktop Applications in Keystroke-Based Non-Visual Interactions	CHI Conference on Human Factors in Computing Systems	E	E1	E	E1	E	accord
+S0224	10.1007/s10209-023-01010-0	2023	A large-scale web accessibility analysis considering technology adoption	Universal Access in the Information Society	G		E	E4	G	désaccord, gardé (un relecteur garde)
+S0225	10.34218/ijrcait_06_01_012	2023	ADVANCING ARTIFICIAL INTELLIGENCE AND DATA SCIENCE: A COMPREHENSIVE FRAMEWORK FOR COMPUTATIONAL EFFICIENCY AND SCALABILITY	INTERNATIONAL JOURNAL OF RESEARCH IN COMPUTER APPLICATIONS AND INFORMATION TECHNOLOGY	E	E6	E	E6	E	accord
+S0226	10.1145/3587281.3587282	2023	Accessibility Metatesting: Comparing Nine Testing Tools	International Web for All Conference (W4A)	G		G		G	accord
+S0227	10.1007/s10209-023-00967-2	2023	Accessibility engineering in web evaluation process: a systematic literature review	Universal Access in the Information Society	E	E8	E	E8	E	accord
+S0228	10.1007/s11042-023-14619-3	2023	An approach to predict the task efficiency of web pages	Multimedia Tools and Applications	G		G		G	accord
+S0229	10.1145/3544548.3580679	2023	Assistive-Technology Aided Manual Accessibility Testing in Mobile Apps, Powered by Record-and-Replay	CHI Conference on Human Factors in Computing Systems	E	E1	E	E1	E	accord
+S0230	10.1145/3611643.3616329	2023	Automated and Context-Aware Repair of Color-Related Accessibility Issues for Android Apps	ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)	E	E1	E	E1	E	accord
+S0231	10.55124/jbid.v1i1.244	2023	Cloud-Driven Data Engineering: Multi-Layered Architecture for Semantic Interoperability in Healthcare	Journal of business intelligence and data analytics.	E	E6	E	E6	E	accord
+S0232	10.48550/arxiv.2308.12950	2023	Code Llama: Open Foundation Models for Code	arXiv (Cornell University)	E	E6	E	E6	E	accord
+S0233	10.47989/ir283337	2023	Comparison of accessibility and usability of digital libraries in mobile platforms: blind and visually impaired users’ assessment	Information Research	E	E3	E	E3	E	accord
+S0234	10.1145/3613372.3613408	2023	Cytestion: Automated GUI Testing for Web Applications	Brazilian Symposium on Software Engineering	E	E6	E	E6	E	accord
+S0235	10.21202/jdtl.2023.37	2023	Digital Inclusion for People with Autism Spectrum Disorders: Review of the Current Legal Models and Doctrinal Concepts	Journal of Digital Technologies and Law	E	E8	E	E8	E	accord
+S0236	10.34218/ijrcait_06_01_011	2023	ENTERPRISE AI AT SCALE: ARCHITECTING SECURE MICROSERVICES WITH SPRING BOOT AND AWS	INTERNATIONAL JOURNAL OF RESEARCH IN COMPUTER APPLICATIONS AND INFORMATION TECHNOLOGY	E	E6	E	E6	E	accord
+S0237	10.1145/3594806.3596542	2023	Fostering websites accessibility: A case study on the use of the Large Language Models ChatGPT for automatic remediation	International Conference on PErvasive Technologies Related to Assistive Environments (PETRA)	G		G		G	accord
+S0238	10.1145/3582515.3609549	2023	Large Scale Automatic Web Accessibility Validation	International Conference on Information Technology for Social Good (GoodIT)	G		G		G	accord
+S0239	10.52202/075280-1220	2023	Mind2Web: Towards a Generalist Agent for the Web	neural information processing systems	E	E6	E	E6	E	accord
+S0240	10.1109/icsme58846.2023.00025	2023	ScaleFix: An Automated Repair of UI Scaling Accessibility Issues in Android Applications	IEEE International Conference on Software Maintenance (ICSM)	E	E1	E	E1	E	accord
+S0241	10.1145/3597638.3614505	2023	Testaro: Efficient Ensemble Testing for Web Accessibility	International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)	G		G		G	accord
+S0242	10.1016/j.jksuci.2023.101777	2023	Towards the design of personalized adaptive user interfaces for smart TV viewers	Journal of King Saud University - Computer and Information Sciences	E	E1	E	E1	E	accord
+S0243	10.1007/s42486-023-00127-8	2023	Web accessibility automatic evaluation tools: to what extent can they be automated?	CCF Transactions on Pervasive Computing and Interaction	G		G		G	accord
+S0244	10.3390/electronics13020427	2024	A Reinforcement Learning Approach to Guide Web Crawler to Explore Web Applications for Improving Code Coverage	Electronics	E	E6	E	E6	E	accord
+S0245	10.48550/arxiv.2401.16450	2024	ACCESS: Prompt Engineering for Automated Web Accessibility Violation Corrections	arXiv (Cornell University)	G		G		G	accord
+S0246	10.32628/cseit2425451	2024	AI-Augmented Threat Intelligence for Autonomous Vulnerability Management in Cloud-Native Clusters	International Journal of Scientific Research in Computer Science Engineering and Information Technology	E	E6	E	E6	E	accord
+S0247	10.15575/join.v9i1.1310	2024	AI-Powered Real-time Accessibility Enhancement: A Solution for Web Content Accessibility Issues	Jurnal Online Informatika	G		E	E5	G	désaccord, gardé (un relecteur garde)
+S0248	10.1145/3613904.3642777	2024	AXNav: Replaying Accessibility Tests from Natural Language	CHI Conference on Human Factors in Computing Systems	G		G		G	accord
+S0249	10.1145/3677846.3679054	2024	Accessibility in AI-Assisted Web Development	International Web for All Conference (W4A)	G		G		G	accord
+S0250	10.1007/s10209-024-01164-5	2024	An inclusive framework for automated web content accessibility evaluation	Universal Access in the Information Society	G		G		G	accord
+S0251	10.30574/wjarr.2024.21.1.0183	2024	Artificial Intelligence in transportation: Advanced technology stacks and real-world implementation for modern mobility systems	World Journal of Advanced Research and Reviews	E	E6	E	E6	E	accord
+S0252	10.48550/arxiv.2408.03827	2024	Automated Code Fix Suggestions for Accessibility Issues in Mobile Apps	arXiv (Cornell University)	E	E1	E	E1	E	accord
+S0253	10.1145/3613905.3636268	2024	Challenges and Opportunities for Responsible Prompting	CHI Conference Extended Abstracts on Human Factors in Computing Systems (CHI EA)	E	E6	E	E6	E	accord
+S0254	10.1145/3677846.3677854	2024	Does ChatGPT Generate Accessible Code? Investigating Accessibility Challenges in LLM-Generated Source Code	International Web for All Conference (W4A)	G		G		G	accord
+S0255	10.1109/tse.2024.3485225	2024	Don’t Confuse! Redrawing GUI Navigation Flow in Mobile Apps for Visually Impaired Users	IEEE Transactions on Software Engineering	E	E1	E	E1	E	accord
+S0256	10.1145/3696593.3696614	2024	Evaluating AI-Generated Web Code for Accessibility Compliance: A Metric-Driven Approach	International Conference on Software Development and Technologies for Enhancing Accessibility and Fighting Info-exclusion (DSAI)	G		G		G	accord
+S0257		2024	Evaluating Keyboard Accessibility of Product Filters on Fashion e-commerce Websites	Tampere University Institutional Repository (Tampere University)	G		G		G	accord
+S0258	10.1145/3677846.3677863	2024	Evaluating the Effectiveness of STEM Images Captioning	International Web for All Conference (W4A)	E	E5	E	E5	E	accord
+S0259	10.1007/s10209-024-01160-9	2024	Evaluation of the accessibility and usability of university websites: a comparative study of the Gulf region	Universal Access in the Information Society	E	E4	E	E4	E	accord
+S0260	10.1145/3639474.3640079	2024	Exploring the Need of Accessibility Education in the Software Industry: Insights from a Survey of Software Professionals in India	IEEE/ACM International Conference on Software Engineering: Software Engineering Education and Training (ICSE-SEET)	E	E12	E	E12	E	accord
+S0261	10.48550/arxiv.2410.21276	2024	GPT-4o System Card	arXiv (Cornell University)	E	E7	E	E7	E	accord
+S0262	10.1145/3663548.3688539	2024	Information Wayfinding of Screen Reader Users: Five Personas to Expand Conceptualizations of User Experiences	International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)	E	E12	E	E12	E	accord
+S0263	10.1145/3597503.3623322	2024	Learning-based Widget Matching for Migrating GUI Test Cases	ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)	E	E6	E	E6	E	accord
+S0264	10.1145/3650212.3652113	2024	Ma11y: A Mutation Framework for Web Accessibility Testing	ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)	G		G		G	accord
+S0265	10.1145/3597503.3639167	2024	MotorEase: Automated Detection of Motor Impairment Accessibility Issues in Mobile App UIs	ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)	E	E1	E	E1	E	accord
+S0266	10.48550/arxiv.2412.08905	2024	Phi-4 Technical Report	arXiv (Cornell University)	E	E7	E	E7	E	accord
+S0267	10.1145/3658644.3691389	2024	Poster: How Do Visually Impaired Users Navigate Accessibility Challenges in an Ad-Driven Web?	ACM SIGSAC Conference on Computer and Communications Security (CCS)	E	E12	E	E12	E	accord
+S0268	10.48550/arxiv.2409.12186	2024	Qwen2.5-Coder Technical Report	arXiv (Cornell University)	E	E7	E	E7	E	accord
+S0269	10.48550/arxiv.2411.19727	2024	SoK: Detection and Repair of Accessibility Issues	arXiv (Cornell University)	E	E8	E	E8	E	accord
+S0270	10.1109/tse.2024.3368208	2024	Software Testing With Large Language Models: Survey, Landscape, and Vision	IEEE Transactions on Software Engineering	E	E8	E	E8	E	accord
+S0271	10.1007/s10209-024-01108-z	2024	Turning manual web accessibility success criteria into automatic: an LLM-based approach	Universal Access in the Information Society	G		G		G	accord
+S0272	10.1145/3613904.3642939	2024	Unblind Text Inputs: Predicting Hint-text of Text Input in Mobile Apps via LLM	CHI Conference on Human Factors in Computing Systems	E	E1	E	E1	E	accord
+S0273	10.1016/j.jss.2024.112186	2024	Web application testing—Challenges and opportunities	Journal of Systems and Software	E	E6	E	E6	E	accord
+S0274	10.25916/sut.26225741	2024	Website navigation tools: a decade of design trends 2002 to 2011	Swinburne figshare (Swinburne University of Technology)	E	E6	E	E6	E	accord
+S0275	10.32628/cseit251117240	2025	AI-Augmented Threat Intelligence for Autonomous Vulnerability Management in Cloud-Native Clusters	International Journal of Scientific Research in Computer Science Engineering and Information Technology	E	E6	E	E6	E	accord
+S0276	10.1145/3663547.3746360	2025	AccessGuru: Leveraging LLMs to Detect and Correct Web Accessibility Violations in HTML Code	International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)	G		G		G	accord
+S0277	10.21203/rs.3.rs-7586004/v1	2025	AccessQuotient: A Metric to Predict Accessibility of Built Environments for Visually Impaired Individuals	Research Square	E	E1	E	E1	E	accord
+S0278	10.3389/feduc.2025.1542430	2025	Accessibility in online exhibitions of Brazilian science museums and centers: identifying strategies and barriers	Frontiers in Education	E	E4	E	E4	E	accord
+S0279	10.1145/3748699.3749805	2025	An Assessment of LLM-Based Auditing and Validation for Web Accessibility	International Conference on Information Technology for Social Good (GoodIT)	G		G		G	accord
+S0280	10.1007/978-3-031-93022-5_7	2025	Assessing AI’s Role in Digital Accessibility	Springer eBooks	G		G		G	accord
+S0281	10.1109/icarc64760.2025.10963173	2025	Assessing the Limits of Automated Accessibility Testing: Insights for QA Engineers and Tool Developers	International Conference on Advanced Research in Computing (ICARC)	G		G		G	accord
+S0282	10.1109/access.2025.3575725	2025	Augmenting Tourism Websites With Voice Commands for Increasing Accessibility in Smart Tourism Destinations	IEEE Access	E	E5	E	E5	E	accord
+S0283	10.1145/3663547.3746380	2025	Benchmarking PDF Accessibility Evaluation: A Dataset and Framework for Assessing Automated and LLM-Based Approaches for Accessibility Testing	International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)	E	E1	E	E1	E	accord
+S0284	10.48550/arxiv.2510.02418	2025	BrowserArena: Evaluating LLM Agents on Real-World Web Navigation Tasks	arXiv (Cornell University)	E	E6	E	E6	E	accord
+S0285	10.1145/3663547.3759755	2025	Can Generative AI Create Accessible Websites?	International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)	G		G		G	accord
+S0286	10.1145/3708359.3712137	2025	Can LLMs Recommend More Responsible Prompts?	ACM International Conference on Intelligent User Interfaces (IUI)	E	E6	E	E6	E	accord
+S0287	10.1007/s10209-025-01241-3	2025	Challenges and barriers faced by blind and visually impaired users on social media: a systematic literature review	Universal Access in the Information Society	E	E8	E	E8	E	accord
+S0288	10.32628/cseit251116173	2025	Cloud-Native Data Analytics Platform with Integrated Governance : A Modern Approach to Real-Time Stream Processing and Feature Engineering	International Journal of Scientific Research in Computer Science Engineering and Information Technology	E	E6	E	E6	E	accord
+S0289	10.36948/ijfmr.2025.v07i02.57206	2025	Cognitive AI-Powered Predictive Analytics for Dynamic Toll Pricing Optimization in Smart Transportation Networks	International Journal For Multidisciplinary Research	E	E6	E	E6	E	accord
+S0290	10.1038/s41586-025-09422-z	2025	DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning	Nature	E	E6	E	E6	E	accord
+S0291	10.1145/3729371	2025	Enhancing Web Accessibility: Automated Detection of Issues with Generative AI	Proceedings of the ACM on software engineering.	G		G		G	accord
+S0292	10.1007/s10209-025-01284-6	2025	Exploring knowledge and practices in digital accessibility assessment in the Brazilian software industry	Universal Access in the Information Society	E	E12	E	E12	E	accord
+S0293	10.1145/3750069.3750310	2025	How an LLM Can Improve Automatic Web Accessibility Validation ?	Biannual Conference of the Italian SIGCHI Chapter (CHItaly)	G		G		G	accord
+S0294	10.1109/access.2025.3577519	2025	Improving Web Accessibility With an LLM-Based Tool: A Preliminary Evaluation for STEM Images	IEEE Access	G		G		G	accord
+S0295	10.1007/978-3-319-27648-9_121-1	2025	Interactive Magnification for Low-Vision Users	Springer eBooks	E	E5	E	E5	E	accord
+S0296	10.1016/j.infsof.2025.107928	2025	Investigating the adoption and maintenance of web GUI testing: Insights from GitHub repositories	Information and Software Technology	E	E6	E	E6	E	accord
+S0297	10.1109/icse55347.2025.00013	2025	Janus: Detecting Rendering Bugs in Web Browsers via Visual Delta Consistency	ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)	E	E6	E	E6	E	accord
+S0298	10.1145/3744257.3744270	2025	LLMs for Accessibility in Mobile Apps: Detection and Repair	International Web for All Conference (W4A)	E	E1	E	E1	E	accord
+S0299	10.48550/arxiv.2511.23281	2025	MCP vs RAG vs NLWeb vs HTML: A Comparison of the Effectiveness and Efficiency of Different Agent Interfaces to the Web (Technical Report)	arXiv (Cornell University)	E	E7	E	E7	E	accord
+S0300	10.36948/ijfmr.2025.v07i02.57207	2025	Scalable Multi-Tenant Data Lakes with Zero Trust Security Architecture	International Journal For Multidisciplinary Research	E	E6	E	E6	E	accord
+S0301	10.1145/3706598.3713797	2025	ScreenAudit: Detecting Screen Reader Accessibility Errors in Mobile Apps Using Large Language Models	CHI Conference on Human Factors in Computing Systems	E	E1	E	E1	E	accord
+S0302	10.1145/3641554.3701838	2025	Sprint to Inclusion: Embedding Accessibility Sprint in a Software Engineering Course	ACM Technical Symposium on Computer Science Education (SIGCSE)	E	E12	E	E12	E	accord
+S0303	10.1145/3672608.3707912	2025	Supporting Accessibility Auditing and HTML Validation using Large Language Models	ACM Symposium on Applied Computing	G		G		G	accord
+S0304	10.1145/3663547.3746401	2025	Task Mode: Dynamic Filtering for Task-Specific Web Navigation using LLMs	International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)	E	E5	E	E5	E	accord
+S0305	10.18653/v1/2025.emnlp-main.1060	2025	Tool Preferences in Agentic LLMs are Unreliable	Conference on Empirical Methods in Natural Language Processing (EMNLP)	E	E6	E	E6	E	accord
+S0306	10.48550/arxiv.2511.03471	2025	Towards Scalable Web Accessibility Audit with MLLMs as Copilots	arXiv (Cornell University)	G		G		G	accord
+S0307	10.1016/j.infsof.2025.107821	2025	Towards accessible website design through artificial intelligence: A systematic literature review	Information and Software Technology	E	E8	E	E8	E	accord
+S0308	10.1145/3696410.3714523	2025	Towards an Inclusive Mobile Web: A Dataset and Framework for Focusability in UI Accessibility	International World Wide Web Conference (WWW)	G		G		G	accord
+S0309	10.1007/978-3-031-80829-6_10	2025	Using Graph Analysis for Evaluating Usability of Software-Based Keyboard for Password Creation	Communications in computer and information science	E	E6	E	E6	E	accord
+S0310	10.48550/arxiv.2602.03850	2025	WebAccessVL: Violation-Aware VLM for Web Accessibility	arXiv (Cornell University)	G		G		G	accord
+S0311	10.1145/3744257.3744266	2025	When LLM-Generated Code Perpetuates User Interface Accessibility Barriers, How Can We Break the Cycle?	International Web for All Conference (W4A)	G		G		G	accord
+S0312	10.5753/webmedia.2026.30219	2026	A Multi-Agent Query Fan-Out Analysis of Popular Google Searches in Brazil	Brazilian Symposium on Multimedia and the Web	E	E6	E	E6	E	accord
+S0313	10.1007/978-3-032-19690-3_20	2026	A React-Based Framework for Device-Adaptable Responsive Web App Using PWA	Lecture notes in networks and systems	E	E6	E	E6	E	accord
+S0314	10.1007/s11704-026-60308-3	2026	A Survey of Large Language Models	Frontiers of Computer Science	E	E8	E	E8	E	accord
+S0315	10.1145/3832783.3834334	2026	A11YRepair: Bridging Web Accessibility Barriers via Knowledge-Enhanced Divide-and-Conquer Repair	IEEE/ACM International Conference on Automated Software Engineering (ASE)	G		G		G	accord
+S0316	10.1145/3772318.3791896	2026	A11y-CUA Dataset: Characterizing the Accessibility Gap in Computer Use Agents	CHI Conference on Human Factors in Computing Systems	G		G		G	accord
+S0317	10.1145/3820782	2026	An Empirical Study on Evaluating Accessible Code Generation Capabilities of LLMs	ACM Transactions on Software Engineering and Methodology	G		G		G	accord
+S0318	10.1016/j.infsof.2026.108215	2026	An empirical investigation of Large Language Models for automated software compliance testing: Evidence from web accessibility	Information and Software Technology	G		G		G	accord
+S0319	10.32535/ijabim.v11i2.4599	2026	Autoethnographic Evaluation of Insurance Web Accessibility in Indonesia Using WCAG 2.2 and SETARA	International Journal of Applied Business and International Management	E	E3	E	E3	E	accord
+S0320	10.1145/3797867.3829059	2026	Bridging the Gap Between Perceived and Actual Accessibility in Front-End Frameworks	International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)	G		G		G	accord
+S0321	10.1145/3744916.3787824	2026	Characterizing GPU-accelerated Web Applications in Browsers	ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)	E	E6	E	E6	E	accord
+S0322	10.48550/arxiv.2606.19348	2026	DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence	arXiv (Cornell University)	E	E6	E	E6	E	accord
+S0323	10.18653/v1/2026.eacl-long.356	2026	Diagnosing Vision Language Models’ Perception by Leveraging Human Methods for Color Vision Deficiencies	Conference of the European Chapter of the Association for Computational Linguistics	E	E6	E	E6	E	accord
+S0324	10.24818/basiq/2026/12/059	2026	Digital Barriers or Compliant Delivery? WCAG Accessibility Analysis of Top Courier Websites in Romania and UK Post-EAA Adoption	Proceeding Papers	E	E4	E	E4	E	accord
+S0325	10.1145/3797126	2026	Empowering Autonomous Debugging Agents with Efficient Dynamic Analysis	Proceedings of the ACM on software engineering.	E	E6	E	E6	E	accord
+S0326	10.48550/arxiv.2605.04189	2026	Exploring the Output of Software Testing Tools through a Visual Comparative Analysis	arXiv (Cornell University)	E	E6	E	E6	E	accord
+S0327	10.1145/3831982	2026	FocalFlow: Facilitating Decision-Making in Multi-Step Mobile Tasks for Blind and Low Vision People	Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies	E	E1	E	E1	E	accord
+S0328	10.4108/eai.22-5-2026.2365079	2026	HCI Accessibility Principles-Driven Design of AI Programming Assistants for Developers with Special Needs	International Conference on Image, Algorithms, and Artificial Intelligence (ICIAAI)	E	E5	E	E5	E	accord
+S0329	10.1016/j.trip.2026.102040	2026	How accessible are transport surveys? A scoping review of current practice and gaps	Transportation Research Interdisciplinary Perspectives	E	E8	E	E8	E	accord
+S0330	10.48550/arxiv.2605.27716	2026	LLM Based Web Accessibility Repair: An Empirical Study of Detection, Remediation, and Cost	arXiv (Cornell University)	G		G		G	accord
+S0331	10.1609/aaai.v40i44.41062	2026	MegaCoin: Enhancing Medium-Grained Color Perception for Vision-Language Models	Proceedings of the AAAI Conference on Artificial Intelligence	E	E6	E	E6	E	accord
+S0332	10.18653/2026.findings-emnlp.2029	2026	Modeling Distinct Human Interaction in Web Agents	Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)	E	E6	E	E6	E	accord
+S0333	10.2139/ssrn.7113240	2026	Navigation Alone Is Not Enough: Evaluating Explanatory Assistive UI Agents	SSRN Electronic Journal	E	E5	E	E5	E	accord
+S0334	10.1145/3772318.3791656	2026	Nonvisual Support for Understanding and Reasoning about Data Structures	CHI Conference on Human Factors in Computing Systems	E	E5	E	E5	E	accord
+S0335	10.1145/3812804	2026	Practical LLM-Based Function-Level Automated Program Repair: How Far Are We?	ACM Transactions on Software Engineering and Methodology	E	E6	E	E6	E	accord
+S0336	10.1145/3788851.3805017	2026	Quantifying the Cost of Manual Navigation: A Comparison of Gesture-Based Magnification versus Direct Access Reading in Digital Layout-based Documents	ACM International Conference on Interactive Media Experiences	E	E1	E	E1	E	accord
+S0337	10.48550/arxiv.2603.10505	2026	Safe and Scalable Web Agent Learning via Recreated Websites	arXiv (Cornell University)	E	E6	E	E6	E	accord
+S0338	10.1145/3772318.3791415	2026	TaskAudit: Detecting Functiona11ity Errors in Mobile Apps via Agentic Task Execution	CHI Conference on Human Factors in Computing Systems	E	E1	E	E1	E	accord
+S0339	10.22201/iibi.24488321xe.2026.107.59144	2026	Tendencias en la evaluación automática de accesibilidad en contenidos educativos digitales: una revisión sistemática de la literatura	Investigación Bibliotecológica Archivonomía Bibliotecología e Información	E	E10	E	E10	E	accord
+S0340	10.1609/aaai.v40i45.41193	2026	Towards Scalable Web Accessibility Audit with MLLMs as Copilots	Proceedings of the AAAI Conference on Artificial Intelligence	G		G		G	accord
+S0341	10.1145/3793673	2026	Towards Testing the Accessibility of Dynamic Visual Changes in Android Mobile GUI with Multi-Modal LLMs	ACM Transactions on Computer-Human Interaction	E	E1	E	E1	E	accord
+S0342	10.48550/arxiv.2604.26020	2026	Training Computer Use Agents to Assess the Usability of Graphical User Interfaces	arXiv (Cornell University)	G		E	E6	G	désaccord, gardé (un relecteur garde)
+S0343	10.1109/icsme67971.2026.00038	2026	Understanding and Detecting Accessibility Issues in Ageing-Fit Mobile Applications	IEEE International Conference on Software Maintenance (ICSM)	E	E1	E	E1	E	accord
+S0344	10.1145/3797115	2026	WebTestPilot: Agentic End-to-End Web Testing against Natural Language Specification by Inferring Oracles with Symbolized GUI Elements	Proceedings of the ACM on software engineering.	E	E6	E	E6	E	accord

@@ -1,0 +1,163 @@
+id	decision	critere	justification
+E0025	E	E2	vérification automatique du code source puis évaluation manuelle
+E0026	E	E2	architecture d'outils d'analyse avec robot d'exploration des liens
+E0027	E	E1	documentation technique
+E0028	E	E5	annotation sémantique générée à la conception
+E0029	E	E2	analyse des gabarits XSLT
+E0034	E	E3	comparaison de méthodes surtout humaines
+E0037	E	E5	réécriture par proxy
+E0039	E	E2	simulation de l'expérience sur la page, sans exécution
+E0045	E	E2	outil d'inspection et de vérification de règles
+E0046	E	E3	analyse GOMS appliquée par l'analyste
+E0048	E	E6	position sur l'e-administration
+E0064	E	E3	étude d'usage
+E0065	E	E3	étude d'usagers in situ
+E0066	E	E5	infrastructure de métadonnées
+E0067	E	E4	politique et validateur existant
+E0070	E	E7	volume d'actes
+E0074	E	E2	modèle d'indicateurs
+E0078	E	E7	volume d'actes
+E0081	E	E4	méthode avec outils gratuits existants
+E0082	E	E3	enquête
+E0083	E	E3	étude ethnographique
+E0085	E	E5	amélioration collaborative
+E0088	E	E3	analyse qualitative de forums
+E0098	E	E3	enquête auprès de développeurs
+E0101	E	E6	infrastructures
+E0106	E	E5	amélioration collaborative
+E0112	E	E5	aide à la conception de services web
+E0114	E	E5	association d'étiquettes pour l'assistance
+E0115	E	E3	stratégies d'usagers observées
+E0122	E	E5	détection de widgets dans le code pour les modifier
+E0123	E	E4	évaluation manuelle de sites
+E0124	E	E5	réparation par ajout d'ARIA
+E0125	E	E7	volume d'actes
+E0129	E	E3	évaluation avec lecteur d'écran par les auteurs
+E0137	E	E3	évaluation avec des usagers
+E0138	E	E7	volume d'actes
+E0146	E	E3	outil d'aide à l'audit manuel
+E0149	E	E6	billet
+E0161	E	E3	étude d'usagers
+E0162	E	E5	présentation des changements du DOM à l'usager
+E0165	G		détection automatique depuis les interactions d'usagers, doute
+E0167	E	E7	article de position
+E0172	E	E6	marchés publics
+E0174	G		évaluation des applications riches, doute
+E0175	E	E3	étude d'usagers
+E0177	E	E3	tests d'utilisabilité
+E0179	E	E6	données ouvertes de voyage
+E0184	E	E3	étude d'usagers
+E0194	E	E5	réparation participative
+E0195	E	E6	organisation
+E0197	E	E3	défis observés chez les usagers
+E0198	E	E5	aide à la rédaction lisible
+E0206	E	E3	étude d'usagers
+E0214	E	E3	étude d'usagers
+E0220	E	E1	appareils mobiles
+E0223	E	E3	évaluateurs humains
+E0224	E	E3	entretiens
+E0225	E	E5	parole simultanée
+E0226	E	E4	audit de widgets avec lecteur d'écran
+E0232	E	E7	volume d'actes
+E0235	E	E6	politiques
+E0236	E	E3	modèles de tâches construits par l'analyste
+E0239	E	E6	discours
+E0240	E	E3	étude d'usagers
+E0241	E	E3	évaluation avec des usagers
+E0245	E	E3	enquête
+E0248	E	E7	article de position
+E0249	E	E7	volume d'actes
+E0250	E	E2	détection de rôles sur la page chargée
+E0254	G		widgets et mises à jour dynamiques du DOM, doute
+E0257	E	E3	étude d'usagers
+E0258	E	E4	audit de sites hospitaliers
+E0269	E	E3	enquête
+E0274	E	E3	étude d'usagers
+E0284	E	E5	transcodage de tableaux
+E0290	G		analyse dynamique à l'exécution
+E0292	E	E4	mesure de l'usage des textes alternatifs
+E0305	E	E6	opinion
+E0308	E	E3	mesure manuelle et étude d'usagers
+E0309	E	E3	enquête
+E0311	E	E6	automatisation d'interface sans test d'accessibilité
+E0322	E	E3	revue et entretiens
+E0327	G		
+E0328	E	E3	entretiens
+E0335	E	E5	composants déclaratifs, projet
+E0336	E	E1	applications mobiles
+E0338	E	E5	authentification adaptée
+E0340	E	E4	sites croates
+E0343	E	E1	application mobile
+E0345	E	E3	analyse par des interprètes
+E0348	E	E2	qualité des descriptions d'images
+E0351	E	E4	calcul de barrières sur des pages de santé
+E0352	E	E3	étude de terrain
+E0355	E	E2	algorithme de règles sur la page
+E0360	E	E4	comparaison d'outils sur des sites
+E0373	E	E3	enquête
+E0376	E	E1	figures de publications
+E0388	E	E6	extraction de contenu
+E0391	G		
+E0395	G		
+E0402	E	E4	outils existants pour un système de design
+E0405	E	E6	gestion des exigences
+E0406	G		choix des pages à évaluer par exploration, cas limite
+E0415	E	E2	règles sur la structure des pages
+E0416	E	E4	audit de visualisations et étude d'usagers
+E0418	G		choix des pages à évaluer par exploration, cas limite
+E0422	E	E7	article de position
+E0426	E	E5	formulaire de retour
+E0430	E	E5	stratégies de conception
+E0433	E	E4	mesure de l'écosystème publicitaire
+E0434	E	E4	évaluation d'archives web
+E0435	G		
+E0437	E	E3	cadre d'évaluation de l'utilisabilité
+E0457	E	E3	étude qualitative
+E0460	E	E4	audit de bandeaux de cookies
+E0461	E	E2	détection par IA sans exécution décrite
+E0464	E	E7	perspectives
+E0469	G		
+E0476	E	E7	résumé de doctorat
+E0479	E	E5	description d'images
+E0480	E	E1	applications Android
+E0487	E	E2	vérifications statiques autour de Pa11y
+E0488	E	E2	extension d'IDE sur le code
+E0490	E	E6	adoption des normes
+E0492	E	E4	sites générés évalués avec WAVE et à la main
+E0493	G		violations liées au focus mesurées à grande échelle, doute
+E0511	G		
+E0512	E	E3	analyse de transcriptions de tests avec usagers
+E0513	E	E6	difficultés des développeurs
+E0514	G		
+E0518	E	E3	évaluation manuelle de l'authentification
+E0519	E	E5	assistant de code
+E0523	E	E5	réparation à partir de rapports d'audit
+E0525	E	E3	étude de développeurs
+E0531	E	E5	surcouches de réparation
+E0533	E	E2	analyse des titres par LLM
+E0538	G		enregistrement et rejeu de tests à partir d'interactions, doute
+E0554	E	E4	mesure à grande échelle
+E0556	E	E2	contraste dans les images
+E0575	E	E4	évaluation de plateformes de cours
+E0586	E	E2	validation par règles et LLM, sans exécution décrite
+E0601	E	E3	évaluation avec des usagers
+E0602	E	E2	conformité de composants générés
+E0612	E	E6	salles de classe
+E0619	G		tests par vision par ordinateur dans l'intégration continue, doute
+E0622	E	E5	assistants conversationnels
+E0623	E	E5	légendes d'images
+E0624	G		
+E0625	G		automatisation Selenium des parcours d'authentification
+E0651	E	E5	réparation côté usager
+E0655	E	E7	ouvrage pratique
+E0658	E	E5	textes alternatifs
+E0663	E	E4	intégration d'outils existants
+E0668	G		
+E0672	G		
+E0675	E	E3	étude d'usagers
+E0681	G		
+E0683	G		choix des pages à évaluer, cas limite
+E0694	G		
+E0698	G		
+E0700	E	E4	retour d'expérience avec des outils existants
+E0707	E	E6	vie privée

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="190" viewBox="0 0 650 190" role="img" aria-label="Vérité de terrain (QR3)">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="8" y="18" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:14px;font-weight:600" fill="#0b0b0b">Vérité de terrain (QR3)</text>
+<text x="8" y="36" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:11px" fill="#52514e">30 études incluses ; une étude peut compter dans plusieurs catégories</text>
+<text x="282" y="58" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#0b0b0b">annotation manuelle</text>
+<path d="M290,46 h296 a4,4 0 0 1 4,4 v8 a4,4 0 0 1 -4,4 h-296 z" fill="#2a78d6"/>
+<text x="596" y="58" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#52514e">12</text>
+<text x="282" y="82" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#0b0b0b">aucune</text>
+<path d="M290,70 h246 a4,4 0 0 1 4,4 v8 a4,4 0 0 1 -4,4 h-246 z" fill="#2a78d6"/>
+<text x="546" y="82" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#52514e">10</text>
+<text x="282" y="106" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#0b0b0b">experts</text>
+<path d="M290,94 h146 a4,4 0 0 1 4,4 v8 a4,4 0 0 1 -4,4 h-146 z" fill="#2a78d6"/>
+<text x="446" y="106" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#52514e">6</text>
+<text x="282" y="130" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#0b0b0b">injection de défauts</text>
+<path d="M290,118 h71 a4,4 0 0 1 4,4 v8 a4,4 0 0 1 -4,4 h-71 z" fill="#2a78d6"/>
+<text x="371" y="130" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#52514e">3</text>
+<text x="282" y="154" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#0b0b0b">autre</text>
+<path d="M290,142 h21 a4,4 0 0 1 4,4 v8 a4,4 0 0 1 -4,4 h-21 z" fill="#2a78d6"/>
+<text x="321" y="154" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#52514e">1</text>
+<line x1="290" y1="40" x2="290" y2="170" stroke="#e4e3df" stroke-width="1"/>
+</svg>

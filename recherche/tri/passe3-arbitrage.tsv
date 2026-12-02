@@ -1,0 +1,22 @@
+id	decision	critere	raison	date
+E0165	E	E3	interaction faite par de vraies personnes observées, l'outil ne la produit pas (règle du 2026-11-14)	2026-11-14
+E0382	E	E4	audit de portails avec des outils existants ; rien ne montre qu'une machine produit la traversée au clavier (règle « exécution décrite »)	2026-11-14
+E0626	E	E5	réparation dont la détection (axe sur le DOM chargé) et la vérification ne déclenchent aucun événement	2026-11-14
+E0681	I		évalue des agents d'IA dotés d'outils d'interaction pour tester l'accessibilité ; résultat négatif utile à la discussion	2026-11-14
+E0709	E	E5	réparation ; la simulation de navigation est nommée, jamais décrite ; source douteuse	2026-11-14
+E0715	E	E2	la tâche d'accessibilité n'utilise que le DOM et une capture de la page chargée	2026-11-14
+E0625	E	E2	script maison qui ne déclenche aucun événement ; E4 vise les outils existants	2026-11-14
+E0002	E	E2	une seule capture de la page chargée ; la fenêtre est agrandie pour la capture, rien n'est exploré (même cas que E0715)	2026-11-14
+E0023	E	E7	article de position : les outils proposés « don't exist yet » ; exécution nommée, pas décrite	2026-11-16
+E0060	E	E3	le rejeu de macros répète des tests manuels jugés par un humain ; la partie automatique suit les liens	2026-11-16
+E0157	E	E7	sans PDF (hors abonnement) ; la page de l'éditeur montre un chapitre de livre grand public (Digital Outcasts, 2013) sur le droit et l'emploi	2026-11-16
+E0484	E	E3	sans PDF (SSRN demande un compte) ; le résumé public décrit un cadre et une grille appliqués par des experts et une étude de 4 usagers	2026-11-16
+S0264	E	E2	Ma11y évalue six outils qui analysent la page chargée ; la navigation clavier simulée sert seulement à préparer un opérateur de mutation	2026-11-16
+E0440	E	E2	inclue par les deux relecteurs ; exécution seulement nommée (« integrates with screen readers… through automated testing interfaces », Selenium WebDriver, p. 3), aucun événement ni parcours décrit : règle du 14/11 ; relevé par Astra	2026-11-24
+S0498	E	E3	WebMonitor vérifie des traces mais les interactions sont injectées à la main (« tested with manual interaction when appropriate », p. 19 ; p. 10) : règle « qui produit l'interaction »	2026-11-24
+S0363	E	E2	code : mesure sur la page chargée (p. 9), E2 plutôt que E5	2026-11-24
+S0389	E	E2	code : exécution nommée, non décrite (p. 2-4), E2 plutôt que E3	2026-11-24
+V0192	I		poster UIST Adjunct, corps de 2 pages et annexes de résultats ; le seuil de 4 pages se mesure sur le PDF (8 pages), règle du 13/11	2026-11-24
+V0102	E	E2	code : outils existants sur pages chargées, comme S0489 (E2 plutôt que E4)	2026-11-24
+V0051	E	E5	code : méthode de mise en conformité WAI-ARIA validée à la main (p. 3-4), comme V0119 ; E5 avant E3	2026-11-24
+F0004	E	E7	code : fiche de méthode d'un recueil, « not a complete validation […] but a discussion » (p. 6) ; E7 avant E3	2026-11-24

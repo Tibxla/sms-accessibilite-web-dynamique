@@ -1,0 +1,4 @@
+id	decision	critere	justification
+S0515	G		Le cadre déclenche automatiquement des événements qui modifient la page et évalue l’accessibilité du contenu ainsi produit. L’article en anglais rapporte une étude sur plusieurs applications web.
+S0516	E	E2	La métrique combine des résultats de contrôles syntaxiques automatiques et des jugements humains sur la sémantique. L’étude l’évalue en réutilisant les données d’un moniteur d’accessibilité, sans exécuter les applications web.
+S0517	E	E1	La comparaison entre les outils automatisés et les observations des utilisateurs porte exclusivement sur quatre applications mobiles.

@@ -1,0 +1,4 @@
+id	decision	critere	justification
+S0515	G		Processus qui évalue les applications web en déclenchant les événements possibles qui modifient partiellement la page, puis évalue le HTML introduit dynamiquement (WCAG) : exécution décrite, I1 à I4 possibles.
+S0516	E	E2	Métrique qui combine contrôles automatiques de syntaxe et jugements humains (WCAG 2.0), validée sur les données d’un observatoire à grande échelle : le résumé ne décrit aucune action sur l’interface ni exploration d’états, comme les métriques S0383 et S0384.
+S0517	E	E1	Applications mobiles seules : outils MATE et Accessibility Scanner comparés à un test utilisateur sur quatre applications mobiles, aucune partie web.

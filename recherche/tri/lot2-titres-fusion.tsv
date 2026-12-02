@@ -1,0 +1,6 @@
+id	annee	titre	lieu	decision_claude	critere_claude	decision_codex	critere_codex	decision	regle
+F0001	2001	Design Criteria of a Handbook for Web Accessibility	Tools for Working with Guidelines	E	E5	E	E5	E	accord
+F0002	2003	Comparison of Guideline Review Tools	Automated Web Site Evaluation	G		G		G	accord
+F0003	2004	Two Falls out of Three in the Automated Accessibility Assessment of World Wide Web Sites: A-Prompt vs. Bobby	People and Computers XVII — Designing for Society	G		G		G	accord
+F0004	2005	Chapter 15 W3C-WAI Content Accessibility Auditing	Universal Access in Health Telematics	G		G		G	accord
+F0005	2006	Test Case Management Tools for Accessibility Testing	Computers Helping People with Special Needs	G		G		G	accord

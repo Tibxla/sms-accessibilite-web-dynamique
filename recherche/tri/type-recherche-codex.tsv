@@ -1,0 +1,29 @@
+id	type_recherche	justification
+E0174	validation	Les auteurs exécutent QualWeb dans trois configurations sur des pages dynamiques issues de leur propre collecte web et comparent les résultats obtenus (p. 6 du PDF).
+E0324	proposition de solution	Les auteurs illustrent Demodocus par un menu de la page d’accueil de MITRE et décrivent qualitativement ses comparateurs d’états, sans documenter de protocole d’essai du détecteur (p. 5 et 8 du PDF).
+E0327	validation	Les auteurs exécutent le prototype KAFE sur une machine d’essai avec des pages web qu’ils ont sélectionnées, puis mesurent sa précision et son rappel (p. 8 du PDF).
+E0391	validation	Les auteurs exécutent le prototype BAGEL sur 20 pages web qu’ils ont sélectionnées et comparent ses signalements aux défauts qu’ils ont repérés manuellement (p. 10 du PDF).
+E0395	validation	Les auteurs mesurent la précision et le rappel de LOTUS sur 60 pages web sélectionnées pour l’expérience, avec ou sans défaut de navigation au clavier dans les dialogues (p. 8–9 du PDF).
+E0435	validation	Les auteurs mesurent la précision et le rappel de SALAD sur un jeu d’essai de 62 pages tirées du classement Moz et de deux études antérieures (p. 8 du PDF).
+E0440	validation	L’étude compare le système à des outils commerciaux dans des environnements de test de Guidewire PolicyCenter et ClaimCenter, avec vérification manuelle des violations par des experts indépendants (p. 4 du PDF).
+E0469	validation	Les auteurs comparent en laboratoire les résultats de QualWeb avec et sans QualState sur trois applications web monopages, en faisant varier le nombre d’états explorés (p. 7–8 du PDF).
+E0511	validation	Les auteurs testent A11yNavigator sur 26 sites publics sélectionnés et font vérifier les signalements par trois d’entre eux et un évaluateur externe (p. 6–7 du PDF).
+E0600	validation	Les auteurs mesurent la précision et le temps d’exécution d’A11yLTLNav et de ses comparateurs sur 31 sites reconstitués et hébergés localement (p. 13 du PDF).
+E0606	validation	Les auteurs comparent les résultats de leurs agents à ceux d’autres outils sur un banc de 250 couples page-critère constitué à partir de captures HTML et de rapports d’audit (p. 10–11 et 14 du PDF).
+E0624	validation	Les auteurs exécutent Krawler, Crawljax et QualState sur un échantillon de 216 pages pour comparer la couverture des états d’interface selon le navigateur et le système d’exploitation (p. 8 du PDF).
+E0649	validation	Les auteurs construisent un banc d’essai de 19 scénarios sur des sites publics sélectionnés et mesurent les résultats de Flow-A11y sur les 17 scénarios exécutés jusqu’au bout (p. 7–8 du PDF).
+E0651	validation	Les auteurs testent l’agent de réparation sur 20 sites qu’ils répartissent entre un groupe témoin et un groupe présentant des violations, puis comparent les défauts avant et après modification des styles (p. 4–5 du PDF).
+E0665	validation	Les auteurs comparent InterA11y à d’autres outils sur 197 éléments annotés par des experts dans des copies de pages web qu’ils ont échantillonnées (p. 7 du PDF).
+E0668	validation	Les auteurs exécutent LADar, axe-core et Lighthouse sur le banc de conformité du W3C étendu pour l’étude et sur 18 pages web sélectionnées (p. 6 du PDF).
+E0672	validation	Les auteurs mesurent la précision et le rappel de LYNX sur 37 pages collectées pour l’expérience, avec des défauts de référence identifiés par des étudiants (p. 8 du PDF).
+E0681	validation	Deux coauteurs experts exécutent des tâches prédéfinies sur les mêmes sites sélectionnés, l’un pour établir la référence manuelle et l’autre pour tester les navigateurs agentiques, également comparés à des systèmes multi-agents (p. 5–6 du PDF).
+E0694	validation	Les auteurs exécutent ReFLAIR sur des copies de 24 pages qu’ils ont sélectionnées et comparent ses détections à des captures annotées manuellement et aux résultats d’autres outils (p. 9–10 du PDF).
+E0698	validation	L’étude compare les détections et les temps d’exécution de SATYA aux audits manuels de deux spécialistes sur les pages d’accueil de trois sites indiens (p. 3 du PDF).
+E0700	retour d’expérience	L’autrice relate l’intégration de contrôles Storybook et Playwright avec axe-core au développement d’une application monopage prête pour la production et décrit les effets observés sans mesure systématique (p. 1–3 du PDF).
+E0166	validation	Les auteurs éprouvent leur plateforme sur trois applications de télévision et comparent les résultats avant rendu, après rendu et après adaptation à un profil utilisateur (p. 11–12 et 14 du PDF).
+S0065	validation	Les auteurs exécutent QualWeb avec son simulateur d’interactions sur 50 applications web choisies pour l’expérience et mesurent les états détectés et les résultats des contrôles (p. 3 du PDF).
+S0154	validation	Les auteurs éprouvent le prototype Troika sur des billets de blog et sur huit preuves issues de travaux antérieurs, en comparant notamment les temps de vérification avec ceux de VizAssert (p. 15–18 du PDF).
+S0069	proposition de solution	Les auteurs illustrent leur méthode de contrôle WAI-ARIA sur un widget arborescent et indiquent que l’implémentation destinée à vérifier son efficacité et sa précision est en cours (p. 6 du PDF).
+S0096	validation	Les auteurs éprouvent leur premier prototype sur des pages construites pour l’étude et comparent aria-check à un contrôle manuel sur des widgets d’onglets de plusieurs bibliothèques JavaScript (p. 9 et 15–17 du PDF).
+S0099	proposition de solution	Les auteurs illustrent leur méthode par un scénario de recherche de produit et présentent les essais du prototype auprès d’auteurs web et d’étudiants comme une étape future (p. 8 et 10 du PDF).
+E0627	validation	Les auteurs répètent dix cas d’essai avec trois modèles sur AcademyBugs, un site marchand simulé dont les défauts sont injectés et documentés (p. 7 et 9 du PDF).

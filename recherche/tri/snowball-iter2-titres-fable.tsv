@@ -1,0 +1,170 @@
+id	decision	critere	justification
+S0345	E	E7	Papier de position pour un atelier du W3C, sur des interfaces adaptatives pour la télévision hybride.
+S0346	E	E6	Système graphique historique, sans rapport avec l'accessibilité.
+S0347	E	E6	Langage de description d'images, sans rapport avec l'accessibilité.
+S0348	E	E6	Vérification de protocoles de communication, sans rapport avec l'accessibilité.
+S0349	E	E6	Technique de preuve formelle, sans rapport avec l'accessibilité.
+S0350	E	E6	Outil de conception d'interfaces graphiques, sans rapport avec l'accessibilité.
+S0351	E	E6	Construction d'interfaces par démonstration, sans rapport avec l'accessibilité.
+S0352	E	E6	Vérification de modèles, sans rapport avec l'accessibilité.
+S0353	E	E6	Méthodes d'inspection de l'utilisabilité, pas l'accessibilité au sens du handicap.
+S0354	E	E6	Méthodes d'inspection de l'utilisabilité, pas l'accessibilité au sens du handicap.
+S0355	E	E6	Tests d'acceptation par les utilisateurs, sans rapport avec l'accessibilité.
+S0356	E	E6	Contraintes de mise en page pour le web, sans rapport avec l'accessibilité.
+S0357	E	E7	Texte de norme du W3C (ATAG), pas une étude primaire.
+S0358	E	E6	Feuilles de style à contraintes, sans rapport avec l'accessibilité.
+S0359	E	E6	Ouvrage général sur la conception d'interaction, sans rapport avec l'accessibilité.
+S0360	E	E6	Pédagogie, sans rapport avec l'accessibilité web.
+S0361	E	E6	Évaluation automatique de l'utilisabilité, pas de l'accessibilité au sens du handicap.
+S0362	E	E6	Tests d'acceptation par scénarios formels, sans rapport avec l'accessibilité.
+S0363	G		Métriques d'accessibilité de pages web pour les utilisateurs aveugles, à juger au résumé.
+S0364	G		Évaluation et réparation de pages pour l'accessibilité, comparaison d'outils à juger au résumé.
+S0365	E	E3	Étude d'utilisabilité auprès de personnes âgées, sans approche automatisée.
+S0366	G		Méthode de comparaison d'outils d'évaluation de l'accessibilité.
+S0367	E	E6	Vérification modulaire de composants en C, sans rapport avec l'accessibilité.
+S0368	G		Cadre pour des outils d'accessibilité, la nature des outils (évaluation ou assistance) reste à voir au résumé.
+S0369	G		Évaluation automatisée de l'utilisabilité et de l'accessibilité de sites web.
+S0370	E	E12	Cadre d'application des WCAG, question de politique et non de test.
+S0371	E	E6	Présentation multimodale de l'information, sans rapport avec l'accessibilité.
+S0372	E	E12	Réflexion sur l'usage des règles d'accessibilité selon le contexte, pas une approche de test.
+S0373	E	E6	Vérification formelle d'un compilateur, sans rapport avec l'accessibilité.
+S0374	E	E6	Certification formelle d'un compilateur, sans rapport avec l'accessibilité.
+S0375	G		Méthodes de test de l'accessibilité web, à juger au résumé.
+S0376	E	E12	Accessibilité vue sous l'angle des personnes, des politiques et des processus, pas du test.
+S0377	G		Accessibilité des technologies web riches, une évaluation est possible, à juger au résumé.
+S0378	E	E5	Conception accessible d'un chat avec des régions dynamiques, pas une approche de test.
+S0379	G		Vérification de l'accessibilité du DHTML, le caractère statique se jugera au résumé.
+S0380	E	E5	Rendre le web 2.0 accessible, propos de conception et non de test.
+S0381	E	E3	Évaluation expérimentale des titres de section avec des utilisateurs, sans approche automatisée.
+S0382	E	E12	Méthodes de recherche en IHM avec des personnes âgées, pas une approche de test.
+S0383	G		Métriques quantitatives d'accessibilité web.
+S0384	G		Méthode semi-automatique de mesure des barrières d'accessibilité.
+S0385	E	E8	Étude secondaire qui classe les techniques de développement d'applications accessibles.
+S0386	E	E12	Texte d'opinion sur le web 2.0 à W4A, pas une approche de test.
+S0387	E	E6	Tests d'acceptation automatiques, sans rapport avec l'accessibilité.
+S0388	E	E12	Enquête sur la sensibilisation des développeurs à l'accessibilité.
+S0389	G		Cadre d'ingénierie de la conformité pour applications riches accessibles, une vérification est possible.
+S0390	G		Rôle des méthodes d'évaluation de l'accessibilité, à juger au résumé.
+S0391	E	E6	Tests et intégration continue en général, sans rapport avec l'accessibilité.
+S0392	E	E12	Besoins des personnes handicapées et âgées, pas une approche de test.
+S0393	E	E12	Présentation de la norme WCAG 2.0, pas une approche de test.
+S0394	E	E6	Solveur SMT, sans rapport avec l'accessibilité.
+S0395	E	E5	Amélioration de l'édition de Wikipédia avec WAI-ARIA, conception accessible.
+S0396	E	E8	Étude secondaire sur les interfaces multimodales.
+S0397	E	E6	Méthodes de recherche en IHM, sans rapport avec le test d'accessibilité.
+S0398	E	E6	Sécurité des applications web 2.0, sans rapport avec l'accessibilité.
+S0399	E	E12	Analyse des besoins d'utilisateurs âgés pour un portail, pas une approche de test.
+S0400	E	E6	Vérification de programmes C concurrents, sans rapport avec l'accessibilité.
+S0401	E	E7	Conférence invitée, pas une étude primaire complète.
+S0402	G		Outil d'appui au processus d'évaluation de l'accessibilité, son degré d'automatisation reste à voir.
+S0403	E	E6	Logique de programmes concurrents, sans rapport avec l'accessibilité.
+S0404	E	E6	Vérificateur de programmes, sans rapport avec l'accessibilité.
+S0405	E	E6	Test de robustesse d'applications web, sans rapport avec l'accessibilité.
+S0406	E	E6	Mise en page parallèle des pages web, sans rapport avec l'accessibilité.
+S0407	E	E12	Proposition d'amélioration des WCAG pour les personnes âgées, pas une approche de test.
+S0408	E	E5	Amélioration de l'accessibilité de l'apprentissage en ligne par le web sémantique, pas de test.
+S0409	E	E5	Les régions dynamiques comme solution de conception accessible, pas une approche de test.
+S0410	E	E3	Testabilité des WCAG 2.0 mesurée auprès d'évaluateurs humains.
+S0411	E	E5	Interfaces adaptatives comme aide aux utilisateurs âgés.
+S0412	E	E5	Conception accessible d'une messagerie avec des régions dynamiques, pas une approche de test.
+S0413	G		Approche de conformité aux WCAG par ingénierie des modèles, une vérification est possible.
+S0414	E	E6	Incompatibilités entre navigateurs, sans rapport avec l'accessibilité.
+S0415	E	E6	Test de compatibilité entre navigateurs, sans rapport avec l'accessibilité.
+S0416	E	E5	Génération d'interfaces accessibles adaptées, pas une approche de test.
+S0417	E	E7	Spécification CSS 2.1, pas une étude primaire.
+S0418	G		Outil d'appui au processus d'évaluation de l'accessibilité, son degré d'automatisation reste à voir.
+S0419	G		Applications, normes et outils pour l'accessibilité du web, des outils d'évaluation sont possibles.
+S0420	E	E12	Création de personas avec handicap, pas une approche de test.
+S0421	E	E6	Incompatibilités entre navigateurs, sans rapport avec l'accessibilité.
+S0422	E	E6	Extraction de code côté client, sans rapport avec l'accessibilité.
+S0423	E	E6	Théorie des langages de programmation, sans rapport avec l'accessibilité.
+S0424	E	E6	Théorie des langages de programmation, sans rapport avec l'accessibilité.
+S0425	E	E6	Visualisation de l'effet des changements CSS, sans rapport avec l'accessibilité.
+S0426	G		Réparation de l'accessibilité web, la détection se jugera au résumé.
+S0427	G		Accessibilité web pour les personnes à limitations motrices, contenu du chapitre à voir au résumé.
+S0428	E	E4	Audit de l'accessibilité de sites de trois domaines africains.
+S0429	E	E5	Recommandation de réglages d'accessibilité pour l'utilisateur.
+S0430	E	E4	Audit longitudinal des pages d'accueil d'universités américaines.
+S0431	E	E5	Construction d'un glisser-déposer accessible au clavier, conception et non test.
+S0432	E	E6	Analyse et réutilisation de code d'applications web, sans rapport avec l'accessibilité.
+S0433	E	E6	Logique pour la mémoire faible, sans rapport avec l'accessibilité.
+S0434	E	E6	Logique pour la mémoire faible, sans rapport avec l'accessibilité.
+S0435	E	E6	Logique de programmes concurrents, sans rapport avec l'accessibilité.
+S0436	E	E6	Exploration d'applications riches pour l'indexation, sans rapport avec l'accessibilité.
+S0437	E	E10	Article en espagnol.
+S0438	E	E6	Mécanisme de rendu côté client, sans rapport avec l'accessibilité.
+S0439	E	E6	Techniques d'évaluation de la conception en développement logiciel, sans rapport avec l'accessibilité.
+S0440	E	E12	Politique d'accessibilité de la télévision par internet en Australie.
+S0441	E	E6	Cadre de test Selenium en général, sans rapport avec l'accessibilité.
+S0442	E	E12	Exactitude de la documentation d'accessibilité fournie par les vendeurs, pas une approche de test.
+S0443	E	E6	Logique de programmes concurrents, sans rapport avec l'accessibilité.
+S0444	E	E6	Détection de règles CSS redondantes, sans rapport avec l'accessibilité.
+S0445	E	E6	Logique de programmes concurrents, sans rapport avec l'accessibilité.
+S0446	E	E6	Logique de programmes concurrents, sans rapport avec l'accessibilité.
+S0447	E	E12	Sous-titres et audiodescription dans la vidéo à la demande, question de politique.
+S0448	E	E5	Adaptation de la page servie à l'utilisateur, pas une approche de test.
+S0449	E	E6	Test de la mise en page par contraintes, sans mention de l'accessibilité.
+S0450	G		Accessibilité web pour les personnes à limitations motrices, contenu du chapitre à voir au résumé.
+S0451	E	E6	Raisonnement automatique sur la mise en page, sans mention de l'accessibilité.
+S0452	E	E6	Logique de programmes, sans rapport avec l'accessibilité.
+S0453	E	E6	Logique de programmes, sans rapport avec l'accessibilité.
+S0454	E	E3	Évaluation heuristique de l'accessibilité par des experts, sans automatisation.
+S0455	E	E6	Vérification modulaire pour la sécurité, sans rapport avec l'accessibilité.
+S0456	E	E1	Environnements intelligents et objets connectés, pas le web.
+S0457	E	E6	Programmation et manipulation directe, sans rapport avec l'accessibilité.
+S0458	G		Aide à l'application des règles d'accessibilité aux applications web, une vérification est possible.
+S0459	G		Évaluations d'accessibilité soutenues par un outil, leur degré d'automatisation reste à voir au résumé.
+S0460	E	E5	Interfaces accessibles innovantes, conception et non test.
+S0461	E	E10	Article en espagnol.
+S0462	E	E10	Article en portugais.
+S0463	E	E6	Règles de validation dans les tableurs, sans rapport avec l'accessibilité.
+S0464	E	E12	Sous-titrage de la télévision de rattrapage en Australie, question de politique.
+S0465	E	E10	Article en portugais.
+S0466	E	E6	Réparation de l'adaptation mobile des pages, sans rapport avec le handicap.
+S0467	G		Combinaison de rapports d'évaluation de l'accessibilité web.
+S0468	G		Barrières de navigation du web 2.0 rapportées aux règles d'accessibilité, méthode à voir au résumé.
+S0469	G		Évaluation de l'accessibilité des images, automatisation à voir au résumé.
+S0470	E	E8	Étude secondaire sur les systèmes sensibles au contexte accessibles.
+S0471	E	E6	Exécution symbolique de JavaScript, sans rapport avec l'accessibilité.
+S0472	E	E6	Chapitre général sur le web mobile, ni accessibilité ni test dans le titre.
+S0473	E	E10	Article en espagnol.
+S0474	G		Identification de composants dynamiques dans les applications riches, lignée des identifications de widgets gardées.
+S0475	E	E8	Revue systématique de la littérature.
+S0476	G		Extension qui vérifie des exigences d'accessibilité sur des widgets web.
+S0477	G		Comparaison d'extensions d'évaluation de l'accessibilité.
+S0478	E	E6	Réparation de défauts de présentation liés à l'internationalisation, sans rapport avec le handicap.
+S0479	E	E6	Style d'architecture pour applications web riches, sans rapport avec l'accessibilité.
+S0480	E	E12	Modèle de référence de recommandations pour les personnes âgées, pas une approche de test.
+S0481	E	E1	Véhicules autonomes et transport adapté, pas le web.
+S0482	E	E12	Effet de l'accessibilité des widgets sur la complexité du code, pas une approche de test.
+S0483	E	E1	Assistants vocaux pour personnes âgées, pas le web.
+S0484	G		Identification automatique des repères d'accessibilité dans des applications web.
+S0485	E	E12	Avis des parties prenantes sur des règles de conception de bibliothèques numériques, pas de test.
+S0486	E	E6	Test d'acceptation par propriétés, sans mention de l'accessibilité.
+S0487	E	E6	Régressions de rendu des navigateurs, sans rapport avec l'accessibilité.
+S0488	E	E6	Banc d'essai d'agents testeurs, sans mention de l'accessibilité.
+S0489	G		Tests d'accessibilité intégrés à une chaîne d'intégration continue.
+S0490	E	E8	Revue des méthodes de test de la mise en page web.
+S0491	E	E6	Collaboration d'agents à modèles de langue, sans rapport avec l'accessibilité.
+S0492	E	E6	Exploration d'un modèle multimodal, sans rapport avec l'accessibilité.
+S0493	E	E6	Test et débogage de la performance web, sans rapport avec l'accessibilité.
+S0494	G		Regroupement de pages pour optimiser l'évaluation de l'accessibilité web.
+S0495	E	E6	Agents pour le développement logiciel, sans rapport avec l'accessibilité.
+S0496	E	E8	Étude secondaire sur les systèmes multi-agents.
+S0497	E	E6	Automatisation du web en langue naturelle, sans mention de l'accessibilité.
+S0498	G		Surveillance automatisée d'interfaces web, objet de la surveillance (accessibilité ou non) à voir au résumé.
+S0499	G		Outil d'évaluation automatisée des problèmes d'accessibilité de pages web.
+S0500	E	E6	Mise en page de diagrammes syntaxiques, sans rapport avec l'accessibilité.
+S0501	E	E6	Agents de navigation web, sans mention de l'accessibilité.
+S0502	G		Couverture des règles d'accessibilité par les outils de vérification automatique.
+S0503	E	E6	Ressources d'intervention socio-éducative, sans rapport avec l'accessibilité web.
+S0504	E	E5	Conception de systèmes accessibles par interfaces conversationnelles, pas une approche de test.
+S0505	E	E8	Étude secondaire sur les systèmes multi-agents.
+S0506	G		Efficacité des vérificateurs d'accessibilité sur des solutions sans code.
+S0507	E	E6	Sémantique des hooks de React, sans rapport avec l'accessibilité.
+S0508	E	E6	Sécurité des agents de navigation, sans rapport avec l'accessibilité.
+S0509	E	E6	Système multi-agents d'exécution de tâches web, sans mention de l'accessibilité.
+S0510	G		Outil qui estime l'effort de lecture au lecteur d'écran sur des pages web.
+S0511	E	E6	Vérification de programmes P4, sans rapport avec l'accessibilité.
+S0512	G		Vérification à l'exécution de défauts de mise en page, comparée aux contrôles d'accessibilité.
+S0513	E	E6	Agent de recherche multimodal, sans rapport avec l'accessibilité.

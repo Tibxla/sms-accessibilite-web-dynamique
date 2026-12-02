@@ -1,0 +1,3 @@
+id	annee	titre	lieu	decision_claude	critere_claude	decision_codex	critere_codex	decision	regle
+E0248	2018	Artificial Intelligence (AI) for Web Accessibility: Is Conformance Evaluation a Way Forward?	W4A '18: Proceedings of the 15th International Web for All Conference	E	E7	E	E8	E	accord
+E0658	2026	Human vs LLM-Generated Alt Text for STEM Image Accessibility: A Comparative Study	W4A '26: Proceedings of the 23rd International Web for All Conference	E	E5	E	E5	E	accord

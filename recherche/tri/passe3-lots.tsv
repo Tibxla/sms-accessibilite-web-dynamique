@@ -1,0 +1,71 @@
+lot	id	annee	titre	lieu	pdf
+1	E0052	2006	Transforming flash to XML for accessibility evaluations	International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)	references/corpus/E0052.pdf
+1	E0069	2008	Architecture for large-scale automatic web accessibility evaluation based on the UWEM methodology.	VBN Forskningsportal (Aalborg Universitet)	references/corpus/E0069.pdf
+1	E0165	2013	Evaluating accessibility-in-use	W4A '13: Proceedings of the 10th International Cross-Disciplinary Conference on Web Accessibility	references/corpus/E0165.pdf
+1	E0174	2013	Three web accessibility evaluation perspectives for RIA	W4A '13: Proceedings of the 10th International Cross-Disciplinary Conference on Web Accessibility	references/corpus/E0174.pdf
+1	E0200	2015	Finding and Emulating Keyboard, Mouse, and Touch Interactions and Gestures while Crawling RIA’s	Proceedings/Proceedings of the ... International Conference on Software Engineering and Knowledge Engineering	references/corpus/E0200.pdf
+1	E0254	2018	Classification pipeline for automatic identification of widgets and its parts	SAC '18: Proceedings of the 33rd Annual ACM Symposium on Applied Computing	references/corpus/E0254.pdf
+1	E0276	2019	Automatic Identification of Widgets and their Subcomponents Based on a Classification Pipeline for DOM Mutation Records	International Web for All Conference (W4A)	references/corpus/E0276.pdf
+1	E0294	2020	Accessibility evaluation of websites using WCAG tools and Cambridge Simulator	arXiv (Cornell University)	references/corpus/E0294.pdf
+1	E0324	2021	Automated Evaluation of Web Site Accessibility Using A Dynamic Accessibility Measurement Crawler	arXiv (Cornell University)	references/corpus/E0324.pdf
+1	E0327	2021	Detecting and localizing keyboard accessibility failures in web applications	ESEC/FSE 2021: Proceedings of the 29th ACM Joint Meeting on European Software Engineering Conference and Symposium on the Foundations of Software Engineering	references/corpus/E0327.pdf
+2	E0382	2023	A Multi-Tier Accessibility Evaluation Architecture for Healthcare Web Portals	PhilPapers (PhilPapers Foundation)	references/corpus/E0382.pdf
+2	E0391	2023	BAGEL: An Approach to Automatically Detect Navigation-Based Web Accessibility Barriers for Keyboard Users	CHI '23: Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems	references/corpus/E0391.pdf
+2	E0395	2023	Detecting Dialog-Related Keyboard Navigation Failures in Web Applications	ICSE '23: Proceedings of the 45th International Conference on Software Engineering	references/corpus/E0395.pdf
+2	E0406	2023	OPTIMAL-EM: Optimised Population Sourcing for Web Accessibility Evaluation	W4A '23: Proceedings of the 20th International Web for All Conference	references/corpus/E0406.pdf
+2	E0418	2023	Towards Optimised Population Sourcing for Web Accessibility Evaluation	W4A '23: Proceedings of the 20th International Web for All Conference	references/corpus/E0418.pdf
+2	E0435	2024	Automatically Detecting Reflow Accessibility Issues in Responsive Web Pages	ICSE '24: Proceedings of the IEEE/ACM 46th International Conference on Software Engineering	references/corpus/E0435.pdf
+2	E0440	2024	Deep learning-enhanced accessibility compliance automation for web-based insurance platforms	World Journal of Advanced Research and Reviews	references/corpus/E0440.pdf
+2	E0469	2024	QualState: Finding Website States for Accessibility Evaluation	W4A '24: Proceedings of the 21st International Web for All Conference	references/corpus/E0469.pdf
+2	E0493	2025	Accessibility Issues in Ad-Driven Web Applications	2025 IEEE/ACM 47th International Conference on Software Engineering (ICSE)	references/corpus/E0493.pdf
+2	E0511	2025	Automated Detection of Web Application Navigation Barriers for Screen Reader Users	2025 40th IEEE/ACM International Conference on Automated Software Engineering (ASE)	references/corpus/E0511.pdf
+3	E0518	2025	Broken Access: On the Challenges of Screen Reader Assisted Two-Factor and Passwordless Authentication	WWW '25: Proceedings of the ACM on Web Conference 2025	references/corpus/E0518.pdf
+3	E0555	2025	Optimising web accessibility evaluation: Population sourcing methods for web accessibility evaluation	International Journal of Human-Computer Studies	references/corpus/E0555.pdf
+3	E0571	2025	Test4You: An LLM-based Framework for Enhancing the Software Testing Process	CINECA IRIS Institutional Research Information System (University of Basilicata)	references/corpus/E0571.pdf
+3	E0582	2026	A comparative analysis of single-page and site-wide tools with the OPTIMAL-EM framework	Universal Access in the Information Society	references/corpus/E0582.pdf
+3	E0600	2026	A11yLTLNav: Automatic Detection of Accessibility Navigation Failures	arXiv (Cornell University)	references/corpus/E0600.pdf
+3	E0606	2026	Agentic Web Accessibility Auditing: A Criterion-Specific Framework for Translating WCAG Requirements into Assessments	arXiv (Cornell University)	references/corpus/E0606.pdf
+3	E0624	2026	Assessing the User Interaction Cost of Keyboard Navigation in Web Applications	2026 IEEE International Conference on Software Maintenance and Evolution (ICSME)	references/corpus/E0624.pdf
+3	E0626	2026	Automated LLM-Based Accessibility Remediation: From Conventional Websites to Angular Single-Page Applications	arXiv (Cornell University)	references/corpus/E0626.pdf
+3	E0649	2026	Flow-A11y: Flow-Aware Accessibility Testing	arXiv (Cornell University)	references/corpus/E0649.pdf
+3	E0651	2026	From Blind Edits to Verified Repair: Building Trustworthy User-Side LLM Agents for Web Accessibility	ICMI Companion '26: Companion Publication of the 28th International Conference on Multimodal Interaction	references/corpus/E0651.pdf
+4	E0665	2026	InterA11y: Interactive Web Accessibility Error Detection with LLM Agents	arXiv (Cornell University)	references/corpus/E0665.pdf
+4	E0668	2026	LADar: an LLM-based Tool to Detect Web Accessibility Violations	GoodIT '26: Proceedings of the 2026 International Conference on Information Technology for Social Good	references/corpus/E0668.pdf
+4	E0672	2026	Lost in Navigation: Detecting Keyboard Navigation Accessibility Issues in Web Pages	2026 IEEE International Conference on Software Testing, Verification and Validation (ICST)	references/corpus/E0672.pdf
+4	E0681	2026	On the Limits for Web Accessibility Evaluation Using AI Agents	W4A '26: Proceedings of the 23rd International Web for All Conference	references/corpus/E0681.pdf
+4	E0683	2026	OPTIMAL-EM: Complexity-Driven Clustering for Optimised Web Accessibility Evaluation	ACM Transactions on the Web (TWEB), Volume 20, Issue 2	references/corpus/E0683.pdf
+4	E0694	2026	ReFLAIR: Detecting Responsive Layout Reflow Issues using Multimodal Generative AI	Proceedings of the ACM on Software Engineering (PACMSE), Volume 3, Issue FSE	references/corpus/E0694.pdf
+4	E0698	2026	SATYA: An Automated Framework for Keyboard Navigation and Focus-Indicator Detection for Accessibility Testing Using Computer Vision	W4A '26: Proceedings of the 23rd International Web for All Conference	references/corpus/E0698.pdf
+4	E0700	2026	Shifting Accessibility Left: Embedding Inclusive Design into Frontend Developer Workflows	W4A '26: Proceedings of the 23rd International Web for All Conference	references/corpus/E0700.pdf
+4	E0709	2026	User-Controlled Accessibility Repair Engine for Context-Aware Screen-Reader Navigation	Electronics, Communications, and Computing Summit	references/corpus/E0709.pdf
+4	E0715	2026	Web Element Analysis: A Multi-Modal AI Framework Utilizing Structural Visual and Interaction Embeddings	International Journal of Artificial Intelligence and Machine Learning	references/corpus/E0715.pdf
+5	E0625	2026	Automated Evaluation of Authentication Features of Web Pages from the Low Vision User Perspective	SoutheastCon 2026	references/corpus/E0625.pdf
+6	E0002	2026	Beyond the DOM: Visual-first web accessibility auditing using vision–language models and semantically-grounded reports	Journal of Web Semantics	references/corpus/E0002.pdf
+6	E0118	2011	Providing RIA user interfaces with accessibility properties	Journal of Symbolic Computation	references/corpus/E0118.pdf
+7	E0430	2024	AI-Enhanced Web Form Development: Tackling Accessibility Barriers with Generative Technologies	IEEE SMC 2024	references/corpus/E0430.pdf
+8	E0023	2004	Toward User-Centered, Scenario-Based Planning and Evaluation Tools	ICCHP 2004 (LNCS 3118)	references/corpus/E0023.pdf
+8	E0060	2007	Editing a Test Suite for Accessibility of Interactive Web Sites	UAHCI 2007 (LNCS 4556)	references/corpus/E0060.pdf
+8	E0141	2012	Accessibility of Dynamic Adaptive Web TV Applications	ICCHP 2012 (LNCS 7382)	references/corpus/E0141.pdf
+8	E0151	2012	Model Based Simulation and Evaluation of Mobile and Web 2.0 Applications for Users with Special Needs	LNCS 7703	references/corpus/E0151.pdf
+8	E0163	2013	Early Accessibility Evaluation in Web Application Development	UAHCI 2013 (LNCS 8010)	references/corpus/E0163.pdf
+8	E0193	2015	An extensible environment for guideline-based accessibility evaluation of dynamic Web applications	Universal Access in the Information Society 14	references/corpus/E0193.pdf
+9	S0018	2003	Accessibility designer: visualizing usability for the blind	ACM SIGACCESS Accessibility and Computing	references/corpus/S0018.pdf
+9	S0065	2012	Evaluating the accessibility of rich internet applications	International Cross-Disciplinary Conference on Web Accessibility (W4A)	references/corpus/S0065.pdf
+9	S0070	2012	Using acceptance tests to validate accessibility requirements in RIA	International Cross-Disciplinary Conference on Web Accessibility (W4A)	references/corpus/S0070.pdf
+9	S0112	2016	Automatic identification of drop-down menu widgets using mutation observers and visibility changes	ACM Symposium on Applied Computing	references/corpus/S0112.pdf
+9	S0135	2018	Drop-Down Menu Widget Identification Using HTML Structure Changes Classification	ACM Transactions on Accessible Computing	references/corpus/S0135.pdf
+9	S0145	2018	Verifying that web pages have accessible layout	ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)	references/corpus/S0145.pdf
+9	S0154	2019	Modular verification of web page layout	Proceedings of the ACM on Programming Languages	references/corpus/S0154.pdf
+9	S0241	2023	Testaro: Efficient Ensemble Testing for Web Accessibility	International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)	references/corpus/S0241.pdf
+9	S0248	2024	AXNav: Replaying Accessibility Tests from Natural Language	CHI Conference on Human Factors in Computing Systems	references/corpus/S0248.pdf
+9	S0249	2024	Accessibility in AI-Assisted Web Development	International Web for All Conference (W4A)	references/corpus/S0249.pdf
+9	S0254	2024	Does ChatGPT Generate Accessible Code? Investigating Accessibility Challenges in LLM-Generated Source Code	International Web for All Conference (W4A)	references/corpus/S0254.pdf
+9	S0264	2024	Ma11y: A Mutation Framework for Web Accessibility Testing	ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)	references/corpus/S0264.pdf
+9	S0285	2025	Can Generative AI Create Accessible Websites?	International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)	references/corpus/S0285.pdf
+9	S0311	2025	When LLM-Generated Code Perpetuates User Interface Accessibility Barriers, How Can We Break the Cycle?	International Web for All Conference (W4A)	references/corpus/S0311.pdf
+10	S0069	2012	The design of RIA accessibility evaluation tool	Advances in Engineering Software	references/corpus/S0069.pdf
+10	S0092	2014	Persona Based Accessibility Testing: Towards User-Centered Accessibility Evaluation	Communications in computer and information science	references/corpus/S0092.pdf
+10	S0096	2015	Acceptance tests for validating ARIA requirements in widgets	Universal Access in the Information Society	references/corpus/S0096.pdf
+10	S0099	2015	Conducting Acceptance Tests for Elderly People on the Web: Using the GPII Preference Set for a Personalized Evaluation	Lecture notes in computer science	references/corpus/S0099.pdf
+11	E0627	2026	AutoQA-MAS: An LLM-Based Multi-agent System for Autonomous Website End-to-End Testing	Lecture Notes in Computer Science (préprint ResearchGate envoyé par l'autrice)	references/corpus/E0627.pdf
+12	E0166	2013	Evaluating the Accessibility of Adaptive TV Based Web Applications	A Multimodal End-2-End Approach to Accessible Computing (Springer, HCIS ; version auteur envoyée par C. Duarte)	references/corpus/E0166.pdf

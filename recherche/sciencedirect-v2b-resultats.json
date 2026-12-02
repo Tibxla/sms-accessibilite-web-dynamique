@@ -1,0 +1,132 @@
+{
+ "parRequete": {
+  "S1v-20": {
+   "requete": "(accessibility OR a11y OR WCAG) AND (keyboard OR \"screen reader\" OR \"assistive technology\") AND detecting AND (web OR website)",
+   "total": 2,
+   "recuperes": 2,
+   "date": "2026-11-16T16:56:58.482Z"
+  },
+  "S1v-21": {
+   "requete": "(accessibility OR a11y OR WCAG) AND (keyboard OR \"screen reader\" OR \"assistive technology\") AND detection AND (web OR website)",
+   "total": 3,
+   "recuperes": 3,
+   "date": "2026-11-16T16:57:36.343Z"
+  },
+  "S1v-22": {
+   "requete": "(accessibility OR a11y OR WCAG) AND (keyboard OR \"screen reader\" OR \"assistive technology\") AND \"automatically detect\" AND (web OR website)",
+   "total": 0,
+   "recuperes": 0,
+   "date": "2026-11-16T16:57:56.131Z"
+  },
+  "S1v-23": {
+   "requete": "(accessibility OR a11y OR WCAG) AND (keyboard OR \"screen reader\" OR \"assistive technology\") AND crawling AND (web OR website)",
+   "total": 0,
+   "recuperes": 0,
+   "date": "2026-11-16T16:58:15.894Z"
+  },
+  "S1v-24": {
+   "requete": "(accessibility OR a11y OR WCAG) AND (keyboard OR \"screen reader\" OR \"assistive technology\") AND simulating AND (web OR website)",
+   "total": 0,
+   "recuperes": 0,
+   "date": "2026-11-16T16:58:35.667Z"
+  },
+  "S1u-25": {
+   "requete": "(accessibility OR a11y OR WCAG) AND (\"screen readers\" OR \"assistive technologies\") AND (detect OR \"automated testing\") AND (web OR website)",
+   "total": 2,
+   "recuperes": 2,
+   "date": "2026-11-16T16:59:13.451Z"
+  },
+  "S1u-26": {
+   "requete": "(accessibility OR a11y OR WCAG) AND (\"screen readers\" OR \"assistive technologies\") AND (crawler OR crawl) AND (web OR website)",
+   "total": 0,
+   "recuperes": 0,
+   "date": "2026-11-16T16:59:33.247Z"
+  },
+  "S1u-27": {
+   "requete": "(accessibility OR a11y OR WCAG) AND (\"screen readers\" OR \"assistive technologies\") AND (exploration OR \"model-based\") AND (web OR website)",
+   "total": 7,
+   "recuperes": 7,
+   "date": "2026-11-16T17:00:11.004Z"
+  },
+  "S1u-28": {
+   "requete": "(accessibility OR a11y OR WCAG) AND (\"screen readers\" OR \"assistive technologies\") AND (simulation OR detecting) AND (web OR website)",
+   "total": 2,
+   "recuperes": 2,
+   "date": "2026-11-16T17:00:48.841Z"
+  },
+  "S1u-29": {
+   "requete": "(accessibility OR a11y OR WCAG) AND (\"screen readers\" OR \"assistive technologies\") AND (detection OR \"automatically detect\") AND (web OR website)",
+   "total": 2,
+   "recuperes": 2,
+   "date": "2026-11-16T17:01:26.712Z"
+  },
+  "S1u-30": {
+   "requete": "(accessibility OR a11y OR WCAG) AND (\"screen readers\" OR \"assistive technologies\") AND (crawling OR simulating) AND (web OR website)",
+   "total": 0,
+   "recuperes": 0,
+   "date": "2026-11-16T17:01:46.686Z"
+  },
+  "S1kv-31": {
+   "requete": "(\"keyboard users\" OR \"keyboard navigation\") AND (detecting OR detection OR \"automatically detect\" OR crawling) AND (web OR website)",
+   "total": 0,
+   "recuperes": 0,
+   "date": "2026-11-16T17:02:06.456Z"
+  },
+  "S1kv-32": {
+   "requete": "(\"keyboard users\" OR \"keyboard navigation\") AND simulating AND (web OR website)",
+   "total": 0,
+   "recuperes": 0,
+   "date": "2026-11-16T17:02:26.317Z"
+  },
+  "S2v-33": {
+   "requete": "(\"accessibility issues\" OR \"accessibility failures\" OR \"accessibility barriers\" OR \"accessibility testing\") AND (crawling OR agents OR \"user interactions\") AND (web OR website)",
+   "total": 8,
+   "recuperes": 8,
+   "date": "2026-11-16T17:03:04.240Z"
+  },
+  "S2v-34": {
+   "requete": "(\"accessibility evaluation\" OR \"accessibility problems\" OR \"accessibility violations\") AND (crawling OR agents OR \"user interactions\") AND (web OR website)",
+   "total": 4,
+   "recuperes": 4,
+   "date": "2026-11-16T17:03:42.029Z"
+  },
+  "S2w-35": {
+   "requete": "(\"accessibility issues\" OR \"accessibility failures\" OR \"accessibility barriers\" OR \"accessibility testing\") AND \"single-page\" AND (web OR website)",
+   "total": 1,
+   "recuperes": 1,
+   "date": "2026-11-16T17:04:19.786Z"
+  },
+  "S2w-36": {
+   "requete": "(\"accessibility evaluation\" OR \"accessibility problems\" OR \"accessibility violations\") AND \"single-page\" AND (web OR website)",
+   "total": 1,
+   "recuperes": 1,
+   "date": "2026-11-16T17:04:57.565Z"
+  }
+ },
+ "union": 23,
+ "articles": {
+  "S2561326X23004419": "Parkinson Disease Recognition Using a Gamified Website: Machine Learning Development and Usability Study",
+  "S1071581913001006": "Coping tactics employed by visually disabled users on the web",
+  "S1571066109000863": "Bridging the Web Accessibility Divide",
+  "S2405896324021633": "Development of Assistive Technology Using Gametherapy for Congenital Clubfoot Treatment",
+  "B9780323918848000079": "Chapter 7: Automated Testing of Client-Side Web Apps",
+  "S0741905825000202": "Implementing digital inclusion for Students with Disabilities at the University of Nairobi Library: a practical case study",
+  "B9780323918848000080": "Chapter 8: Obtaining and Validating User Data With HTML Forms",
+  "B9780443336775000088": "Chapter 4: Accessibility and the real world",
+  "S0272494426002689": "Perceptual and emotional responses to home built environments among preschool children with physical mobility impairments: A scoping review",
+  "S2561760524001014": "Exploring the Landscape of Standards and Guidelines in AgeTech Design and Development: Scoping Review and Thematic Analysis",
+  "S0531513105009477": "CareerConnect®—An interactive web-based tool for job seekers with visual disabilities",
+  "S1525861025004888": "Best Practices for the Design and Evaluation of Bathing Spaces for Older Adults With Cognitive Impairment in Residential Care Settings: A Scoping Review",
+  "S0920548925000844": "Artificial intelligence in web accessibility: A systematic mapping study",
+  "S1071581925000291": "Optimising web accessibility evaluation: Population sourcing methods for web accessibility evaluation",
+  "S0920548916300216": "Social4all: Definition of specific adaptations in Web applications to improve accessibility",
+  "S1071581919301181": "Unobtrusive arousal detection on the web using pupillary response",
+  "S1877050915031051": "WebHelpDyslexia: A Browser Extension to Adapt Web Content for People with Dyslexia",
+  "S2214140525000246": "Exploring travel behaviour using a gamified web-based application “Catch the Bus©”",
+  "S019739752400273X": "Advancing agricultural diversification within rural regions: The dynamic role of interregional rural-rural migration",
+  "S1071581918304956": "Evaluation of two virtual cursors for assisting web access to people with motor impairments",
+  "S1877050915030975": "Preliminary Web Accessibility Evaluation Method through the Identification of Critical Items with the Participation of Visually Impaired Users",
+  "S1066224317000545": "An optimal sampling method for web accessibility quantitative metric and its online extension",
+  "S1571066106002477": "Web Accessibility Evaluation Tools: A Survey and Some Improvements"
+ }
+}

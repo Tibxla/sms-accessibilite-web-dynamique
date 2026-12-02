@@ -1,0 +1,201 @@
+id	doi	annee	titre	lieu	decision_fable	critere_fable	decision_codex	critere_codex	decision	regle
+V0001	10.1007/978-3-540-31484-4	2005	Web Engineering: 5th International Conference, ICWE 2005, Sydney, Australia, July 27-29, 2005, Proceedings	DIAL (Catholic University of Leuven)	E	E7	E	E7	E	accord
+V0002	10.1504/ijceell.2006.009196	2006	Meeting accessibility guidelines: lessons from Australia	International Journal of Continuing Engineering Education and Life-Long Learning	E	E12	G		G	désaccord, gardé (un relecteur garde)
+V0003		2006	Practical PHP and MySQL(R): Building Eight Dynamic Web Applications (Negus Live Linux Series)	CERN Document Server (European Organization for Nuclear Research)	E	E7	E	E7	E	accord
+V0004	10.1007/978-3-540-73283-9_2	2007	Accessibility Evaluation for Multimedia Content	Universal Access in Human-Computer Interaction. Applications and Services	G		G		G	accord
+V0005		2007	Advanced Ajax: Architecture and Best Practices	International Linear Collider	E	E7	E	E6	E	accord
+V0006	10.1145/1286240.1286249	2007	Experiments towards web 2.0 accessibility	HT '07: Proceedings of the eighteenth conference on Hypertext and hypermedia	G		G		G	accord
+V0007	10.1111/j.1360-0443.2007.01749.x	2007	News and Notes	Addiction	E	E7	E	E7	E	accord
+V0008		2007	Overcoming barriers in virtual museums	Archeologia e Calcolatori	G		G		G	accord
+V0009		2007	Poster: Developing low-cost AVL and Web Mapping for Real-Time Intermodal Customer Information Using a GPS Cell Phones and Google Maps	Journal of international women's studies	E	E6	E	E7	E	accord
+V0010	10.3173/air.16.212	2007	RIAS: an Approach to Provide Internet-Accessible Image Analysis Service	Agricultural Information Research	E	E6	E	E6	E	accord
+V0011	10.1007/978-1-4302-0288-2_19	2007	Using Spry to Display XML	The Essential Guide to Dreamweaver CS3 with CSS, Ajax, and PHP	E	E7	E	E7	E	accord
+V0012	10.1007/978-3-540-77010-7_38	2007	Workshop PC Chairs’ Message	Web Information Systems Engineering – WISE 2007 Workshops	E	E7	E	E7	E	accord
+V0013	10.1145/1497185.1497278	2008	An evaluation of AJAX-enabled java-based web application frameworks	MoMM '08: Proceedings of the 6th International Conference on Advances in Mobile Computing and Multimedia	E	E6	E	E6	E	accord
+V0014	10.1109/apscc.2008.197	2008	Development of a Novel Bidirectional Control Telecare System over a Wireless Sensor Network and the Internet	2008 IEEE Asia-Pacific Services Computing Conference	E	E6	E	E1	E	accord
+V0015	10.1145/1378600.1378611	2008	Flashproxy: transparently enabling rich web content via remote execution	MobiSys '08: Proceedings of the 6th international conference on Mobile systems, applications, and services	E	E6	E	E6	E	accord
+V0016	10.5204/mcj.55	2008	iTunes Is Pretty (Useless) When You’re Blind: Digital Design Is Triggering Disability When It Could Be a Solution	M/C Journal	E	E1	E	E1	E	accord
+V0017	10.1145/1463160.1463210	2008	Making Wikipedia editing easier for the blind	NordiCHI '08: Proceedings of the 5th Nordic conference on Human-computer interaction: building bridges	E	E5	E	E5	E	accord
+V0018	10.1109/iswcs.2008.4726035	2008	Mobile video Ajax technology for time-directional quick access	2008 IEEE International Symposium on Wireless Communication Systems	E	E6	E	E6	E	accord
+V0019	10.1145/1368044.1368052	2008	The CISNA model of accessible adaptive hypermedia	W4A '08: Proceedings of the 2008 international cross-disciplinary conference on Web accessibility (W4A)	E	E5	E	E5	E	accord
+V0020	10.1108/00330330810892686	2008	The use of AJAX in searching a bibliographic database	Data Technologies and Applications	E	E6	E	E6	E	accord
+V0021		2009	Beginning JavaScript and CSS Development with jQuery	CERN Document Server (European Organization for Nuclear Research)	E	E7	E	E6	E	accord
+V0022	10.1145/1535654.1535672	2009	Combining SADIe and AxsJAX to improve the accessibility of web content	W4A '09: Proceedings of the 2009 International Cross-Disciplinary Conference on Web Accessibililty (W4A)	E	E5	E	E5	E	accord
+V0023	10.5555/1619221.1619228	2009	Developing interactive web applications with the Google Web Toolkit	Journal of Computing Sciences in Colleges (JCSC), Volume 25, Issue 1	E	E6	E	E6	E	accord
+V0024		2009	Preserving Endangered Languages using a Layered Web-based Archive		E	E6	E	E6	E	accord
+V0025	10.1093/bioinformatics/btp568	2009	Qupe—a Rich Internet Application to take a step forward in the analysis of mass spectrometry-based quantitative proteomics experiments	Bioinformatics	E	E6	E	E6	E	accord
+V0026	10.1145/1526709.1526820	2009	Web 2.0: blind to an accessible new world	WWW '09: Proceedings of the 18th international conference on World wide web	G		G		G	accord
+V0027	10.1145/1595061.1595062	2009	Web toolkits accessibility study	ACM SIGACCESS Accessibility and Computing (SIGACCESS), Issue 94	G		G		G	accord
+V0028		2010	A Comparison of Peer Evaluation: The Evaluation App versus DeviantArt	Purdue e-Pubs (Purdue University System)	E	E6	E	E6	E	accord
+V0029	10.1145/1842993.1843048	2010	A design pattern language for accessible web sites	AVI '10: Proceedings of the International Conference on Advanced Visual Interfaces	E	E5	E	E5	E	accord
+V0030	10.1145/1805986.1806002	2010	Application of traditional software testing methodologies to web accessibility	W4A '10: Proceedings of the 2010 International Cross Disciplinary Conference on Web Accessibility (W4A)	G		G		G	accord
+V0031	10.1145/1805986.1806028	2010	Audio access to calendars	W4A '10: Proceedings of the 2010 International Cross Disciplinary Conference on Web Accessibility (W4A)	E	E5	E	E5	E	accord
+V0032	10.1109/eesms.2010.5634177	2010	Collaborative web-based architecture for real-time monitoring of sensor data	IEEE Workshop on Environmental, Energy, and Structural Monitoring Systems (EESMS)	E	E6	E	E6	E	accord
+V0033		2010	Collaborative Web-Based Mapping of Real-Time Flight Simulator and Sensor Data		E	E6	E	E6	E	accord
+V0034	10.1007/978-3-642-14097-6_76	2010	Improving the Accessibility of Fabasoft Folio by Means of WAI-ARIA	Computers Helping People with Special Needs	E	E5	E	E5	E	accord
+V0035	10.1109/icsip.2010.5697475	2010	IMTS- an Interactive Multimodal Tourist-Guide System		E	E6	E	E6	E	accord
+V0036		2010	MCTS Self-Paced Training Kit (Exam 70-515): Web Applications Development with Microsoft .NET Framework 4	CERN Document Server (European Organization for Nuclear Research)	E	E7	E	E7	E	accord
+V0037	10.1109/icccyb.2010.5491218	2010	Real-time collaborative intelligent services for sensor networks	IEEE International Conference on Computational Cybernetics (ICCC)	E	E6	E	E1	E	accord
+V0038	10.1145/1822018.1822077	2010	The triad-based design of rich user interfaces for internet applications	EICS '10: Proceedings of the 2nd ACM SIGCHI symposium on Engineering interactive computing systems	E	E6	E	E6	E	accord
+V0039	10.1117/12.857319	2010	User interface software development for the WIYN One Degree Imager (ODI)	Proceedings of SPIE, the International Society for Optical Engineering/Proceedings of SPIE	E	E6	E	E1	E	accord
+V0040	10.1007/978-3-642-14097-6_71	2010	User Testing of Google Reader and RIA Complexity – A Warning	Computers Helping People with Special Needs	G		E	E3	G	désaccord, gardé (un relecteur garde)
+V0041	10.1145/2037296.2037335	2011	Accessibility of rich internet applications for blind people: a study to identify the main problems and solutions	CHItaly '11: Proceedings of the 9th ACM SIGCHI Italian Chapter International Conference on Computer-Human Interaction: Facing Complexity	G		G		G	accord
+V0042	10.21427/nmm2-yj14	2011	Accessible Rich Internet Applications: the Search Engine Challenge	Arrow - TU Dublin (Technological University Dublin)	G		G		G	accord
+V0043	10.1007/978-3-642-21672-5_23	2011	An Architecture for Multiple Web Accessibility Evaluation Environments	Universal Access in Human-Computer Interaction. Design for All and eInclusion	G		G		G	accord
+V0044	10.1186/1471-2105-12-s7-a11	2011	ColonyTrak: a web tool and database system for managing experimental animal models	BMC Bioinformatics	E	E6	E	E6	E	accord
+V0045	10.14778/3402707.3402738	2011	OXPath: a language for scalable, memory-efficient data extraction from web applications	Proceedings of the VLDB Endowment (PVLDB), Volume 4, Issue 11	E	E6	E	E6	E	accord
+V0046	10.1145/1963192.1963304	2011	OXPath: little language, little memory, great value	WWW '11: Proceedings of the 20th international conference companion on World wide web	E	E6	E	E7	E	accord
+V0047	10.3389/conf.fninf.2011.08.00066	2011	Plugin architecture for the INCF Scalable Brain Atlas: CoCoMac and beyond	Frontiers in Neuroinformatics	E	E6	E	E6	E	accord
+V0048		2011	Supply of measurement results of spring wire tests on the internet	Common Library Network (Der Gemeinsame Bibliotheksverbund)	E	E6	E	E6	E	accord
+V0049		2011	Top 250 Global Retailers: On-Line Features of Retailer Websites	Journal of international business research	E	E6	E	E6	E	accord
+V0050	10.1145/1969289.1969324	2011	WAI-ARIA live regions and HTML5	W4A '11: Proceedings of the International Cross-Disciplinary Conference on Web Accessibility	G		G		G	accord
+V0051	10.13140/rg.2.2.25335.42408	2012	Accessibility Study of Rich Web Interface Components		G		G		G	accord
+V0052		2012	BeeSecured Web - An AJAX web interface to a sensor network for occupational safety	Summit (Simon Fraser University)	E	E6	E	E6	E	accord
+V0053	10.1002/minf.201200037	2012	The Internet as Scientific Knowledge Base: Navigating the Chem‐Bio Space	Molecular Informatics	E	E6	E	E6	E	accord
+V0054	10.1155/2012/685107	2012	Wireless Sensor Networks for Vital Signs Monitoring: Application in a Nursing Home	International Journal of Distributed Sensor Networks	E	E6	E	E1	E	accord
+V0055	10.14400/jdpm.2013.11.5.405	2013	A Study on Web Accessibility Status of Metropolitan and Provincial Offices of Education from the Universal Design View	Journal of Digital Convergence	E	E4	E	E4	E	accord
+V0056	10.1007/s10209-013-0291-6	2013	A universal design resource for rich Internet applications based on design patterns	Universal Access in the Information Society	E	E5	E	E5	E	accord
+V0057	10.1145/2487788.2487913	2013	Automated exploration and analysis of ajax web applications with WebMole	WWW '13 Companion: Proceedings of the 22nd International Conference on World Wide Web	G		E	E7	G	désaccord, gardé (un relecteur garde)
+V0058	10.1007/978-3-642-39200-9_25	2013	Building Rich Internet Applications Models: Example of a Better Strategy	Web Engineering	G		E	E6	G	désaccord, gardé (un relecteur garde)
+V0059	10.3744/snak.2013.50.1.14	2013	Development of a Factory Layout Design System using Leisure-Boat Building Process	Journal of the Society of Naval Architects of Korea	E	E6	E	E6	E	accord
+V0060	10.1016/j.cageo.2013.09.012	2013	Development of a web application for water resources based on open source software	Computers & Geosciences	E	E6	E	E6	E	accord
+V0061		2013	From Learner to Scholar. An editorial	The Journal of Undergraduate Research	E	E7	E	E7	E	accord
+V0062	10.1007/978-3-319-04244-2_13	2013	Model-Driven Generation of a REST API from a Legacy Web Application	Current Trends in Web Engineering	E	E6	E	E6	E	accord
+V0063		2014	Accessibility Issues in HTML5:A comparison of HTML5 websites and those coded in earlier versions	Edge Hill University	G		G		G	accord
+V0064		2014	INTERACTIVE MAP ROUTES FOR PUBLIC TRANSPORTATION IN SURABAYA RUNNING ON SMARTPHONES AND TABLETS		E	E6	E	E6	E	accord
+V0065	10.1145/2626369	2014	Ten Years of Rich Internet Applications: A Systematic Mapping Study, and Beyond	ACM Transactions on the Web (TWEB), Volume 8, Issue 3	E	E8	E	E8	E	accord
+V0066	10.1145/2745555.2746669	2015	A4TV: assessing and ameliorating the accessibility of the ascending connected TV platforms	W4A '15: Proceedings of the 12th International Web for All Conference	G		E	E7	G	désaccord, gardé (un relecteur garde)
+V0067		2015	Achieving Accessible Rich Internet Applications	Norsk IKT-konferanse for forskning og utdanning	G		G		G	accord
+V0068	10.1145/2745555.2746657	2015	Affordable web accessibility: a case for cheaper ARIA	W4A '15: Proceedings of the 12th International Web for All Conference	G		G		G	accord
+V0069		2015	Ext JS 6 By Example	CERN Document Server (European Organization for Nuclear Research)	E	E7	E	E6	E	accord
+V0070	10.21460/inf.2014.102.329	2015	HUMAN RESOURCE E-LEAVE MANAGEMENT: A DECISION SUPPORT SYSTEM	Jurnal Informatika	E	E6	E	E6	E	accord
+V0071		2015	Information-computational system for online analysis of georeferenced climatological data	DAMDID/RCDL	E	E6	E	E6	E	accord
+V0072	10.1108/oclc-03-2014-0020	2015	SINCERITY: the making of a search engine for images indexed with a bilingual taxonomy	OCLC Systems & Services	E	E6	E	E6	E	accord
+V0073	10.1108/s0065-283020150000040016	2015	Supporting Web Accessibility with HTML5 and Accessible Rich Internet Applications: Insights for Libraries	Emerald Group Publishing Limited eBooks	E	E5	E	E5	E	accord
+V0074	10.1016/j.pec.2015.11.007	2015	The impact of a primary care e-communication intervention on the participation of chronic disease patients who had not reached guideline suggested treatment goals	Patient Education and Counseling	E	E6	E	E6	E	accord
+V0075	10.1145/2976796.2988221	2016	Accessibility and Usability Evaluation of Rich Internet Applications	Webmedia '16: Proceedings of the 22nd Brazilian Symposium on Multimedia and the Web	E	E7	E	E7	E	accord
+V0076	10.1109/icctict.2016.7514578	2016	Inter-page access metrics for web site structure and performance	2016 International Conference on Computational Techniques in Information and Communication Technologies (ICCTICT)	E	E6	E	E6	E	accord
+V0077	10.1016/j.cageo.2016.04.005	2016	Investigating metrics of geospatial web services: The case of a CEOS federated catalog service for earth observation data	Computers & Geosciences	E	E6	E	E6	E	accord
+V0078	10.1145/2899475.2899511	2016	Lake Devo: accessible online role-play	W4A '16: Proceedings of the 13th International Web for All Conference	E	E5	E	E7	E	accord
+V0079	10.1186/s12913-016-1423-5	2016	Proceedings of the 3rd IPLeiria’s International Health Congress	BMC Health Services Research	E	E7	E	E7	E	accord
+V0080		2016	Software como servicio web, con comunicación hacia dispositivos móviles, para el control y reserva de boletería		E	E10	E	E10	E	accord
+V0081	10.3233/978-1-61499-684-2-439	2016	The Importance of Process-Oriented Accessibility Guidelines for Web Developers	Studies in health technology and informatics	E	E12	E	E12	E	accord
+V0082	10.2118/187646-ms	2017	A Practical Petroleum Engineering Toolkit	SPE Kuwait Oil & Gas Show and Conference (KOGS)	E	E6	E	E6	E	accord
+V0083	10.1166/asl.2017.9764	2017	A Study on WAI-ARIA Compliance Rate of the Domestic and Foreign Websites with Many Users	Advanced Science Letters	E	E4	E	E4	E	accord
+V0084	10.1145/3079368.3079407	2017	Enriching the Internet By Acting and Reacting	Programming '17: Companion Proceedings of the 1st International Conference on the Art, Science, and Engineering of Programming	E	E6	G		G	désaccord, gardé (un relecteur garde)
+V0085	10.2118/187469-ms	2017	PTLBX: Petroleum Engineering Formula Calculation Toolbox for Oil and Gas Industry		E	E6	E	E6	E	accord
+V0086	10.1109/siie.2017.8259677	2017	Sound chat: Implementation of sound awareness elements for visually impaired users in web-based cooperative systems	2017 International Symposium on Computers in Education (SIIE)	E	E5	E	E5	E	accord
+V0087	10.4172/2165-7866.1000240	2018	Design, Implementation and Evaluation of a Web-Based Physical Fitness Teleconsultation System	Journal of Information Technology & Software Engineering	E	E6	E	E6	E	accord
+V0088	10.12753/2066-026x-18-214	2018	PATIENT E-LEARNING TOOLS FOR ADULTS WITH CYSTIC FIBROSIS	eLearning and Software for Education	E	E6	E	E6	E	accord
+V0089	10.1109/stc-csit.2018.8526691	2018	The Content Web-Accessibility of Information and Technology Support in a Complex System of Educational and Social Inclusion	2018 IEEE 13th International Scientific and Technical Conference on Computer Sciences and Information Technologies (CSIT)	G		G		G	accord
+V0090	10.1145/3291533.3291589	2018	Web information system for natural gas technicians dealing with malfunctions management: iGasService	PCI '18: Proceedings of the 22nd Pan-Hellenic Conference on Informatics	E	E6	E	E6	E	accord
+V0091	10.1016/j.chest.2019.08.1615	2019	PHENAZOPYRIDINE: A LARGE PRICE TO PAY FOR PAIN RELIEF	CHEST Journal	E	E6	E	E6	E	accord
+V0092		2019	Sistem Monitoring Proyek Dan Manajemen Alat Produksi Unit Survey Drawing Inventory Pada PT Telkom Akses Area Samarinda	Sebatik	E	E10	E	E10	E	accord
+V0093	10.18260/1-2--16921	2020	Design And Implementation Of A Rich Internet Application (Ria) For The Simulation Of A Combustion Chamber	ASEE Annual Conference & Exposition	E	E6	E	E6	E	accord
+V0094	10.23919/mipro52101.2021.9596750	2021	Adapting Modularized Web Applications to Web Accessibility Standards	2021 44th International Convention on Information, Communication and Electronic Technology (MIPRO)	G		G		G	accord
+V0095	10.1007/978-3-030-78941-1_19	2021	An Investigation of E-Government Web Accessibility for Visually Impaired Persons in Namibia	Resilience, Entrepreneurship and ICT	E	E4	G		G	désaccord, gardé (un relecteur garde)
+V0096	10.1145/3412841.3442066	2021	Semantic table-of-contents for efficient web screen reading	SAC '21: Proceedings of the 36th Annual ACM Symposium on Applied Computing	E	E5	E	E5	E	accord
+V0097	10.1177/2473011421s00705	2022	A Systematic Review Comparing Bone Graft Harvest From the Iliac Crest, Tibia, and Calcaneus Donor Sites in Foot and Ankle Surgery	Foot & Ankle Orthopaedics	E	E8	E	E8	E	accord
+V0098	10.48550/arxiv.2201.02312	2022	A Transfer Learning Pipeline for Educational Resource Discovery with Application in Leading Paragraph Generation	arXiv (Cornell University)	E	E6	E	E6	E	accord
+V0099	10.1007/978-3-031-17902-0_34	2022	Comparative Analysis of Accessibility Testing Tools and Their Limitations in RIAs	HCI International 2022 – Late Breaking Papers: HCI for Health, Well-being, Universal Access and Healthy Aging	G		G		G	accord
+V0100	10.61453/intij.202222	2022	Design and Implementation of Online Examination System for a Higher Educational Institution	INTI JOURNAL.	E	E6	E	E6	E	accord
+V0101	10.3991/ijet.v17i21.34307	2022	Method for Designing Accessible Web Content in The Web Space of “Paisii Hilenarski” Plovdiv University	International Journal of Emerging Technologies in Learning (iJET)	E	E5	E	E5	E	accord
+V0102	10.18421/tem121-30	2023	An Approach to Validating theAccessibility of Dynamic Web Pages	TEM Journal	G		G		G	accord
+V0103	10.1080/10286632.2023.2224362	2023	An evaluation of the web accessibility of China’s national-level museums	International Journal of Cultural Policy	E	E4	E	E4	E	accord
+V0104	10.3897/ese.2023.e99151	2023	Analysis of academic publishing in Trakya University journals	European Science Editing	E	E6	E	E6	E	accord
+V0105	10.1007/s10209-023-01076-w	2023	Website accessibility evaluation of the federal government of Nepal	Universal Access in the Information Society	E	E4	E	E4	E	accord
+V0106	10.26642/ten-2023-1(91)-172-177	2023	Безбарʼєрність вебпорталів освітніх навчальних закладів України	Технічна інженерія	E	E10	E	E10	E	accord
+V0107	10.48550/arxiv.2412.10476	2024	A Survey on Web Application Testing: Over a Decade of Evolution	arXiv (Cornell University)	E	E8	E	E8	E	accord
+V0108	10.1145/3696318	2024	Accessibility Analysis of Educational Websites Using WCAG 2.0	Digital Government: Research and Practice (DGOV), Volume 5, Issue 3	E	E4	E	E4	E	accord
+V0109	10.1109/accessviz64636.2024.00006	2024	Accessible SVG Charts with AChart	2024 1st Workshop on Accessible Data Visualization (AccessViz)	E	E5	E	E5	E	accord
+V0110	10.1109/iccs62594.2024.10795846	2024	CanDo: A Web-Based Job Portal for Jobseekers and Freelancers with Disabilities	2024 4th International Conference on Computer Systems (ICCS)	E	E5	E	E5	E	accord
+V0111		2024	Design and Development of a Transparency Information Website on the Use of Village Funds in Durian IV Mbelang Village	Instal Jurnal Komputer	E	E6	E	E6	E	accord
+V0112	10.1201/9781003459835-3	2024	Enhancing Digital Accessibility for AI-Powered Interfaces in Smart Cities	Chapman & Hall/CRC eBooks	E	E5	G		G	désaccord, gardé (un relecteur garde)
+V0113	10.1109/procomm61427.2024.00030	2024	Examining the Accessibility of Generative AI Website Builder Tools for Blind and Low Vision Users: 21 Best Practices for Designers and Developers	2024 IEEE International Professional Communication Conference (ProComm)	G		G		G	accord
+V0114	10.1145/3613904.3642761	2024	Facilitating Self-Guided Mental Health Interventions Through Human-Language Model Interaction: A Case Study of Cognitive Restructuring	CHI '24: Proceedings of the 2024 CHI Conference on Human Factors in Computing Systems	E	E6	E	E6	E	accord
+V0115	10.1007/978-3-031-60875-9_22	2024	Investigating OpenAI’s ChatGPT Capabilities to Improve Accessibility of Textual Information: An Explorative Study	Universal Access in Human-Computer Interaction	E	E5	E	E5	E	accord
+V0116	10.21275/sr241108211051	2024	Optimizing RM Solutions for Small Business Health Care Benefits	International Journal of Science and Research (IJSR)	E	E6	E	E6	E	accord
+V0117	10.1109/etncc63262.2024.10767564	2024	StorySpinner: AI Based Technique to Narrate the Web Links	2024 International Conference on Emerging Trends in Networks and Computer Communications (ETNCC)	E	E5	E	E5	E	accord
+V0118		2024	Suurten kielimallien kyvykkyydet verkkosivujen saavutettavuuden arvioinnissa: Design Science -lähestymistapa.	Helda - University of Helsinki Institutional Repository	E	E10	E	E10	E	accord
+V0119	10.1145/3702038.3702110	2024	Towards Enabling Inclusive Conversations: Bridging Accessibility Gaps for the Visually Impaired in a Chatbot Web Chat	IHC '24: Proceedings of the XXIII Brazilian Symposium on Human Factors in Computing Systems	G		G		G	accord
+V0120	10.1109/access.2024.3406688	2024	UML Profile to Model Accessible Web Pages	IEEE Access	E	E5	E	E5	E	accord
+V0121	10.21125/inted.2024.1294	2024	WEB ACCESSIBILITY OF INFORMATION SERVICES AT UNIVERSITIES IN MERCOSUR AND THE ECONOMIC COMMUNITY OF AFRICAN STATES: A COMPARATIVE STUDY	INTED proceedings	E	E4	E	E4	E	accord
+V0122	10.35784/jcsi.6327	2024	Web Accessibility Status of Open Access Journals in Africa: A 2024 Snapshot	Journal of Computer Sciences Institute	E	E4	E	E4	E	accord
+V0123	10.5753/jis.2025.5644	2025	A gamified solution to promote positive habits in children and adolescents with Intellectual Disabilities	Journal on Interactive Systems	E	E5	E	E6	E	accord
+V0124	10.48550/arxiv.2510.13914	2025	A11yn: Aligning LLMs for Web Accessibility-Aware UI Generation	arXiv (Cornell University)	E	E5	E	E5	E	accord
+V0125	10.1109/tla.2025.11231224	2025	Accessible Web Content Generation Using LLMs: An Empirical Study on Prompting Strategies and Template-Guided Remediation	IEEE Latin America Transactions	G		G		G	accord
+V0126	10.2991/978-94-6463-823-3_89	2025	An In-Depth Exploration of Frontend Technologies in Simple Website Development	Proceedings of the 2025 3rd International Conference on Image, Algorithms, and Artificial Intelligence (ICIAAI 2025)	E	E6	E	E6	E	accord
+V0127	10.15407/pp2025.02.077	2025	Application of small language models for semantic analysis of Web interface accessibility	PROBLEMS IN PROGRAMMING	G		G		G	accord
+V0128	10.1109/access.2025.3534621	2025	Audio-Language Datasets of Scenes and Events: A Survey	IEEE Access	E	E8	E	E8	E	accord
+V0129	10.1109/i-pact65952.2025.11308040	2025	Comparative Study of GPT-3.5 16K Turbo and GPT-4o for Legal Information Accessibility	2025 Innovations in Power and Advanced Computing Technologies (i-PACT)	E	E6	E	E6	E	accord
+V0130	10.1007/978-3-031-84681-6_22	2025	Conversational AI for Accessible Website Design: Integrating LLM Assistants in Website Builders	New Frontiers for Inclusion	E	E5	E	E5	E	accord
+V0131	10.1088/1742-6596/3151/1/012013	2025	Cross Platform Web Accessible Remote Experiment Architecture using NI PXI, LabVIEW Web Server and Javascript Libraries	Journal of Physics Conference Series	E	E6	E	E6	E	accord
+V0132	10.1109/icaides67265.2025.11402938	2025	Development and Evaluation of a Web-Based Document Processing System for Students of Cavite State University	2025 International Conference on Applied Artificial Intelligence, Data Engineering and Sciences (ICAIDES)	E	E6	E	E6	E	accord
+V0133	10.26877/asset.v7i1.1157	2025	Development of Counseling Sites with Digital Accessibility Features for the Blind and Visually Impaired Students	Advance Sustainable Science Engineering and Technology	E	E5	E	E5	E	accord
+V0134	10.1109/democon65705.2025.11282582	2025	Digital Design Interactive Real-Time Color Theory Application in Digital Education	IEEE Digital Education and MOOCS Conference (DEMOcon)	E	E6	E	E6	E	accord
+V0135	10.15612/bd.2025.855	2025	Dijital Beşerî Bilimler Perspektifinde Engelli Bireylerin Dijital Kültürel Mirasa Erişimi: Yeni Teknolojiler ve Dijital Erişilebilirlik	Bilgi Dünyası	E	E10	E	E10	E	accord
+V0136	10.1145/3641554.3701841	2025	Enhancing Accessibility in Software Engineering Projects with Large Language Models (LLMs)	SIGCSETS 2025: Proceedings of the 56th ACM Technical Symposium on Computer Science Education V. 1	G		G		G	accord
+V0137	10.36948/ijfmr.2025.v07i03.48051	2025	Evaluating Large Language Models for Accessible Web Code Generation: A Comparative Study Using the FeedA11y Framework	International Journal For Multidisciplinary Research	G		G		G	accord
+V0138	10.48550/arxiv.2501.03572	2025	From Code to Compliance: Assessing ChatGPT's Utility in Designing an Accessible Webpage -- A Case Study	arXiv (Cornell University)	G		G		G	accord
+V0139	10.9734/air/2025/v26i31325	2025	Integrated Adaptive Approaches to Ensuring Accessibility of Web Applications for Users with Disabilities	Advances in Research	G		G		G	accord
+V0140	10.1109/icoseit67010.2025.11290877	2025	KAYA: AI-Powered Employment App for Filipinos with Disabilities	2025 3rd International Conference on Software Engineering and Information Technology (ICoSEIT)	E	E5	E	E5	E	accord
+V0141	10.3390/bdcc9100247	2025	Leveraging Large Language Models for Sustainable and Inclusive Web Accessibility	Big Data and Cognitive Computing	G		G		G	accord
+V0142	10.20533/ijels.2046.4568.2025.0085	2025	Mastering WAI-ARIA: Best Practices and Common Missteps	International Journal for e-Learning Security	E	E5	E	E5	E	accord
+V0143		2025	MCP-based AI coding agent Integrating Static Analysis for Web Accessibility Error Correction	2025 TRON Symposium (TRONSHOW)	G		E	E5	G	désaccord, gardé (un relecteur garde)
+V0144	10.1080/24750158.2025.2522472	2025	Measuring Digital Accessibility in New Zealand Public Libraries: A Protocol-Based Web Evaluation Using the WAVE Tool	Journal of the Australian Library and Information Association	E	E4	E	E4	E	accord
+V0145	10.35546/kntu2078-4481.2025.4.2.12	2025	MULTI-MODEL APPROACH TO SYNTHETIC DATA GENERATION FOR SEMANTIC SIMILARITY ASSESSMENT OF WEB INTERFACE TEXT LABELS	Вісник Херсонського національного технічного університету	G		G		G	accord
+V0146	10.5220/0013673800003985	2025	Multimodal Large Language Models for Portuguese Alternative Text Generation for Images	International Conference on Web Information Systems and Technologies	E	E5	E	E5	E	accord
+V0147		2025	SANJEEVINI: THE ONLINE PLANT SHOP	International Journal of Sciences and Innovation Engineering	E	E6	E	E6	E	accord
+V0148	10.1109/sita67914.2025.11273744	2025	The Evolving Role of Large Language Models in UX Design: A Bibliometric Analysis Study	2025 International Conference on Intelligent Systems: Theories and Applications (SITA)	E	E8	E	E8	E	accord
+V0149	10.5753/webmedia.2025.16064	2025	Um Estudo Sobre o Uso de Prompts LLM para a Avaliação da Acessibilidade Web dos Portais das Prefeituras da Região dos Sertões dos Crateús	Brazilian Symposium on Multimedia and the Web	E	E10	E	E10	E	accord
+V0150	10.1109/icitda68167.2025.11332348	2025	Web Accessibility Evaluation in the AI Era: A Systematic Review on Conventional Tools and the Emerging Use of Large Language Models (LLMs)	2025 10th International Conference on Information Technology and Digital Application (ICITDA)	E	E8	E	E8	E	accord
+V0151	10.30574/gjeta.2026.28.1.0166	2026	A conversational data analysis system using large language model	Global Journal of Engineering and Technology Advances	E	E6	E	E6	E	accord
+V0152		2026	A Cross-Model Evaluation of Accessibility in AI-Generated Educational Games	OSF Preprints (OSF Preprints)	G		E	E1	G	désaccord, gardé (un relecteur garde)
+V0153	10.5753/webmedia.2026.30915	2026	Abordagem Híbrida de Inspeção: Avaliação da Eficácia de Grandes Modelos de Linguagem no Diagnóstico de Acessibilidade Web	Brazilian Symposium on Multimedia and the Web	E	E10	E	E10	E	accord
+V0154	10.5281/zenodo.20482306	2026	Accessibility and Semantic Quality Regressions in AI-Assisted React Development: An Empirical Study	Zenodo (CERN European Organization for Nuclear Research)	G		G		G	accord
+V0155	10.5281/zenodo.20360787	2026	Accessibility Concept Emergence in the Pythia Suite: Thresholds, Binding, and the Declarative-Evaluative Gap	Zenodo (CERN European Organization for Nuclear Research)	E	E6	E	E6	E	accord
+V0156	10.4324/9781003656999-7	2026	Accessible Data Visualization Use	Routledge eBooks	E	E12	G		G	désaccord, gardé (un relecteur garde)
+V0157	10.55041/ijsrem68255	2026	AI-Assisted Accessible Web Interface Generation and WCAG Validation: A Review of LLM-Based Code Generation, Automated Auditing, Repair, and Human Oversight	INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT	E	E8	E	E8	E	accord
+V0158	10.5753/reic.2026.6969	2026	Ambientes de Desenvolvimento Integrado de Programação: Uma análise comparativa baseada nas diretrizes WCAG 2.2, WAI-ARIA 1.3, UAAG 2.2 e ATAG 2.0	Revista Eletrônica de Iniciação Científica em Computação	E	E10	E	E10	E	accord
+V0159	10.18420/aihcd2026_029	2026	An LLM-Based Tool for Supporting User Experience Evaluation: A Multi-Perspective Approach Using Usability Heuristics, Accessibility Guidelines, and Personas	Gesellschaft für Informatik (GI)	G		G		G	accord
+V0160	10.1007/978-3-032-29372-5_28	2026	AugmentAble: Teaming Web Augmentation and LLMs for Instant Accessibility Improvements	Web Engineering	G		E	E5	G	désaccord, gardé (un relecteur garde)
+V0161	10.31891/2307-5732-2026-361-28	2026	AUTOMATED SEMANTIC ALIGNMENT ASSESSMENT FOR WEB ACCESSIBILITY USING LARGE LANGUAGE MODELS	Herald of Khmelnytskyi National University Technical sciences	G		G		G	accord
+V0162	10.1145/3797867.3829029	2026	Beyond LLMs: Small Multimodal Models for Semantic Accessibility Validation of Alternative Texts	International ACM SIGACCESS Conference on Computers and Accessibility (ASSETS)	G		G		G	accord
+V0163	10.1007/978-3-032-29653-5_11	2026	Can LLMs Generate Accessible EPUBs?	Universal Access in Human-Computer Interaction	E	E1	E	E1	E	accord
+V0164	10.1145/3832147	2026	ChromaEyes: Detecting Inconsistencies of User Interface Elements between Light and Dark Modes of Web Applications	Proceedings of the ACM on software engineering.	G		G		G	accord
+V0165	10.1145/3800424.3800432	2026	COGASet: A Persona-Driven Dataset and Evaluation Framework for Cognitively Accessible LLM-Generated Content	W4A '26: Proceedings of the 23rd International Web for All Conference	G		G		G	accord
+V0166	10.68050/jams.2026.545	2026	Computerization of University Personnel Administration: Design and Implementation of a Web-Based Management System		E	E6	E	E6	E	accord
+V0167	10.1007/s10209-026-01395-8	2026	Context and length effects in portuguese alternative text generation	Universal Access in the Information Society	E	E5	E	E5	E	accord
+V0168	10.1109/access.2026.3746507	2026	Detecting Privacy and Accessibility Violations in Cookie Consent Banners: A Compliance-Aware RAG Framework Evaluated on Saudi Government-Affiliated Websites	IEEE Access	G		G		G	accord
+V0169	10.17081/invinno.14.1.8814	2026	Development of a Low-Cost Internet of Robotic Things (IoRT) System for Web-Based Control of a 3-DoF Robotic Arm	Investigación e Innovación en Ingenierías	E	E6	E	E6	E	accord
+V0170	10.1007/978-3-032-37739-5_57	2026	Development of a RAG-Powered Chatbot for Assistive Technologies Benchmarking	Innovating Bioengineering Through Next-Generation Computational Approaches	E	E5	G		G	désaccord, gardé (un relecteur garde)
+V0171	10.1093/eurpub/ckag169.1241	2026	DigiPhrame AI: Automating Evidence-Based Evaluation of Digital Public Health Interventions	European Journal of Public Health	E	E6	E	E6	E	accord
+V0172	10.1007/978-3-032-20609-1_39	2026	Empowering Web Accessibility with LLM Powered Code Improvement Tool	Intelligent Strategies for ICT	G		E	E5	G	désaccord, gardé (un relecteur garde)
+V0173	10.1145/3789037.3789044	2026	Enhancing Digital Accessibility through Language-Level Classification and Adaptation: Exploring the Role of Large Language Models for Inclusive Language	ICSeB '25: Proceedings of the 2025 9th International Conference on Software and e-Business	E	E5	E	E5	E	accord
+V0174	10.1145/3797867.3841243	2026	Evaluating Large Language Models for Web Accessibility Remediation in Real-World Websites	ASSETS '26: Proceedings of the 28th International ACM SIGACCESS Conference on Computers and Accessibility	G		E	E7	G	désaccord, gardé (un relecteur garde)
+V0175	10.36838/ijhsr87.301	2026	Evaluating the Accessibility of ChatGPT for Individuals with Dyslexia	International journal of high school research	G		G		G	accord
+V0176	10.1109/cisit70267.2026.11779449	2026	Evaluating the Effectiveness of AI Models in Detecting Digital Accessibility Violations: An Experiment in a Standardized Test Environment	2026 4th Conference on Intelligent Systems and Information Technologies. Cybersecurity in the Age of AI: Emerging Threats and Strategic Opportunities (CISIT)	G		G		G	accord
+V0177	10.18690/um.fov.4.2026.67	2026	Evaluating the Feasibility of LLM-Based Automation of Manual WCAG Compliance Testing	Bled eConference	G		G		G	accord
+V0178	10.1145/3793302.3793361	2026	Evaluating the Use of LLMs for Automated DOM-Level Resolution of Web Performance Issues	MSR '26: Proceedings of the 23rd International Conference on Mining Software Repositories	E	E6	E	E6	E	accord
+V0179	10.1109/compsac69091.2026.00262	2026	Expanding WCAG Success Criteria Testing Coverage with Browser-Native AI	2026 IEEE 50th Annual Computers, Software, and Applications Conference (COMPSAC)	G		G		G	accord
+V0180	10.65180/ijemri.2026.2.4.04	2026	Feature Density and Digital Inclusion: An Accessibility Burden Analysis of Indian Academic Library Websites	International Journal of Emerging Multidisciplinary Research and Innovation	E	E4	G		G	désaccord, gardé (un relecteur garde)
+V0181	10.56042/alis.v73i1.26357	2026	Findability, Accessibility and Performance of Open Access Journal Websites in Library and Information Science	Annals of Library and Information Studies	E	E4	E	E4	E	accord
+V0182	10.57197/jdr-2026-0937	2026	Generative Artificial Intelligence and Large Language Models in Rehabilitation and Disability Services: A Scoping Review	Journal of Disability Research	E	E8	E	E8	E	accord
+V0183	10.5281/zenodo.21326657	2026	MCP-Driven Accessibility Tree Standardization for AI-Powered Screen Reader Agents	PhilPapers (PhilPapers Foundation)	G		E	E5	G	désaccord, gardé (un relecteur garde)
+V0184	10.48175/ijarsct-38520	2026	Measuring AI-Agent Accessibility of Web Applications: A Construct-Development Framework	International Journal of Advanced Research in Science Communication and Technology	E	E6	E	E6	E	accord
+V0185	10.5281/zenodo.21455853	2026	MedAI: An Intelligent Hospital Ecosystem Integrating Large Language Models, Multi-Provider AI Orchestration, and Clinical Decision Support for Modern Healthcare Delivery	Zenodo (CERN European Organization for Nuclear Research)	E	E6	E	E6	E	accord
+V0186	10.2139/ssrn.7700478	2026	Model Context Protocol in Software Testing: A Systematic Literature Review of Manual and Automated Approaches	SSRN Electronic Journal	E	E8	E	E8	E	accord
+V0187	10.1109/icwr69602.2026.11513356	2026	OffRAG-HM: Offline Retrieval-Augmented Generation with Hallucination Mitigation: Enhancing Privacy and Reliability in Restricted Environments	2026 12th International Conference on Web Research (ICWR)	E	E6	E	E6	E	accord
+V0188	10.5281/zenodo.23385704	2026	Semantic Language Models for WCAG — data, code and supplementary analyses	Zenodo (CERN European Organization for Nuclear Research)	E	E7	E	E7	E	accord
+V0189	10.1007/978-3-032-29653-5_16	2026	Simplifying Complex Texts via Qwen LLMs to Satisfy Content Accessibility Guidelines	Universal Access in Human-Computer Interaction	E	E5	E	E5	E	accord
+V0190	10.14695/kjsos.2026.29.2.45	2026	Structural Typology of Accessibility Violations in Global Luxury Fashion Brand Websites	감성과학	E	E4	G		G	désaccord, gardé (un relecteur garde)
+V0191	10.22541/au.177272262.29393798/v1	2026	Sustained Deep-Network Binding Is a Correlate of Accessibility Concept Emergence: Evidence from the Pythia and GPT-2 Model Suites	Authorea	E	E6	E	E6	E	accord
+V0192	10.1145/3830397.3841898	2026	Targeted Interaction Agents for Web Accessibility Evaluation	UIST Adjunct '26: Adjunct Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology	G		E	E7	G	désaccord, gardé (un relecteur garde)
+V0193	10.47001/irjiet/2026.105007	2026	TextMind: Design and Implementation of a Text-Based AI Assistant with Multi-Tier NLP Architecture and Contextual Dialogue Management	International Research Journal of Innovations in Engineering and Technology	E	E6	E	E6	E	accord
+V0194	10.32983/2222-4459-2026-8-75-87	2026	The Mechanisms of Government Regulation of Digital Accessibility in Public Procurement of Software	Business Inform	E	E12	E	E12	E	accord
+V0195	10.26262/heal.auth.ir.375895	2026	UWAT: A tool for semi-automated evaluation and remediation of web accessibility violations according to WCAG 2.2	Aristotle University of Thessaloniki	G		G		G	accord
+V0196	10.22492/issn.2758-0962.2026.48	2026	UXMind: An Intelligent Agent for AI-Assisted Interface Evaluation in UX Education	The Paris Conference on Education, official conference proceedings	G		G		G	accord
+V0197	10.20944/preprints202611.1280.v1	2026	Vision-Language Models as Autonomous Cognitive-Accessibility Auditors	Preprints.org	G		G		G	accord
+V0198		2026	Web Accessibility and Cross-Platform Compatibility of Indian Space Research Institution Websites: A Comprehensive Evaluation	Qualitative and Quantitative Methods in Libraries	E	E4	E	E4	E	accord
+V0199	10.1080/10572317.2026.2750325	2026	Web Accessibility and Information Service Delivery in Academic Libraries: A WCAG 2.1 Audit of Kenyan University Websites	The International Information & Library Review	E	E4	E	E4	E	accord
+V0200	10.1007/978-3-032-12885-0_33	2026	Web Accessibility of African Ministries of Health Before and After COVID-19: A Comparative Approach	Proceedings of 19th Iberian Conference on Information Systems and Technologies (CISTI 2024)	E	E4	E	E4	E	accord

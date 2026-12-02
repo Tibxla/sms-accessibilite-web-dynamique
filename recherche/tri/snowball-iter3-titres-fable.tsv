@@ -1,0 +1,6 @@
+id	decision	critere	justification
+S0514	E	E3	Le titre annonce une validation des WCAG par des tests d'utilisabilité avec des utilisateurs handicapés, donc une évaluation uniquement humaine, sans approche automatisée.
+S0515	G		Évaluation de l'accessibilité d'applications web : le titre ne dit pas si l'approche est automatisée ni si elle exécute l'application, à vérifier sur le résumé.
+S0516	G		Combine évaluations manuelle et automatique pour mesurer des barrières d'accessibilité : la part automatique peut être dynamique, le résumé tranchera.
+S0517	E	E1	Le titre n'annonce que des applications mobiles, évaluées par des utilisateurs et des outils automatiques, et ne mentionne aucune partie web.
+S0518	E	E12	Point de vue des praticiens sur les difficultés de l'évaluation et du suivi de l'accessibilité : étude de pratiques, ni approche de test ni évaluation.

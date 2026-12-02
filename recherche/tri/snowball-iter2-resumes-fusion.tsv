@@ -1,0 +1,47 @@
+id	doi	annee	titre	decision_fable	critere_fable	decision_codex	critere_codex	decision	regle
+S0363	10.1007/3-540-45068-8_68	2003	Accessibility Metrics of Web Pages for Blind End-Users	E	E2	G		G	désaccord, gardé (un relecteur garde)
+S0364	10.1109/wse.2002.1134091	2003	Evaluation, repair, and transformation of Web pages for Web content accessibility. Review of some available tools	E	E8	E	E8	E	accord
+S0365	10.1145/1035575.1035578	2004	A study of web usability for older adults seeking online health resources	E	E3	E	E4	E	accord
+S0366	10.1007/s10209-004-0105-y	2004	Comparing accessibility evaluation tools: a method for tool effectiveness	E	E2	E	E4	E	accord
+S0368	10.1145/1061811.1061828	2005	A conceptual framework for accessibility tools to benefit users with cognitive disabilities	E	E12	E	E12	E	accord
+S0369	10.1007/11555261_25	2005	Flexible Reporting for Automated Usability and Accessibility Evaluation of Web Sites	E	E2	E	E2	E	accord
+S0370	10.1145/1061811.1061820	2005	Forcing standardization or accommodating diversity? a framework for applying the WCAG in the real world	E	E12	E	E12	E	accord
+S0372	10.1145/1133219.1133242	2006	Contextual web accessibility - maximizing the benefit of accessibility guidelines	E	E12	E	E12	E	accord
+S0375	10.1007/11788713_24	2006	Web Accessibility Testing: When the Method Is the Culprit	E	E3	E	E3	E	accord
+S0377	10.1145/1243441.1243463	2007	Accessibility of emerging rich web technologies: web 2.0 and the semantic web	E	E12	E	E12	E	accord
+S0378	10.1145/1243441.1243450	2007	Ajax live regions: chat as a case example	E	E5	E	E5	E	accord
+S0379	10.1007/978-3-540-73283-9_20	2007	DHTML Accessibility Checking Based on Static JavaScript Analysis	E	E2	E	E2	E	accord
+S0380	10.1145/1243441.1243442	2007	Enabling an accessible web 2.0	E	E12	E	E12	E	accord
+S0381	10.1145/1243441.1243473	2007	Experimental evaluation of usability and accessibility of heading elements	E	E12	E	E3	E	accord
+S0383	10.1145/1243441.1243465	2007	Quantitative metrics for measuring web accessibility	E	E2	E	E2	E	accord
+S0384	10.1145/1296843.1296853	2007	SAMBA: a semi-automatic method for measuring barriers of accessibility	E	E2	E	E2	E	accord
+S0389	10.1145/1368044.1368054	2008	A web compliance engineering framework to support the development of accessible rich internet applications	G		G		G	accord
+S0390	10.1007/978-3-540-85200-1_9	2008	Beyond Conformance: The Role of Accessibility Evaluation Methods	E	E8	E	E8	E	accord
+S0402	10.1145/1805986.1806003	2010	An educational tool to support the accessibility evaluation process	E	E3	E	E3	E	accord
+S0410	10.1145/1878803.1878813	2010	Testability and validity of WCAG 2.0: the expertise effect	E	E3	E	E3	E	accord
+S0412	10.1145/1805986.1806030	2010	WAI-ARIA live regions: eBuddy IM as a case example	E	E5	E	E5	E	accord
+S0413	10.1145/1878450.1878479	2010	WCAG conformance approach based on model-driven development and WebML	E	E5	E	E5	E	accord
+S0418	10.1145/1969289.1969293	2011	Development and trial of an educational tool to support the accessibility evaluation process	E	E3	E	E3	E	accord
+S0419	10.1109/mc.2010.370	2011	Toward an Equal Opportunity Web: Applications, Standards, and Tools that Increase Accessibility	E	E12	E	E5	E	accord
+S0426	10.1145/2461121.2461155	2013	Towards web accessibility repair	G		G		G	accord
+S0427	10.4018/978-1-4666-4442-7.ch007	2013	Web Accessibility for Persons with Motor Limitations	E	E7	E	E7	E	accord
+S0442	10.1108/lht-08-2014-0077	2015	Assessing the accuracy of vendor-supplied accessibility documentation	E	E4	E	E4	E	accord
+S0450	10.4018/978-1-4666-8789-9.ch072	2015	Web Accessibility for Persons with Motor Limitations	E	E7	E	E7	E	accord
+S0454	10.1007/978-3-319-40250-5_9	2016	Methodology for Heuristic Evaluation of Web Accessibility Oriented to Types of Disabilities	E	E3	E	E3	E	accord
+S0458	10.17706/ijcce.2016.5.2.99-109	2016	Support to Apply Accessibility Guidelines to Web Applications	G		G		G	accord
+S0459	10.1007/978-3-319-41983-1_7	2016	Using Video Game Patterns to Raise the Intrinsic Motivation to Conduct Accessibility Evaluations	E	E3	E	E12	E	accord
+S0467	10.1007/978-3-319-74817-7_5	2018	Combining Multiple Web Accessibility Evaluation Reports Using Semantic Web Technologies	E	E2	E	E2	E	accord
+S0468	10.1007/978-3-319-94277-3_3	2018	Correlating Navigation Barriers on Web 2.0 with Accessibility Guidelines	E	E3	E	E3	E	accord
+S0469	10.17411/jacces.v8i2.167	2018	Evaluation of Image accessibility for visually impaired users	E	E4	E	E4	E	accord
+S0474	10.1145/3380851.3416785	2020	A Mechanism for Identifying Dynamic Components in Rich Internet Applications	G		E	E12	G	désaccord, gardé (un relecteur garde)
+S0476	10.1007/978-3-030-63329-5_23	2020	Accessifier: A Plug-in to Verify Accessibility Requirements for Web Widgets	G		G		G	accord
+S0477	10.1145/3371300.3383346	2020	Comparing accessibility evaluation plug-ins	E	E2	E	E4	E	accord
+S0484	10.1007/s10209-022-00959-8	2022	Accessibility landmarks identification in web applications based on DOM elements classification	E	E2	E	E2	E	accord
+S0489	10.15662/ijrai.2023.0606025	2023	Continuous Accessibility Assurance through DevSecOps-Integrated Testing Pipelines	G		G		G	accord
+S0494	10.1145/3543507.3583508	2023	Web Structure Derived Clustering for Optimised Web Accessibility Evaluation	E	E2	E	E12	E	accord
+S0498	10.1145/3708512	2025	Automated Monitoring of Web User Interfaces	G		G		G	accord
+S0499	10.1038/s41598-025-92192-5	2025	Automated evaluation of accessibility issues of webpage content: tool and evaluation	E	E2	E	E2	E	accord
+S0502	10.1007/s10209-025-01263-x	2025	Coverage of web accessibility guidelines provided by automated checking tools	E	E4	E	E4	E	accord
+S0506	10.17411/jacces.v15i2.590	2025	Low-code solution development and accessibility : An exploratory piece of research into the effectiveness of accessibility checkers with low-to-no-code solutions	E	E2	E	E4	E	accord
+S0510	10.1145/3800424.3800443	2026	Estimating Reading Effort for Screen Reader Users: A Simple Tool to Support Web Accessibility Awareness	E	E2	E	E2	E	accord
+S0512	10.48550/arxiv.2610.32934	2026	Runtime BiDi Structural Verification Catches Right-to-Left Layout Defects that Accessibility, Actionability, and Logical-Property Linting Miss	E	E6	E	E6	E	accord

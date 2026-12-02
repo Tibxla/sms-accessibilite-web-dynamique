@@ -1,0 +1,36 @@
+doi	annee	type	publication	titre	branches	v2_locale	cache
+10.1007/978-3-540-73283-9_2	2007	Chapter ConferencePaper	Universal Access in Human-Computer Interaction. Applications and Services	Accessibility Evaluation for Multimedia Content	C2+C3		cache-springer-v3
+10.1007/978-1-4302-0288-2_19	2007	Chapter	The Essential Guide to Dreamweaver CS3 with CSS, Ajax, and PHP	Using Spry to Display XML	C2		cache-springer-v3
+10.1007/978-3-540-77010-7_38	2007	Chapter ConferencePaper	Web Information Systems Engineering – WISE 2007 Workshops	Workshop PC Chairs’ Message	C2+C3		cache-springer-v3
+10.1007/978-3-642-10308-7_11	2009	Chapter ConferencePaper	HCI and Usability for e-Inclusion	Enhancing Wikipedia Editing with WAI-ARIA	C3		cache-springer-v3
+10.1007/978-3-642-14097-6_76	2010	Chapter ConferencePaper	Computers Helping People with Special Needs	Improving the Accessibility of Fabasoft Folio by Means of WAI-ARIA	C3		cache-springer-v3
+10.1007/978-3-642-14097-6_71	2010	Chapter ConferencePaper	Computers Helping People with Special Needs	User Testing of Google Reader and RIA Complexity – A Warning	C3		cache-springer-v3
+10.1007/978-3-642-21672-5_23	2011	Chapter ConferencePaper	Universal Access in Human-Computer Interaction. Design for All and eInclusion	An Architecture for Multiple Web Accessibility Evaluation Environments	C2+C3		cache-springer-v3
+10.1007/978-3-642-31522-0_52	2012	Chapter ConferencePaper	Computers Helping People with Special Needs	Accessibility of Dynamic Adaptive Web TV Applications	C2+C3	S2	cache-springer-v3
+10.1007/978-3-642-39200-9_25	2013	Chapter ConferencePaper	Web Engineering	Building Rich Internet Applications Models: Example of a Better Strategy	C3		cache-springer-v3
+10.1007/978-3-319-04244-2_13	2013	Chapter ConferencePaper	Current Trends in Web Engineering	Model-Driven Generation of a REST API from a Legacy Web Application	C3		cache-springer-v3
+10.1007/s11280-012-0156-6	2013	Article	World Wide Web	Widget Identification: A High-Level Approach to Accessibility	C3		cache-springer-v3
+10.1007/s10209-013-0291-6	2014	Article	Universal Access in the Information Society	A universal design resource for rich Internet applications based on design patterns	C2+C3		cache-springer-v3
+10.1007/978-3-319-07854-0_40	2014	Chapter ConferencePaper	HCI International 2014 - Posters’ Extended Abstracts	Persona Based Accessibility Testing	C2		cache-springer-v3
+10.1007/978-3-319-20892-3_32	2015	Chapter ConferencePaper	Human Aspects of IT for the Aged Population. Design for Aging	Conducting Acceptance Tests for Elderly People on the Web	C1+C2		cache-springer-v3
+10.1186/s12913-016-1423-5	2016	Article	BMC Health Services Research	Proceedings of the 3rd IPLeiria’s International Health Congress	C3		cache-springer
+10.1007/s10209-015-0437-9	2017	Article	Universal Access in the Information Society	Acceptance tests for validating ARIA requirements in widgets	C1+C3		cache-springer-v3
+10.1007/978-1-4471-7440-0_21	2019	Chapter	Web Accessibility	Dynamic Web Content	C2	S2	cache-springer-v3
+10.1007/978-3-030-63329-5_23	2021	Chapter ConferencePaper	New Perspectives in Software Engineering	Accessifier: A Plug-in to Verify Accessibility Requirements for Web Widgets	C3		cache-springer-v3
+10.1007/978-3-030-78941-1_19	2021	Chapter	Resilience, Entrepreneurship and ICT	An Investigation of E-Government Web Accessibility for Visually Impaired Persons in Namibia	C2+C3		cache-springer-v3
+10.1007/978-3-031-17902-0_34	2022	Chapter ConferencePaper	HCI International 2022 – Late Breaking Papers: HCI for Health, Well-being, Universal Access and Healthy Aging	Comparative Analysis of Accessibility Testing Tools and Their Limitations in RIAs	C2+C3		cache-springer-v3
+10.1007/s10209-022-00959-8	2024	Article	Universal Access in the Information Society	Accessibility landmarks identification in web applications based on DOM elements classification	C3		cache-springer-v3
+10.1007/978-3-031-60875-9_22	2024	Chapter ConferencePaper	Universal Access in Human-Computer Interaction	Investigating OpenAI’s ChatGPT Capabilities to Improve Accessibility of Textual Information: An Explorative Study	C2		cache-springer-v3
+10.2991/978-94-6463-823-3_89	2025	Chapter ConferencePaper	Proceedings of the 2025 3rd International Conference on Image, Algorithms, and Artificial Intelligence (ICIAAI 2025)	An In-Depth Exploration of Frontend Technologies in Simple Website Development	C3		cache-springer-v3
+10.1007/978-3-031-84681-6_22	2025	Chapter ConferencePaper	New Frontiers for Inclusion	Conversational AI for Accessible Website Design: Integrating LLM Assistants in Website Builders	C2		cache-springer-v3
+10.1007/s10209-023-01043-5	2025	Article	Universal Access in the Information Society	Dynamic detection of accessibility smells	C2+C3	S1+S2	cache-springer-v3
+10.1007/s10209-024-01108-z	2025	Article	Universal Access in the Information Society	Turning manual web accessibility success criteria into automatic: an LLM-based approach	C2+C5		cache-springer-v3
+10.1007/s10209-023-01076-w	2025	Article	Universal Access in the Information Society	Website accessibility evaluation of the federal government of Nepal	C2+C3		cache-springer-v3
+10.1007/978-3-032-29372-5_28	2026	Chapter ConferencePaper	Web Engineering	AugmentAble: Teaming Web Augmentation and LLMs for Instant Accessibility Improvements	C2		cache-springer-v3
+10.1007/978-3-032-29653-5_11	2026	Chapter ConferencePaper	Universal Access in Human-Computer Interaction	Can LLMs Generate Accessible EPUBs?	C2+C5		cache-springer-v3
+10.1007/s10209-026-01395-8	2026	Article	Universal Access in the Information Society	Context and length effects in portuguese alternative text generation	C5		cache-springer-v3
+10.1007/978-3-032-20609-1_39	2026	Chapter ConferencePaper	Intelligent Strategies for ICT	Empowering Web Accessibility with LLM Powered Code Improvement Tool	C2		cache-springer-v3
+10.1007/978-3-032-29653-5_16	2026	Chapter ConferencePaper	Universal Access in Human-Computer Interaction	Simplifying Complex Texts via Qwen LLMs to Satisfy Content Accessibility Guidelines	C5		cache-springer-v3
+10.1007/978-3-032-12885-0_33	2026	Chapter ConferencePaper	Proceedings of 19th Iberian Conference on Information Systems and Technologies (CISTI 2024)	Web Accessibility of African Ministries of Health Before and After COVID-19: A Comparative Approach	C2+C3		cache-springer-v3
+10.1007/978-3-032-37682-4_20	2027	Chapter ConferencePaper	Machine Learning and Knowledge Discovery in Databases. Applied Data Science Track	AutoQA-MAS: An LLM-Based Multi-agent System for Autonomous Website End-to-End Testing	C5		cache-springer-v3
+10.1007/978-3-032-37739-5_57	2027	Chapter ConferencePaper	Innovating Bioengineering Through Next-Generation Computational Approaches	Development of a RAG-Powered Chatbot for Assistive Technologies Benchmarking	C5		cache-springer-v3

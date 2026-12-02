@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="238" viewBox="0 0 650 238" role="img" aria-label="Type de contribution">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="8" y="18" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:14px;font-weight:600" fill="#0b0b0b">Type de contribution</text>
+<text x="8" y="36" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:11px" fill="#52514e">30 études incluses ; une étude peut compter dans plusieurs catégories</text>
+<text x="282" y="58" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#0b0b0b">outil</text>
+<path d="M290,46 h296 a4,4 0 0 1 4,4 v8 a4,4 0 0 1 -4,4 h-296 z" fill="#2a78d6"/>
+<text x="596" y="58" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#52514e">28</text>
+<text x="282" y="82" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#0b0b0b">technique</text>
+<path d="M290,70 h210 a4,4 0 0 1 4,4 v8 a4,4 0 0 1 -4,4 h-210 z" fill="#2a78d6"/>
+<text x="510" y="82" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#52514e">20</text>
+<text x="282" y="106" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#0b0b0b">modèle</text>
+<path d="M290,94 h82 a4,4 0 0 1 4,4 v8 a4,4 0 0 1 -4,4 h-82 z" fill="#2a78d6"/>
+<text x="382" y="106" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#52514e">8</text>
+<text x="282" y="130" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#0b0b0b">méthode</text>
+<path d="M290,118 h71 a4,4 0 0 1 4,4 v8 a4,4 0 0 1 -4,4 h-71 z" fill="#2a78d6"/>
+<text x="371" y="130" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#52514e">7</text>
+<text x="282" y="154" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#0b0b0b">étude empirique</text>
+<path d="M290,142 h71 a4,4 0 0 1 4,4 v8 a4,4 0 0 1 -4,4 h-71 z" fill="#2a78d6"/>
+<text x="371" y="154" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#52514e">7</text>
+<text x="282" y="178" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#0b0b0b">jeu de données</text>
+<path d="M290,166 h50 a4,4 0 0 1 4,4 v8 a4,4 0 0 1 -4,4 h-50 z" fill="#2a78d6"/>
+<text x="350" y="178" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#52514e">5</text>
+<text x="282" y="202" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#0b0b0b">métrique</text>
+<path d="M290,190 h7 a4,4 0 0 1 4,4 v8 a4,4 0 0 1 -4,4 h-7 z" fill="#2a78d6"/>
+<text x="307" y="202" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:12px" fill="#52514e">1</text>
+<line x1="290" y1="40" x2="290" y2="218" stroke="#e4e3df" stroke-width="1"/>
+</svg>

@@ -1,0 +1,1328 @@
+{
+ "base": "ieee",
+ "date": "2026-11-08T09:48:59.611Z",
+ "requete": "((\"All Metadata\":accessibility OR \"All Metadata\":a11y OR \"All Metadata\":WCAG OR \"All Metadata\":\"keyboard users\" OR \"All Metadata\":\"keyboard navigation\") AND (\"All Metadata\":keyboard OR \"All Metadata\":\"screen reader\" OR \"All Metadata\":\"screen readers\" OR \"All Metadata\":\"assistive technology\" OR \"All Metadata\":\"assistive technologies\") AND (\"All Metadata\":detect OR \"All Metadata\":detecting OR \"All Metadata\":detection OR \"All Metadata\":\"automated testing\" OR \"All Metadata\":\"automatically detect\" OR \"All Metadata\":crawler OR \"All Metadata\":crawling OR \"All Metadata\":exploration OR \"All Metadata\":\"model-based\" OR \"All Metadata\":simulating OR \"All Metadata\":simulation) AND (\"All Metadata\":web OR \"All Metadata\":website OR \"All Metadata\":websites OR \"All Metadata\":\"web page\" OR \"All Metadata\":\"web pages\" OR \"All Metadata\":\"web application\" OR \"All Metadata\":\"web applications\" OR \"All Metadata\":\"web apps\" OR \"All Metadata\":\"web interface\" OR \"All Metadata\":\"web interfaces\" OR \"All Metadata\":\"web UI\" OR \"All Metadata\":\"web-based\")) OR ((\"All Metadata\":\"accessibility issues\" OR \"All Metadata\":\"accessibility failures\" OR \"All Metadata\":\"accessibility barriers\" OR \"All Metadata\":\"accessibility testing\" OR \"All Metadata\":\"accessibility evaluation\" OR \"All Metadata\":\"accessibility problems\" OR \"All Metadata\":\"accessibility violations\") AND (\"All Metadata\":crawler OR \"All Metadata\":crawling OR \"All Metadata\":crawl OR \"All Metadata\":exploration OR \"All Metadata\":\"dynamic analysis\" OR \"All Metadata\":\"dynamic content\" OR \"All Metadata\":\"dynamic web\" OR \"All Metadata\":runtime OR \"All Metadata\":\"single page\" OR \"All Metadata\":\"single-page\" OR \"All Metadata\":\"website states\" OR \"All Metadata\":\"application states\" OR \"All Metadata\":\"UI states\" OR \"All Metadata\":\"user interaction\" OR \"All Metadata\":\"user interactions\" OR \"All Metadata\":agent OR \"All Metadata\":agents OR \"All Metadata\":\"model-based\" OR \"All Metadata\":\"navigation model\") AND (\"All Metadata\":web OR \"All Metadata\":website OR \"All Metadata\":websites OR \"All Metadata\":\"web page\" OR \"All Metadata\":\"web pages\" OR \"All Metadata\":\"web application\" OR \"All Metadata\":\"web applications\" OR \"All Metadata\":\"web apps\" OR \"All Metadata\":\"web interface\" OR \"All Metadata\":\"web interfaces\" OR \"All Metadata\":\"web UI\" OR \"All Metadata\":\"web-based\"))",
+ "total": 165,
+ "notices": [
+  {
+   "doi": "10.1109/CSSE.2008.59",
+   "titre": "Exploration of Chinese Website Accessibility Evaluation Model",
+   "annee": "2008",
+   "lieu": "2008 International Conference on Computer Science and Software Engineering",
+   "type": "IEEE Conferences",
+   "ieee": "4723162"
+  },
+  {
+   "doi": "10.1109/ICST69053.2026.00089",
+   "titre": "Lost in Navigation: Detecting Keyboard Navigation Accessibility Issues in Web Pages",
+   "annee": "2026",
+   "lieu": "2026 IEEE International Conference on Software Testing, Verification and Validation (ICST)",
+   "type": "IEEE Conferences",
+   "ieee": "11599960"
+  },
+  {
+   "doi": "10.1016/S0953-5438(01)00056-X",
+   "titre": "Auditing accessibility of UK Higher Education web sites",
+   "annee": "2002",
+   "lieu": "Interacting with Computers",
+   "type": "OUP Journals",
+   "ieee": "8160618"
+  },
+  {
+   "doi": "10.1109/ASE63991.2025.00159",
+   "titre": "Automated Detection of Web Application Navigation Barriers for Screen Reader Users",
+   "annee": "2025",
+   "lieu": "2025 40th IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+   "type": "IEEE Conferences",
+   "ieee": "11334511"
+  },
+  {
+   "doi": "10.1109/ICSE48619.2023.00120",
+   "titre": "Detecting Dialog-Related Keyboard Navigation Failures in Web Applications",
+   "annee": "2023",
+   "lieu": "2023 IEEE/ACM 45th International Conference on Software Engineering (ICSE)",
+   "type": "IEEE Conferences",
+   "ieee": "10172835"
+  },
+  {
+   "doi": "10.1109/SMC54092.2024.10831040",
+   "titre": "AI-Enhanced Web Form Development: Tackling Accessibility Barriers with Generative Technologies",
+   "annee": "2024",
+   "lieu": "2024 IEEE International Conference on Systems, Man, and Cybernetics (SMC)",
+   "type": "IEEE Conferences",
+   "ieee": "10831040"
+  },
+  {
+   "doi": "10.1109/ASE63991.2025.00349",
+   "titre": "Autonomous Agents for Accessibility: Simulating Visual Impairments in Web Interfaces",
+   "annee": "2025",
+   "lieu": "2025 40th IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+   "type": "IEEE Conferences",
+   "ieee": "11334260"
+  },
+  {
+   "doi": "10.1109/SoutheastCon63549.2026.11476712",
+   "titre": "Integrating Automated Accessibility Checks in Web and Mobile Workflows",
+   "annee": "2026",
+   "lieu": "SoutheastCon 2026",
+   "type": "IEEE Conferences",
+   "ieee": "11476712"
+  },
+  {
+   "doi": "10.1109/ICEDEG.2018.8372368",
+   "titre": "Framework for Accessibility Evaluation of Hospital Websites",
+   "annee": "2018",
+   "lieu": "2018 International Conference on eDemocracy & eGovernment (ICEDEG)",
+   "type": "IEEE Conferences",
+   "ieee": "8372368"
+  },
+  {
+   "doi": "",
+   "titre": "Responsive Web Design with HTML5 and CSS: Build future-proof responsive websites using the latest HTML5 and CSS techniques",
+   "annee": "2022",
+   "lieu": "",
+   "type": "Packt Publishing Books",
+   "ieee": "10162300"
+  },
+  {
+   "doi": "10.1109/ICSME67971.2026.00017",
+   "titre": "Assessing the User Interaction Cost of Keyboard Navigation in Web Applications",
+   "annee": "2026",
+   "lieu": "2026 IEEE International Conference on Software Maintenance and Evolution (ICSME)",
+   "type": "IEEE Conferences",
+   "ieee": "11756567"
+  },
+  {
+   "doi": "10.1145/3597503.3639229",
+   "titre": "Automatically Detecting Reflow Accessibility Issues in Responsive Web Pages",
+   "annee": "2024",
+   "lieu": "2024 IEEE/ACM 46th International Conference on Software Engineering (ICSE)",
+   "type": "IEEE Conferences",
+   "ieee": "10548318"
+  },
+  {
+   "doi": "10.1109/AICECS63354.2024.10957506",
+   "titre": "Leveraging AI and Machine Learning to Address ADA Non-Compliance in Web Applications: A Novel Approach to Enhancing Accessibility",
+   "annee": "2024",
+   "lieu": "2024 Third International Conference on Artificial Intelligence, Computational Electronics and Communication System (AICECS)",
+   "type": "IEEE Conferences",
+   "ieee": "10957506"
+  },
+  {
+   "doi": "10.1109/ICTTA.2006.1684495",
+   "titre": "Necessity of Accessibility to E-Government Websites for Disabled People",
+   "annee": "2006",
+   "lieu": "2006 2nd International Conference on Information & Communication Technologies",
+   "type": "IEEE Conferences",
+   "ieee": "1684495"
+  },
+  {
+   "doi": "10.1109/ICEDEG.2018.8372332",
+   "titre": "Accessibility of eGovernment Services in Latin America",
+   "annee": "2018",
+   "lieu": "2018 International Conference on eDemocracy & eGovernment (ICEDEG)",
+   "type": "IEEE Conferences",
+   "ieee": "8372332"
+  },
+  {
+   "doi": "10.1109/CDMA61895.2025.00016",
+   "titre": "Automating Accessibility Compliance: Leveraging Machine Learning to Analyze Developer Challenges with WCAG Guidelines",
+   "annee": "2025",
+   "lieu": "2025 8th International Conference on Data Science and Machine Learning Applications (CDMA)",
+   "type": "IEEE Conferences",
+   "ieee": "10908737"
+  },
+  {
+   "doi": "10.1109/RITA.2026.3690147",
+   "titre": "Guide for the Redesign of Websites Not Accessible to Blind People: MiUV Study Case",
+   "annee": "2026",
+   "lieu": "IEEE Revista Iberoamericana de Tecnologias del Aprendizaje",
+   "type": "IEEE Journals",
+   "ieee": "11505916"
+  },
+  {
+   "doi": "10.1109/NWeSP.2011.6088201",
+   "titre": "Accessibility evaluation of websites using screen reader",
+   "annee": "2011",
+   "lieu": "2011 7th International Conference on Next Generation Web Services Practices",
+   "type": "IEEE Conferences",
+   "ieee": "6088201"
+  },
+  {
+   "doi": "10.1109/WorldS450073.2020.9210374",
+   "titre": "Extending the Evaluation on Philippine E-Government Services on its Accessibility for Disabled Person",
+   "annee": "2020",
+   "lieu": "2020 Fourth World Conference on Smart Trends in Systems, Security and Sustainability (WorldS4)",
+   "type": "IEEE Conferences",
+   "ieee": "9210374"
+  },
+  {
+   "doi": "10.1109/ICSE55347.2025.00039",
+   "titre": "Automated Accessibility Analysis of Dynamic Content Changes on Mobile Apps",
+   "annee": "2025",
+   "lieu": "2025 IEEE/ACM 47th International Conference on Software Engineering (ICSE)",
+   "type": "IEEE Conferences",
+   "ieee": "11029844"
+  },
+  {
+   "doi": "10.1109/IEEM58616.2023.10406733",
+   "titre": "Managing Accessibility Requirements in Web Application Development Projects: The Perspectives from Research and the Industry",
+   "annee": "2023",
+   "lieu": "2023 IEEE International Conference on Industrial Engineering and Engineering Management (IEEM)",
+   "type": "IEEE Conferences",
+   "ieee": "10406733"
+  },
+  {
+   "doi": "10.1109/ICCCNT51525.2021.9579875",
+   "titre": "Secure Web Accessibility Protocol for Challenged Users",
+   "annee": "2021",
+   "lieu": "2021 12th International Conference on Computing Communication and Networking Technologies (ICCCNT)",
+   "type": "IEEE Conferences",
+   "ieee": "9579875"
+  },
+  {
+   "doi": "",
+   "titre": "Practical HTML and CSS: Elevate your internet presence by creating modern and high-performance websites for the web",
+   "annee": "2024",
+   "lieu": "",
+   "type": "Packt Publishing Books",
+   "ieee": "10818435"
+  },
+  {
+   "doi": "10.1109/ICITDA64560.2024.10809801",
+   "titre": "Comparative Web Accessibility Compliance Evaluation of the State Universities and Colleges in the Ilocos Region Philippines",
+   "annee": "2024",
+   "lieu": "2024 9th International Conference on Information Technology and Digital Applications (ICITDA)",
+   "type": "IEEE Conferences",
+   "ieee": "10809801"
+  },
+  {
+   "doi": "10.1109/CIMCA.2005.1631273",
+   "titre": "Solving Frame-Based Accessibility Problems in Web Content Management",
+   "annee": "2005",
+   "lieu": "International Conference on Computational Intelligence for Modelling, Control and Automation and International Conference on Intelligent Agents, Web Technologies and Internet Commerce (CIMCA-IAWTIC'06)",
+   "type": "IEEE Conferences",
+   "ieee": "1631273"
+  },
+  {
+   "doi": "10.1109/IHTC58960.2023.10508865",
+   "titre": "Web tool for generating image maps with YOLO, OCR, Python and Angular based on the W3C Web Accessibility Initiative (WAI)",
+   "annee": "2023",
+   "lieu": "2023 IEEE International Humanitarian Technology Conference (IHTC)",
+   "type": "IEEE Conferences",
+   "ieee": "10508865"
+  },
+  {
+   "doi": "10.13052/jicts2245-800X.1345",
+   "titre": "Access Denied: Ignorance of Web Accessibility Standards by Dutch Business",
+   "annee": "2025",
+   "lieu": "Journal of ICT Standardization",
+   "type": "River Publishers Journals",
+   "ieee": "11318150"
+  },
+  {
+   "doi": "10.1109/ICIEV.2012.6317487",
+   "titre": "Accessibility analysis and evaluation of Bangladesh government websites",
+   "annee": "2012",
+   "lieu": "2012 International Conference on Informatics, Electronics & Vision (ICIEV)",
+   "type": "IEEE Conferences",
+   "ieee": "6317487"
+  },
+  {
+   "doi": "10.23919/MIPRO48935.2020.9245417",
+   "titre": "Accessibility Standards and Their Implementation in Custom Data-Driven Maps",
+   "annee": "2020",
+   "lieu": "2020 43rd International Convention on Information, Communication and Electronic Technology (MIPRO)",
+   "type": "IEEE Conferences",
+   "ieee": "9245417"
+  },
+  {
+   "doi": "10.1109/IoD55468.2022.9987021",
+   "titre": "Algorithmic Evaluation: Accessibility of Assistive Technology Webpage Content",
+   "annee": "2022",
+   "lieu": "2022 IEEE 1st International Conference on Internet of Digital Reality (IoD)",
+   "type": "IEEE Conferences",
+   "ieee": "9987021"
+  },
+  {
+   "doi": "10.1109/ISSREW67781.2025.00067",
+   "titre": "Designing for Inclusion: Human-Centered Multi-Agent Accessibility Repair in Modern Web Applications",
+   "annee": "2025",
+   "lieu": "2025 IEEE 36th International Symposium on Software Reliability Engineering Workshops (ISSREW)",
+   "type": "IEEE Conferences",
+   "ieee": "11262470"
+  },
+  {
+   "doi": "10.1109/ACCESS.2022.3179375",
+   "titre": "Comparison of Online Accessibility Evaluation Tools: An Analysis of Tool Effectiveness",
+   "annee": "2022",
+   "lieu": "IEEE Access",
+   "type": "IEEE Journals",
+   "ieee": "9785837"
+  },
+  {
+   "doi": "10.1109/CoNTESA61248.2023.10384953",
+   "titre": "Harnessing Web Accessibility Tools for WCAG 2.1 Migration of a Design System",
+   "annee": "2023",
+   "lieu": "2023 International Conference on Computing, Networking, Telecommunications & Engineering Sciences Applications (CoNTESA)",
+   "type": "IEEE Conferences",
+   "ieee": "10384953"
+  },
+  {
+   "doi": "10.1109/ICTA-ATSN68371.2025.11398209",
+   "titre": "Towards Inclusive Online Education: Evaluating Accessibility in Massive Open Online Courses",
+   "annee": "2025",
+   "lieu": "2025 10th International Conference on ICT & Accessibility (ICTA) co-located with 2025 2nd International Conference and Forum on Assistive Technologies for Special Needs (ATSN)",
+   "type": "IEEE Conferences",
+   "ieee": "11398209"
+  },
+  {
+   "doi": "10.1016/j.intcom.2006.03.001",
+   "titre": "Flexible tool support for accessibility evaluation",
+   "annee": "2006",
+   "lieu": "Interacting with Computers",
+   "type": "OUP Journals",
+   "ieee": "8155595"
+  },
+  {
+   "doi": "10.1109/ITED56637.2022.10051461",
+   "titre": "Performance and Accessibility Evaluation of University Websites in Nigeria",
+   "annee": "2022",
+   "lieu": "2022 5th Information Technology for Education and Development (ITED)",
+   "type": "IEEE Conferences",
+   "ieee": "10051461"
+  },
+  {
+   "doi": "10.1109/ESCI56872.2023.10100154",
+   "titre": "Smart Task Board: Complete web accessible solution to modern task management",
+   "annee": "2023",
+   "lieu": "2023 International Conference on Emerging Smart Computing and Informatics (ESCI)",
+   "type": "IEEE Conferences",
+   "ieee": "10100154"
+  },
+  {
+   "doi": "10.1109/CCNC49032.2021.9369632",
+   "titre": "Making accessibility accessible: strategy and tools",
+   "annee": "2021",
+   "lieu": "2021 IEEE 18th Annual Consumer Communications & Networking Conference (CCNC)",
+   "type": "IEEE Conferences",
+   "ieee": "9369632"
+  },
+  {
+   "doi": "10.1109/IEHNS68708.2026.11606676",
+   "titre": "Analysis of Accessibility Testing of Provincial Museum Websites in China",
+   "annee": "2026",
+   "lieu": "2026 International Conference on Intelligent Engineering and Next-Gen Healthcare Systems (IEHNS)",
+   "type": "IEEE Conferences",
+   "ieee": "11606676"
+  },
+  {
+   "doi": "10.1109/ASE63991.2025.00374",
+   "titre": "EyeNav: Accessible Webpage Interaction and Testing using Eye-tracking and NLP",
+   "annee": "2025",
+   "lieu": "2025 40th IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+   "type": "IEEE Conferences",
+   "ieee": "11334504"
+  },
+  {
+   "doi": "10.1109/ICIMIA67127.2025.11200576",
+   "titre": "AI Powered Virtual Assistant for Enhanced Accessibility in the Visually Impaired Community",
+   "annee": "2025",
+   "lieu": "2025 4th International Conference on Innovative Mechanisms for Industry Applications (ICIMIA)",
+   "type": "IEEE Conferences",
+   "ieee": "11200576"
+  },
+  {
+   "doi": "10.1109/ICACSIS51025.2020.9263162",
+   "titre": "Assessing Ecommerce Websites: Usability and Accessibility Study",
+   "annee": "2020",
+   "lieu": "2020 International Conference on Advanced Computer Science and Information Systems (ICACSIS)",
+   "type": "IEEE Conferences",
+   "ieee": "9263162"
+  },
+  {
+   "doi": "10.1109/AIBThings66987.2025.11296155",
+   "titre": "Implementing AI-driven Web Accessibility: WCAG 2.2 Features to Improve Usability for Users with Disabilities",
+   "annee": "2025",
+   "lieu": "2025 3rd International Conference on Artificial Intelligence, Blockchain, and Internet of Things (AIBThings)",
+   "type": "IEEE Conferences",
+   "ieee": "11296155"
+  },
+  {
+   "doi": "10.1109/ITNG.2013.14",
+   "titre": "Web Portal Usability Tests for the Nevada Climate Change Portal",
+   "annee": "2013",
+   "lieu": "2013 10th International Conference on Information Technology: New Generations",
+   "type": "IEEE Conferences",
+   "ieee": "6614286"
+  },
+  {
+   "doi": "10.1109/IoD55468.2022.9986974",
+   "titre": "Accessibility evaluation of healthcare webpages in Hungary using accessibility barrier computation algorithm",
+   "annee": "2022",
+   "lieu": "2022 IEEE 1st International Conference on Internet of Digital Reality (IoD)",
+   "type": "IEEE Conferences",
+   "ieee": "9986974"
+  },
+  {
+   "doi": "10.1109/ICSTEM61137.2024.10561228",
+   "titre": "WebSight: An AI-based Approach to Enhance Web Accessibility for the Visually Impaired",
+   "annee": "2024",
+   "lieu": "2024 International Conference on Science Technology Engineering and Management (ICSTEM)",
+   "type": "IEEE Conferences",
+   "ieee": "10561228"
+  },
+  {
+   "doi": "10.1109/CCNC49033.2022.9700592",
+   "titre": "Aligning accessibility design to non-disabled people&#x2019;s perceptions",
+   "annee": "2022",
+   "lieu": "2022 IEEE 19th Annual Consumer Communications & Networking Conference (CCNC)",
+   "type": "IEEE Conferences",
+   "ieee": "9700592"
+  },
+  {
+   "doi": "",
+   "titre": "Poster: Testing Web-Based Applications with the Voice Controlled Accessibility and Testing Tool (VCAT)",
+   "annee": "2018",
+   "lieu": "2018 IEEE/ACM 40th International Conference on Software Engineering: Companion (ICSE-Companion)",
+   "type": "IEEE Conferences",
+   "ieee": "8449503"
+  },
+  {
+   "doi": "10.1109/ACCESS.2026.3681519",
+   "titre": "Web Accessibility Assessment of ISBN Agencies’ Websites: A 2025 Snapshot",
+   "annee": "2026",
+   "lieu": "IEEE Access",
+   "type": "IEEE Journals",
+   "ieee": "11477791"
+  },
+  {
+   "doi": "10.1109/SCAM.2019.00028",
+   "titre": "WAL: A Tool for Diagnosing Accessibility Issues and Evolving Legacy Web Systems at Runtime",
+   "annee": "2019",
+   "lieu": "2019 19th International Working Conference on Source Code Analysis and Manipulation (SCAM)",
+   "type": "IEEE Conferences",
+   "ieee": "8930876"
+  },
+  {
+   "doi": "10.1109/IDE66625.2025.00015",
+   "titre": "A Prototype VS Code Extension to Improve Web Accessible Development",
+   "annee": "2025",
+   "lieu": "2025 IEEE/ACM Second IDE Workshop (IDE)",
+   "type": "IEEE Conferences",
+   "ieee": "11052691"
+  },
+  {
+   "doi": "10.1109/WSE.2006.17",
+   "titre": "Requirements for Aural Web Sites",
+   "annee": "2006",
+   "lieu": "2006 Eighth IEEE International Symposium on Web Site Evolution (WSE'06)",
+   "type": "IEEE Conferences",
+   "ieee": "4027209"
+  },
+  {
+   "doi": "10.1109/ICSE55347.2025.00171",
+   "titre": "Accessibility Issues in Ad-Driven Web Applications",
+   "annee": "2025",
+   "lieu": "2025 IEEE/ACM 47th International Conference on Software Engineering (ICSE)",
+   "type": "IEEE Conferences",
+   "ieee": "11029732"
+  },
+  {
+   "doi": "10.1109/TIC68483.2026.11702844",
+   "titre": "An Automated Framework for Proactive Accessibility Compliance in Enterprise Systems: Integrating AI-Augmented Testing, WAI-ARIA Patterns, and CI/CD Pipelines",
+   "annee": "2026",
+   "lieu": "2026 Technology and Innovation Conference (TIC)",
+   "type": "IEEE Conferences",
+   "ieee": "11702844"
+  },
+  {
+   "doi": "10.1109/IC3ECSBHI67834.2026.11469140",
+   "titre": "Opening the Web to all: A Systematic Literature Review of Web Accessibility Research and Future Outlook",
+   "annee": "2026",
+   "lieu": "2026 2nd International Conference on Cognitive Computing in Engineering, Communications, Sciences and Biomedical Health Informatics (IC3ECSBHI)",
+   "type": "IEEE Conferences",
+   "ieee": "11469140"
+  },
+  {
+   "doi": "",
+   "titre": "Hands-On Automated Testing with Playwright: Create fast, reliable, and scalable tests for modern web apps with Microsoft's automation framework",
+   "annee": "2026",
+   "lieu": "",
+   "type": "Packt Publishing Books",
+   "ieee": "11514942"
+  },
+  {
+   "doi": "10.1109/ICT4DA67218.2025.11282600",
+   "titre": "Examining the Accessibility of Ethiopian Higher Education websites: Participatory based approach",
+   "annee": "2025",
+   "lieu": "2025 International Conference on Information and Communication Technology for Development for Africa (ICT4DA)",
+   "type": "IEEE Conferences",
+   "ieee": "11282600"
+  },
+  {
+   "doi": "10.1109/CONTIE51334.2020.00022",
+   "titre": "Application of accessibility guidelines in a virtual museum",
+   "annee": "2020",
+   "lieu": "2020 3rd International Conference of Inclusive Technology and Education (CONTIE)",
+   "type": "IEEE Conferences",
+   "ieee": "9407830"
+  },
+  {
+   "doi": "10.1147/sj.443.0537",
+   "titre": "A proposed architecture for integrating accessibility test tools",
+   "annee": "2005",
+   "lieu": "IBM Systems Journal",
+   "type": "IBM Journals",
+   "ieee": "5386681"
+  },
+  {
+   "doi": "10.1109/CCUBE53681.2021.9702743",
+   "titre": "Tailor-Made Teller: A Hybrid Screen Reader",
+   "annee": "2021",
+   "lieu": "2021 International Conference on Circuits, Controls and Communications (CCUBE)",
+   "type": "IEEE Conferences",
+   "ieee": "9702743"
+  },
+  {
+   "doi": "10.23919/MIPRO52101.2021.9596947",
+   "titre": "The impact of legislation on website accessibility: Croatian case-study",
+   "annee": "2021",
+   "lieu": "2021 44th International Convention on Information, Communication and Electronic Technology (MIPRO)",
+   "type": "IEEE Conferences",
+   "ieee": "9596947"
+  },
+  {
+   "doi": "10.1109/UBMK67458.2025.11207053",
+   "titre": "A PA11Y Based Approach To Web Accessibility Evaluation",
+   "annee": "2025",
+   "lieu": "2025 10th International Conference on Computer Science and Engineering (UBMK)",
+   "type": "IEEE Conferences",
+   "ieee": "11207053"
+  },
+  {
+   "doi": "10.1109/ICSCAN58655.2023.10394971",
+   "titre": "Real-Time Fire Detection in Unmanned Ground Vehicles Integrating YoloV5 and AWS IoT",
+   "annee": "2023",
+   "lieu": "2023 International Conference on System, Computation, Automation and Networking (ICSCAN)",
+   "type": "IEEE Conferences",
+   "ieee": "10394971"
+  },
+  {
+   "doi": "10.1109/ICBL.2015.7387646",
+   "titre": "OER-based learning and people with disabilities",
+   "annee": "2015",
+   "lieu": "2015 International Conference on Interactive Collaborative and Blended Learning (ICBL)",
+   "type": "IEEE Conferences",
+   "ieee": "7387646"
+  },
+  {
+   "doi": "10.1109/SoutheastCon63549.2026.11476554",
+   "titre": "Automated Evaluation of Authentication Features of Web Pages from the Low Vision User Perspective",
+   "annee": "2026",
+   "lieu": "SoutheastCon 2026",
+   "type": "IEEE Conferences",
+   "ieee": "11476554"
+  },
+  {
+   "doi": "10.1109/eIT68936.2026.11670366",
+   "titre": "Accessibility Compliance of AI-Generated UI Components - An Empirical Study With Architectural Implications",
+   "annee": "2026",
+   "lieu": "2026 IEEE International Conference on Electro Information Technology (eIT)",
+   "type": "IEEE Conferences",
+   "ieee": "11670366"
+  },
+  {
+   "doi": "10.1109/KhPIWeek61412.2023.10312878",
+   "titre": "Technology of Webpages Development to Support Accessibility Requirements for Blind People Using NVDA",
+   "annee": "2023",
+   "lieu": "2023 IEEE 4th KhPI Week on Advanced Technology (KhPIWeek)",
+   "type": "IEEE Conferences",
+   "ieee": "10312878"
+  },
+  {
+   "doi": "10.1109/WSE.2005.1",
+   "titre": "A comprehensive model for Web sites quality",
+   "annee": "2005",
+   "lieu": "Seventh IEEE International Symposium on Web Site Evolution",
+   "type": "IEEE Conferences",
+   "ieee": "1517978"
+  },
+  {
+   "doi": "10.1109/ICKECS70176.2026.11527774",
+   "titre": "Clothing Pattern Recognition for Visually Impaired People",
+   "annee": "2026",
+   "lieu": "2026 4th International Conference on Knowledge Engineering and Communication Systems (ICKECS)",
+   "type": "IEEE Conferences",
+   "ieee": "11527774"
+  },
+  {
+   "doi": "10.1109/ICCECE69169.2026.11399842",
+   "titre": "A Taxonomy of Web Accessibility Issues and the Automation Gap: A Systematic Literature Review",
+   "annee": "2026",
+   "lieu": "2026 6th International Conference on Consumer Electronics and Computer Engineering (ICCECE)",
+   "type": "IEEE Conferences",
+   "ieee": "11399842"
+  },
+  {
+   "doi": "10.1109/ACIT69831.2026.11699993",
+   "titre": "Vision Aid: A Mobile Application Using Computer Vision and Machine Learning to Enhance Color Perception for Color Blind Users Through Multisensory Feedback",
+   "annee": "2026",
+   "lieu": "2026 16th International Conference on Advanced Computer Information Technologies (ACIT)",
+   "type": "IEEE Conferences",
+   "ieee": "11699993"
+  },
+  {
+   "doi": "10.1109/ACIT65614.2025.11185892",
+   "titre": "Parallelization and Optimization of a Method for Web Content Analysis and Accessibility Evaluation for Visually Impaired Users",
+   "annee": "2025",
+   "lieu": "2025 15th International Conference on Advanced Computer Information Technologies (ACIT)",
+   "type": "IEEE Conferences",
+   "ieee": "11185892"
+  },
+  {
+   "doi": "10.1109/CCNC46108.2020.9045477",
+   "titre": "Do Conversational Interfaces Kill Web Accessibility?",
+   "annee": "2020",
+   "lieu": "2020 IEEE 17th Annual Consumer Communications & Networking Conference (CCNC)",
+   "type": "IEEE Conferences",
+   "ieee": "9045477"
+  },
+  {
+   "doi": "10.1109/ICIC53490.2021.9693084",
+   "titre": "Usability Evaluation of Blind and Visually Impaired Interface in Solving the Accessibility Problems",
+   "annee": "2021",
+   "lieu": "2021 International Conference on Innovative Computing (ICIC)",
+   "type": "IEEE Conferences",
+   "ieee": "9693084"
+  },
+  {
+   "doi": "10.1109/WiSPNET51692.2021.9419464",
+   "titre": "A Brief Survey of Current Software Engineering Practices in Continuous Integration and Automated Accessibility Testing",
+   "annee": "2021",
+   "lieu": "2021 Sixth International Conference on Wireless Communications, Signal Processing and Networking (WiSPNET)",
+   "type": "IEEE Conferences",
+   "ieee": "9419464"
+  },
+  {
+   "doi": "10.1109/ICITSIF69060.2026.11608788",
+   "titre": "An Assistive Technology for the Visually Impaired",
+   "annee": "2026",
+   "lieu": "2026 IEEE 1st International Conference on Intelligent Technologies for a Sustainable and Inclusive Future (ICITSIF)",
+   "type": "IEEE Conferences",
+   "ieee": "11608788"
+  },
+  {
+   "doi": "10.1109/COMPSAC69091.2026.00449",
+   "titre": "A Scoping Review of Stress in Accessible Computing: Camera-Based Sensing for Inclusive Digital Accessibility",
+   "annee": "2026",
+   "lieu": "2026 IEEE 50th Annual Computers, Software, and Applications Conference (COMPSAC)",
+   "type": "IEEE Conferences",
+   "ieee": "11645576"
+  },
+  {
+   "doi": "10.1109/ICEI65890.2026.11447975",
+   "titre": "Vision-Aid: Intelligent Safety System Using Raspberry Pi",
+   "annee": "2026",
+   "lieu": "2026 International Conference on Emerging Trends and Innovations in ICT (ICEI)",
+   "type": "IEEE Conferences",
+   "ieee": "11447975"
+  },
+  {
+   "doi": "10.1109/INCISCOS.2018.00037",
+   "titre": "Indoor Localization Solution for Users with Visual Disabilities",
+   "annee": "2018",
+   "lieu": "2018 International Conference on Information Systems and Computer Science (INCISCOS)",
+   "type": "IEEE Conferences",
+   "ieee": "8564529"
+  },
+  {
+   "doi": "10.1109/ICDSBS63635.2025.11031754",
+   "titre": "Assisted Vision: a Transformative Web App for the Visually Impaired",
+   "annee": "2025",
+   "lieu": "2025 International Conference on Data Science and Business Systems (ICDSBS)",
+   "type": "IEEE Conferences",
+   "ieee": "11031754"
+  },
+  {
+   "doi": "10.1109/ICDSINC66221.2025.11448265",
+   "titre": "An Accessible Real-Time Document Question Answering Extension for People with Visual Impairment",
+   "annee": "2025",
+   "lieu": "2025 1st International Conference on Data Science and Intelligent Network Computing (ICDSINC)",
+   "type": "IEEE Conferences",
+   "ieee": "11448265"
+  },
+  {
+   "doi": "10.1109/ACCESS.2022.3221449",
+   "titre": "Low-Cost Assistive Technologies for Disabled People Using Open-Source Hardware and Software: A Systematic Literature Review",
+   "annee": "2022",
+   "lieu": "IEEE Access",
+   "type": "IEEE Journals",
+   "ieee": "9945963"
+  },
+  {
+   "doi": "10.1093/iwc/iww006",
+   "titre": "Group vs Individual Web Accessibility Evaluations: Effects with Novice Evaluators",
+   "annee": "2016",
+   "lieu": "Interacting with Computers",
+   "type": "OUP Journals",
+   "ieee": "8154514"
+  },
+  {
+   "doi": "10.1109/ICAISS68683.2026.11526675",
+   "titre": "AI-Driven Dyslexia Assistive Reader: A Comprehensive Tool for Text Extraction, Simplification, and Accessibility",
+   "annee": "2026",
+   "lieu": "2026 Fourth International Conference on Augmented Intelligence and Sustainable Systems (ICAISS)",
+   "type": "IEEE Conferences",
+   "ieee": "11526675"
+  },
+  {
+   "doi": "10.1109/SITIS.2012.85",
+   "titre": "Towards Digital Image Accessibility for Blind Users Via Vibrating Touch Screen: A Feasibility Test Protocol",
+   "annee": "2012",
+   "lieu": "2012 Eighth International Conference on Signal Image Technology and Internet Based Systems",
+   "type": "IEEE Conferences",
+   "ieee": "6395142"
+  },
+  {
+   "doi": "10.1109/CCNC51664.2024.10454681",
+   "titre": "Accessibility of Mobile User Interfaces using Flutter and React Native",
+   "annee": "2024",
+   "lieu": "2024 IEEE 21st Consumer Communications & Networking Conference (CCNC)",
+   "type": "IEEE Conferences",
+   "ieee": "10454681"
+  },
+  {
+   "doi": "10.1109/ICSTSDG69220.2026.11707949",
+   "titre": "Deep Learning Based Object Detection with Voice Alert for Visually Challenged People",
+   "annee": "2026",
+   "lieu": "2026 2nd International Conference on Smart Technologies for Sustainable Development Goals (ICSTSDG)",
+   "type": "IEEE Conferences",
+   "ieee": "11707949"
+  },
+  {
+   "doi": "10.1109/CSNT69054.2026.11502202",
+   "titre": "A Real-Time Browser-Based Assistive System for Indoor Object Narration",
+   "annee": "2026",
+   "lieu": "2026 IEEE 15th International Conference on Communication Systems and Network Technologies (CSNT)",
+   "type": "IEEE Conferences",
+   "ieee": "11502202"
+  },
+  {
+   "doi": "10.1109/ICCCT63501.2025.11019210",
+   "titre": "AI-Powered Smart Cane: Intelligent Navigation for the Visually Impaired",
+   "annee": "2025",
+   "lieu": "2025 International Conference on Computing and Communication Technologies (ICCCT)",
+   "type": "IEEE Conferences",
+   "ieee": "11019210"
+  },
+  {
+   "doi": "10.1109/ACCESS.2026.3664072",
+   "titre": "Toward Inclusive Online Learning: AI-Driven Chart Description for Visually Impaired Learners",
+   "annee": "2026",
+   "lieu": "IEEE Access",
+   "type": "IEEE Journals",
+   "ieee": "11394715"
+  },
+  {
+   "doi": "10.1109/ICCE-Berlin67488.2025.11277757",
+   "titre": "RAISE Walker: A Smart Geoinformation Application For Visually Impaired People",
+   "annee": "2025",
+   "lieu": "2025 IEEE 14th International Conference on Consumer Electronics - Berlin (ICCE-Berlin)",
+   "type": "IEEE Conferences",
+   "ieee": "11277757"
+  },
+  {
+   "doi": "10.1145/3597503.3639228",
+   "titre": "“I Tend to View Ads Almost Like a Pestilence”: On the Accessibility Implications of Mobile Ads for Blind Users",
+   "annee": "2024",
+   "lieu": "2024 IEEE/ACM 46th International Conference on Software Engineering (ICSE)",
+   "type": "IEEE Conferences",
+   "ieee": "10549414"
+  },
+  {
+   "doi": "10.1109/JSEN.2026.3725908",
+   "titre": "Sensor-Based and AI-Driven Assistive Technology for People with Visual Impairments: A Review",
+   "annee": "2026",
+   "lieu": "IEEE Sensors Journal",
+   "type": "IEEE Early Access Articles",
+   "ieee": "11715922"
+  },
+  {
+   "doi": "10.1109/CCNC51664.2024.10454680",
+   "titre": "On the Interaction with Large Language Models for Web Accessibility: Implications and Challenges",
+   "annee": "2024",
+   "lieu": "2024 IEEE 21st Consumer Communications & Networking Conference (CCNC)",
+   "type": "IEEE Conferences",
+   "ieee": "10454680"
+  },
+  {
+   "doi": "10.1109/CONISOFT52520.2021.00033",
+   "titre": "Towards Automatic Interpretation Of Statistical Graphs For The Visually Impaired",
+   "annee": "2021",
+   "lieu": "2021 9th International Conference in Software Engineering Research and Innovation (CONISOFT)",
+   "type": "IEEE Conferences",
+   "ieee": "9653213"
+  },
+  {
+   "doi": "10.1109/EAEEIE.2014.6879377",
+   "titre": "Remote laboratories to support electrical and information engineering (EIE) laboratory access for students with disabilities",
+   "annee": "2014",
+   "lieu": "2014 25th EAEEIE Annual Conference (EAEEIE)",
+   "type": "IEEE Conferences",
+   "ieee": "6879377"
+  },
+  {
+   "doi": "10.1109/ISTAS50296.2020.9462185",
+   "titre": "Truly Visual Caller ID? An Analysis of Anti-Robocall Applications and their Accessibility to Visually Impaired Users",
+   "annee": "2020",
+   "lieu": "2020 IEEE International Symposium on Technology and Society (ISTAS)",
+   "type": "IEEE Conferences",
+   "ieee": "9462185"
+  },
+  {
+   "doi": "10.1109/ICCCNT56998.2023.10306645",
+   "titre": "An Intelligent IoT Based Smart Stick For Visually Impaired Person Using Image Sensing",
+   "annee": "2023",
+   "lieu": "2023 14th International Conference on Computing Communication and Networking Technologies (ICCCNT)",
+   "type": "IEEE Conferences",
+   "ieee": "10306645"
+  },
+  {
+   "doi": "10.1109/HONET59747.2023.10374883",
+   "titre": "Echoes in Silence: A Technological Leap for Pakistan Sign Language Translation and Recognition",
+   "annee": "2023",
+   "lieu": "2023 IEEE 20th International Conference on Smart Communities: Improving Quality of Life using AI, Robotics and IoT (HONET)",
+   "type": "IEEE Conferences",
+   "ieee": "10374883"
+  },
+  {
+   "doi": "10.1109/ETECOM66111.2025.11319085",
+   "titre": "SMART CANE: Computer-Aided Navigation Empowering the Visually Impaired",
+   "annee": "2025",
+   "lieu": "2025 IEEE International Conference on Emerging Trends in Engineering and Computing (ETECOM)",
+   "type": "IEEE Conferences",
+   "ieee": "11319085"
+  },
+  {
+   "doi": "10.1109/NDT.2009.5272167",
+   "titre": "Web accessibility in the development of an e-Learning system for individuals with cognitive and learning disabilities",
+   "annee": "2009",
+   "lieu": "2009 First International Conference on Networked Digital Technologies",
+   "type": "IEEE Conferences",
+   "ieee": "5272167"
+  },
+  {
+   "doi": "10.1109/I-SMAC70384.2026.11747530",
+   "titre": "AI-Driven Real-Time Accessibility Intelligence System (AIAIS)",
+   "annee": "2026",
+   "lieu": "2026 10th International Conference on I-SMAC (IoT in Social, Mobile, Analytics and Cloud) (I-SMAC)",
+   "type": "IEEE Conferences",
+   "ieee": "11747530"
+  },
+  {
+   "doi": "10.1109/ICTA-ATSN68371.2025.11398319",
+   "titre": "Ehjez: A Multilingual Voice-Driven Reservation System for Enhanced Accessibility in Service Industries",
+   "annee": "2025",
+   "lieu": "2025 10th International Conference on ICT & Accessibility (ICTA) co-located with 2025 2nd International Conference and Forum on Assistive Technologies for Special Needs (ATSN)",
+   "type": "IEEE Conferences",
+   "ieee": "11398319"
+  },
+  {
+   "doi": "10.1109/CSITSS67709.2025.11295015",
+   "titre": "AI-Powered OCR-Based Translator with Speech Output for Partial Visual Impaired Users",
+   "annee": "2025",
+   "lieu": "2025 9th International Conference on Computational System and Information Technology for Sustainable Solutions (CSITSS)",
+   "type": "IEEE Conferences",
+   "ieee": "11295015"
+  },
+  {
+   "doi": "10.1109/ICNS.2009.107",
+   "titre": "Remote Laboratory Access for Students with Vision Impairment",
+   "annee": "2009",
+   "lieu": "2009 Fifth International Conference on Networking and Services",
+   "type": "IEEE Conferences",
+   "ieee": "4976820"
+  },
+  {
+   "doi": "10.1109/ICCSIT.2010.5564560",
+   "titre": "Introducing accessibility in the Web services domain",
+   "annee": "2010",
+   "lieu": "2010 3rd International Conference on Computer Science and Information Technology",
+   "type": "IEEE Conferences",
+   "ieee": "5564560"
+  },
+  {
+   "doi": "10.1109/COINS65080.2025.11125722",
+   "titre": "Smart Hat 2.0: An Energy-Aware Wearable Navigation System for Visually Impaired",
+   "annee": "2025",
+   "lieu": "2025 IEEE International Conference on Omni-layer Intelligent Systems (COINS)",
+   "type": "IEEE Conferences",
+   "ieee": "11125722"
+  },
+  {
+   "doi": "10.1109/SYSOSE.2015.7151932",
+   "titre": "SmartPowerchair: A pervasive system of systems",
+   "annee": "2015",
+   "lieu": "2015 10th System of Systems Engineering Conference (SoSE)",
+   "type": "IEEE Conferences",
+   "ieee": "7151932"
+  },
+  {
+   "doi": "10.1109/CIACON65473.2025.11189338",
+   "titre": "A Comprehensive Approach for Real-Time 3D Model Manipulation Using Hand Gestures",
+   "annee": "2025",
+   "lieu": "2025 International Conference on Computing, Intelligence, and Application (CIACON)",
+   "type": "IEEE Conferences",
+   "ieee": "11189338"
+  },
+  {
+   "doi": "10.1109/ICETEA64585.2025.11100128",
+   "titre": "Assistive Learning Technologies using Image Processing Exploration for Special needs Education: Color Blind",
+   "annee": "2025",
+   "lieu": "2025 International Conference on Emerging Technologies in Engineering Applications (ICETEA)",
+   "type": "IEEE Conferences",
+   "ieee": "11100128"
+  },
+  {
+   "doi": "10.1109/RITA.2026.3681871",
+   "titre": "Accessibility Challenges for Blind Users Authoring in Content Management Systems: An Empirical Study",
+   "annee": "2026",
+   "lieu": "IEEE Revista Iberoamericana de Tecnologias del Aprendizaje",
+   "type": "IEEE Journals",
+   "ieee": "11475841"
+  },
+  {
+   "doi": "10.1109/SAMI68106.2026.11420689",
+   "titre": "Artificial Intelligence as a Guiding Voice: Evaluating Chatbots for Users with Visual Impairments",
+   "annee": "2026",
+   "lieu": "2026 IEEE 24th World Symposium on Applied Machine Intelligence and Informatics (SAMI)",
+   "type": "IEEE Conferences",
+   "ieee": "11420689"
+  },
+  {
+   "doi": "10.1109/ICSE55347.2025.00043",
+   "titre": "Automated Generation of Accessibility Test Reports from Recorded User Transcripts",
+   "annee": "2025",
+   "lieu": "2025 IEEE/ACM 47th International Conference on Software Engineering (ICSE)",
+   "type": "IEEE Conferences",
+   "ieee": "11029798"
+  },
+  {
+   "doi": "10.1109/ICCDS64403.2025.11209060",
+   "titre": "Indian Currency Detection Using CNN and Transfer Learning",
+   "annee": "2025",
+   "lieu": "2025 2nd International Conference on Computing and Data Science (ICCDS)",
+   "type": "IEEE Conferences",
+   "ieee": "11209060"
+  },
+  {
+   "doi": "10.1109/ISC251055.2020.9239004",
+   "titre": "DetectSignal: A Cloud-Based Traffic Signal Notification System for the Blind and Visually Impaired",
+   "annee": "2020",
+   "lieu": "2020 IEEE International Smart Cities Conference (ISC2)",
+   "type": "IEEE Conferences",
+   "ieee": "9239004"
+  },
+  {
+   "doi": "10.1109/GSEACT68539.2026.11620397",
+   "titre": "NeuroNav: A Multimodal Web Navigation System Using Eye Tracking, Facial Gestures, and Voice Commands",
+   "annee": "2026",
+   "lieu": "2026 IEEE Global Symposium on Emerging and Communication Technologies (GSEACT)",
+   "type": "IEEE Conferences",
+   "ieee": "11620397"
+  },
+  {
+   "doi": "10.1109/ICRTEECT67512.2025.11448655",
+   "titre": "Pedestrian Navigation Using Spatial Audio Cues And Mobile Interaction",
+   "annee": "2025",
+   "lieu": "2025 2nd International Conference on Recent Trends in Electrical, Electronics and Computing Technologies (ICRTEECT)",
+   "type": "IEEE Conferences",
+   "ieee": "11448655"
+  },
+  {
+   "doi": "10.1109/ICACCTech65084.2024.00031",
+   "titre": "Gesture-Driven Interface Redefinition: Enhancing Accessibility with a Virtual Mouse System",
+   "annee": "2024",
+   "lieu": "2024 Second International Conference on Advanced Computing & Communication Technologies (ICACCTech)",
+   "type": "IEEE Conferences",
+   "ieee": "10918367"
+  },
+  {
+   "doi": "10.1109/FISTS.2011.5973599",
+   "titre": "OpenEnergySim: Conducting behavioral studies in virtual worlds for sustainable transportation",
+   "annee": "2011",
+   "lieu": "2011 IEEE Forum on Integrated and Sustainable Transportation Systems",
+   "type": "IEEE Conferences",
+   "ieee": "5973599"
+  },
+  {
+   "doi": "10.1109/Confluence60223.2024.10463439",
+   "titre": "A Review of Real-Time Sign Language Recognition for Virtual Interaction on Meeting Platforms",
+   "annee": "2024",
+   "lieu": "2024 14th International Conference on Cloud Computing, Data Science & Engineering (Confluence)",
+   "type": "IEEE Conferences",
+   "ieee": "10463439"
+  },
+  {
+   "doi": "10.1109/CONIT65521.2025.11167142",
+   "titre": "IoT and Eye Tracking based system for Cerebral Palsy Diagnosis and Assistive Technology",
+   "annee": "2025",
+   "lieu": "2025 5th International Conference on Intelligent Technologies (CONIT)",
+   "type": "IEEE Conferences",
+   "ieee": "11167142"
+  },
+  {
+   "doi": "10.1109/ICoEIT63558.2025.11211826",
+   "titre": "3-Axes Face Tracking Smartphone Holder",
+   "annee": "2025",
+   "lieu": "2025 International Conference on Engineering Innovations and Technologies (ICoEIT)",
+   "type": "IEEE Conferences",
+   "ieee": "11211826"
+  },
+  {
+   "doi": "10.1109/ICSGSC50906.2020.9248556",
+   "titre": "Community Safety Well-Being and Touristic Spots: A Model Proposal to Correlate Safe Places and Touristic Spots Based in Open Data",
+   "annee": "2020",
+   "lieu": "2020 4th International Conference on Smart Grid and Smart Cities (ICSGSC)",
+   "type": "IEEE Conferences",
+   "ieee": "9248556"
+  },
+  {
+   "doi": "10.1109/ICESC70182.2026.11687575",
+   "titre": "An AI-Enabled Low-Cost Dual-Mode CNC Pen Plotter and Braille Embossing System for Accessible Digital Fabrication",
+   "annee": "2026",
+   "lieu": "2026 7th International Conference on Electronics and Sustainable Communication Systems (ICESC)",
+   "type": "IEEE Conferences",
+   "ieee": "11687575"
+  },
+  {
+   "doi": "10.1016/j.intcom.2012.02.002",
+   "titre": "Fast and independent access to map directions for people who are blind☆",
+   "annee": "2012",
+   "lieu": "Interacting with Computers",
+   "type": "OUP Journals",
+   "ieee": "8147273"
+  },
+  {
+   "doi": "10.1109/ECMI68341.2026.11602930",
+   "titre": "AI-Powered Adaptive Learning System for Dyslexic Children",
+   "annee": "2026",
+   "lieu": "2026 International Conference on Emerging Research in Smart Electronics and Machine Informatics (ECMI)",
+   "type": "IEEE Conferences",
+   "ieee": "11602930"
+  },
+  {
+   "doi": "10.1109/ICIPTM59628.2024.10563614",
+   "titre": "Autonomous Mobility: A Smart Wheelchair Ecosystem by IaaS Cloud Model using AWS",
+   "annee": "2024",
+   "lieu": "2024 4th International Conference on Innovative Practices in Technology and Management (ICIPTM)",
+   "type": "IEEE Conferences",
+   "ieee": "10563614"
+  },
+  {
+   "doi": "10.1109/ICPCSN68523.2026.11543816",
+   "titre": "Raspberry Pi based Assistive Reading System for Visually Impaired People",
+   "annee": "2026",
+   "lieu": "2026 6th International Conference on Pervasive Computing and Social Networking (ICPCSN)",
+   "type": "IEEE Conferences",
+   "ieee": "11543816"
+  },
+  {
+   "doi": "10.1109/ACCESS.2025.3564225",
+   "titre": "A Review on Disability-Inclusive Public Transportation: Current Barriers and Prospects",
+   "annee": "2025",
+   "lieu": "IEEE Access",
+   "type": "IEEE Journals",
+   "ieee": "10976356"
+  },
+  {
+   "doi": "10.1109/ICOECA68095.2026.11485542",
+   "titre": "Hand Key Point-based Sign Language Detection And Training Tool using ML Algorithms for Enhanced Accessibility",
+   "annee": "2026",
+   "lieu": "2026 6th International Conference on Expert Clouds and Applications (ICOECA)",
+   "type": "IEEE Conferences",
+   "ieee": "11485542"
+  },
+  {
+   "doi": "10.1109/ICADCS70036.2026.11583355",
+   "titre": "An AI-Powered Assistive Framework for Visually Impaired Users Using Transformer-Based Models",
+   "annee": "2026",
+   "lieu": "2026 1st International Conference on AI, Data Science, Cyber Security and Smart Manufacturing for Sustainable Development (ICADCS)",
+   "type": "IEEE Conferences",
+   "ieee": "11583355"
+  },
+  {
+   "doi": "10.1109/ISSPIT.2009.5407523",
+   "titre": "Flowchart content descriptor for visually disabled people",
+   "annee": "2009",
+   "lieu": "2009 IEEE International Symposium on Signal Processing and Information Technology (ISSPIT)",
+   "type": "IEEE Conferences",
+   "ieee": "5407523"
+  },
+  {
+   "doi": "10.1109/AIIoT58432.2024.10574549",
+   "titre": "Google pi using raspberry pi for visually impaired",
+   "annee": "2024",
+   "lieu": "2024 3rd International Conference on Artificial Intelligence For Internet of Things (AIIoT)",
+   "type": "IEEE Conferences",
+   "ieee": "10574549"
+  },
+  {
+   "doi": "10.1109/ICICT68280.2026.11510903",
+   "titre": "NeuroNotes – An AI-based Note Organizer for Neurodivergent Users",
+   "annee": "2026",
+   "lieu": "2026 9th International Conference on Inventive Computation Technologies (ICICT)",
+   "type": "IEEE Conferences",
+   "ieee": "11510903"
+  },
+  {
+   "doi": "",
+   "titre": "8 Personalizing the user interface for people with disabilities",
+   "annee": "2023",
+   "lieu": "Personalized Human-Computer Interaction",
+   "type": "De Gruyter Books",
+   "ieee": "10790721"
+  },
+  {
+   "doi": "10.1109/ICSSS66939.2025.11346413",
+   "titre": "Computer Vision App for Sign Language to Text Conversion",
+   "annee": "2025",
+   "lieu": "2025 10th International Conference on Smart Structures and Systems (ICSSS)",
+   "type": "IEEE Conferences",
+   "ieee": "11346413"
+  },
+  {
+   "doi": "10.1109/IC3I56241.2022.10073186",
+   "titre": "A review on Artificial Intelligence based Sign Language Recognition Techniques",
+   "annee": "2022",
+   "lieu": "2022 5th International Conference on Contemporary Computing and Informatics (IC3I)",
+   "type": "IEEE Conferences",
+   "ieee": "10073186"
+  },
+  {
+   "doi": "10.1109/IC3I56241.2022.10073000",
+   "titre": "A review on Artificial Intelligence based Sign Language Recognition Techniques",
+   "annee": "2022",
+   "lieu": "2022 5th International Conference on Contemporary Computing and Informatics (IC3I)",
+   "type": "IEEE Conferences",
+   "ieee": "10073000"
+  },
+  {
+   "doi": "10.1109/ICEET65156.2024.10913736",
+   "titre": "Developing Accurate Sri Lankan Sign Language to Tamil Vocal And American Sign Language Translation",
+   "annee": "2024",
+   "lieu": "2024 International Conference on Engineering and Emerging Technologies (ICEET)",
+   "type": "IEEE Conferences",
+   "ieee": "10913736"
+  },
+  {
+   "doi": "10.1109/SeGAH61285.2024.10639597",
+   "titre": "Probing into the Usage of Task Fingerprinting in Web Games to Enhance Cognitive Personalization: A Pilot Gamified Experience with Neurodivergent Participants",
+   "annee": "2024",
+   "lieu": "2024 IEEE 12th International Conference on Serious Games and Applications for Health (SeGAH)",
+   "type": "IEEE Conferences",
+   "ieee": "10639597"
+  },
+  {
+   "doi": "10.1109/DeSE68208.2025.11368217",
+   "titre": "Machine Learning-Based Enhancements for Indian Sign Language Translation",
+   "annee": "2025",
+   "lieu": "2025 18th International Conference on Development in eSystem Engineering (DeSE)",
+   "type": "IEEE Conferences",
+   "ieee": "11368217"
+  },
+  {
+   "doi": "10.1109/SENNET64220.2025.11135985",
+   "titre": "Real-Time Multi-Modal Sign Language Recognition and Emotion Interpretation System",
+   "annee": "2025",
+   "lieu": "2025 International Conference on Sensors and Related Networks (SENNET) Special Focus on Digital Healthcare(64220)",
+   "type": "IEEE Conferences",
+   "ieee": "11135985"
+  },
+  {
+   "doi": "10.1109/INFOTEH68759.2026.11477640",
+   "titre": "Hemulen - Mobile Shopping Assistant for Visually Impaired Users",
+   "annee": "2026",
+   "lieu": "2026 25th International Symposium INFOTEH-JAHORINA (INFOTEH)",
+   "type": "IEEE Conferences",
+   "ieee": "11477640"
+  },
+  {
+   "doi": "10.1109/ICEMCSI67638.2026.11602848",
+   "titre": "Capturing Nonmanual Features of Indian Sign Language and Converting it into Text and Audio",
+   "annee": "2026",
+   "lieu": "2026 International Conference on Emerging Trends in Mobile Computing and Sustainable Informatics (ICEMCSI)",
+   "type": "IEEE Conferences",
+   "ieee": "11602848"
+  },
+  {
+   "doi": "10.1109/I2ITCON65200.2025.11210452",
+   "titre": "Real-Time Interpretation of Sign Language with Custom Gestures and Multi-Output",
+   "annee": "2025",
+   "lieu": "2025 International Conference on Information, Implementation, and Innovation in Technology (I2ITCON)",
+   "type": "IEEE Conferences",
+   "ieee": "11210452"
+  },
+  {
+   "doi": "10.1109/ICCIT70127.2026.11748983",
+   "titre": "User Experience Redesign of Regional Financial Information Systems Using UEQ and UCD",
+   "annee": "2026",
+   "lieu": "2026 5th International Conference on Creative Communication and Innovative Technology (ICCIT)",
+   "type": "IEEE Conferences",
+   "ieee": "11748983"
+  },
+  {
+   "doi": "10.1109/QPAIN66474.2025.11171861",
+   "titre": "A Multi-Modal Assistive Robot Navigation System for Physically Impaired Users",
+   "annee": "2025",
+   "lieu": "2025 International Conference on Quantum Photonics, Artificial Intelligence, and Networking (QPAIN)",
+   "type": "IEEE Conferences",
+   "ieee": "11171861"
+  },
+  {
+   "doi": "10.1109/ICACCS.2017.8014654",
+   "titre": "Usability evaluation of active anti-phishing browser extensions for persons with visual impairments",
+   "annee": "2017",
+   "lieu": "2017 4th International Conference on Advanced Computing and Communication Systems (ICACCS)",
+   "type": "IEEE Conferences",
+   "ieee": "8014654"
+  },
+  {
+   "doi": "10.1109/ICRM66809.2025.11349065",
+   "titre": "GUI-Controlled Autonomous Wheelchair Navigation with Robust Sensor Fusion and Recovery",
+   "annee": "2025",
+   "lieu": "2025 International Conference on Robotics and Mechatronics (ICRM)",
+   "type": "IEEE Conferences",
+   "ieee": "11349065"
+  },
+  {
+   "doi": "10.1109/IT67293.2026.11435681",
+   "titre": "Assessing Hallucination Risk in Accessible Image Captions",
+   "annee": "2026",
+   "lieu": "2026 30th International Conference on Information Technology (IT)",
+   "type": "IEEE Conferences",
+   "ieee": "11435681"
+  },
+  {
+   "doi": "10.1109/PacificVis64226.2025.00036",
+   "titre": "GenQA: A Method for Generating and Validating Question/Answer Pairs from Journalistic Data Material",
+   "annee": "2025",
+   "lieu": "2025 IEEE 18th Pacific Visualization Conference (PacificVis)",
+   "type": "IEEE Conferences",
+   "ieee": "11021071"
+  },
+  {
+   "doi": "10.1109/ACCESS.2024.3421992",
+   "titre": "A Systematic Review of Hand Gesture Recognition: An Update From 2018 to 2024",
+   "annee": "2024",
+   "lieu": "IEEE Access",
+   "type": "IEEE Journals",
+   "ieee": "10580881"
+  },
+  {
+   "doi": "10.23919/iLRN52045.2021.9459330",
+   "titre": "Work-In-Progress-Exploring VR Conference Navigation Employing Audio Cues",
+   "annee": "2021",
+   "lieu": "2021 7th International Conference of the Immersive Learning Research Network (iLRN)",
+   "type": "IEEE Conferences",
+   "ieee": "9459330"
+  },
+  {
+   "doi": "10.1109/RASSE64831.2025.11315370",
+   "titre": "A New Systematic Literature Review Approach using Rayyan and Copilot on Apps used by persons with special needs",
+   "annee": "2025",
+   "lieu": "2025 IEEE International Conference on Recent Advances in Systems Science and Engineering (RASSE)",
+   "type": "IEEE Conferences",
+   "ieee": "11315370"
+  },
+  {
+   "doi": "10.1109/IGNITE69592.2026.11706052",
+   "titre": "DeepSign: Real-Time Sign Language Analysis and Translation for Deaf and Dumb People Using a CNN-Based Framework",
+   "annee": "2026",
+   "lieu": "2026 1st International Conference on Innovation & Growth in Next-Gen Intelligent Technology & Engineering (IGNITE)",
+   "type": "IEEE Conferences",
+   "ieee": "11706052"
+  },
+  {
+   "doi": "10.1109/CompSysTech69798.2026.11683151",
+   "titre": "A Secure Multi-Phase Accessible E-Voting System for Visually Impaired Users",
+   "annee": "2026",
+   "lieu": "2026 International Conference on Computer Systems and Technologies (CompSysTech)",
+   "type": "IEEE Conferences",
+   "ieee": "11683151"
+  },
+  {
+   "doi": "10.1109/ICSSCNA68616.2026.11546832",
+   "titre": "Intelligent Multilingual Real-Time Image Captioning System with Emotion-Aware Transformer Model",
+   "annee": "2026",
+   "lieu": "2026 International Conference on Signal, Systems, and Computing for Next-Gen Automation (ICSSCNA)",
+   "type": "IEEE Conferences",
+   "ieee": "11546832"
+  },
+  {
+   "doi": "10.1109/CVPR52733.2024.01157",
+   "titre": "Explaining CLIP's Performance Disparities on Data from Blind/Low Vision Users",
+   "annee": "2024",
+   "lieu": "2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+   "type": "IEEE Conferences",
+   "ieee": "10656725"
+  },
+  {
+   "doi": "10.1109/CICN70047.2026.11594273",
+   "titre": "MediaPipe-Driven Real-Time Hand Gesture Recognition System for Virtual Mouse Control",
+   "annee": "2026",
+   "lieu": "2026 IEEE 18th International Conference on Computational Intelligence and Communication Networks (CICN)",
+   "type": "IEEE Conferences",
+   "ieee": "11594273"
+  },
+  {
+   "doi": "10.1109/IDAP68205.2025.11222324",
+   "titre": "Redesigning MyAneco Using Human-Computer Interaction Guidelines: A User-Centered Approach to Improving Usability and Accessibility",
+   "annee": "2025",
+   "lieu": "2025 9th International Artificial Intelligence and Data Processing Symposium (IDAP)",
+   "type": "IEEE Conferences",
+   "ieee": "11222324"
+  },
+  {
+   "doi": "10.1109/ICBDML68582.2026.11544337",
+   "titre": "Air-Drawing and Gesture Recognition using Machine Learning",
+   "annee": "2026",
+   "lieu": "2026 2nd International Conference on Big Data & Machine Learning (ICBDML)",
+   "type": "IEEE Conferences",
+   "ieee": "11544337"
+  },
+  {
+   "doi": "10.1109/IMNS67862.2026.11655253",
+   "titre": "Enhancing AD/ADRD Management Through iHelpCare: A Compliant and Culturally Sensitive AI-Driven Digital Healthcare Platform",
+   "annee": "2026",
+   "lieu": "2026 International Conference on Intelligent Multimedia, Networking, and Security (IMNS)",
+   "type": "IEEE Conferences",
+   "ieee": "11655253"
+  },
+  {
+   "doi": "10.1109/CHASE58964.2023.00021",
+   "titre": "Addressing Age-Related Accessibility Needs of Senior Users Through Model-Driven Engineering",
+   "annee": "2023",
+   "lieu": "2023 IEEE/ACM 16th International Conference on Cooperative and Human Aspects of Software Engineering (CHASE)",
+   "type": "IEEE Conferences",
+   "ieee": "10164723"
+  },
+  {
+   "doi": "10.1109/ICCIDS69108.2026.11407658",
+   "titre": "ChefGPT - An Inclusive and Interactive Community App with an Enhanced Recommendation System",
+   "annee": "2026",
+   "lieu": "2026 9th International Conference on Computational Intelligence in Data Science (ICCIDS)",
+   "type": "IEEE Conferences",
+   "ieee": "11407658"
+  },
+  {
+   "doi": "10.1109/IEEESTD.2010.5733835",
+   "titre": "ISO/IEC/IEEE International Standard - Systems and software engineering -- Vocabulary",
+   "annee": "2010",
+   "lieu": "ISO/IEC/IEEE 24765:2010(E)",
+   "type": "IEEE Standards",
+   "ieee": "5733835"
+  }
+ ]
+}
