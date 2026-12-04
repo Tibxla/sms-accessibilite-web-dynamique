@@ -59,8 +59,8 @@
 <text x="128.00" y="614.50" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">structure et repères</text>
 <text x="128.00" y="634.00" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">taille de cible ou de</text>
 <text x="128.00" y="645.00" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">texte</text>
-<text x="128.00" y="659.00" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">échecs aux règles dans les</text>
-<text x="128.00" y="670.00" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">états atteints</text>
+<text x="128.00" y="659.00" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">règles non respectées dans</text>
+<text x="128.00" y="670.00" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">les états atteints</text>
 <text x="128.00" y="689.50" text-anchor="end" style="font-family:'Source Sans 3','Helvetica Neue',Arial,sans-serif;font-size:9.5px;font-weight:400" fill="#0b0b0b">autre</text>
 <path d="M134.00 149.00 L134.00 699.00" stroke="#e4e3df" fill="none"/>
 <path d="M173.88 149.00 L173.88 699.00" stroke="#e4e3df" fill="none"/>

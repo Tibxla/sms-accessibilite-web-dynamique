@@ -123,7 +123,12 @@ def trait(x1, y1, x2, y2):
     return f'<path d="M{x1:.2f} {y1:.2f} L{x2:.2f} {y2:.2f}" stroke="{GRILLE}" fill="none"/>'
 
 
+# Libellés affichés dans les figures quand ils diffèrent du vocabulaire de codage (rapport du 2026-12-04).
+AFFICHAGE = {"échecs aux règles dans les états atteints": "règles non respectées dans les états atteints"}
+
+
 def replier(libellé, caractères):
+    libellé = AFFICHAGE.get(libellé, libellé)
     return textwrap.wrap(libellé, caractères, break_long_words=False, break_on_hyphens=False)
 
 
